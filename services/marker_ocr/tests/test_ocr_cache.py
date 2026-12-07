@@ -7,7 +7,7 @@ Données fictives uniquement (« Patient Test »).
 import json
 from pathlib import Path
 
-from ocr_cache import OcrCache, purge_legacy_disk_cache
+from ocr_cache import OcrCache, count_legacy_disk_cache, purge_legacy_disk_cache
 
 HASH_A = "a" * 64
 HASH_B = "b" * 64
@@ -107,3 +107,20 @@ def test_legacy_purge_leaves_other_files_alone(tmp_path: Path):
 
 def test_legacy_purge_without_directory_is_a_no_op(tmp_path: Path):
     assert purge_legacy_disk_cache(tmp_path / "absent") == 0
+
+
+def test_legacy_entries_are_counted_without_being_removed(tmp_path: Path):
+    # Sans PURGE_LEGACY_OCR_CACHE=true, le service compte l'ancien cache et le
+    # laisse en place : l'effacer est une décision de l'exploitante.
+    legacy = tmp_path / "doctorfill_ocr"
+    legacy.mkdir()
+    _write_entry(legacy / f"{HASH_A}.json")
+    (legacy / "notes.json").write_text("x", encoding="utf-8")
+    assert count_legacy_disk_cache(legacy) == 1
+    assert (legacy / f"{HASH_A}.json").exists()
+    assert count_legacy_disk_cache(tmp_path / "absent") == 0
+
+
+def test_service_does_not_purge_by_default():
+    app = (Path(__file__).resolve().parents[1] / "app.py").read_text(encoding="utf-8")
+    assert 'os.getenv("PURGE_LEGACY_OCR_CACHE", "false")' in app

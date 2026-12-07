@@ -116,7 +116,8 @@ Listes : libellé choisi → valeur d'export, et libellé affiché dans l'appare
 | `LLM_TIMEOUT` / `SYNTHESIS_TIMEOUT` | 600 / 900 s | Délais LLM |
 | `MAX_BATCH_SIZE` / `MAX_FAMILY_SIZE` | 8 / 32 | Taille des lots |
 | `RETRIEVAL_CANDIDATES` / `RETRIEVAL_TOP_K` | 30 / 8 | Retrieval |
-| `KEEP_DEBUG_LOGS` | false | Conserver les journaux de debug au-delà du job |
+| `DEBUG_DUMP` | false | Écrire les fichiers de debug (texte des dossiers) : mise au point seulement, données fictives |
+| `KEEP_DEBUG_LOGS` | false | Avec `DEBUG_DUMP`, les garder au-delà du job |
 
 ## Tests
 

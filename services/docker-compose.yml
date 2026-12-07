@@ -1,12 +1,18 @@
 # services/docker-compose.yml
 
-# Journaux des conteneurs bornés en taille. Sans ces options, Docker les garde
-# sans limite, et ils peuvent contenir des traces d'un dossier (#32).
+# Aucun journal de conteneur n'est gardé (#32) : Docker n'écrit rien sur disque
+# et `docker logs` ne montre rien. L'état se lit avec /health et
+# `docker inspect --format '{{json .State.Health}}' <conteneur>`.
+# Pour une session de mise au point, sur une machine de test et avec des
+# données fictives : `logging: {driver: json-file}` dans un fichier
+# docker-compose.override.yml, retiré ensuite.
 x-logging: &default-logging
-  driver: json-file
-  options:
-    max-size: "10m"
-    max-file: "3"
+  driver: none
+
+# Aucune sortie réseau de statistiques d'usage (#32, revue S18).
+x-no-telemetry: &no-telemetry
+  DO_NOT_TRACK: "1"
+  HF_HUB_DISABLE_TELEMETRY: "1"
 
 services:
   vllm:
@@ -28,6 +34,15 @@ services:
       --max-num-seqs 24
       --enable-chunked-prefill
       --enable-prefix-caching
+      --disable-uvicorn-access-log
+      --disable-log-stats
+    # Ni prompts ni réponses dans les journaux : vLLM 0.11 ne les écrit que
+    # avec --enable-log-requests, à ne jamais ajouter (#32).
+    environment:
+      <<: *no-telemetry
+      VLLM_NO_USAGE_STATS: "1"
+      # Le modèle est dans le cache monté plus bas : aucun appel à Hugging Face.
+      HF_HUB_OFFLINE: "1"
     ipc: host
     # [SEC-13] Port interne uniquement (pas exposé sur l'hôte)
     expose:
@@ -62,9 +77,13 @@ services:
     expose:
       - "8082"
     environment:
+      <<: *no-telemetry
       # Le cache OCR (texte intégral des documents) vit en mémoire et expire
       # avec les jobs : même durée que la rétention de l'orchestrateur (#32).
       OCR_CACHE_TTL_SECONDS: ${JOB_RETENTION_SECONDS:-3600}
+    # Le PDF reçu n'existe que le temps de sa lecture, en mémoire.
+    tmpfs:
+      - /tmp/pdf_uploads:size=2g
     volumes:
       # Persister le cache des modèles Marker (~3 GB) entre les rebuilds.
       # Plus aucun texte de dossier n'y est écrit (voir marker_ocr/ocr_cache.py).
@@ -97,6 +116,8 @@ services:
       - "8081"
     env_file:
       - .env
+    environment:
+      <<: *no-telemetry
     deploy:
       resources:
         reservations:
@@ -129,6 +150,14 @@ services:
       - "8080:8080"
     env_file:
       - .env
+    environment:
+      <<: *no-telemetry
+      ANONYMIZED_TELEMETRY: "False"
+    # PDF reçus, formulaire rempli et, avec DEBUG_DUMP=true, fichiers de debug :
+    # en mémoire seulement, effacés avec le job ou au redémarrage (#32).
+    tmpfs:
+      - /tmp/doctorfill_jobs:size=8g
+      - /tmp/doctorfill_debug:size=1g
     volumes:
       # Durées des pipelines abouties — la seule chose que DoctorFill conserve
       # d'une exécution à l'autre. Aucun contenu de dossier n'y figure.

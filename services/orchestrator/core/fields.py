@@ -629,10 +629,11 @@ def canton_recipient(template: dict, results: list[dict]) -> dict[str, str]:
             continue
         valeur = str((res.get("result") or {}).get("value") or "").strip().upper()
         if valeur in table:
-            logger.info("Destinataire dérivé du canton %s", valeur)
+            # Le canton du patient ne va pas dans les journaux (#32).
+            logger.info("Destinataire dérivé du canton extrait")
             return table[valeur]
         if valeur:
-            logger.warning("Canton %r hors de la table du formulaire", valeur)
+            logger.warning("Canton extrait hors de la table du formulaire")
     return {}
 
 

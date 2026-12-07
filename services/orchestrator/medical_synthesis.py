@@ -137,7 +137,7 @@ async def _call_llm(
         except (httpx.HTTPError, KeyError, ValueError) as exc:
             if attempt == MAX_SYNTHESIS_RETRIES:
                 raise
-            logger.warning("Synthèse : nouvel essai après %s: %s", type(exc).__name__, exc)
+            logger.warning("Synthèse : nouvel essai après %s", type(exc).__name__)
             await asyncio.sleep(3)
     raise RuntimeError("synthèse sans réponse")
 
@@ -295,7 +295,8 @@ async def _synthesize_hierarchical(
     try:
         return await _merge_summaries(summaries, vllm_url, model_name)
     except Exception as exc:
-        logger.warning("Fusion des résumés par le modèle impossible (%s) — fusion déterministe", exc)
+        logger.warning("Fusion des résumés par le modèle impossible (%s) — fusion déterministe",
+                       type(exc).__name__)
         return _combine_summaries(summaries)
 
 
@@ -362,8 +363,8 @@ async def run_medical_synthesis(
             except Exception as exc:
                 # Un seul document mal formé ou un JSON tronqué ne justifie pas
                 # de renoncer : les résumés par document tiennent plus sûrement.
-                logger.warning("Synthèse directe impossible (%s: %s) — passage en hiérarchique",
-                               type(exc).__name__, exc)
+                logger.warning("Synthèse directe impossible (%s) — passage en hiérarchique",
+                               type(exc).__name__)
         if result is None:
             result = await _synthesize_hierarchical(docs, vllm_url, model_name)
 
@@ -387,6 +388,6 @@ async def run_medical_synthesis(
             "Échec de la synthèse médicale après %.1fs : %s — "
             "le pipeline continuera sur les seuls documents",
             elapsed,
-            exc,
+            type(exc).__name__,
         )
         return None

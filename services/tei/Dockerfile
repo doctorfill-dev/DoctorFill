@@ -14,4 +14,5 @@ COPY app.py .
 EXPOSE 8081
 
 # Lancement de FastAPI
-CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8081"]
+# --no-access-log : rien ne doit rester dans les journaux (#32).
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8081", "--no-access-log"]

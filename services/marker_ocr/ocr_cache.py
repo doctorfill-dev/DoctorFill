@@ -7,7 +7,8 @@ pas vivre plus longtemps que le job qui l'a produit : chaque entrée expire apr�
 
 Il n'écrit plus rien sur disque. L'ancienne version gardait un JSON par
 document, texte intégral, dans le volume des modèles, sans aucune purge.
-`purge_legacy_disk_cache` supprime ces fichiers au démarrage du service.
+Le service ne les lit plus ; `purge_legacy_disk_cache` les supprime au
+démarrage seulement si PURGE_LEGACY_OCR_CACHE=true (décision de l'exploitante).
 """
 
 from __future__ import annotations
@@ -72,6 +73,13 @@ class OcrCache:
 
     def clear(self) -> None:
         self._entries.clear()
+
+
+def count_legacy_disk_cache(directory: Path = LEGACY_CACHE_DIR) -> int:
+    """Nombre d'entrées de l'ancien cache disque, sans les ouvrir."""
+    if not directory.is_dir():
+        return 0
+    return sum(1 for entry in directory.iterdir() if _LEGACY_ENTRY.match(entry.name))
 
 
 def purge_legacy_disk_cache(directory: Path = LEGACY_CACHE_DIR) -> int:

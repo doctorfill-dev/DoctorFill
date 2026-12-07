@@ -25,4 +25,6 @@ COPY app.py textlayer.py ocr_cache.py ./
 EXPOSE 8082
 
 # --- 7) Commande de démarrage du serveur FastAPI
-CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8082"]
+# --no-access-log : une ligne par requête ne sert à rien ici, et rien ne doit
+# rester dans les journaux (#32).
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8082", "--no-access-log"]

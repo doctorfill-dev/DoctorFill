@@ -57,3 +57,4 @@ def test_refused_request_leaves_no_patient_data_in_logs(monkeypatch, caplog):
     fakes.install(monkeypatch, lambda request: httpx.Response(400, text="prompt refusé : " + SECRET_TEXT))
     assert _run() is None
     _assert_clean(caplog)
+

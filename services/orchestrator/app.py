@@ -40,6 +40,20 @@ from prompts import (SYSTEM_PROMPT_BATCH_EXTRACT, build_batch_extraction_message
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
+
+def _err(exc: BaseException) -> str:
+    """
+    Une erreur pour les journaux : son type et la ligne du code qui l'a levée.
+
+    Jamais son message : celui d'une erreur du modèle, d'un PDF ou d'un service
+    peut reprendre le texte du dossier ou un nom de fichier (#32).
+    """
+    tb = exc.__traceback__
+    while tb is not None and tb.tb_next is not None:
+        tb = tb.tb_next
+    where = f" ({Path(tb.tb_frame.f_code.co_filename).name}:{tb.tb_lineno})" if tb else ""
+    return f"{type(exc).__name__}{where}"
+
 # --- [SEC-21] Désactivation Swagger/ReDoc en production
 _disable_docs = os.getenv("DISABLE_DOCS", "false").lower() == "true"
 app = FastAPI(
@@ -95,14 +109,15 @@ TEI_URL = os.getenv("TEI_URL", "http://tei:8081")
 VLLM_URL = os.getenv("VLLM_URL", "http://vllm:8000/v1")
 VLLM_MODEL = os.getenv("VLLM_MODEL_NAME", "Qwen/Qwen2.5-14B-Instruct-AWQ")
 
-chroma_client = chromadb.EphemeralClient()
+# Aucune télémétrie : ChromaDB l'envoie par défaut (PostHog).
+chroma_client = chromadb.EphemeralClient(
+    settings=chromadb.config.Settings(anonymized_telemetry=False))
 
-# --- Dossier de logs de debug (markdown OCR, chunks, résultats LLM)
+# --- Fichiers de debug (texte OCR, synthèse, résultats LLM) : texte intégral des
+# dossiers. Écrits seulement si DEBUG_DUMP=true, pour une session de mise au
+# point ; purgés avec le job, sauf KEEP_DEBUG_LOGS=true.
+DEBUG_DUMP = os.getenv("DEBUG_DUMP", "false").lower() == "true"
 DEBUG_LOG_DIR = Path(os.getenv("DEBUG_LOG_DIR", "/tmp/doctorfill_debug"))
-DEBUG_LOG_DIR.mkdir(parents=True, exist_ok=True)
-# Ces journaux contiennent le texte intégral des dossiers patients. Ils étaient
-# conservés sans limite ; ils suivent désormais la rétention des jobs, sauf
-# demande explicite pour une session de mise au point.
 KEEP_DEBUG_LOGS = os.getenv("KEEP_DEBUG_LOGS", "false").lower() == "true"
 
 # Fichiers d'un job (PDF uploadés, formulaire rempli), un sous-dossier par job.
@@ -389,7 +404,7 @@ async def _tei_post(client: httpx.AsyncClient, route: str, payload: Dict, timeou
             if attempt == max_retries:
                 raise
             err = e
-        logger.warning(f"TEI {route} retry {attempt}/{max_retries}: {type(err).__name__}: {err}")
+        logger.warning(f"TEI {route} retry {attempt}/{max_retries}: {_err(err)}")
         await asyncio.sleep(2 * attempt)
     raise RuntimeError(f"TEI {route} sans réponse")
 
@@ -518,7 +533,7 @@ async def _retrieve(client: httpx.AsyncClient, col, n_chunks: int, form_id: str,
         try:
             reranked = await fetch_rerank(client, query, hits, rerank_sem=_RERANK_SEM)
         except Exception as exc:
-            logger.warning(f"Rerank indisponible, ordre vectoriel conservé : {type(exc).__name__}: {exc}")
+            logger.warning(f"Rerank indisponible, ordre vectoriel conservé : {_err(exc)}")
             return hits[:RETRIEVAL_TOP_K], None
         top = reranked[:RETRIEVAL_TOP_K]
         # Le meilleur score sert d'indice de pertinence du retrieval pour ce champ.
@@ -586,7 +601,7 @@ async def _extract_fields(client: httpx.AsyncClient, job_id: str, form_id: str, 
         except Exception as exc:
             # Encodage des questions ou recherche indisponible : on bascule sur le
             # repli prévu plus bas (début du dossier) plutôt que d'échouer.
-            logger.error(f"[{job_id[:8]}] Retrieval indisponible : {type(exc).__name__}: {exc}")
+            logger.error(f"[{job_id[:8]}] Retrieval indisponible : {_err(exc)}")
             JOBS.get(job_id, {}).setdefault("warnings", []).append(
                 "Recherche sémantique indisponible : extraction faite sur le début du dossier, "
                 "à relire attentivement.")
@@ -710,7 +725,7 @@ def _load_template(form_id: str) -> Dict:
 MAX_OCR_RETRIES = 5
 
 
-async def _ocr_document(client: httpx.AsyncClient, path: Path) -> str:
+async def _ocr_document(client: httpx.AsyncClient, path: Path, label: str = "document") -> str:
     """
     Texte d'un PDF via le service OCR, avec reprises proportionnées à la cause.
 
@@ -718,6 +733,8 @@ async def _ocr_document(client: httpx.AsyncClient, path: Path) -> str:
     dépassé ou erreur 5xx : une seule reprise — un OCR de dix minutes rejoué
     cinq fois, c'est une heure perdue. Erreur 4xx : le PDF est refusé, inutile
     d'insister.
+
+    `label` désigne le document dans les journaux (son rang), jamais son nom.
     """
     content = path.read_bytes()
     last_err: Exception | None = None
@@ -743,7 +760,7 @@ async def _ocr_document(client: httpx.AsyncClient, path: Path) -> str:
         except httpx.NetworkError as e:
             last_err = e
             delay = 10 * attempt if isinstance(e, httpx.ConnectError) else 2 * attempt
-        logger.warning(f"OCR retry {attempt}/{MAX_OCR_RETRIES} pour {path.name}: "
+        logger.warning(f"OCR retry {attempt}/{MAX_OCR_RETRIES} pour {label}: "
                        f"{type(last_err).__name__} (retry in {delay}s)")
         if attempt < MAX_OCR_RETRIES:
             await asyncio.sleep(delay)
@@ -787,11 +804,17 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
     - STEP 4 : Injection XFA / AcroForm
     """
     collection_name = f"col_{job_id}"
-    debug_dir = DEBUG_LOG_DIR / f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_{job_id[:8]}"
-    debug_dir.mkdir(parents=True, exist_ok=True)
-    (debug_dir / "markdown").mkdir(exist_ok=True)
-    # Connu dès le départ : un job en échec doit lui aussi voir ses journaux purgés.
-    JOBS[job_id]["_debug_dir"] = str(debug_dir)
+    debug_dir: Path | None = None
+    if DEBUG_DUMP:
+        debug_dir = DEBUG_LOG_DIR / f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_{job_id[:8]}"
+        (debug_dir / "markdown").mkdir(parents=True, exist_ok=True)
+        # Connu dès le départ : un job en échec doit lui aussi voir ses fichiers purgés.
+        JOBS[job_id]["_debug_dir"] = str(debug_dir)
+
+    def _dump(name: str, text: str) -> None:
+        """Fichier de debug, seulement si DEBUG_DUMP=true."""
+        if debug_dir is not None:
+            (debug_dir / name).write_text(text, encoding="utf-8")
     warnings: List[str] = JOBS[job_id].setdefault("warnings", [])
 
     timings: Dict[str, float] = {}
@@ -819,17 +842,19 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
             # Queue pour le pipeline OCR → embed ; None marque la fin du flux.
             ocr_queue: asyncio.Queue = asyncio.Queue()
 
-            async def _ocr_one(path: Path) -> None:
+            async def _ocr_one(index: int, path: Path) -> None:
                 """OCR un PDF et envoie le résultat dans la queue pour embedding."""
                 nonlocal ocr_done
+                # Le rang du document dans les journaux : son nom contient souvent
+                # celui du patient.
+                label = f"document {index + 1}/{total_files}"
                 async with _OCR_SEM:
                     try:
-                        md_text = await _ocr_document(client, path)
+                        md_text = await _ocr_document(client, path, label)
                     except Exception as e:
                         # Un document illisible ne condamne plus tout le dossier : il est
                         # écarté, et l'utilisateur en est averti.
-                        logger.error(f"[{job_id[:8]}] OCR abandonné pour {path.name}: "
-                                     f"{type(e).__name__}: {e}")
+                        logger.error(f"[{job_id[:8]}] OCR abandonné pour le {label} : {_err(e)}")
                         warnings.append(f"Document illisible, ignoré : {path.name}")
                         md_text = None
                 ocr_done += 1
@@ -842,8 +867,7 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
                 if not md_text.strip():
                     warnings.append(f"Aucun texte trouvé dans : {path.name}")
                     return
-                # Debug : sauvegarder le markdown OCR
-                (debug_dir / "markdown" / (path.stem + ".md")).write_text(md_text, encoding="utf-8")
+                _dump(f"markdown/{path.stem}.md", md_text)
                 ocr_raw_results.append({"filename": path.name, "markdown": md_text})
                 await ocr_queue.put((path.name, md_text))
 
@@ -863,7 +887,7 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
                     except Exception as e:
                         # L'index ne sert qu'au retrieval des gros dossiers, au chat et au
                         # re-run : son absence dégrade, elle ne justifie pas d'échouer.
-                        logger.error(f"[{job_id[:8]}] Embeddings indisponibles : {type(e).__name__}: {e}")
+                        logger.error(f"[{job_id[:8]}] Embeddings indisponibles : {_err(e)}")
                         warnings.append("Recherche sémantique indisponible : le chat sur le dossier "
                                         "sera limité.")
                         embed_failed, pending_chunks = True, []
@@ -887,7 +911,7 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
             # Lancer OCR et embedding en parallèle (pipeline)
             embed_task = asyncio.create_task(_embed_consumer())
             try:
-                await asyncio.gather(*[_ocr_one(p) for p in report_paths])
+                await asyncio.gather(*[_ocr_one(i, p) for i, p in enumerate(report_paths)])
             finally:
                 # Toujours clore le flux : sans ce marqueur, le consommateur
                 # attendait indéfiniment après une erreur d'OCR.
@@ -926,10 +950,7 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
                     f"[{job_id[:8]}] Synthèse OK en {timings['medical_synthesis']:.1f}s "
                     f"— {nb_dx} diagnostics, {nb_it} périodes d'incapacité"
                 )
-                # Debug : sauvegarder la synthèse
-                (debug_dir / "medical_synthesis.json").write_text(
-                    json.dumps(synthesis, ensure_ascii=False, indent=2), encoding="utf-8"
-                )
+                _dump("medical_synthesis.json", json.dumps(synthesis, ensure_ascii=False, indent=2))
             else:
                 logger.warning(f"[{job_id[:8]}] Synthèse échouée — extraction sur les seuls documents")
                 warnings.append("Synthèse médicale indisponible : extraction faite sur les seuls documents.")
@@ -959,20 +980,19 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
             # Stocker les définitions de champs pour l'endpoint /fields
             JOBS[job_id]["_template_fields"] = _template_fields_view(template)
 
-            # Debug : sauvegarder les résultats LLM
-            results_debug = []
-            for r in results:
-                entry = {"field_id": r.get("id")}
-                if "result" in r:
-                    entry["value"] = r["result"].get("value")
-                    entry["raw_value"] = r["result"].get("raw_value")
-                    entry["source_quote"] = r["result"].get("source_quote")
-                    entry["grounding"] = r["result"].get("grounding")
-                if "error" in r:
-                    entry["error"] = r["error"]
-                results_debug.append(entry)
-            (debug_dir / "llm_results.json").write_text(
-                json.dumps(results_debug, ensure_ascii=False, indent=2), encoding="utf-8")
+            if debug_dir is not None:
+                results_debug = []
+                for r in results:
+                    entry = {"field_id": r.get("id")}
+                    if "result" in r:
+                        entry["value"] = r["result"].get("value")
+                        entry["raw_value"] = r["result"].get("raw_value")
+                        entry["source_quote"] = r["result"].get("source_quote")
+                        entry["grounding"] = r["result"].get("grounding")
+                    if "error" in r:
+                        entry["error"] = r["error"]
+                    results_debug.append(entry)
+                _dump("llm_results.json", json.dumps(results_debug, ensure_ascii=False, indent=2))
 
             # ============================================================
             # STEP 4 : Injection des valeurs dans le formulaire PDF
@@ -1007,9 +1027,9 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
                 f"Extraction={timings['rag_extraction']:.1f}s, Injection={timings['xfa_injection']:.1f}s, "
                 f"Total={timings['total']:.1f}s\n"
             )
-            (debug_dir / "summary.txt").write_text(summary, encoding="utf-8")
+            _dump("summary.txt", summary)
             logger.info(f"[{job_id[:8]}] Pipeline terminé en {timings['total']:.1f}s — "
-                        f"{ok_count}/{len(results)} champs remplis — Debug: {debug_dir}")
+                        f"{ok_count}/{len(results)} champs remplis")
 
             # Durée vécue par l'utilisateur : de la soumission au formulaire prêt,
             # transfert et attente comprises. `timings["total"]` ne couvre que le
@@ -1032,7 +1052,7 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
             })
 
     except UserFacingError as e:
-        logger.warning(f"Job {job_id} refusé : {e}")
+        logger.warning(f"[{job_id[:8]}] Job refusé : {type(e).__name__}")
         JOBS[job_id].update({
             "status": "failed",
             "message": str(e),
@@ -1040,8 +1060,9 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
             "completed_at": time.time()
         })
     except Exception as e:
-        # [SEC-10] Log complet côté serveur, message générique côté client
-        logger.error(f"Erreur Job {job_id}: {e}", exc_info=True)
+        # [SEC-10] Type et ligne côté serveur (pas le message, #32), message
+        # générique côté client.
+        logger.error(f"[{job_id[:8]}] Erreur job : {_err(e)}")
         JOBS[job_id].update({
             "status": "failed",
             "message": "Une erreur est survenue lors du traitement. Veuillez réessayer.",
@@ -1293,7 +1314,7 @@ async def chat_endpoint(request: ChatRequest):
                 top_chunks = [r["document"] for r in reranked[:6]]
                 chunks_context = "\n---\n".join(top_chunks)
     except Exception as e:
-        logger.warning(f"[chat/{request.job_id[:8]}] ChromaDB inaccessible: {e}")
+        logger.warning(f"[chat/{request.job_id[:8]}] ChromaDB inaccessible : {_err(e)}")
 
     messages = build_chat_messages(
         synthesis_json=synthesis_json,
@@ -1326,8 +1347,9 @@ async def chat_endpoint(request: ChatRequest):
                         if line.startswith("data: "):
                             yield line + "\n\n"
         except Exception as e:
-            logger.error(f"[chat/{request.job_id[:8]}] Erreur streaming vLLM: {e}")
-            yield f"data: {json.dumps({'error': str(e)})}\n\n"
+            logger.error(f"[chat/{request.job_id[:8]}] Erreur streaming vLLM : {_err(e)}")
+            # Rien d'interne vers le client : ni URL de service, ni message d'erreur.
+            yield f"data: {json.dumps({'error': 'Le modèle ne répond pas. Réessayez.'})}\n\n"
 
     return StreamingResponse(
         _stream(),
@@ -1375,16 +1397,8 @@ async def get_synthesis(job_id: str, token: str = ""):
 async def generate_synthesis(job_id: str, token: str = ""):
     """(Re)génère la synthèse médicale depuis le texte OCR conservé avec le job."""
     job = _validate_job_token(job_id, token)
-    # Le texte OCR vit avec le job ; les journaux de debug, purgés avec lui, ne
-    # servent plus que de secours pour un job antérieur à ce changement.
+    # Le texte OCR vit avec le job, en mémoire, et disparaît avec lui.
     ocr_results = list(job.get("_source_documents") or [])
-    if not ocr_results:
-        markdown_dir = Path(job.get("_debug_dir", "")) / "markdown"
-        for md_file in sorted(markdown_dir.glob("*.md")) if markdown_dir.exists() else []:
-            try:
-                ocr_results.append({"filename": md_file.name, "markdown": md_file.read_text(encoding="utf-8")})
-            except OSError:
-                pass
 
     if not ocr_results:
         raise HTTPException(status_code=404, detail="Texte OCR introuvable (session expirée ou trop ancienne).")
@@ -1499,7 +1513,7 @@ async def _rerun_pipeline(job_id: str):
         logger.info(f"[{job_id[:8]}] Re-run terminé avec succès.")
 
     except Exception as e:
-        logger.error(f"[{job_id[:8]}] Erreur re-run: {e}", exc_info=True)
+        logger.error(f"[{job_id[:8]}] Erreur re-run : {_err(e)}")
         JOBS[job_id].update({
             "status": "failed",
             "message": "Erreur lors du re-run. La session a peut-être expiré.",

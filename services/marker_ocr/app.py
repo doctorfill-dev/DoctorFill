@@ -12,7 +12,7 @@ from marker.converters.pdf import PdfConverter
 from marker.models import create_model_dict
 from marker.output import text_from_rendered
 
-from ocr_cache import OcrCache, purge_legacy_disk_cache
+from ocr_cache import OcrCache, count_legacy_disk_cache, purge_legacy_disk_cache
 from textlayer import extract_text_layer, should_skip_ocr
 
 logging.basicConfig(level=logging.INFO)
@@ -40,9 +40,16 @@ OCR_CACHE = OcrCache(
 )
 
 # L'ancien cache disque gardait le texte intégral de chaque document sans limite.
-_purged = purge_legacy_disk_cache()
-if _purged:
-    logger.info("Ancien cache OCR sur disque supprimé : %d entrée(s)", _purged)
+# Le service ne le lit plus. L'effacer est une décision de l'exploitante :
+# PURGE_LEGACY_OCR_CACHE=true le supprime au démarrage. Sinon, son nombre
+# d'entrées seulement est signalé.
+if os.getenv("PURGE_LEGACY_OCR_CACHE", "false").lower() == "true":
+    _purged = purge_legacy_disk_cache()
+    if _purged:
+        logger.info("Ancien cache OCR sur disque supprimé : %d entrée(s)", _purged)
+elif _legacy := count_legacy_disk_cache():
+    logger.warning("Ancien cache OCR sur disque : %d entrée(s), plus lues, pas effacées "
+                   "(PURGE_LEGACY_OCR_CACHE=true pour les effacer)", _legacy)
 
 # Permet de forcer l'OCR complet même quand une couche texte est présente.
 FORCE_OCR = os.getenv("FORCE_OCR", "false").lower() == "true"
@@ -66,6 +73,7 @@ async def extract_pdf(file: UploadFile = File(...)):
 
     # [SEC-14] Utiliser un fichier temporaire unique (évite les race conditions)
     fd, file_path = tempfile.mkstemp(suffix=".pdf", dir=UPLOAD_DIR)
+    doc = "doc=?"
     try:
         content = await file.read()
         with os.fdopen(fd, "wb") as buffer:
@@ -113,8 +121,9 @@ async def extract_pdf(file: UploadFile = File(...)):
         return JSONResponse(content={**payload, "status": "success", "cached": False})
 
     except Exception as e:
-        # [SEC-10] Log détaillé côté serveur, message générique côté client
-        logger.error(f"Erreur extraction PDF: {e}", exc_info=True)
+        # [SEC-10] Message générique côté client ; côté serveur, le type seulement :
+        # le message d'une erreur de lecture peut citer le contenu du PDF (#32).
+        logger.error("Erreur extraction PDF (%s) : %s", doc, type(e).__name__)
         raise HTTPException(status_code=500, detail="Erreur lors de l'extraction du PDF.")
     finally:
         if os.path.exists(file_path):
