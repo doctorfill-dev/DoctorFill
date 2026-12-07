@@ -3,8 +3,9 @@ FROM nvcr.io/nvidia/pytorch:26.02-py3
 WORKDIR /app
 
 # [SEC-17] Dépendances pinnées via requirements.txt
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+COPY requirements.txt constraints.txt ./
+# constraints.txt : versions exactes de l'image 0.3.1, un build ne change plus rien en douce.
+RUN pip install --no-cache-dir -c constraints.txt -r requirements.txt
 
 COPY . .
 
