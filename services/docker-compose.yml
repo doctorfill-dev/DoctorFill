@@ -1,4 +1,19 @@
 # services/docker-compose.yml
+
+# Aucun journal de conteneur n'est gardé (#32) : Docker n'écrit rien sur disque
+# et `docker logs` ne montre rien. L'état se lit avec /health et
+# `docker inspect --format '{{json .State.Health}}' <conteneur>`.
+# Pour une session de mise au point, sur une machine de test et avec des
+# données fictives : `logging: {driver: json-file}` dans un fichier
+# docker-compose.override.yml, retiré ensuite.
+x-logging: &default-logging
+  driver: none
+
+# Aucune sortie réseau de statistiques d'usage (#32, revue S18).
+x-no-telemetry: &no-telemetry
+  DO_NOT_TRACK: "1"
+  HF_HUB_DISABLE_TELEMETRY: "1"
+
 services:
   vllm:
     container_name: df-services-vllm
@@ -19,6 +34,15 @@ services:
       --max-num-seqs 24
       --enable-chunked-prefill
       --enable-prefix-caching
+      --disable-uvicorn-access-log
+      --disable-log-stats
+    # Ni prompts ni réponses dans les journaux : vLLM 0.11 ne les écrit que
+    # avec --enable-log-requests, à ne jamais ajouter (#32).
+    environment:
+      <<: *no-telemetry
+      VLLM_NO_USAGE_STATS: "1"
+      # Le modèle est dans le cache monté plus bas : aucun appel à Hugging Face.
+      HF_HUB_OFFLINE: "1"
     ipc: host
     # [SEC-13] Port interne uniquement (pas exposé sur l'hôte)
     expose:
@@ -42,6 +66,7 @@ services:
       retries: 5
       start_period: 600s  # vLLM met du temps à charger le modèle
     restart: unless-stopped
+    logging: *default-logging
 
   marker_ocr:
     container_name: df-services-marker_ocr
@@ -51,8 +76,20 @@ services:
     # [SEC-13] Port interne uniquement (pas exposé sur l'hôte)
     expose:
       - "8082"
+    environment:
+      <<: *no-telemetry
+      # Le cache OCR (texte intégral des documents) vit en mémoire et expire
+      # avec les jobs : même durée que la rétention de l'orchestrateur (#32).
+      OCR_CACHE_TTL_SECONDS: ${JOB_RETENTION_SECONDS:-3600}
+      # Ancien cache OCR disque (texte de dossiers, avant #32) : plus lu. true =
+      # l'effacer au démarrage. Décision de l'exploitante ; /health en donne le compte.
+      PURGE_LEGACY_OCR_CACHE: ${PURGE_LEGACY_OCR_CACHE:-false}
+    # Le PDF reçu n'existe que le temps de sa lecture, en mémoire.
+    tmpfs:
+      - /tmp/pdf_uploads:size=2g
     volumes:
-      # Persister le cache des modèles Marker (~3 GB) entre les rebuilds
+      # Persister le cache des modèles Marker (~3 GB) entre les rebuilds.
+      # Plus aucun texte de dossier n'y est écrit (voir marker_ocr/ocr_cache.py).
       - ~/.cache/datalab:/root/.cache/datalab
     deploy:
       resources:
@@ -70,6 +107,7 @@ services:
       retries: 5
       start_period: 600s  # Chargement des modèles vision en VRAM
     restart: unless-stopped
+    logging: *default-logging
 
   tei:
     container_name: df-services-tei
@@ -81,6 +119,8 @@ services:
       - "8081"
     env_file:
       - .env
+    environment:
+      <<: *no-telemetry
     deploy:
       resources:
         reservations:
@@ -96,6 +136,7 @@ services:
       retries: 5
       start_period: 500s  # Chargement embedding + reranker
     restart: unless-stopped
+    logging: *default-logging
 
   orchestrator:
     container_name: df-services-orchestrator
@@ -112,6 +153,14 @@ services:
       - "8080:8080"
     env_file:
       - .env
+    environment:
+      <<: *no-telemetry
+      ANONYMIZED_TELEMETRY: "False"
+    # PDF reçus, formulaire rempli et, avec DEBUG_DUMP=true, fichiers de debug :
+    # en mémoire seulement, effacés avec le job ou au redémarrage (#32).
+    tmpfs:
+      - /tmp/doctorfill_jobs:size=8g
+      - /tmp/doctorfill_debug:size=1g
     volumes:
       # Durées des pipelines abouties — la seule chose que DoctorFill conserve
       # d'une exécution à l'autre. Aucun contenu de dossier n'y figure.
@@ -130,6 +179,7 @@ services:
       retries: 3
       start_period: 10s
     restart: unless-stopped
+    logging: *default-logging
 
 volumes:
   doctorfill-stats:

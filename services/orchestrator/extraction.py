@@ -284,10 +284,11 @@ async def _post_chat(client: httpx.AsyncClient, url: str, payload: Dict[str, Any
         # « …is longer than the maximum model length of… ».
         if any(k in detail for k in ("context length", "maximum context", "too long",
                                      "maximum model length", "longer than the maximum")):
-            raise ContextOverflow(resp.text[:300])
+            # Le corps de l'erreur peut reprendre le prompt : sa longueur seulement (#32).
+            raise ContextOverflow(f"HTTP 400, {len(resp.text)} caractères")
         if "response_format" in payload and payload["response_format"].get("type") == "json_schema" \
                 and any(k in detail for k in ("json_schema", "response_format", "guided", "schema")):
-            raise SchemaUnsupported(resp.text[:300])
+            raise SchemaUnsupported(f"HTTP 400, {len(resp.text)} caractères")
     resp.raise_for_status()
     choice = resp.json()["choices"][0]
     if choice.get("finish_reason") == "length":
@@ -342,8 +343,8 @@ async def call_extraction(client: httpx.AsyncClient, url: str, model: str,
             error = exc
         if attempt == MAX_LLM_RETRIES:
             raise error
-        logger.warning("LLM retry %d/%d (%s) : %s: %s", attempt, MAX_LLM_RETRIES,
-                       [f["id"] for f in fields], type(error).__name__, error)
+        logger.warning("LLM retry %d/%d (%s) : %s", attempt, MAX_LLM_RETRIES,
+                       [f["id"] for f in fields], type(error).__name__)
         await asyncio.sleep(2 * attempt)
     raise RuntimeError("appel d'extraction sans réponse")
 
@@ -396,7 +397,8 @@ async def extract_batch(client: httpx.AsyncClient, url: str, model: str,
         logger.warning("Lot %s : réponse tronquée, lot scindé", ids)
         return await _split(_depth + 1)
     except Exception as exc:
-        logger.error("Erreur batch vLLM (%s) : %s: %s", ids, type(exc).__name__, exc)
+        # Le type seulement : le message d'une erreur d'analyse peut citer la réponse.
+        logger.error("Erreur batch vLLM (%s) : %s", ids, type(exc).__name__)
         if len(fields) > 1 and _depth == 0:
             return await _split(1)
         return [{"id": f["id"], "error": "extraction_failed"} for f in fields]

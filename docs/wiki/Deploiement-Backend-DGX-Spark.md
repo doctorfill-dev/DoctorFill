@@ -78,8 +78,9 @@ cd orchestrator && python -m tools.gen_catalog --list tools/catalog_fr.txt --wri
 # dans l'image : c'est ce qui rend traçable ce qui tourne réellement.
 ./build.sh
 
-# Vérifier les logs de démarrage
-docker compose logs -f
+# Suivre le démarrage : aucun journal n'est gardé (pilote « none », #32),
+# l'état se lit dans les healthchecks
+docker compose ps
 
 # Contrôler le build déployé (sans la clé, /health ne renvoie que {"status": "ok"})
 curl -s -H "X-API-Key: $API_KEY" http://localhost:8080/health | python3 -m json.tool
@@ -184,8 +185,8 @@ sudo systemctl enable cloudflared
 # Redémarrer tout
 docker compose restart
 
-# Voir les logs d'un service
-docker compose logs -f orchestrator
+# Pourquoi un service est « unhealthy » (pas de journaux : pilote « none »)
+docker inspect --format '{{json .State.Health}}' df-services-orchestrator
 
 # Arrêter tout
 docker compose down

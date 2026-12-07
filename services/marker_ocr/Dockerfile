@@ -19,10 +19,12 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # --- 5) Copie des scripts de l'API
-COPY app.py textlayer.py ./
+COPY app.py textlayer.py ocr_cache.py ./
 
 # --- 6) Ouverture du port interne 8082
 EXPOSE 8082
 
 # --- 7) Commande de démarrage du serveur FastAPI
-CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8082"]
+# --no-access-log : une ligne par requête ne sert à rien ici, et rien ne doit
+# rester dans les journaux (#32).
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8082", "--no-access-log"]

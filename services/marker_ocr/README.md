@@ -36,8 +36,8 @@ curl -X POST -F "file=@mon_document.pdf" http://localhost:8082/extract
 ## 📝 Commandes utiles
 
 ```bash
-# Voir les logs en temps réel
-docker logs -f df-services-marker_ocr
+# Aucun journal gardé (pilote « none », #32) : l'état se lit ici
+docker inspect --format '{{json .State.Health}}' df-services-marker_ocr
 
 # Lister les conteneurs (même arrêtés)
 docker ps -a

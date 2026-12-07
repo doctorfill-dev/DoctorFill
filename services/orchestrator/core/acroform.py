@@ -288,9 +288,9 @@ def _fill_fields_recursive(
                 value = values_by_name[full_name]
                 if _fill_radio(obj, value):
                     filled.add(full_name)
-                    logger.debug("AcroForm fill: %s = %r", full_name, value)
+                    logger.debug("AcroForm fill: %s", full_name)
                 else:
-                    logger.debug("Radio %s : %r hors des états du groupe", full_name, value)
+                    logger.debug("Radio %s : valeur hors des états du groupe", full_name)
             continue
 
         # Champ feuille : le remplir si on a une valeur pour lui
@@ -306,9 +306,9 @@ def _fill_fields_recursive(
             try:
                 build_appearance(pdf, acroform, obj, value, on_state)
             except Exception as exc:
-                logger.warning("Apparence non générée pour %s : %s", full_name, exc)
+                logger.warning("Apparence non générée pour %s : %s", full_name, type(exc).__name__)
             filled.add(full_name)
-            logger.debug("AcroForm fill: %s = %r", full_name, value)
+            logger.debug("AcroForm fill: %s", full_name)
 
         # Champ parent : descendre dans /Kids
         kids = obj.get("/Kids")
@@ -376,7 +376,7 @@ def fill_acroform(
         output_path.parent.mkdir(parents=True, exist_ok=True)
         pdf.save(str(output_path))
 
-        logger.info("AcroForm: %d/%d champs remplis → %s", len(filled), len(values_by_name), output_path)
+        logger.info("AcroForm: %d/%d champs remplis → %s", len(filled), len(values_by_name), output_path.name)
         return filled
 
     finally:

@@ -11,6 +11,7 @@ premier passage, que le dossier soit transmis en entier quand il tient.
 
 import asyncio
 import json
+import logging
 import re
 import time
 from pathlib import Path
@@ -264,8 +265,19 @@ def test_long_documents_are_split_for_summaries():
     assert "".join(p for _, p in parts).replace("\n", "") == text.replace("\n", "")
 
 
-def test_expired_jobs_take_their_debug_logs_with_them(workspace):
+def test_no_debug_file_by_default(workspace, monkeypatch):
     tmp_path, uploads, _ = workspace
+    debug_root = tmp_path / "debug-root"
+    monkeypatch.setattr(orchestrator, "DEBUG_LOG_DIR", debug_root)
+    job_id = _start_job(tmp_path, uploads)
+    assert orchestrator.JOBS[job_id]["status"] == "completed"
+    assert "_debug_dir" not in orchestrator.JOBS[job_id]
+    assert not debug_root.exists()
+
+
+def test_expired_jobs_take_their_debug_logs_with_them(workspace, monkeypatch):
+    tmp_path, uploads, _ = workspace
+    monkeypatch.setattr(orchestrator, "DEBUG_DUMP", True)
     job_id = _start_job(tmp_path, uploads)
     debug_dir = Path(orchestrator.JOBS[job_id]["_debug_dir"])
     assert (debug_dir / "markdown" / "01_fiche.md").exists()
@@ -336,3 +348,60 @@ def test_orphan_files_from_before_a_restart_are_purged(tmp_path, monkeypatch):
     orchestrator._purge_orphan_files()
     assert not any(d.exists() for d in stale)
     assert fresh.exists() and active.exists()
+
+
+# --- Journaux sans données patient (#32) : ni nom de fichier, ni valeur extraite.
+
+_PATIENT = "Patient Test"
+_SECRET = _PATIENT + ", né le 01.01.1970, diagnostic fictif Z99.9"
+
+
+def _assert_no_patient_data(caplog) -> None:
+    assert _PATIENT not in caplog.text and "01.01.1970" not in caplog.text
+
+def test_pipeline_logs_neither_file_names_nor_values(workspace, caplog):
+
+    caplog.set_level(logging.DEBUG)
+    tmp_path, uploads, _ = workspace
+    job_id = _start_job(tmp_path, uploads)
+    assert orchestrator.JOBS[job_id]["status"] == "completed"
+    logged = caplog.text
+    assert caplog.records
+    for name in DOCS:                       # 03_scan_illisible.pdf échoue à l'OCR
+        assert name not in logged and name.rsplit(".", 1)[0] not in logged
+    for value in ("DUPONT", "Jeanne", "1985", "Neuchâtel"):
+        assert value not in logged
+    # Le canton extrait (NE) ne figure pas non plus.
+    assert " NE" not in logged and "'NE'" not in logged
+
+
+def test_failed_job_logs_the_error_type_not_its_message(workspace, monkeypatch, caplog):
+
+    caplog.set_level(logging.DEBUG)
+    tmp_path, uploads, _ = workspace
+
+    def boom(*_a, **_k):
+        raise ValueError("Formulaire de " + _SECRET)
+    monkeypatch.setattr(orchestrator, "_fill_pdf", boom)
+    job_id = _start_job(tmp_path, uploads)
+    assert orchestrator.JOBS[job_id]["status"] == "failed"
+    assert "ValueError" in caplog.text
+    _assert_no_patient_data(caplog)
+
+
+def test_chat_stream_error_does_not_reach_the_client(workspace, monkeypatch, caplog):
+
+    tmp_path, uploads, services = workspace
+    job_id = _start_job(tmp_path, uploads)
+    real = services.handler
+
+    def handler(request):
+        if request.url.path.endswith("/chat/completions"):
+            return httpx.Response(500, text="interne : " + _SECRET)
+        return real(request)
+    monkeypatch.setattr(services, "handler", handler)
+    resp = TestClient(orchestrator.app).post(
+        "/chat", json={"job_id": job_id, "message": "Diagnostic ?", "token": "secret"})
+    assert resp.status_code == 200
+    assert "vllm" not in resp.text.lower() and _PATIENT not in resp.text
+    _assert_no_patient_data(caplog)

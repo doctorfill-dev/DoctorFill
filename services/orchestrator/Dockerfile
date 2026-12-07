@@ -21,4 +21,5 @@ ENV APP_VERSION=${APP_VERSION} \
     APP_BUILT_AT=${APP_BUILT_AT}
 
 EXPOSE 8080
-CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8080"]
+# --no-access-log : le journal d'accès écrivait chaque URL, jeton de job compris (#32).
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8080", "--no-access-log"]
