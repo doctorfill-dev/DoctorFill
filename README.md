@@ -98,7 +98,7 @@ doctorfill/
 │   ├── docker-compose.yml    # Orchestration Docker
 │   └── .env.example          # Variables d'environnement
 ├── eval/                     # Framework d'évaluation RAG
-│   ├── run_eval.py           # Script d'évaluation
+│   ├── regression.py         # Non-régression (dossiers fictifs)
 │   ├── generate_docs.py      # Générateur de documents synthétiques
 │   └── ground_truth.json     # Vérité terrain (Form_AVS)
 └── docs/wiki/                # Documentation wiki
@@ -135,17 +135,6 @@ Seules les versions finales (`v1.2.3`) partent en production ; un tag
 publier une nouvelle version.
 
 ## Évaluation RAG
-
-```bash
-cd eval
-pip install -r requirements.txt
-
-# Générer des documents de test
-python generate_docs.py --count 60 --noise 10
-
-# Lancer l'évaluation
-python run_eval.py --api http://localhost:8080 --api-key <KEY>
-```
 
 Non-régression sur les 25 dossiers (vérité terrain dérivée des scénarios) :
 `python eval/regression.py --api http://localhost:8080 --api-key <KEY>` — voir [docs/wiki/Tests.md](docs/wiki/Tests.md).

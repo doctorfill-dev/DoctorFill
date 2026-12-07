@@ -149,8 +149,9 @@ services:
         APP_COMMIT: ${APP_COMMIT:-}
         APP_BUILT_AT: ${APP_BUILT_AT:-}
     image: doctorfill/orchestrator:latest
+    # Boucle locale seulement : cloudflared y arrive, le réseau local non.
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8080:8080"
     env_file:
       - .env
     environment:

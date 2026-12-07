@@ -22,4 +22,6 @@ os.environ.setdefault("DEBUG_LOG_DIR", str(_scratch / "debug"))
 os.environ.setdefault("STATS_DIR", str(_scratch / "stats"))
 os.environ.setdefault("JOBS_DIR", str(_scratch / "jobs"))
 os.environ.setdefault("API_KEY", "")
+# Sans clé, app.py refuse de démarrer, sauf en développement (et ici).
+os.environ.setdefault("ALLOW_NO_API_KEY", "true")
 os.environ.setdefault("ANONYMIZED_TELEMETRY", "False")

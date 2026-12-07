@@ -49,7 +49,6 @@ DoctorFill utilise une architecture **microservices containerisée** avec 4 serv
   - `POST /process-form` — Lance un job de remplissage
   - `GET /status/{job_id}` — Statut et progression
   - `GET /download/{job_id}` — Téléchargement du PDF rempli
-  - `GET /debug/{job_id}` — Résultats bruts d'extraction (évaluation)
 - **Sécurité** : API Key, CORS, whitelist form_id, limites upload
 
 ### 2. Marker OCR (`:8082`)

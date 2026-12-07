@@ -16,7 +16,7 @@ import time
 from datetime import datetime
 from pathlib import Path
 from typing import List, Dict, Any, Set
-from fastapi import FastAPI, UploadFile, File, Form, HTTPException, BackgroundTasks
+from fastapi import FastAPI, UploadFile, File, Form, HTTPException, BackgroundTasks, Depends, Header
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, StreamingResponse
 from pydantic import BaseModel
@@ -54,8 +54,8 @@ def _err(exc: BaseException) -> str:
     where = f" ({Path(tb.tb_frame.f_code.co_filename).name}:{tb.tb_lineno})" if tb else ""
     return f"{type(exc).__name__}{where}"
 
-# --- [SEC-21] Désactivation Swagger/ReDoc en production
-_disable_docs = os.getenv("DISABLE_DOCS", "false").lower() == "true"
+# --- [SEC-21] Swagger/ReDoc coupés par défaut ; ENABLE_DOCS=true en développement.
+_disable_docs = os.getenv("ENABLE_DOCS", "false").lower() != "true"
 app = FastAPI(
     title="DoctorFill - Orchestrator Hub",
     docs_url=None if _disable_docs else "/docs",
@@ -64,8 +64,10 @@ app = FastAPI(
 )
 
 # --- [SEC-09] MIDDLEWARE CORS sécurisé
-_raw_origins = os.getenv("ALLOWED_ORIGINS", "*")
-ALLOWED_ORIGINS = ["*"] if _raw_origins.strip() == "*" else [o.strip() for o in _raw_origins.split(",")]
+# Par défaut, aucune origine : le front passe par la Pages Function, côté
+# serveur, et n'a pas besoin de CORS.
+_raw_origins = os.getenv("ALLOWED_ORIGINS", "")
+ALLOWED_ORIGINS = ["*"] if _raw_origins.strip() == "*" else [o.strip() for o in _raw_origins.split(",") if o.strip()]
 
 app.add_middleware(
     CORSMiddleware,
@@ -78,6 +80,11 @@ app.add_middleware(
 
 # --- [SEC-22] Clé API pour protéger les endpoints contre les appels non autorisés
 API_KEY = os.getenv("API_KEY", "")
+# Sans clé, toute l'API serait ouverte : le service refuse de démarrer.
+# ALLOW_NO_API_KEY=true seulement en développement local et dans les tests.
+if not API_KEY and os.getenv("ALLOW_NO_API_KEY", "false").lower() != "true":
+    raise RuntimeError("API_KEY absente : l'orchestrateur ne démarre pas sans clé "
+                       "(ALLOW_NO_API_KEY=true en développement seulement).")
 
 from fastapi import Request
 
@@ -94,7 +101,8 @@ def _has_valid_api_key(request: Request) -> bool:
 async def verify_api_key(request: Request, call_next):
     # Bypass : health check, CORS preflight, docs. /health checks the key
     # itself: without it, it only answers the liveness probe.
-    if request.url.path in ("/health", "/docs", "/redoc", "/openapi.json") or request.method == "OPTIONS":
+    docs = () if _disable_docs else ("/docs", "/redoc", "/openapi.json")
+    if request.url.path == "/health" or request.url.path in docs or request.method == "OPTIONS":
         return await call_next(request)
     # Si API_KEY est définie, on vérifie le header
     if API_KEY:
@@ -1086,6 +1094,29 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
 # ---------------------------------------------------------------
 # --- ROUTES ---
 
+def _job_token(token: str = "", x_job_token: str = Header(default="")) -> str:
+    """
+    Jeton de job fourni par l'appelant.
+
+    L'en-tête X-Job-Token est la voie normale : une URL finit dans les journaux
+    d'accès et l'historique, un en-tête non (#32, S9). Le paramètre ?token= reste
+    accepté le temps que le front passe à l'en-tête ; il sera retiré ensuite.
+    """
+    return x_job_token or token
+
+
+def _token_matches(job: Dict, supplied: str) -> bool:
+    expected = job.get("token", "")
+    # En octets : compare_digest refuse une chaîne non ASCII (TypeError → 500).
+    return bool(supplied) and bool(expected) and secrets.compare_digest(
+        supplied.encode("utf-8"), expected.encode("utf-8"))
+
+
+def _require_job_token(job: Dict, supplied: str) -> None:
+    if not _token_matches(job, supplied):
+        raise HTTPException(status_code=403, detail="Token invalide.")
+
+
 @app.get("/health")
 async def health_check(request: Request):
     # Public liveness probe (container healthchecks, monitoring): without a valid
@@ -1201,11 +1232,15 @@ async def process_form(
 
 
 @app.get("/status/{job_id}")
-async def get_status(job_id: str):
+async def get_status(job_id: str, token: str = Depends(_job_token)):
     """Retourne la progression du job (sans le token ni le file_path)."""
     if job_id not in JOBS:
         raise HTTPException(status_code=404, detail="Job introuvable ou expiré.")
     job = JOBS[job_id]
+    # Jeton vérifié s'il est fourni. Il deviendra obligatoire quand le front et
+    # l'évaluation l'enverront tous deux (étape 2 du passage à l'en-tête).
+    if token:
+        _require_job_token(job, token)
     # Ne pas exposer le token ni le file_path dans le status
     # elapsed_s alimente le chronomètre pendant le traitement ; duration_s est la
     # durée définitive, celle qui entre dans la moyenne.
@@ -1230,13 +1265,11 @@ async def get_status(job_id: str):
 # --- RÉSULTATS DU FORMULAIRE ---
 
 @app.get("/fields/{job_id}")
-async def get_fields(job_id: str, token: str = ""):
+async def get_fields(job_id: str, token: str = Depends(_job_token)):
     """Retourne les champs du formulaire rempli avec leurs valeurs (pour affichage chat)."""
     if job_id not in JOBS or JOBS[job_id].get("status") != "completed":
         raise HTTPException(status_code=404, detail="Session introuvable ou traitement non terminé.")
-    expected_token = JOBS[job_id].get("token", "")
-    if expected_token and not secrets.compare_digest(token, expected_token):
-        raise HTTPException(status_code=403, detail="Token invalide.")
+    _require_job_token(JOBS[job_id], token)
 
     template_fields = JOBS[job_id].get("_template_fields", [])
     raw_results = {r["id"]: r for r in JOBS[job_id].get("_debug_results", [])}
@@ -1277,7 +1310,7 @@ class ChatRequest(BaseModel):
 
 
 @app.post("/chat")
-async def chat_endpoint(request: ChatRequest):
+async def chat_endpoint(request: ChatRequest, x_job_token: str = Header(default="")):
     """Chat interactif sur les documents d'un job déjà traité. Streame la réponse."""
     # Validation
     if len(request.message) > 2000:
@@ -1290,9 +1323,7 @@ async def chat_endpoint(request: ChatRequest):
         raise HTTPException(status_code=404, detail="Session introuvable ou traitement non terminé.")
     # Le chat lit le dossier patient : même contrôle que /fields et /download,
     # qui l'exigeaient déjà alors que celui-ci s'en passait.
-    expected_token = job.get("token", "")
-    if expected_token and not secrets.compare_digest(request.token, expected_token):
-        raise HTTPException(status_code=403, detail="Token invalide.")
+    _require_job_token(job, x_job_token or request.token)
 
     synthesis = job.get("_debug_synthesis")
     synthesis_json = json.dumps(synthesis, ensure_ascii=False) if synthesis else None
@@ -1380,12 +1411,13 @@ async def chat_endpoint(request: ChatRequest):
 # ---------------------------------------------------------------
 # --- CONTEXTE GLOBAL (SYNTHÈSE MÉDICALE) ---
 
+# Le jeton peut venir de l'en-tête X-Job-Token ; dans le corps, il reste accepté.
 class SynthesisUpdateRequest(BaseModel):
-    token: str
+    token: str = ""
     synthesis: Dict[str, Any]
 
 class SynthesisRefineRequest(BaseModel):
-    token: str
+    token: str = ""
     instruction: str
 
 
@@ -1394,14 +1426,12 @@ def _validate_job_token(job_id: str, token: str) -> Dict:
     job = JOBS.get(job_id)
     if not job or job.get("status") not in ("completed", "processing"):
         raise HTTPException(status_code=404, detail="Session introuvable ou traitement non terminé.")
-    expected = job.get("token", "")
-    if expected and not secrets.compare_digest(token, expected):
-        raise HTTPException(status_code=403, detail="Token invalide.")
+    _require_job_token(job, token)
     return job
 
 
 @app.get("/synthesis/{job_id}")
-async def get_synthesis(job_id: str, token: str = ""):
+async def get_synthesis(job_id: str, token: str = Depends(_job_token)):
     """Retourne la synthèse médicale générée pour ce job (null si non disponible)."""
     job = _validate_job_token(job_id, token)
     synthesis = job.get("_debug_synthesis")
@@ -1409,7 +1439,7 @@ async def get_synthesis(job_id: str, token: str = ""):
 
 
 @app.post("/synthesis/{job_id}/generate")
-async def generate_synthesis(job_id: str, token: str = ""):
+async def generate_synthesis(job_id: str, token: str = Depends(_job_token)):
     """(Re)génère la synthèse médicale depuis le texte OCR conservé avec le job."""
     job = _validate_job_token(job_id, token)
     # Le texte OCR vit avec le job, en mémoire, et disparaît avec lui.
@@ -1429,18 +1459,20 @@ async def generate_synthesis(job_id: str, token: str = ""):
 
 
 @app.post("/synthesis/{job_id}/update")
-async def update_synthesis(job_id: str, request: SynthesisUpdateRequest):
+async def update_synthesis(job_id: str, request: SynthesisUpdateRequest,
+                           x_job_token: str = Header(default="")):
     """Met à jour la synthèse médicale en mémoire (pour affiner avant re-run)."""
-    _validate_job_token(job_id, request.token)
+    _validate_job_token(job_id, x_job_token or request.token)
     JOBS[job_id]["_debug_synthesis"] = request.synthesis
     logger.info(f"[{job_id[:8]}] Synthèse mise à jour manuellement.")
     return {"ok": True}
 
 
 @app.post("/synthesis/{job_id}/refine")
-async def refine_synthesis(job_id: str, request: SynthesisRefineRequest):
+async def refine_synthesis(job_id: str, request: SynthesisRefineRequest,
+                           x_job_token: str = Header(default="")):
     """LLM-assisted: propose une synthèse améliorée selon l'instruction. Retourne la suggestion JSON."""
-    job = _validate_job_token(job_id, request.token)
+    job = _validate_job_token(job_id, x_job_token or request.token)
     if len(request.instruction) > 1000:
         raise HTTPException(status_code=400, detail="Instruction trop longue (max 1000 caractères).")
     synthesis = job.get("_debug_synthesis")
@@ -1538,7 +1570,7 @@ async def _rerun_pipeline(job_id: str):
 
 
 @app.post("/rerun/{job_id}")
-async def trigger_rerun(job_id: str, background_tasks: BackgroundTasks, token: str = ""):
+async def trigger_rerun(job_id: str, background_tasks: BackgroundTasks, token: str = Depends(_job_token)):
     """Relance l'extraction + remplissage avec la synthèse mise à jour. Saute l'OCR."""
     job = _validate_job_token(job_id, token)
     if job.get("status") == "processing":
@@ -1553,15 +1585,13 @@ async def trigger_rerun(job_id: str, background_tasks: BackgroundTasks, token: s
 
 
 @app.get("/download/{job_id}")
-async def download_result(job_id: str, token: str = ""):
+async def download_result(job_id: str, token: str = Depends(_job_token)):
     """Télécharge le PDF final. Requiert le token retourné à la création."""
     if job_id not in JOBS or JOBS[job_id]["status"] != "completed":
         raise HTTPException(status_code=400, detail="Fichier non disponible ou traitement en cours.")
 
     # --- [SEC-07] Vérification du token de téléchargement
-    expected_token = JOBS[job_id].get("token", "")
-    if not token or not secrets.compare_digest(token, expected_token):
-        raise HTTPException(status_code=403, detail="Token invalide.")
+    _require_job_token(JOBS[job_id], token)
 
     file_path = JOBS[job_id].get("file_path")
     if not file_path or not os.path.exists(file_path):
@@ -1569,37 +1599,3 @@ async def download_result(job_id: str, token: str = ""):
 
     return FileResponse(file_path, media_type="application/pdf", filename=f"DoctorFill_{job_id[:8]}.pdf")
 
-
-@app.get("/debug/{job_id}")
-async def debug_results(job_id: str, token: str = ""):
-    """Retourne les résultats bruts d'extraction LLM pour évaluation/debug."""
-    if job_id not in JOBS:
-        raise HTTPException(status_code=404, detail="Job introuvable.")
-
-    expected_token = JOBS[job_id].get("token", "")
-    if not token or not secrets.compare_digest(token, expected_token):
-        raise HTTPException(status_code=403, detail="Token invalide.")
-
-    debug_results = JOBS[job_id].get("_debug_results", [])
-    debug_synthesis = JOBS[job_id].get("_debug_synthesis")
-    return {
-        "job_id": job_id,
-        "status": JOBS[job_id].get("status"),
-        "chunks_count": JOBS[job_id].get("_debug_chunks_count", 0),
-        "medical_synthesis": debug_synthesis,
-        "extractions": [
-            {
-                "field_id": r.get("id"),
-                "value": r.get("result", {}).get("value") if "result" in r else None,
-                "source_quote": r.get("result", {}).get("source_quote") if "result" in r else None,
-                "quote_verified": r.get("result", {}).get("quote_verified") if "result" in r else None,
-                "raw_value": r.get("result", {}).get("raw_value") if "result" in r else None,
-                "rerank_score": r.get("result", {}).get("rerank_score") if "result" in r else None,
-                "grounding": r.get("result", {}).get("grounding") if "result" in r else None,
-                "source_document": r.get("result", {}).get("source_document") if "result" in r else None,
-                "source_page": r.get("result", {}).get("source_page") if "result" in r else None,
-                "error": r.get("error"),
-            }
-            for r in debug_results
-        ],
-    }
