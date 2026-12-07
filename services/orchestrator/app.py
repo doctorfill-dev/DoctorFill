@@ -99,10 +99,10 @@ def _has_valid_api_key(request: Request) -> bool:
 
 @app.middleware("http")
 async def verify_api_key(request: Request, call_next):
-    # Bypass : health check, CORS preflight, docs. /health checks the key
-    # itself: without it, it only answers the liveness probe.
-    docs = () if _disable_docs else ("/docs", "/redoc", "/openapi.json")
-    if request.url.path == "/health" or request.url.path in docs or request.method == "OPTIONS":
+    # Bypass : health check, CORS preflight. /health checks the key itself:
+    # without it, it only answers the liveness probe. The docs, when enabled,
+    # need the key like any other route.
+    if request.url.path == "/health" or request.method == "OPTIONS":
         return await call_next(request)
     # Si API_KEY est définie, on vérifie le header
     if API_KEY:

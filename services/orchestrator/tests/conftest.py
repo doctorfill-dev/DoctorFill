@@ -24,4 +24,6 @@ os.environ.setdefault("JOBS_DIR", str(_scratch / "jobs"))
 os.environ.setdefault("API_KEY", "")
 # Sans clé, app.py refuse de démarrer, sauf en développement (et ici).
 os.environ.setdefault("ALLOW_NO_API_KEY", "true")
+# Les tests supposent la configuration de production : docs coupées.
+os.environ.pop("ENABLE_DOCS", None)
 os.environ.setdefault("ANONYMIZED_TELEMETRY", "False")

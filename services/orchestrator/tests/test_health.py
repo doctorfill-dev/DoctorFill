@@ -77,3 +77,10 @@ def test_docs_and_debug_route_are_gone(client):
         assert client.get(path, headers=headers).status_code == 404, path
     # Sans clé, ces chemins ne contournent plus le contrôle.
     assert client.get("/openapi.json").status_code == 403
+
+
+def test_enabled_docs_still_need_the_key(monkeypatch, client):
+    monkeypatch.setattr(orchestrator, "_disable_docs", False)
+    # Les routes de docs sont fixées à la création de l'app : seul le contrôle
+    # de la clé est vérifié ici.
+    assert client.get("/openapi.json").status_code == 403

@@ -36,8 +36,8 @@ VLLM_MODEL_NAME=Qwen/Qwen2.5-14B-Instruct-AWQ
 EMBED_MODEL_NAME=BAAI/bge-m3
 RERANK_MODEL_NAME=BAAI/bge-reranker-v2-m3
 
-# CORS — domaines autorisés en production
-ALLOWED_ORIGINS=https://doctorfill.ch,https://www.doctorfill.ch
+# CORS — vide par défaut : le front passe par la Pages Function (côté serveur)
+ALLOWED_ORIGINS=
 
 # Retention des jobs (secondes)
 JOB_RETENTION_SECONDS=3600
