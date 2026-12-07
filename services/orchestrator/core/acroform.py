@@ -376,7 +376,7 @@ def fill_acroform(
         output_path.parent.mkdir(parents=True, exist_ok=True)
         pdf.save(str(output_path))
 
-        logger.info("AcroForm: %d/%d champs remplis → %s", len(filled), len(values_by_name), output_path)
+        logger.info("AcroForm: %d/%d champs remplis → %s", len(filled), len(values_by_name), output_path.name)
         return filled
 
     finally:

@@ -81,6 +81,9 @@ services:
       # Le cache OCR (texte intégral des documents) vit en mémoire et expire
       # avec les jobs : même durée que la rétention de l'orchestrateur (#32).
       OCR_CACHE_TTL_SECONDS: ${JOB_RETENTION_SECONDS:-3600}
+      # Ancien cache OCR disque (texte de dossiers, avant #32) : plus lu. true =
+      # l'effacer au démarrage. Décision de l'exploitante ; /health en donne le compte.
+      PURGE_LEGACY_OCR_CACHE: ${PURGE_LEGACY_OCR_CACHE:-false}
     # Le PDF reçu n'existe que le temps de sa lecture, en mémoire.
     tmpfs:
       - /tmp/pdf_uploads:size=2g

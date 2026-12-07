@@ -95,15 +95,7 @@ L'ensemble de la stack est géré via Docker Compose pour simplifier le cycle de
   docker compose down
   ```
 
-- **Voir les logs en direct de toute la stack (Ctrl+C pour quitter) :**
-  ```bash
-  docker compose logs -f
-  ```
-  
-- **Voir les logs en direct depuis un instant T : **
-  ```bash
-  docker compose logs -f --tail=0
-  ```
+- **Journaux :** Aucun journal n'est gardé (pilote Docker « none », #32) : `docker compose logs` ne montre rien. Pour une mise au point sur une machine de test, avec des données fictives : `logging: {driver: json-file}` dans `docker-compose.override.yml`, retiré ensuite.
 
 - **Vérifier l'état de santé des conteneurs :**
   ```bash

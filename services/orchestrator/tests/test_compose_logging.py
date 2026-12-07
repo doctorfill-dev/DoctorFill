@@ -57,3 +57,13 @@ def test_ocr_cache_expires_with_the_jobs(services):
     env = services["marker_ocr"].get("environment") or {}
     assert "OCR_CACHE_TTL_SECONDS" in env
     assert "JOB_RETENTION_SECONDS" in str(env["OCR_CACHE_TTL_SECONDS"])
+
+
+def test_vllm_stays_offline_and_quiet(services):
+    assert services["vllm"]["environment"]["HF_HUB_OFFLINE"] == "1"
+    assert "--disable-log-stats" in services["vllm"]["command"]
+
+
+def test_legacy_ocr_cache_purge_is_wired_and_off_by_default(services):
+    value = str(services["marker_ocr"]["environment"]["PURGE_LEGACY_OCR_CACHE"])
+    assert "PURGE_LEGACY_OCR_CACHE" in value and value.endswith(":-false}")

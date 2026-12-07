@@ -76,8 +76,18 @@ def test_returned_payload_is_a_copy():
 
 def test_cache_never_writes_to_disk(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
+
+    def no_disk(*_a, **_k):
+        raise AssertionError("le cache OCR a ouvert un fichier")
+    # Toute écriture, chemin absolu compris, passe par l'un de ceux-ci.
+    import builtins, io, os
+    monkeypatch.setattr(builtins, "open", no_disk)
+    monkeypatch.setattr(io, "open", no_disk)
+    monkeypatch.setattr(os, "open", no_disk)
     cache = OcrCache(max_entries=10, ttl_seconds=3600, clock=FakeClock())
     cache.put(HASH_A, PAYLOAD)
+    assert cache.get(HASH_A) == PAYLOAD
+    monkeypatch.undo()
     assert list(tmp_path.iterdir()) == []
 
 

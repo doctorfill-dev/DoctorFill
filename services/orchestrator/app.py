@@ -103,6 +103,15 @@ async def verify_api_key(request: Request, call_next):
             return JSONResponse(status_code=403, content={"detail": "API key invalide."})
     return await call_next(request)
 
+@app.exception_handler(Exception)
+async def _unhandled_error(request: Request, exc: Exception):
+    # Sans ce gestionnaire, une erreur imprévue part dans les journaux avec son
+    # message, qui peut citer le dossier (#32). Ici : type et ligne seulement.
+    from fastapi.responses import JSONResponse
+    logger.error(f"Erreur non gérée sur {request.method} : {_err(exc)}")
+    return JSONResponse(status_code=500, content={"detail": "Erreur interne."})
+
+
 # [SEC-13] Defaults = noms de services Docker (réseau interne)
 MARKER_URL = os.getenv("MARKER_URL", "http://marker_ocr:8082")
 TEI_URL = os.getenv("TEI_URL", "http://tei:8081")
@@ -306,7 +315,7 @@ def _purge_expired_jobs() -> None:
         tmp_dir = JOBS_DIR / jid
         if tmp_dir.exists():
             shutil.rmtree(tmp_dir, ignore_errors=True)
-            logger.info(f"Cleanup: fichiers temporaires supprimés pour job {jid}")
+            logger.info(f"Cleanup: fichiers temporaires supprimés pour job {jid[:8]}")
         debug_dir = JOBS[jid].get("_debug_dir")
         if debug_dir and not KEEP_DEBUG_LOGS:
             shutil.rmtree(debug_dir, ignore_errors=True)
@@ -1167,8 +1176,14 @@ async def process_form(
             shutil.rmtree(tmp_dir, ignore_errors=True)
             raise HTTPException(status_code=400, detail="Nom de fichier invalide.")
 
-        with open(file_path, "wb") as f:
-            f.write(content)
+        try:
+            with open(file_path, "wb") as f:
+                f.write(content)
+        except OSError as exc:
+            # tmpfs plein : le message de l'erreur contient le nom du fichier.
+            shutil.rmtree(tmp_dir, ignore_errors=True)
+            logger.warning(f"[{job_id[:8]}] Dépôt refusé : {_err(exc)}")
+            raise HTTPException(status_code=507, detail="Serveur saturé, réessayez dans quelques minutes.")
         saved_report_paths.append(file_path)
 
     JOBS[job_id] = {
@@ -1406,7 +1421,7 @@ async def generate_synthesis(job_id: str, token: str = ""):
     logger.info(f"[{job_id[:8]}] Régénération synthèse depuis {len(ocr_results)} documents...")
     synthesis = await run_medical_synthesis(ocr_results, VLLM_URL, VLLM_MODEL)
     if synthesis is None:
-        raise HTTPException(status_code=502, detail="Le LLM n'a pas pu générer la synthèse. Vérifiez les logs.")
+        raise HTTPException(status_code=502, detail="Le LLM n'a pas pu générer la synthèse. Réessayez.")
 
     JOBS[job_id]["_debug_synthesis"] = synthesis
     logger.info(f"[{job_id[:8]}] Synthèse régénérée avec succès.")

@@ -132,4 +132,6 @@ async def extract_pdf(file: UploadFile = File(...)):
 
 @app.get("/health")
 async def health_check():
-    return {"status": "ok", "service": "marker_ocr"}
+    # Aucun journal n'est gardé : l'ancien cache disque se signale ici.
+    return {"status": "ok", "service": "marker_ocr",
+            "legacy_ocr_cache_entries": count_legacy_disk_cache()}
