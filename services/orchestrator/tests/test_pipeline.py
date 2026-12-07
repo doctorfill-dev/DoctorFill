@@ -405,3 +405,28 @@ def test_chat_stream_error_does_not_reach_the_client(workspace, monkeypatch, cap
     assert resp.status_code == 200
     assert "vllm" not in resp.text.lower() and _PATIENT not in resp.text
     _assert_no_patient_data(caplog)
+
+
+# --- Jeton de job en en-tête X-Job-Token (#32, S9). ?token= reste accepté
+# jusqu'au passage du front ; /status vérifie le jeton s'il est fourni.
+
+def test_job_token_in_header_or_query(workspace):
+    tmp_path, uploads, _ = workspace
+    job_id = _start_job(tmp_path, uploads)
+    client = TestClient(orchestrator.app)
+    good, bad = {"X-Job-Token": "secret"}, {"X-Job-Token": "nope"}
+    for path in (f"/fields/{job_id}", f"/download/{job_id}", f"/synthesis/{job_id}"):
+        assert client.get(path, headers=good).status_code == 200, path
+        assert client.get(path, params={"token": "secret"}).status_code == 200, path
+        assert client.get(path, headers=bad).status_code == 403, path
+        assert client.get(path).status_code == 403, path
+        # Non ASCII : 403, pas 500.
+        assert client.get(path, params={"token": "clé"}).status_code == 403, path
+    assert client.get(f"/status/{job_id}").status_code == 200
+    assert client.get(f"/status/{job_id}", headers=good).status_code == 200
+    assert client.get(f"/status/{job_id}", headers=bad).status_code == 403
+    body = {"synthesis": {"patient": {}}}
+    assert client.post(f"/synthesis/{job_id}/update", json=body, headers=good).status_code == 200
+    assert client.post(f"/synthesis/{job_id}/update", json=body).status_code == 403
+    chat = {"job_id": job_id, "message": "?"}
+    assert client.post("/chat", json=chat, headers=bad).status_code == 403

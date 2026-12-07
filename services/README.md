@@ -9,7 +9,6 @@
 | Orchestrator | `:8080/process-form` | POST | Lancer un job de remplissage |
 | Orchestrator | `:8080/status/{job_id}` | GET | Statut et progression d'un job |
 | Orchestrator | `:8080/download/{job_id}` | GET | Télécharger le PDF rempli |
-| Orchestrator | `:8080/debug/{job_id}` | GET | Résultats bruts d'extraction (évaluation) |
 | Marker OCR | `:8082/extract` | POST | Extraire texte/layout d'un PDF |
 | Marker OCR | `:8082/health` | GET | Santé du service |
 | TEI | `:8081/embed` | POST | Générer des embeddings |
@@ -39,9 +38,8 @@
 - **Retrieval étendu** : `n_results=min(20, total)` + `reranked[:7]` (au lieu de 5/3)
 - **Prompt LLM amélioré** : système de 6 règles strictes pour l'extraction médicale
 - **Température réduite** : 0.05 (quasi-déterministe)
-- **Endpoint `/debug/{job_id}`** pour l'évaluation et le debugging
 - **Support 100 documents** (MAX_FILES=100, timeouts 120s)
-- **Framework d'évaluation** : `eval/run_eval.py` + documents synthétiques
+- **Framework d'évaluation** : `eval/regression.py` + dossiers fictifs (`eval/dossiers/`)
 
 ### 10.03.2026 — Orchestrateur : traitement non-bloquant
 

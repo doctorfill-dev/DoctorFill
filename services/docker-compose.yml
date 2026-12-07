@@ -149,8 +149,11 @@ services:
         APP_COMMIT: ${APP_COMMIT:-}
         APP_BUILT_AT: ${APP_BUILT_AT:-}
     image: doctorfill/orchestrator:latest
+    # Boucle locale seulement : cloudflared y arrive, le réseau local non.
+    # Sur le Spark, le fichier d'override d'Ansible (infra-iac) remplace cette
+    # liste : 127.0.0.1 et l'adresse tailnet (évaluation par la CI).
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8080:8080"
     env_file:
       - .env
     environment:

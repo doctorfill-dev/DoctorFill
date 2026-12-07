@@ -58,6 +58,13 @@ test("never forwards client credentials or cookies", async () => {
   }
 });
 
+test("forwards the job token header (platform#32)", async () => {
+  fakeUpstream(() => new Response("ok"));
+  await call("https://doctorfill.ch/api/fields/abc", { headers: { "x-job-token": "jt" } });
+  assert.equal(calls[0].url, "https://api.doctorfill.ch/fields/abc");
+  assert.equal(calls[0].init.headers.get("x-job-token"), "jt");
+});
+
 test("streams the request body without reading it", async () => {
   fakeUpstream(() => new Response('{"job_id":"j"}'));
   const form = new FormData();

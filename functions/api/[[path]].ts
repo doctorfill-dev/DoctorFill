@@ -17,8 +17,9 @@
  * - Request headers are forwarded from an allowlist. Client-supplied X-API-Key,
  *   cookies (including the Access session cookie), Authorization and Access
  *   assertion headers never reach the upstream.
- * - Nothing is logged: no body, file name, path or query string (job tokens
- *   travel in the query string; patient data in bodies, see platform#51).
+ * - Nothing is logged: no body, file name, path or query string (patient data
+ *   travels in bodies, see platform#51; job tokens move to the X-Job-Token
+ *   header, platform#32).
  * - Errors never echo the key or upstream details.
  */
 
@@ -37,6 +38,8 @@ const FORWARDED_REQUEST_HEADERS = [
   "accept-language",
   "content-type",
   "content-length",
+  // Job token of the orchestrator (platform#32): a header, not the URL.
+  "x-job-token",
 ];
 const DROPPED_RESPONSE_HEADERS = ["set-cookie"];
 

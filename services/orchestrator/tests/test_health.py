@@ -55,3 +55,32 @@ def test_other_routes_still_require_the_key(client):
     assert client.get("/forms").status_code == 403
     assert client.get("/forms", headers={"X-API-Key": "wrong"}).status_code == 403
     assert client.get("/forms", headers={"X-API-Key": KEY}).status_code == 200
+
+
+# --- Démarrage sans clé, docs, routes retirées (revue 07.12, bloquant 5).
+
+def test_refuses_to_start_without_api_key():
+    import os
+    import subprocess
+    import sys
+    from pathlib import Path
+    env = {k: v for k, v in os.environ.items() if k not in ("API_KEY", "ALLOW_NO_API_KEY")}
+    proc = subprocess.run([sys.executable, "-c", "import app"], cwd=Path(orchestrator.__file__).parent,
+                          env=env, capture_output=True, text=True)
+    assert proc.returncode != 0
+    assert "API_KEY" in proc.stderr
+
+
+def test_docs_and_debug_route_are_gone(client):
+    headers = {"X-API-Key": KEY}
+    for path in ("/docs", "/redoc", "/openapi.json", "/debug/" + "a" * 32):
+        assert client.get(path, headers=headers).status_code == 404, path
+    # Sans clé, ces chemins ne contournent plus le contrôle.
+    assert client.get("/openapi.json").status_code == 403
+
+
+def test_enabled_docs_still_need_the_key(monkeypatch, client):
+    monkeypatch.setattr(orchestrator, "_disable_docs", False)
+    # Les routes de docs sont fixées à la création de l'app : seul le contrôle
+    # de la clé est vérifié ici.
+    assert client.get("/openapi.json").status_code == 403
