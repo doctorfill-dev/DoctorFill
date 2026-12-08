@@ -9,6 +9,12 @@
 x-logging: &default-logging
   driver: none
 
+# Aucun core dump : un service qui plante ne recopie pas sa mémoire (dossiers
+# patients compris) sur le disque de l'hôte. Sur le Spark, apport a écrit en
+# mars des core dumps de 8 à 9 Go des services uvicorn dans /var/lib/apport.
+x-no-core-dump: &no-core-dump
+  core: 0
+
 # Aucune sortie réseau de statistiques d'usage (#32, revue S18).
 x-no-telemetry: &no-telemetry
   DO_NOT_TRACK: "1"
@@ -67,6 +73,7 @@ services:
       start_period: 600s  # vLLM met du temps à charger le modèle
     restart: unless-stopped
     logging: *default-logging
+    ulimits: *no-core-dump
 
   marker_ocr:
     container_name: df-services-marker_ocr
@@ -108,6 +115,7 @@ services:
       start_period: 600s  # Chargement des modèles vision en VRAM
     restart: unless-stopped
     logging: *default-logging
+    ulimits: *no-core-dump
 
   tei:
     container_name: df-services-tei
@@ -137,6 +145,7 @@ services:
       start_period: 500s  # Chargement embedding + reranker
     restart: unless-stopped
     logging: *default-logging
+    ulimits: *no-core-dump
 
   orchestrator:
     container_name: df-services-orchestrator
@@ -183,6 +192,7 @@ services:
       start_period: 10s
     restart: unless-stopped
     logging: *default-logging
+    ulimits: *no-core-dump
 
 volumes:
   doctorfill-stats:
