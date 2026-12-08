@@ -85,46 +85,46 @@
       "id": "1.9",
       "name": "phone",
       "label": "phone",
-      "question": "Quel est le numéro de téléphone du destinataire du formulaire ?",
       "required": false,
       "xml_path": "topmostSubform/page1/consumerS1Address/phone",
-      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[0]"
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[0]",
+      "computed": ""
     },
     {
       "id": "1.10",
       "name": "phone",
       "label": "phone",
-      "question": "Quel est le numéro de téléphone du destinataire du formulaire ?",
       "required": false,
       "xml_path": "topmostSubform/page1/consumerS1Address/phone[1]",
-      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[1]"
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[1]",
+      "computed": ""
     },
     {
       "id": "1.11",
       "name": "phone",
       "label": "phone",
-      "question": "Quel est le numéro de téléphone du destinataire du formulaire ?",
       "required": false,
       "xml_path": "topmostSubform/page1/consumerS1Address/phone[2]",
-      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[2]"
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[2]",
+      "computed": ""
     },
     {
       "id": "1.12",
       "name": "fax",
       "label": "fax",
-      "question": "Quel est le numéro de fax du destinataire du formulaire ?",
       "required": false,
       "xml_path": "topmostSubform/page1/consumerS1Address/fax",
-      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].fax[0]"
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].fax[0]",
+      "computed": ""
     },
     {
       "id": "1.13",
       "name": "email",
       "label": "email",
-      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
       "required": false,
       "xml_path": "topmostSubform/page1/consumerS1Address/email",
-      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]"
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "computed": ""
     },
     {
       "id": "1.14",
@@ -388,10 +388,10 @@
       "id": "1.42",
       "name": "email",
       "label": "email",
-      "question": "Quelle est l'adresse e-mail de l'assureur ?",
       "required": false,
       "xml_path": "topmostSubform/page1/insuranceS1Address/email",
-      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].email[0]"
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].email[0]",
+      "computed": ""
     },
     {
       "id": "1.43",
