@@ -6,7 +6,7 @@ DoctorFill supporte les 99 formulaires medForms français (liste : `services/orc
 
 Boutons radio sans libellé propre (« ◯ non ◯ oui » imprimé à côté) : `gen_template` reprend le texte imprimé juste à droite de chaque bouton ; à défaut, sous des en-têtes de colonne, le nom « no / yes » du bouton. Les autres noms de boutons ne sont pas fiables (medForms copie des groupes entiers d'une question à l'autre) : le groupe reste alors sans options, donc jamais rempli, sauf libellés écrits à la main dans le template (conservés s'ils désignent les mêmes valeurs d'export). Les formulaires éprouvés (`_verified`) ne sont pas relibellés. `test_choice_options_match_the_question` repère une question qui contredit ses options.
 
-Métadonnées d'un template : `_title`, `_category` et `_medforms_code` (medforms.ch, pour la recherche de l'interface), `_reviewed` (toutes les questions écrites : publié par `/forms`), `_verified` (éprouvé sur un dossier d'évaluation ; sinon « nouveau » dans l'interface).
+Métadonnées d'un template : `_title`, `_category` et `_medforms_code` (medforms.ch, pour la recherche de l'interface), `_reviewed` (toutes les questions écrites : publié par `/forms`), `_verified` (éprouvé sur un dossier d'évaluation ; sinon « nouveau » dans l'interface, et un oui/non sans trace dans le dossier est laissé vide), `_hidden` (raison, non vide, pour laquelle le formulaire n'est pas proposé ; il reste dans le dépôt, la régénération le garde masqué, et `tools.smoke_forms` ne le vérifie plus : le relancer avant de le rendre disponible). Les 21 templates éprouvés sont figés par `tests/verified_templates.json`.
 
 Contrôle d'une image construite, sans GPU : `docker run --rm --network none --entrypoint python doctorfill/orchestrator:<tag> -m tools.smoke_forms`.
 

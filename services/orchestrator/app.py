@@ -28,9 +28,9 @@ from core.fill import update_datasets
 from core.inject import inject_datasets
 from core.checkbox import discover_checkbox_paths, normalize_checkboxes
 from core.acroform import detect_form_type, fill_acroform
-from core.fields import (batch_fields, collect_form_values, drop_repeated_occurrences, normalize_value,
-                         prepare_fields)
-from core.provenance import SourceIndex, ground_value
+from core.fields import (batch_fields, collect_form_values, clear_result, drop_repeated_occurrences, is_yes_no_answer,
+                         normalize_value, prepare_fields)
+from core.provenance import UNVERIFIED, SourceIndex, ground_value
 import extraction
 import stats
 from medical_synthesis import run_medical_synthesis
@@ -284,6 +284,11 @@ def _scan_catalogue() -> Dict[str, Dict[str, Any]]:
             # à l'étape d'injection — autant ne pas proposer le formulaire.
             logger.warning(f"Template {form_id} sans PDF dans forms/ — masqué")
             continue
+        if template.get("_hidden") and not SHOW_DRAFT_FORMS:
+            # Masqué par décision (`_hidden` en donne la raison), gardé dans le
+            # dépôt pour pouvoir le rendre de nouveau disponible.
+            logger.debug(f"Template {form_id} masqué : {template['_hidden']}")
+            continue
         if template.get("_reviewed", True) or SHOW_DRAFT_FORMS:
             available[form_id] = {
                 "id": form_id,
@@ -508,7 +513,8 @@ _NON_LITERAL_TYPES = {"bool", "choice"}
 
 
 def _annotate_confidence(results: List[Dict], source_index: SourceIndex,
-                         field_score_map: Dict[str, float], fields_by_id: Dict[str, Dict]) -> None:
+                         field_score_map: Dict[str, float], fields_by_id: Dict[str, Dict],
+                         drop_untraced_yes_no: bool = False) -> None:
     """
     Normalise chaque valeur extraite et la rattache au texte dont elle provient.
 
@@ -523,6 +529,16 @@ def _annotate_confidence(results: List[Dict], source_index: SourceIndex,
     quoi vérifier d'un coup d'œil plutôt que d'avoir à croire le modèle.
 
     On ne supprime jamais une valeur réelle — c'est au clinicien de trancher.
+    Une exception, `drop_untraced_yes_no` (formulaires « nouveaux », sans dossier
+    d'évaluation) : une réponse oui ou non dont la citation ne se retrouve dans
+    aucun document est laissée vide. Sur les questionnaires d'assurance, le
+    modèle répondait « non » aux questions que le dossier ne traite pas ; une
+    case vide se voit, un « non » plausible passe (décision du 08.12). Un
+    « oui » sans trace est vidé aussi (une case cochée à tort est pire) ; « inconnu »
+    ou « autre » restent. Une citation tirée de la synthèse médicale compte
+    comme « reformulée », pas « non tracée » : un oui/non qui s'appuie sur la
+    synthèse est gardé, y compris quand la synthèse se trompe — elle est relue
+    par le clinicien et corrigeable avant de relancer.
     """
     for res in results:
         payload = res.get("result")
@@ -543,6 +559,17 @@ def _annotate_confidence(results: List[Dict], source_index: SourceIndex,
             continue
         payload.update(ground_value(value, str(payload.get("source_quote") or ""), source_index,
                                     literal=f_def.get("type") not in _NON_LITERAL_TYPES))
+        if (drop_untraced_yes_no and payload.get("grounding") == UNVERIFIED
+                and is_yes_no_answer(value, f_def)):
+            # Comme un champ resté vide : ni valeur ni verdict. La réponse du
+            # modèle reste dans `raw_value` (journal de debug, /fields).
+            clear_result(res)
+            payload.update(raw_value=raw, untraced_dropped=True)
+
+
+def drops_untraced_yes_no(template: Dict) -> bool:
+    """Formulaire « nouveau » (`_verified` faux) : les oui/non sans trace y sont laissés vides."""
+    return not template.get("_verified", True)
 
 
 async def _retrieve(client: httpx.AsyncClient, col, n_chunks: int, form_id: str,
@@ -664,7 +691,8 @@ async def _extract_fields(client: httpx.AsyncClient, job_id: str, form_id: str, 
         nonlocal done
         result = await extraction.extract_batch(client, VLLM_URL, VLLM_MODEL, batch,
                                                 build_messages, _LLM_SEM)
-        _annotate_confidence(result, source_index, field_score_map, fields_by_id)
+        _annotate_confidence(result, source_index, field_score_map, fields_by_id,
+                             drop_untraced_yes_no=drops_untraced_yes_no(template))
         done += 1
         on_progress(done, len(batches))
         return result
@@ -1022,6 +1050,8 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
                         entry["raw_value"] = r["result"].get("raw_value")
                         entry["source_quote"] = r["result"].get("source_quote")
                         entry["grounding"] = r["result"].get("grounding")
+                        if r["result"].get("untraced_dropped"):
+                            entry["untraced_dropped"] = True
                     if "error" in r:
                         entry["error"] = r["error"]
                     results_debug.append(entry)
@@ -1323,6 +1353,9 @@ async def get_fields(job_id: str, token: str = Depends(_job_token)):
             "source_match": payload.get("source_match"),
             # Réponse du modèle avant normalisation, quand elle diffère.
             "raw_value": payload.get("raw_value"),
+            # Oui/non sans trace laissé vide (formulaires nouveaux) : le modèle
+            # avait répondu `raw_value`.
+            "untraced_dropped": bool(payload.get("untraced_dropped")),
             "error": r.get("error"),
         })
     return {"fields": fields_out}

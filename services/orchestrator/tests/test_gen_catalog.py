@@ -83,14 +83,15 @@ def test_radio_labels_come_from_the_printed_text():
 
 
 def test_metadata_survive_regeneration(tmp_path):
-    """Titre, catégorie et `_verified` repris du template ; `_reviewed` est recalculé."""
+    """Titre, catégorie, `_verified` et `_hidden` repris du template ; `_reviewed` est recalculé."""
     template = tmp_path / "Form_X.json"
     template.write_text(json.dumps({
         "_generated_from": "x.pdf", "_reviewed": True, "_medforms_code": "medforms.1_fr",
-        "_title": "Titre", "_category": "LAI", "_verified": True,
+        "_title": "Titre", "_category": "LAI", "_verified": True, "_hidden": "raison",
         "fields": [], "_recipient_by_canton": {"BE": {}},
     }), encoding="utf-8")
 
     assert _existing_meta(template) == {
-        "_medforms_code": "medforms.1_fr", "_title": "Titre", "_category": "LAI", "_verified": True}
+        "_medforms_code": "medforms.1_fr", "_title": "Titre", "_category": "LAI", "_verified": True,
+        "_hidden": "raison"}
     assert _existing_meta(tmp_path / "absent.json") == {}

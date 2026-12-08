@@ -384,6 +384,27 @@ _TRUE_WORDS = {"oui", "yes", "true", "vrai", "1", "on", "x", "coche", "checked",
 _FALSE_WORDS = {"non", "no", "false", "faux", "0", "off", "n", "decoche", "unchecked"}
 
 
+def is_yes_no(field: dict) -> bool:
+    """
+    Champ qui se répond par oui ou non : case à cocher (`bool`), ou liste dont
+    une option commence par « non » (ou « no ») et une autre par « oui » (ou
+    « yes ») — « oui (= Major RF) », « oui, pendant… ». Les autres options
+    (« inconnu », « autre ») n'y changent rien : seule une réponse oui/non est
+    concernée (voir `is_yes_no_answer`).
+    """
+    if field.get("type") == "bool":
+        return True
+    if field.get("type") != "choice":
+        return False
+    first_words = {re.split(r"[\s(:,]", fold(o))[0] for o in field.get("options") or []}
+    return bool(first_words & {"non", "no"}) and bool(first_words & {"oui", "yes"})
+
+
+def is_yes_no_answer(value: str, field: dict) -> bool:
+    """Réponse « oui » ou « non » à un champ oui/non ; « inconnu » ou « autre » n'en sont pas."""
+    return is_yes_no(field) and normalize_bool(value) in {"oui", "non"}
+
+
 def normalize_bool(value: str) -> str:
     """« oui », « non », ou "" si la réponse ne tranche pas."""
     folded = fold(value).rstrip(".!")
@@ -515,7 +536,7 @@ def _value_of(result: dict) -> str:
     return str(payload.get("value") or "").strip() if isinstance(payload, dict) else ""
 
 
-def _clear(result: dict) -> bool:
+def clear_result(result: dict) -> bool:
     """Retire la valeur d'un résultat, en gardant la réponse du modèle dans `raw_value`."""
     if not _value_of(result):
         return False
@@ -566,7 +587,7 @@ def drop_repeated_occurrences(results: list[dict], fields_by_id: dict[str, dict]
             key = filled.get(_OCCURRENCE_KEY[struct], "")
             shell = position > 0 and not any(filled.get(name) for name in _OCCURRENCE_DEFINING[struct])
             if shell or (key and key in seen):
-                cleared += [str(r["id"]) for r in members if _clear(r)]
+                cleared += [str(r["id"]) for r in members if clear_result(r)]
             elif key:
                 seen.add(key)
     return cleared
