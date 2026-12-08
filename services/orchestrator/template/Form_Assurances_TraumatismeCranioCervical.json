@@ -1,0 +1,2494 @@
+{
+  "_generated_from": "medforms.40.5030_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.5030_fr",
+  "_title": "Documentation d'un traumatisme d'accélération cranio-cervical",
+  "_category": "",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "ask4AmbulanceTransport",
+      "label": "ask4AmbulanceTransport",
+      "question": "Le patient a-t-il été transporté en ambulance après l'accident ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ask4AmbulanceTransport",
+      "acroform_name": "topmostSubform[0].page1[0].ask4AmbulanceTransport[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - veuillez joindre une copie du compte-rendu d’ambulance."
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.2",
+      "name": "accidentDescriptionByPatient",
+      "label": "accidentDescriptionByPatient",
+      "question": "Comment le patient décrit-il librement le déroulement chronologique de l'accident ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/accidentDescriptionByPatient",
+      "acroform_name": "topmostSubform[0].page1[0].accidentDescriptionByPatient[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète de l'hôpital ou de la clinique (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].input[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "LaMal",
+        "LCA",
+        "LAA",
+        "LAI",
+        "LAM",
+        "ORG"
+      ]
+    },
+    {
+      "id": "1.7",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.8",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.9",
+      "name": "caseTime",
+      "label": "caseTime",
+      "question": "À quelle heure l'accident a-t-il eu lieu ? [format : HH:MM]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseTime",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseTime[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "insuredID",
+      "label": "insuredID",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "beginDate",
+      "label": "beginDate",
+      "question": "Quelle est la date de début de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentS1Struct/beginDate",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentS1Struct[0].beginDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.13",
+      "name": "beginTime",
+      "label": "beginTime",
+      "question": "À quelle heure a eu lieu la première consultation après l'accident ? [format : HH:MM]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentS1Struct/beginTime",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentS1Struct[0].beginTime[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur le lieu ou le contexte du traitement (établissement, service, cadre ambulatoire ou hospitalier) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.20",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.21",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.22",
+      "name": "ssn",
+      "label": "ssn",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/ssn",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète de l'assureur (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].email[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom du médecin qui remplit cette fiche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/producerS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].producerS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse postale complète (rue, NPA et localité) du médecin qui remplit cette fiche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/producerS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].producerS1Address[0].condensedAddress[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin qui remplit cette fiche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/producerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].producerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin qui remplit cette fiche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/producerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].producerS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin qui remplit cette fiche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/producerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].producerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin qui remplit cette fiche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/producerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].producerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "input",
+      "label": "input",
+      "required": false,
+      "xml_path": "topmostSubform/page1/producerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].producerS1Address[0].input[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.37",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.38",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "q02b01CourseOfAccident",
+      "label": "q02b01CourseOfAccident",
+      "question": "Les indications sur le déroulement de l'accident ont-elles été données par le patient ou par des tiers ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b01CourseOfAccident",
+      "acroform_name": "topmostSubform[0].page2[0].q02b01CourseOfAccident[0]",
+      "type": "choice",
+      "options": [
+        "Par le patient",
+        "Par des tiers - Qui?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.2",
+      "name": "q02b01CourseOfAccidentName",
+      "label": "q02b01CourseOfAccidentName",
+      "question": "Si les indications ont été données par des tiers, qui sont-ils ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b01CourseOfAccidentName",
+      "acroform_name": "topmostSubform[0].page2[0].q02b01CourseOfAccidentName[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "q02b02CourseOfAccident",
+      "label": "q02b02CourseOfAccident",
+      "question": "Quel type d'accident a eu lieu (collision arrière, latérale, frontale ou autre type) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b02CourseOfAccident",
+      "acroform_name": "topmostSubform[0].page2[0].q02b02CourseOfAccident[0]",
+      "type": "choice",
+      "options": [
+        "Collision arrière",
+        "Collision latérale",
+        "Collision frontale",
+        "Autre type d’accident - Lequel:"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "2.4",
+      "name": "q02b02CourseOfAccidentType",
+      "label": "q02b02CourseOfAccidentType",
+      "question": "Si l'accident est d'un autre type, lequel ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b02CourseOfAccidentType",
+      "acroform_name": "topmostSubform[0].page2[0].q02b02CourseOfAccidentType[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "q02b03CourseOfAccident",
+      "label": "q02b03CourseOfAccident",
+      "question": "Quelle était la place du patient dans le véhicule (conducteur, passager avant ou passager arrière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b03CourseOfAccident",
+      "acroform_name": "topmostSubform[0].page2[0].q02b03CourseOfAccident[0]",
+      "type": "choice",
+      "options": [
+        "Conducteur",
+        "Passager avant",
+        "Passager arrière"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.6",
+      "name": "q02b04CourseOfAccident",
+      "label": "q02b04CourseOfAccident",
+      "question": "Le patient a-t-il subi un choc de la tête ? Si oui, contre l'appuie-tête ou ailleurs ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b04CourseOfAccident",
+      "acroform_name": "topmostSubform[0].page2[0].q02b04CourseOfAccident[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui, contre l’appuie-tête",
+        "Oui, hors de l’appuie-tête - Où?"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.7",
+      "name": "q02b04CourseOfAccidentLocation",
+      "label": "q02b04CourseOfAccidentLocation",
+      "question": "Si le choc de la tête a eu lieu hors de l'appuie-tête, où le patient s'est-il cogné la tête ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b04CourseOfAccidentLocation",
+      "acroform_name": "topmostSubform[0].page2[0].q02b04CourseOfAccidentLocation[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "q02b05CourseOfAccident",
+      "label": "q02b05CourseOfAccident",
+      "question": "Le patient s'attendait-il à la collision ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b05CourseOfAccident",
+      "acroform_name": "topmostSubform[0].page2[0].q02b05CourseOfAccident[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.9",
+      "name": "q02b06CourseOfAccident",
+      "label": "q02b06CourseOfAccident",
+      "question": "Quelle était la position de la tête du patient au moment de la collision ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b06CourseOfAccident",
+      "acroform_name": "topmostSubform[0].page2[0].q02b06CourseOfAccident[0]",
+      "type": "choice",
+      "options": [
+        "Fléchie",
+        "Droite, en avant (y c. en cas de coup d’oeil dans le rétroviseur)",
+        "Rotation à droite/gauche (ne vaut pas pour un coup d’oeil dans le rétroviseur)",
+        "Inconnue"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "2.10",
+      "name": "q02b07CourseOfAccident",
+      "label": "q02b07CourseOfAccident",
+      "question": "Quelle était la position du corps du patient au moment de la collision ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b07CourseOfAccident",
+      "acroform_name": "topmostSubform[0].page2[0].q02b07CourseOfAccident[0]",
+      "type": "choice",
+      "options": [
+        "Droite",
+        "Penché en avant",
+        "Penché à droite / gauche"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.11",
+      "name": "q02b08CourseOfAccident",
+      "label": "q02b08CourseOfAccident",
+      "question": "Un appuie-tête était-il installé dans le véhicule ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b08CourseOfAccident",
+      "acroform_name": "topmostSubform[0].page2[0].q02b08CourseOfAccident[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.12",
+      "name": "q02b09CourseOfAccident",
+      "label": "q02b09CourseOfAccident",
+      "question": "La ceinture de sécurité du patient était-elle attachée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b09CourseOfAccident",
+      "acroform_name": "topmostSubform[0].page2[0].q02b09CourseOfAccident[0]",
+      "type": "choice",
+      "options": [
+        "non attaché",
+        "attachée"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.13",
+      "name": "q02b10CourseOfAccident",
+      "label": "q02b10CourseOfAccident",
+      "question": "Un airbag s'est-il déclenché ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02b10CourseOfAccident",
+      "acroform_name": "topmostSubform[0].page2[0].q02b10CourseOfAccident[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui",
+        "Pas d’airbag"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.14",
+      "name": "q02c01Evidences",
+      "label": "q02c01Evidences",
+      "question": "Le patient a-t-il perdu connaissance lors de l'accident ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02c01Evidences",
+      "acroform_name": "topmostSubform[0].page2[0].q02c01Evidences[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui, durée?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.15",
+      "name": "q02c01EvidencesDuration",
+      "label": "q02c01EvidencesDuration",
+      "question": "Si le patient a perdu connaissance, pendant combien de minutes ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02c01EvidencesDuration",
+      "acroform_name": "topmostSubform[0].page2[0].q02c01EvidencesDuration[0]"
+    },
+    {
+      "id": "2.16",
+      "name": "q02c02Evidences",
+      "label": "q02c02Evidences",
+      "question": "Le patient a-t-il eu un trou de mémoire ? Si oui, pendant l'accident, après ou avant l'accident ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02c02Evidences",
+      "acroform_name": "topmostSubform[0].page2[0].q02c02Evidences[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui, pendant l’accident",
+        "oui, après l’accident - Durée?",
+        "oui, avant l’accident - Durée?"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "2.17",
+      "name": "q02c02EvidencesPostDuration",
+      "label": "q02c02EvidencesPostDuration",
+      "question": "Si le patient a un trou de mémoire après l'accident, pendant combien de minutes ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02c02EvidencesPostDuration",
+      "acroform_name": "topmostSubform[0].page2[0].q02c02EvidencesPostDuration[0]"
+    },
+    {
+      "id": "2.18",
+      "name": "q02c02EvidencesPreDuration",
+      "label": "q02c02EvidencesPreDuration",
+      "question": "Si le patient a un trou de mémoire avant l'accident, pendant combien de minutes ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02c02EvidencesPreDuration",
+      "acroform_name": "topmostSubform[0].page2[0].q02c02EvidencesPreDuration[0]"
+    },
+    {
+      "id": "2.19",
+      "name": "q02c03Evidences",
+      "label": "q02c03Evidences",
+      "question": "Le patient a-t-il eu une réaction de peur ou de frayeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q02c03Evidences",
+      "acroform_name": "topmostSubform[0].page2[0].q02c03Evidences[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.20",
+      "name": "q0301Activity",
+      "label": "q0301Activity",
+      "question": "Après l'accident, le patient a-t-il pu poursuivre sa route au volant du véhicule accidenté ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q0301Activity",
+      "acroform_name": "topmostSubform[0].page2[0].q0301Activity[0]",
+      "type": "choice",
+      "options": [
+        "oui",
+        "Non, parce que:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.21",
+      "name": "q0301ActivityCause",
+      "label": "q0301ActivityCause",
+      "question": "Si le patient n'a pas pu poursuivre sa route au volant, pour quelle raison ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q0301ActivityCause",
+      "acroform_name": "topmostSubform[0].page2[0].q0301ActivityCause[0]"
+    },
+    {
+      "id": "2.22",
+      "name": "q0302Activity",
+      "label": "q0302Activity",
+      "question": "Après l'accident, le patient a-t-il pu poursuivre sa route sur le siège du passager avant du véhicule accidenté ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q0302Activity",
+      "acroform_name": "topmostSubform[0].page2[0].q0302Activity[0]",
+      "type": "choice",
+      "options": [
+        "oui",
+        "Non, parce que:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.23",
+      "name": "q0302ActivityCause",
+      "label": "q0302ActivityCause",
+      "question": "Si le patient n'a pas pu poursuivre sa route sur le siège du passager avant, pour quelle raison ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q0302ActivityCause",
+      "acroform_name": "topmostSubform[0].page2[0].q0302ActivityCause[0]"
+    },
+    {
+      "id": "2.24",
+      "name": "q0303Activity",
+      "label": "q0303Activity",
+      "question": "Après l'accident, le patient a-t-il pu réaliser ses activités prévues ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q0303Activity",
+      "acroform_name": "topmostSubform[0].page2[0].q0303Activity[0]",
+      "type": "choice",
+      "options": [
+        "oui",
+        "Non, parce que:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.25",
+      "name": "q0303ActivityCause",
+      "label": "q0303ActivityCause",
+      "question": "Si le patient n'a pas pu réaliser ses activités prévues, pour quelle raison ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q0303ActivityCause",
+      "acroform_name": "topmostSubform[0].page2[0].q0303ActivityCause[0]"
+    },
+    {
+      "id": "2.26",
+      "name": "q040101CourseOfPain",
+      "label": "q040101CourseOfPain",
+      "question": "Le patient a-t-il eu des céphalées depuis l'accident ? Répondre non, ou oui elles sont apparues immédiatement après l'accident.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040101CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040101CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.27",
+      "name": "q040102CourseOfPain",
+      "label": "q040102CourseOfPain",
+      "question": "Si les céphalées sont apparues plus tard, après combien d'heures suivant l'accident ? Répondre par le nombre d'heures seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040102CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040102CourseOfPain[0]"
+    },
+    {
+      "id": "2.28",
+      "name": "q040103CourseOfPain",
+      "label": "q040103CourseOfPain",
+      "question": "Les céphalées ont-elles été mentionnées spontanément par le patient ou seulement sur demande ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040103CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040103CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "spontanément",
+        "sur question"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.29",
+      "name": "q040104CourseOfPain",
+      "label": "q040104CourseOfPain",
+      "question": "Quelle est l'intensité des céphalées sur une échelle de 0 (pas de douleurs) à 10 (insupportable) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040104CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040104CourseOfPain[0]"
+    },
+    {
+      "id": "2.30",
+      "name": "q040105CourseOfPain",
+      "label": "q040105CourseOfPain",
+      "question": "Où les céphalées irradient-elles ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040105CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040105CourseOfPain[0]"
+    },
+    {
+      "id": "2.31",
+      "name": "q040201CourseOfPain",
+      "label": "q040201CourseOfPain",
+      "question": "Le patient a-t-il eu des douleurs de nuque depuis l'accident ? Répondre non, ou oui elles sont apparues immédiatement après l'accident.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040201CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040201CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.32",
+      "name": "q040202CourseOfPain",
+      "label": "q040202CourseOfPain",
+      "question": "Si les douleurs de nuque sont apparues plus tard, après combien d'heures suivant l'accident ? Répondre par le nombre d'heures seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040202CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040202CourseOfPain[0]"
+    },
+    {
+      "id": "2.33",
+      "name": "q040203CourseOfPain",
+      "label": "q040203CourseOfPain",
+      "question": "Les douleurs de nuque ont-elles été mentionnées spontanément par le patient ou seulement sur demande ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040203CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040203CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "spontanément",
+        "sur question"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.34",
+      "name": "q040204CourseOfPain",
+      "label": "q040204CourseOfPain",
+      "question": "Quelle est l'intensité des douleurs de nuque sur une échelle de 0 (pas de douleurs) à 10 (insupportable) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040204CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040204CourseOfPain[0]"
+    },
+    {
+      "id": "2.35",
+      "name": "q040205CourseOfPain",
+      "label": "q040205CourseOfPain",
+      "question": "Où les douleurs de nuque irradient-elles ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040205CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040205CourseOfPain[0]"
+    },
+    {
+      "id": "2.36",
+      "name": "q040301CourseOfPain",
+      "label": "q040301CourseOfPain",
+      "question": "Le patient a-t-il eu des vertiges depuis l'accident ? Répondre non, ou oui s'ils sont apparus immédiatement après l'accident.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040301CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040301CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.37",
+      "name": "q040302CourseOfPain",
+      "label": "q040302CourseOfPain",
+      "question": "Si les vertiges sont apparus plus tard, après combien d'heures suivant l'accident ? Répondre par le nombre d'heures seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040302CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040302CourseOfPain[0]"
+    },
+    {
+      "id": "2.38",
+      "name": "q040303CourseOfPain",
+      "label": "q040303CourseOfPain",
+      "question": "Les vertiges ont-ils été mentionnés spontanément par le patient ou seulement sur demande ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040303CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040303CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "spontanément",
+        "sur question"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.39",
+      "name": "q040401CourseOfPain",
+      "label": "q040401CourseOfPain",
+      "question": "Le patient a-t-il eu des nausées depuis l'accident ? Répondre non, ou oui elles sont apparues immédiatement après l'accident.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040401CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040401CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.40",
+      "name": "q040402CourseOfPain",
+      "label": "q040402CourseOfPain",
+      "question": "Si les nausées sont apparues plus tard, après combien d'heures suivant l'accident ? Répondre par le nombre d'heures seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040402CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040402CourseOfPain[0]"
+    },
+    {
+      "id": "2.41",
+      "name": "q040403CourseOfPain",
+      "label": "q040403CourseOfPain",
+      "question": "Les nausées ont-elles été mentionnées spontanément par le patient ou seulement sur demande ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040403CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040403CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "spontanément",
+        "sur question"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.42",
+      "name": "q040501CourseOfPain",
+      "label": "q040501CourseOfPain",
+      "question": "Le patient a-t-il eu des vomissements depuis l'accident ? Répondre non, ou oui s'ils sont apparus immédiatement après l'accident.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040501CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040501CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.43",
+      "name": "q040502CourseOfPain",
+      "label": "q040502CourseOfPain",
+      "question": "Si les vomissements sont apparus plus tard, après combien d'heures suivant l'accident ? Répondre par le nombre d'heures seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040502CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040502CourseOfPain[0]"
+    },
+    {
+      "id": "2.44",
+      "name": "q040503CourseOfPain",
+      "label": "q040503CourseOfPain",
+      "question": "Les vomissements ont-ils été mentionnés spontanément par le patient ou seulement sur demande ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040503CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040503CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "spontanément",
+        "sur question"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.45",
+      "name": "q040601CourseOfPain",
+      "label": "q040601CourseOfPain",
+      "question": "Le patient a-t-il eu des troubles de l'audition depuis l'accident ? Répondre non, ou oui s'ils sont apparus immédiatement après l'accident.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040601CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040601CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.46",
+      "name": "q040602CourseOfPain",
+      "label": "q040602CourseOfPain",
+      "question": "Si les troubles de l'audition sont apparus plus tard, après combien d'heures suivant l'accident ? Répondre par le nombre d'heures seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040602CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040602CourseOfPain[0]"
+    },
+    {
+      "id": "2.47",
+      "name": "q040603CourseOfPain",
+      "label": "q040603CourseOfPain",
+      "question": "Les troubles de l'audition ont-ils été mentionnés spontanément par le patient ou seulement sur demande ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040603CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040603CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "spontanément",
+        "sur question"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.48",
+      "name": "q040701CourseOfPain",
+      "label": "q040701CourseOfPain",
+      "question": "Le patient a-t-il eu des troubles de la vue depuis l'accident ? Répondre non, ou oui s'ils sont apparus immédiatement après l'accident.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040701CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040701CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.49",
+      "name": "q040702CourseOfPain",
+      "label": "q040702CourseOfPain",
+      "question": "Si les troubles de la vue sont apparus plus tard, après combien d'heures suivant l'accident ? Répondre par le nombre d'heures seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040702CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040702CourseOfPain[0]"
+    },
+    {
+      "id": "2.50",
+      "name": "q040703CourseOfPain",
+      "label": "q040703CourseOfPain",
+      "question": "Les troubles de la vue ont-ils été mentionnés spontanément par le patient ou seulement sur demande ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040703CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040703CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "spontanément",
+        "sur question"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.51",
+      "name": "q040801CourseOfPain",
+      "label": "q040801CourseOfPain",
+      "question": "Le patient a-t-il eu des troubles du sommeil depuis l'accident ? Répondre non, ou oui s'ils sont apparus immédiatement après l'accident.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040801CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040801CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.52",
+      "name": "q040802CourseOfPain",
+      "label": "q040802CourseOfPain",
+      "question": "Si les troubles du sommeil sont apparus plus tard, après combien d'heures suivant l'accident ? Répondre par le nombre d'heures seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040802CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040802CourseOfPain[0]"
+    },
+    {
+      "id": "2.53",
+      "name": "q040803CourseOfPain",
+      "label": "q040803CourseOfPain",
+      "question": "Les troubles du sommeil ont-ils été mentionnés spontanément par le patient ou seulement sur demande ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q040803CourseOfPain",
+      "acroform_name": "topmostSubform[0].page2[0].q040803CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "spontanément",
+        "sur question"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "q0409CourseOfPain",
+      "label": "q0409CourseOfPain",
+      "question": "Le patient a-t-il d'autres symptômes depuis l'accident ? Si oui, sont-ils apparus immédiatement ou après un certain délai ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0409CourseOfPain",
+      "acroform_name": "topmostSubform[0].page3[0].q0409CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui, immédiatement",
+        "oui, après"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "3.2",
+      "name": "q0409CourseOfPainHours",
+      "label": "q0409CourseOfPainHours",
+      "question": "Si d'autres symptômes sont apparus plus tard, après combien d'heures suivant l'accident ? Répondre par le nombre d'heures seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0409CourseOfPainHours",
+      "acroform_name": "topmostSubform[0].page3[0].q0409CourseOfPainHours[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "q0409CourseOfPainSymptoms",
+      "label": "q0409CourseOfPainSymptoms",
+      "question": "Quels sont ces autres symptômes ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0409CourseOfPainSymptoms",
+      "acroform_name": "topmostSubform[0].page3[0].q0409CourseOfPainSymptoms[0]"
+    },
+    {
+      "id": "3.4",
+      "name": "q040902CourseOfPain",
+      "label": "q040902CourseOfPain",
+      "question": "Ces autres symptômes ont-ils été mentionnés spontanément par le patient ou seulement sur demande ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q040902CourseOfPain",
+      "acroform_name": "topmostSubform[0].page3[0].q040902CourseOfPain[0]",
+      "type": "choice",
+      "options": [
+        "mentionnés spontanément",
+        "mentionnés sur demande"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.5",
+      "name": "q0501Anamnesis",
+      "label": "q0501Anamnesis",
+      "question": "Le patient a-t-il eu un accident antérieur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0501Anamnesis",
+      "acroform_name": "topmostSubform[0].page3[0].q0501Anamnesis[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - Quand?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.6",
+      "name": "q0501AnamnesisDate",
+      "label": "q0501AnamnesisDate",
+      "question": "Quand a eu lieu l'accident antérieur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0501AnamnesisDate",
+      "acroform_name": "topmostSubform[0].page3[0].q0501AnamnesisDate[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "q0502Anamnesis",
+      "label": "q0502Anamnesis",
+      "question": "Le patient a-t-il eu un accident antérieur touchant la colonne cervicale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0502Anamnesis",
+      "acroform_name": "topmostSubform[0].page3[0].q0502Anamnesis[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - Quand?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.8",
+      "name": "q0502AnamnesisDate",
+      "label": "q0502AnamnesisDate",
+      "question": "Quand a eu lieu l'accident antérieur touchant la colonne cervicale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0502AnamnesisDate",
+      "acroform_name": "topmostSubform[0].page3[0].q0502AnamnesisDate[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "q0503Anamnesis",
+      "label": "q0503Anamnesis",
+      "question": "Le patient a-t-il eu un accident antérieur touchant la tête ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0503Anamnesis",
+      "acroform_name": "topmostSubform[0].page3[0].q0503Anamnesis[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - Quand?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.10",
+      "name": "q0503AnamnesisDate",
+      "label": "q0503AnamnesisDate",
+      "question": "Quand a eu lieu l'accident antérieur touchant la tête ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0503AnamnesisDate",
+      "acroform_name": "topmostSubform[0].page3[0].q0503AnamnesisDate[0]"
+    },
+    {
+      "id": "3.11",
+      "name": "q0501PreAccidentPains",
+      "label": "q0501PreAccidentPains",
+      "question": "Avant l'accident, le patient avait-il des plaintes à la tête (y c. migraine) nécessitant un traitement ou des médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0501PreAccidentPains",
+      "acroform_name": "topmostSubform[0].page3[0].q0501PreAccidentPains[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.12",
+      "name": "q0502PreAccidentPains",
+      "label": "q0502PreAccidentPains",
+      "question": "Avant l'accident, le patient avait-il des plaintes à la nuque nécessitant un traitement ou des médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0502PreAccidentPains",
+      "acroform_name": "topmostSubform[0].page3[0].q0502PreAccidentPains[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.13",
+      "name": "q0503PreAccidentPains",
+      "label": "q0503PreAccidentPains",
+      "question": "Avant l'accident, le patient avait-il des plaintes au dos nécessitant un traitement ou des médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0503PreAccidentPains",
+      "acroform_name": "topmostSubform[0].page3[0].q0503PreAccidentPains[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.14",
+      "name": "q0504PreAccidentPains",
+      "label": "q0504PreAccidentPains",
+      "question": "Avant l'accident, le patient avait-il des plaintes aux yeux nécessitant un traitement ou des médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0504PreAccidentPains",
+      "acroform_name": "topmostSubform[0].page3[0].q0504PreAccidentPains[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.15",
+      "name": "q0505PreAccidentPains",
+      "label": "q0505PreAccidentPains",
+      "question": "Avant l'accident, le patient avait-il des plaintes d'audition nécessitant un traitement ou des médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0505PreAccidentPains",
+      "acroform_name": "topmostSubform[0].page3[0].q0505PreAccidentPains[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.16",
+      "name": "q0506PreAccidentPains",
+      "label": "q0506PreAccidentPains",
+      "question": "Avant l'accident, le patient avait-il des plaintes psychiques (p. ex. psychothérapie) nécessitant un traitement ou des médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0506PreAccidentPains",
+      "acroform_name": "topmostSubform[0].page3[0].q0506PreAccidentPains[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.17",
+      "name": "q0507PreAccidentPains",
+      "label": "q0507PreAccidentPains",
+      "question": "Avant l'accident, le patient avait-il d'autres plaintes nécessitant un traitement ou des médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0507PreAccidentPains",
+      "acroform_name": "topmostSubform[0].page3[0].q0507PreAccidentPains[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - Quoi?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.18",
+      "name": "q0507PreAccidentPainsWhich",
+      "label": "q0507PreAccidentPainsWhich",
+      "question": "Quelles autres plaintes le patient avait-il avant l'accident ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0507PreAccidentPainsWhich",
+      "acroform_name": "topmostSubform[0].page3[0].q0507PreAccidentPainsWhich[0]"
+    },
+    {
+      "id": "3.19",
+      "name": "q0508PreAccidentPains",
+      "label": "q0508PreAccidentPains",
+      "question": "Le patient prend-il actuellement des médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0508PreAccidentPains",
+      "acroform_name": "topmostSubform[0].page3[0].q0508PreAccidentPains[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - Lesquels?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.20",
+      "name": "q0508PreAccidentPainsDrugs",
+      "label": "q0508PreAccidentPainsDrugs",
+      "question": "Quels médicaments le patient prend-il actuellement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0508PreAccidentPainsDrugs",
+      "acroform_name": "topmostSubform[0].page3[0].q0508PreAccidentPainsDrugs[0]"
+    },
+    {
+      "id": "3.21",
+      "name": "q0601VitalData",
+      "label": "q0601VitalData",
+      "question": "Quelle est la taille du patient, en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0601VitalData",
+      "acroform_name": "topmostSubform[0].page3[0].q0601VitalData[0]"
+    },
+    {
+      "id": "3.22",
+      "name": "q0602VitalData",
+      "label": "q0602VitalData",
+      "question": "Quel est le poids du patient, en kg ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0602VitalData",
+      "acroform_name": "topmostSubform[0].page3[0].q0602VitalData[0]"
+    },
+    {
+      "id": "3.23",
+      "name": "q060101MobilityCS",
+      "label": "q060101MobilityCS",
+      "question": "Quelle est la distance menton-sternum lors de la flexion active de la colonne cervicale, en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060101MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060101MobilityCS[0]"
+    },
+    {
+      "id": "3.24",
+      "name": "q060102MobilityCS",
+      "label": "q060102MobilityCS",
+      "question": "La flexion active de la colonne cervicale est-elle douloureuse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060102MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060102MobilityCS[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.25",
+      "name": "q060201MobilityCS",
+      "label": "q060201MobilityCS",
+      "question": "Quelle est la distance menton-sternum lors de l'extension active de la colonne cervicale, en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060201MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060201MobilityCS[0]"
+    },
+    {
+      "id": "3.26",
+      "name": "q060202MobilityCS",
+      "label": "q060202MobilityCS",
+      "question": "L'extension active de la colonne cervicale est-elle douloureuse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060202MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060202MobilityCS[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.27",
+      "name": "q060301MobilityCS",
+      "label": "q060301MobilityCS",
+      "question": "Quelle est l'amplitude de la rotation active à droite de la colonne cervicale, en degrés ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060301MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060301MobilityCS[0]"
+    },
+    {
+      "id": "3.28",
+      "name": "q060302MobilityCS",
+      "label": "q060302MobilityCS",
+      "question": "La rotation active à droite de la colonne cervicale est-elle douloureuse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060302MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060302MobilityCS[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.29",
+      "name": "q060401MobilityCS",
+      "label": "q060401MobilityCS",
+      "question": "Quelle est l'amplitude de la rotation active à gauche de la colonne cervicale, en degrés ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060401MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060401MobilityCS[0]"
+    },
+    {
+      "id": "3.30",
+      "name": "q060402MobilityCS",
+      "label": "q060402MobilityCS",
+      "question": "La rotation active à gauche de la colonne cervicale est-elle douloureuse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060402MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060402MobilityCS[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.31",
+      "name": "q060501MobilityCS",
+      "label": "q060501MobilityCS",
+      "question": "Quelle est l'amplitude de l'inclinaison latérale active à droite de la colonne cervicale, en degrés ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060501MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060501MobilityCS[0]"
+    },
+    {
+      "id": "3.32",
+      "name": "q060502MobilityCS",
+      "label": "q060502MobilityCS",
+      "question": "L'inclinaison latérale active à droite de la colonne cervicale est-elle douloureuse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060502MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060502MobilityCS[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.33",
+      "name": "q060601MobilityCS",
+      "label": "q060601MobilityCS",
+      "question": "Quelle est l'amplitude de l'inclinaison latérale active à gauche de la colonne cervicale, en degrés ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060601MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060601MobilityCS[0]"
+    },
+    {
+      "id": "3.34",
+      "name": "q060602MobilityCS",
+      "label": "q060602MobilityCS",
+      "question": "L'inclinaison latérale active à gauche de la colonne cervicale est-elle douloureuse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q060602MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q060602MobilityCS[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.35",
+      "name": "q0607MobilityCS",
+      "label": "q0607MobilityCS",
+      "question": "Le patient a-t-il des douleurs à la pression de la colonne cervicale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0607MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q0607MobilityCS[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - Localisation?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.36",
+      "name": "q0607MobilityCSDescription",
+      "label": "q0607MobilityCSDescription",
+      "question": "Quelle est la localisation des douleurs à la pression et quelles remarques faut-il ajouter ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0607MobilityCSDescription",
+      "acroform_name": "topmostSubform[0].page3[0].q0607MobilityCSDescription[0]"
+    },
+    {
+      "id": "3.37",
+      "name": "q0608MobilityCS",
+      "label": "q0608MobilityCS",
+      "question": "Le patient a-t-il des douleurs au repos ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0608MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q0608MobilityCS[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.38",
+      "name": "q0609MobilityCS",
+      "label": "q0609MobilityCS",
+      "question": "Le patient a-t-il une douleur au choc ? Si oui, avec ou sans irradiation ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0609MobilityCS",
+      "acroform_name": "topmostSubform[0].page3[0].q0609MobilityCS[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui, sans irradiation.",
+        "oui, avec irradiation - Où?"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "3.39",
+      "name": "q0609MobilityCSRadiation",
+      "label": "q0609MobilityCSRadiation",
+      "question": "Si la douleur au choc irradie, où irradie-t-elle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q0609MobilityCSRadiation",
+      "acroform_name": "topmostSubform[0].page3[0].q0609MobilityCSRadiation[0]"
+    },
+    {
+      "comments": "Section 4 — page4"
+    },
+    {
+      "id": "4.1",
+      "name": "q0601Localisation",
+      "label": "q0601Localisation",
+      "question": "Le patient a-t-il des douleurs ou une limitation fonctionnelle d'une autre localisation que la colonne cervicale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601Localisation",
+      "acroform_name": "topmostSubform[0].page4[0].q0601Localisation[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - C’est-à-dire:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.2",
+      "name": "q0601LocalisationWhich",
+      "label": "q0601LocalisationWhich",
+      "question": "Quelles sont ces douleurs ou limitations fonctionnelles d'autre localisation ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601LocalisationWhich",
+      "acroform_name": "topmostSubform[0].page4[0].q0601LocalisationWhich[0]"
+    },
+    {
+      "id": "4.3",
+      "name": "q0601Neurology",
+      "label": "q0601Neurology",
+      "question": "Les réflexes tendineux sont-ils normaux ou pathologiques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601Neurology",
+      "acroform_name": "topmostSubform[0].page4[0].q0601Neurology[0]",
+      "type": "choice",
+      "options": [
+        "normaux",
+        "pathologiques - Lesquels?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.4",
+      "name": "q0601NeurologyWhich",
+      "label": "q0601NeurologyWhich",
+      "question": "Si les réflexes tendineux sont pathologiques, lesquels ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601NeurologyWhich",
+      "acroform_name": "topmostSubform[0].page4[0].q0601NeurologyWhich[0]"
+    },
+    {
+      "id": "4.5",
+      "name": "q0602Neurology",
+      "label": "q0602Neurology",
+      "question": "La force musculaire est-elle normale ou y a-t-il des parésies ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0602Neurology",
+      "acroform_name": "topmostSubform[0].page4[0].q0602Neurology[0]",
+      "type": "choice",
+      "options": [
+        "normale",
+        "Parésies - Lesquelles?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.6",
+      "name": "q0602NeurologyWhich",
+      "label": "q0602NeurologyWhich",
+      "question": "Si le patient a des parésies, lesquelles ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0602NeurologyWhich",
+      "acroform_name": "topmostSubform[0].page4[0].q0602NeurologyWhich[0]"
+    },
+    {
+      "id": "4.7",
+      "name": "q0603Neurology",
+      "label": "q0603Neurology",
+      "question": "Le patient a-t-il des paresthésies ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0603Neurology",
+      "acroform_name": "topmostSubform[0].page4[0].q0603Neurology[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - Lesquelles?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.8",
+      "name": "q0603NeurologyWhich",
+      "label": "q0603NeurologyWhich",
+      "question": "Si le patient a des paresthésies, lesquelles ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0603NeurologyWhich",
+      "acroform_name": "topmostSubform[0].page4[0].q0603NeurologyWhich[0]"
+    },
+    {
+      "id": "4.9",
+      "name": "q0604Neurology",
+      "label": "q0604Neurology",
+      "question": "Le patient a-t-il des déficits sensitifs ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0604Neurology",
+      "acroform_name": "topmostSubform[0].page4[0].q0604Neurology[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - Lesquels?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.10",
+      "name": "q0604NeurologyWhich",
+      "label": "q0604NeurologyWhich",
+      "question": "Si le patient a des déficits sensitifs, lesquels ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0604NeurologyWhich",
+      "acroform_name": "topmostSubform[0].page4[0].q0604NeurologyWhich[0]"
+    },
+    {
+      "id": "4.11",
+      "name": "q0605Neurology",
+      "label": "q0605Neurology",
+      "question": "Quel est le résultat du test de Romberg (sûr, oscillations, déviation à droite ou à gauche) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0605Neurology",
+      "acroform_name": "topmostSubform[0].page4[0].q0605Neurology[0]",
+      "type": "choice",
+      "options": [
+        "sûr",
+        "Oscillations",
+        "Déviation à droite",
+        "Déviation à gauche"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "4.12",
+      "name": "q0606Neurology",
+      "label": "q0606Neurology",
+      "question": "Quel est le résultat du test d'Unterberger (normal, pathologique vers la droite ou vers la gauche) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0606Neurology",
+      "acroform_name": "topmostSubform[0].page4[0].q0606Neurology[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "Pathologique vers la droite",
+        "Pathologique vers la gauche"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "4.13",
+      "name": "q0607Neurology",
+      "label": "q0607Neurology",
+      "question": "Quels autres signes neurologiques pathologiques (p. ex. nerfs crâniens) sont constatés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0607Neurology",
+      "acroform_name": "topmostSubform[0].page4[0].q0607Neurology[0]"
+    },
+    {
+      "id": "4.14",
+      "name": "q0601Awareness",
+      "label": "q0601Awareness",
+      "question": "Quel est le score de Glasgow (GCS) actuel du patient : 15 ou inférieur à 15 ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601Awareness",
+      "acroform_name": "topmostSubform[0].page4[0].q0601Awareness[0]",
+      "type": "choice",
+      "options": [
+        "15",
+        "<15 - c’est-à-dire:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.15",
+      "name": "q0601AwarenessWhich",
+      "label": "q0601AwarenessWhich",
+      "question": "Si le score de Glasgow (GCS) est inférieur à 15, quelle est la valeur ou le constat ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601AwarenessWhich",
+      "acroform_name": "topmostSubform[0].page4[0].q0601AwarenessWhich[0]"
+    },
+    {
+      "id": "4.16",
+      "name": "q0601Abnormality",
+      "label": "q0601Abnormality",
+      "question": "Y a-t-il d'autres constatations ou éléments frappants à l'examen (y c. psychiques) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601Abnormality",
+      "acroform_name": "topmostSubform[0].page4[0].q0601Abnormality[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - c’est-à-dire:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.17",
+      "name": "q0601AbnormalityWhich",
+      "label": "q0601AbnormalityWhich",
+      "question": "Quelles sont ces autres constatations ou éléments frappants (y c. psychiques) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601AbnormalityWhich",
+      "acroform_name": "topmostSubform[0].page4[0].q0601AbnormalityWhich[0]"
+    },
+    {
+      "id": "4.18",
+      "name": "q0601Injuries",
+      "label": "q0601Injuries",
+      "question": "Y a-t-il des lésions externes ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601Injuries",
+      "acroform_name": "topmostSubform[0].page4[0].q0601Injuries[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - c’est-à-dire:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.19",
+      "name": "q0601InjuriesWhich",
+      "label": "q0601InjuriesWhich",
+      "question": "Quelles sont ces lésions externes ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601InjuriesWhich",
+      "acroform_name": "topmostSubform[0].page4[0].q0601InjuriesWhich[0]"
+    },
+    {
+      "id": "4.20",
+      "name": "q0601XRay",
+      "label": "q0601XRay",
+      "question": "La radiographie de la colonne cervicale (ap/latéral) montre-t-elle des anomalies ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601XRay",
+      "acroform_name": "topmostSubform[0].page4[0].q0601XRay[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - décrire:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.21",
+      "name": "q0601XRayFindings",
+      "label": "q0601XRayFindings",
+      "question": "Quelles anomalies la radiographie de la colonne cervicale (ap/latéral) montre-t-elle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0601XRayFindings",
+      "acroform_name": "topmostSubform[0].page4[0].q0601XRayFindings[0]"
+    },
+    {
+      "id": "4.22",
+      "name": "q0602XRay",
+      "label": "q0602XRay",
+      "question": "La radiographie transbuccale de la dent de l'axis (Densaufnahme) montre-t-elle des anomalies ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0602XRay",
+      "acroform_name": "topmostSubform[0].page4[0].q0602XRay[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - décrire:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.23",
+      "name": "q0602XRayFindings",
+      "label": "q0602XRayFindings",
+      "question": "Quelles anomalies la radiographie transbuccale (Densaufnahme) montre-t-elle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0602XRayFindings",
+      "acroform_name": "topmostSubform[0].page4[0].q0602XRayFindings[0]"
+    },
+    {
+      "id": "4.24",
+      "name": "q0603XRay",
+      "label": "q0603XRay",
+      "question": "D'autres examens d'imagerie médicale ont-ils été réalisés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0603XRay",
+      "acroform_name": "topmostSubform[0].page4[0].q0603XRay[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui - Lesquels?"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.25",
+      "name": "q0603XRayWhich",
+      "label": "q0603XRayWhich",
+      "question": "Quels autres examens d'imagerie médicale ont été réalisés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0603XRayWhich",
+      "acroform_name": "topmostSubform[0].page4[0].q0603XRayWhich[0]"
+    },
+    {
+      "id": "4.26",
+      "name": "q0603XRayFindings",
+      "label": "q0603XRayFindings",
+      "question": "Quels sont les résultats de ces autres examens d'imagerie médicale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0603XRayFindings",
+      "acroform_name": "topmostSubform[0].page4[0].q0603XRayFindings[0]"
+    },
+    {
+      "id": "4.27",
+      "name": "q0701Diagnosis",
+      "label": "q0701Diagnosis",
+      "question": "Selon la classification Quebec Task Force (QTF), le diagnostic provisoire correspond-il au degré 0 (pas de douleurs de nuque, pas de symptômes somatiques) ? Si oui, le diagnostic est-il présumé ou établi ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0701Diagnosis",
+      "acroform_name": "topmostSubform[0].page4[0].q0701Diagnosis[0]",
+      "type": "choice",
+      "options": [
+        "présumé",
+        "établi"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.28",
+      "name": "q0702Diagnosis",
+      "label": "q0702Diagnosis",
+      "question": "Selon la classification Quebec Task Force (QTF), le diagnostic provisoire correspond-il au degré I (douleurs de nuque avec douleurs ou raideurs, ou uniquement douleurs, pas de signes somatiques, mobilité normale) ? Si oui, le diagnostic est-il présumé ou établi ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0702Diagnosis",
+      "acroform_name": "topmostSubform[0].page4[0].q0702Diagnosis[0]",
+      "type": "choice",
+      "options": [
+        "présumé",
+        "établi"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.29",
+      "name": "q0703Diagnosis",
+      "label": "q0703Diagnosis",
+      "question": "Selon la classification Quebec Task Force (QTF), le diagnostic provisoire correspond-il au degré II (douleurs de nuque et troubles ostéo-musculaires (y c. baisse de mobilité et douleurs ponctuelles à la pression)) ? Si oui, le diagnostic est-il présumé ou établi ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0703Diagnosis",
+      "acroform_name": "topmostSubform[0].page4[0].q0703Diagnosis[0]",
+      "type": "choice",
+      "options": [
+        "présumé",
+        "établi"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.30",
+      "name": "q0704Diagnosis",
+      "label": "q0704Diagnosis",
+      "question": "Selon la classification Quebec Task Force (QTF), le diagnostic provisoire correspond-il au degré III (douleurs de nuque et troubles neurologiques (y c. réflexes ostéotendineux affaiblis ou absents, faiblesse musculaire et troubles de la sensibilité)) ? Si oui, le diagnostic est-il présumé ou établi ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0704Diagnosis",
+      "acroform_name": "topmostSubform[0].page4[0].q0704Diagnosis[0]",
+      "type": "choice",
+      "options": [
+        "présumé",
+        "établi"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.31",
+      "name": "q0705Diagnosis",
+      "label": "q0705Diagnosis",
+      "question": "Selon la classification Quebec Task Force (QTF), le diagnostic provisoire correspond-il au degré IV (douleurs de nuque et fracture ou dislocation) ? Si oui, le diagnostic est-il présumé ou établi ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0705Diagnosis",
+      "acroform_name": "topmostSubform[0].page4[0].q0705Diagnosis[0]",
+      "type": "choice",
+      "options": [
+        "présumé",
+        "établi"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.32",
+      "name": "q0706Diagnosis",
+      "label": "q0706Diagnosis",
+      "question": "Quel est le diagnostic différentiel du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0706Diagnosis",
+      "acroform_name": "topmostSubform[0].page4[0].q0706Diagnosis[0]"
+    },
+    {
+      "id": "4.33",
+      "name": "q0707Diagnosis",
+      "label": "q0707Diagnosis",
+      "question": "Quel est le diagnostic supplémentaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0707Diagnosis",
+      "acroform_name": "topmostSubform[0].page4[0].q0707Diagnosis[0]"
+    },
+    {
+      "id": "4.34",
+      "name": "q0708Diagnosis",
+      "label": "q0708Diagnosis",
+      "question": "Quels autres éclaircissements sont nécessaires concernant le diagnostic ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q0708Diagnosis",
+      "acroform_name": "topmostSubform[0].page4[0].q0708Diagnosis[0]"
+    },
+    {
+      "comments": "Section 5 — page5"
+    },
+    {
+      "id": "5.1",
+      "name": "noTherapy",
+      "label": "Pas de traitement",
+      "question": "Aucun traitement n'est-il prescrit ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0801/noTherapy",
+      "acroform_name": "topmostSubform[0].page5[0].q0801[0].noTherapy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "5.2",
+      "name": "analgetics",
+      "label": "analgetics",
+      "question": "Des analgésiques (paracétamol, etc.) sont-ils prescrits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0801/analgetics",
+      "acroform_name": "topmostSubform[0].page5[0].q0801[0].analgetics[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "5.3",
+      "name": "opioids",
+      "label": "Opioïdes",
+      "question": "Des opioïdes sont-ils prescrits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0801/opioids",
+      "acroform_name": "topmostSubform[0].page5[0].q0801[0].opioids[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "5.4",
+      "name": "physiotherapy",
+      "label": "Physiothérapie active",
+      "question": "Une physiothérapie active est-elle prescrite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0801/physiotherapy",
+      "acroform_name": "topmostSubform[0].page5[0].q0801[0].physiotherapy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "5.5",
+      "name": "nsaidTopic",
+      "label": "AINS topiques",
+      "question": "Des AINS topiques sont-ils prescrits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0801/nsaidTopic",
+      "acroform_name": "topmostSubform[0].page5[0].q0801[0].nsaidTopic[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "5.6",
+      "name": "nsaidSystemic",
+      "label": "AINS systémiques",
+      "question": "Des AINS systémiques sont-ils prescrits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0801/nsaidSystemic",
+      "acroform_name": "topmostSubform[0].page5[0].q0801[0].nsaidSystemic[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "5.7",
+      "name": "other",
+      "label": "Autres mesures - c’est-à-dire:",
+      "question": "D'autres mesures de traitement sont-elles prescrites ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0801/other",
+      "acroform_name": "topmostSubform[0].page5[0].q0801[0].other[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "5.8",
+      "name": "q0801Which",
+      "label": "q0801Which",
+      "question": "Quelles autres mesures de traitement sont prescrites ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0801Which",
+      "acroform_name": "topmostSubform[0].page5[0].q0801Which[0]"
+    },
+    {
+      "id": "5.9",
+      "name": "patientProfession",
+      "label": "patientProfession",
+      "question": "Quelle profession le patient exerce-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/patientProfession",
+      "acroform_name": "topmostSubform[0].page5[0].patientProfession[0]"
+    },
+    {
+      "id": "5.10",
+      "name": "employmentFactor",
+      "label": "employmentFactor",
+      "question": "Quel est le taux d'occupation du patient, en % ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page5/employmentFactor",
+      "acroform_name": "topmostSubform[0].page5[0].employmentFactor[0]"
+    },
+    {
+      "id": "5.11",
+      "name": "q0901Unemployability",
+      "label": "q0901Unemployability",
+      "question": "Le travail du patient comporte-t-il un effort physique, un effort physique partiel, ou aucun effort physique (travail de bureau) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0901Unemployability",
+      "acroform_name": "topmostSubform[0].page5[0].q0901Unemployability[0]",
+      "type": "choice",
+      "options": [
+        "Avec effort physique",
+        "Avec effort physique partiel"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "5.12",
+      "name": "q0902Unemployability",
+      "label": "q0902Unemployability",
+      "question": "Quelle est la situation psychosociale du patient à sa place de travail ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0902Unemployability",
+      "acroform_name": "topmostSubform[0].page5[0].q0902Unemployability[0]"
+    },
+    {
+      "id": "5.13",
+      "name": "q0903Unemployability",
+      "label": "q0903Unemployability",
+      "question": "Quelle est la situation psychosociale du patient dans sa famille ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0903Unemployability",
+      "acroform_name": "topmostSubform[0].page5[0].q0903Unemployability[0]"
+    },
+    {
+      "id": "5.14",
+      "name": "q0904Unemployability",
+      "label": "q0904Unemployability",
+      "question": "Quelle est la situation psychosociale du patient dans ses loisirs ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0904Unemployability",
+      "acroform_name": "topmostSubform[0].page5[0].q0904Unemployability[0]"
+    },
+    {
+      "id": "5.15",
+      "name": "q0905Unemployability",
+      "label": "q0905Unemployability",
+      "question": "Quelle est la situation du patient en matière d'intégration (capacité linguistique) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/q0905Unemployability",
+      "acroform_name": "topmostSubform[0].page5[0].q0905Unemployability[0]"
+    },
+    {
+      "id": "5.16",
+      "name": "beginDate",
+      "label": "beginDate",
+      "question": "Quelle est la date de début de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page5/unemployability/beginDate",
+      "acroform_name": "topmostSubform[0].page5[0].unemployability[0].beginDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "5.17",
+      "name": "endDate",
+      "label": "endDate",
+      "question": "Quelle est la date de fin de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page5/unemployability/endDate",
+      "acroform_name": "topmostSubform[0].page5[0].unemployability[0].endDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "5.18",
+      "name": "dailyResilience",
+      "label": "dailyResilience",
+      "question": "Quelle est la capacité de résistance quotidienne du patient, en heures ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/unemployability/dailyResilience",
+      "acroform_name": "topmostSubform[0].page5[0].unemployability[0].dailyResilience[0]"
+    },
+    {
+      "id": "5.19",
+      "name": "dailyAttendance",
+      "label": "dailyAttendance",
+      "question": "Combien d'heures de présence quotidienne le patient peut-il assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/unemployability/dailyAttendance",
+      "acroform_name": "topmostSubform[0].page5[0].unemployability[0].dailyAttendance[0]"
+    },
+    {
+      "id": "5.20",
+      "name": "nextConsDate",
+      "label": "nextConsDate",
+      "question": "À quelle date la prochaine évaluation de la capacité de travail est-elle prévue ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page5/unemployability/nextConsDate",
+      "acroform_name": "topmostSubform[0].page5[0].unemployability[0].nextConsDate[0]"
+    },
+    {
+      "id": "5.21",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "5.22",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "5.23",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "5.24",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "5.25",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "5.26",
+      "name": "formRemarks",
+      "label": "formRemarks",
+      "question": "Quelles remarques supplémentaires faut-il ajouter ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/formRemarks",
+      "acroform_name": "topmostSubform[0].page5[0].formRemarks[0]"
+    }
+  ]
+}

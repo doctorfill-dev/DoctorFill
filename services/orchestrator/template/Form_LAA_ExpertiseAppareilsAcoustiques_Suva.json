@@ -1,0 +1,1290 @@
+{
+  "_generated_from": "medforms.40.40.10.5070_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.40.10.5070_fr",
+  "_title": "Suva/Prescription pour l'expertise d'appareils acoustique",
+  "_category": "LAA / Suva",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.2",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "LaMal",
+        "LCA",
+        "LAA",
+        "LAI",
+        "LAM",
+        "ORG"
+      ],
+      "preset": "LAA"
+    },
+    {
+      "id": "1.4",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedName[0]",
+      "preset": "Suva Zentralschweiz · Service Center"
+    },
+    {
+      "id": "1.6",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète de l'assureur (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedAddress[0]",
+      "preset": "Postfach · 6009 Luzern"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]",
+      "preset": "7601003000078"
+    },
+    {
+      "id": "1.8",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].email[0]"
+    },
+    {
+      "id": "1.9",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].phone[0]",
+      "preset": "0848 830 830"
+    },
+    {
+      "id": "1.10",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].fax[0]",
+      "preset": "0848 830 831"
+    },
+    {
+      "id": "1.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000078#@##@##@##@##@#company#@#Suva Zentralschweiz#@#Service Center#@##@#Postfach#@##@#6009#@#Luzern#@##@##@#0848 830 830#@##@##@##@#0848 830 831#@##@##@#"
+    },
+    {
+      "id": "1.12",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète du destinataire du formulaire (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].condensedAddress[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.20",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "nif",
+      "label": "nif",
+      "question": "Quel est le numéro d'identification de l'entreprise (IDE/NIF) de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/nif",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].nif[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "ssn",
+      "label": "ssn",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/ssn",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.32",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.34",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "diagnosis",
+      "label": "diagnosis",
+      "question": "Quel est le diagnostic posé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosis[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "anamnesis",
+      "label": "anamnesis",
+      "question": "Quelle est l'anamnèse du patient : antécédents, évolution et circonstances ayant conduit à la situation actuelle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesis",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesis[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "mvCoverage",
+      "label": "mvCoverage",
+      "question": "Si la personne assurée ou le médecin spécialiste pensent que le cas pourrait relever de l'assurance militaire, quelle en est la motivation ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/mvCoverage",
+      "acroform_name": "topmostSubform[0].page1[0].mvCoverage[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "incident",
+      "label": "incident",
+      "question": "Quels sont le type et la date de l'événement à l'origine de l'hypoacousie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/incident",
+      "acroform_name": "topmostSubform[0].page1[0].incident[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "severity",
+      "label": "severity",
+      "question": "Quels sont le type et la gravité de l'affection auditive du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/severity",
+      "acroform_name": "topmostSubform[0].page1[0].severity[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].phone[1]"
+    },
+    {
+      "id": "1.48",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.51",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.52",
+      "name": "supply",
+      "label": "supply",
+      "question": "S'agit-il d'un premier appareillage ou d'un appareillage suivant ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/supply",
+      "acroform_name": "topmostSubform[0].page1[0].supply[0]",
+      "type": "choice",
+      "options": [
+        "première",
+        "suivante"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.53",
+      "name": "followType",
+      "label": "followType",
+      "question": "Pour un appareillage suivant, le renouvellement est-il régulier ou anticipé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/followType",
+      "acroform_name": "topmostSubform[0].page1[0].followType[0]",
+      "type": "choice",
+      "options": [
+        "à terme",
+        "prématuré"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.54",
+      "name": "lastSupplyDate",
+      "label": "lastSupplyDate",
+      "question": "À quelle date le dernier appareillage acoustique a-t-il été effectué ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastSupplyDate",
+      "acroform_name": "topmostSubform[0].page1[0].lastSupplyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.55",
+      "name": "lastCostBearer",
+      "label": "lastCostBearer",
+      "question": "Qui a supporté les coûts du dernier appareillage acoustique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastCostBearer",
+      "acroform_name": "topmostSubform[0].page1[0].lastCostBearer[0]",
+      "type": "choice",
+      "options": [
+        "AM",
+        "Suva",
+        "autres"
+      ]
+    },
+    {
+      "id": "1.56",
+      "name": "reason4Follow",
+      "label": "reason4Follow",
+      "question": "Quelle est la motivation du réappareillage anticipé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reason4Follow",
+      "acroform_name": "topmostSubform[0].page1[0].reason4Follow[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "increasedHearingLossBinaural",
+      "label": "increasedHearingLossBinaural",
+      "question": "Le réappareillage anticipé est-il motivé par une augmentation de la perte auditive binaurale totale absolue de plus de 10 % ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/increasedHearingLossBinaural",
+      "acroform_name": "topmostSubform[0].page1[0].increasedHearingLossBinaural[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.58",
+      "name": "increasedHearingLossOther",
+      "label": "increasedHearingLossOther",
+      "question": "Le réappareillage anticipé est-il motivé par d'autres raisons que l'augmentation de la perte auditive binaurale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/increasedHearingLossOther",
+      "acroform_name": "topmostSubform[0].page1[0].increasedHearingLossOther[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.59",
+      "name": "reasons4OtherHearingLoss",
+      "label": "reasons4OtherHearingLoss",
+      "question": "Quelles sont les autres raisons du réappareillage anticipé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reasons4OtherHearingLoss",
+      "acroform_name": "topmostSubform[0].page1[0].reasons4OtherHearingLoss[0]"
+    },
+    {
+      "id": "1.60",
+      "name": "isMonoaural",
+      "label": "isMonoaural",
+      "question": "L'appareillage recommandé est-il monaural ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isMonoaural",
+      "acroform_name": "topmostSubform[0].page1[0].isMonoaural[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.61",
+      "name": "isBiaural",
+      "label": "isBiaural",
+      "question": "L'appareillage recommandé est-il binaural ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isBiaural",
+      "acroform_name": "topmostSubform[0].page1[0].isBiaural[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.62",
+      "name": "isStandardSuppy",
+      "label": "isStandardSuppy",
+      "question": "L'appareillage recommandé est-il un appareillage standard ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isStandardSuppy",
+      "acroform_name": "topmostSubform[0].page1[0].isStandardSuppy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.63",
+      "name": "isComplexSupply",
+      "label": "isComplexSupply",
+      "question": "L'appareillage recommandé est-il un appareillage complexe ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isComplexSupply",
+      "acroform_name": "topmostSubform[0].page1[0].isComplexSupply[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.64",
+      "name": "isCROSSupply",
+      "label": "isCROSSupply",
+      "question": "Un appareillage CROS est-il recommandé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isCROSSupply",
+      "acroform_name": "topmostSubform[0].page1[0].isCROSSupply[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.65",
+      "name": "isBiCROSSupply",
+      "label": "isBiCROSSupply",
+      "question": "Un appareillage Bi-CROS est-il recommandé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isBiCROSSupply",
+      "acroform_name": "topmostSubform[0].page1[0].isBiCROSSupply[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.66",
+      "name": "isRefinment",
+      "label": "isRefinment",
+      "question": "Une adaptation spéciale de l'embout ou de la coque est-elle recommandée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isRefinment",
+      "acroform_name": "topmostSubform[0].page1[0].isRefinment[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.67",
+      "name": "isTraining",
+      "label": "isTraining",
+      "question": "Une lecture labiale et un entraînement auditif sont-ils recommandés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isTraining",
+      "acroform_name": "topmostSubform[0].page1[0].isTraining[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.68",
+      "name": "isFMorALDS",
+      "label": "isFMorALDS",
+      "question": "Des installations FM ou des moyens auxiliaires techniques (ALD) sont-ils recommandés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isFMorALDS",
+      "acroform_name": "topmostSubform[0].page1[0].isFMorALDS[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.69",
+      "name": "isTinitusNoiser",
+      "label": "isTinitusNoiser",
+      "question": "Un bruiteur seul (traitement des acouphènes) est-il recommandé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isTinitusNoiser",
+      "acroform_name": "topmostSubform[0].page1[0].isTinitusNoiser[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.70",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page1[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "1.71",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "section14Remark",
+      "label": "section14Remark",
+      "question": "Quelles remarques le médecin expert ajoute-t-il sur l'étendue de l'hypoacousie (section 1) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section14Remark",
+      "acroform_name": "topmostSubform[0].page2[0].section14Remark[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "section11ValueRight",
+      "label": "section11ValueRight",
+      "question": "Quelle est la perte auditive de l'oreille droite à l'audiogramme tonal (CPT-AMA), en pourcentage ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section11ValueRight",
+      "acroform_name": "topmostSubform[0].page2[0].section11ValueRight[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.3",
+      "name": "section11ValueLeft",
+      "label": "section11ValueLeft",
+      "question": "Quelle est la perte auditive de l'oreille gauche à l'audiogramme tonal (CPT-AMA), en pourcentage ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section11ValueLeft",
+      "acroform_name": "topmostSubform[0].page2[0].section11ValueLeft[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.4",
+      "name": "section12ValueRight",
+      "label": "section12ValueRight",
+      "question": "Quelle est la perte auditive de l'oreille droite à l'audiogramme vocal (indice social, Fournier), en pourcentage ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section12ValueRight",
+      "acroform_name": "topmostSubform[0].page2[0].section12ValueRight[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.5",
+      "name": "section12ValueLeft",
+      "label": "section12ValueLeft",
+      "question": "Quelle est la perte auditive de l'oreille gauche à l'audiogramme vocal (indice social, Fournier), en pourcentage ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section12ValueLeft",
+      "acroform_name": "topmostSubform[0].page2[0].section12ValueLeft[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.6",
+      "name": "section13Value",
+      "label": "section13Value",
+      "question": "Quelle est la perte auditive binaurale totale, en pourcentage ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section13Value",
+      "acroform_name": "topmostSubform[0].page2[0].section13Value[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.7",
+      "name": "section14Value",
+      "label": "section14Value",
+      "question": "Si la perte auditive totale ne peut pas être calculée, quelle est la perte auditive estimée, en pourcentage ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section14Value",
+      "acroform_name": "topmostSubform[0].page2[0].section14Value[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.8",
+      "name": "section21Yes",
+      "label": "section21Yes",
+      "question": "La perte auditive binaurale totale est-elle d'au moins 15 % selon le chapitre 5 du guide ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section21Yes",
+      "acroform_name": "topmostSubform[0].page2[0].section21Yes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.9",
+      "name": "section22Yes",
+      "label": "section22Yes",
+      "question": "En cas d'hypoacousie unilatérale, la perte auditive monaurale selon CPT-AMA est-elle supérieure à 25 % ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section22Yes",
+      "acroform_name": "topmostSubform[0].page2[0].section22Yes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.10",
+      "name": "section23Left",
+      "label": "section23Left",
+      "question": "En cas d'appareil monaural, l'appareil est-il indiqué du côté gauche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section23Left",
+      "acroform_name": "topmostSubform[0].page2[0].section23Left[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.11",
+      "name": "section23Right",
+      "label": "section23Right",
+      "question": "En cas d'appareil monaural, l'appareil est-il indiqué du côté droit ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section23Right",
+      "acroform_name": "topmostSubform[0].page2[0].section23Right[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.12",
+      "name": "section24NoYes",
+      "label": "section24NoYes",
+      "question": "Un appareillage binaural est-il indiqué selon le chapitre 5.2 du guide ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section24NoYes",
+      "acroform_name": "topmostSubform[0].page2[0].section24NoYes[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.13",
+      "name": "section24aYes",
+      "label": "section24aYes",
+      "question": "La différence interaurale de la perte auditive selon la table CPT-AMA est-elle inférieure à 30 % ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section24aYes",
+      "acroform_name": "topmostSubform[0].page2[0].section24aYes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.14",
+      "name": "section24bYes",
+      "label": "section24bYes",
+      "question": "La différence interaurale de la discrimination maximale (audiométrie vocale au calme) est-elle inférieure à 50 % ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section24bYes",
+      "acroform_name": "topmostSubform[0].page2[0].section24bYes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.15",
+      "name": "section24cYes",
+      "label": "section24cYes",
+      "question": "La différence interaurale du seuil d'intelligibilité (50 % d'intelligibilité) est-elle inférieure à 50 dB SPL ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section24cYes",
+      "acroform_name": "topmostSubform[0].page2[0].section24cYes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.16",
+      "name": "section24dYes",
+      "label": "section24dYes",
+      "question": "Y a-t-il une absence de contre-indication à un appareillage binaural ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section24dYes",
+      "acroform_name": "topmostSubform[0].page2[0].section24dYes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.17",
+      "name": "section25Remark",
+      "label": "section25Remark",
+      "question": "Quelle est la motivation d'une indication exceptionnelle d'appareillage binaural ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section25Remark",
+      "acroform_name": "topmostSubform[0].page2[0].section25Remark[0]"
+    },
+    {
+      "id": "2.18",
+      "name": "section31Yes",
+      "label": "section31Yes",
+      "question": "La perte auditive selon CPT est-elle supérieure à 75 % pour chaque oreille ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section31Yes",
+      "acroform_name": "topmostSubform[0].page2[0].section31Yes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.19",
+      "name": "section32Yes",
+      "label": "section32Yes",
+      "question": "La compréhension monosyllabique de la meilleure oreille discriminante à 70 dB SPL est-elle inférieure à 50 % ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section32Yes",
+      "acroform_name": "topmostSubform[0].page2[0].section32Yes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.20",
+      "name": "section33Yes",
+      "label": "section33Yes",
+      "question": "La courbe est-elle en cloche, avec une intelligibilité maximale obtenue inférieure à 60 % des deux côtés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section33Yes",
+      "acroform_name": "topmostSubform[0].page2[0].section33Yes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.21",
+      "name": "section34aYes",
+      "label": "section34aYes",
+      "question": "Y a-t-il une chute des hautes fréquences en pente de ski avec une perte auditive à 500 Hz inférieure ou égale à 20 dB ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section34aYes",
+      "acroform_name": "topmostSubform[0].page2[0].section34aYes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.22",
+      "name": "section34bYes",
+      "label": "section34bYes",
+      "question": "Y a-t-il une chute des hautes fréquences en pente de ski avec une perte auditive à 2 kHz supérieure ou égale à 30 dB ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section34bYes",
+      "acroform_name": "topmostSubform[0].page2[0].section34bYes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.23",
+      "name": "section34cYes",
+      "label": "section34cYes",
+      "question": "Y a-t-il une augmentation du seuil auditif supérieure ou égale à 30 dB dans la plage d'octaves de 1 à 2 kHz ou de 2 à 4 kHz ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section34cYes",
+      "acroform_name": "topmostSubform[0].page2[0].section34cYes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.24",
+      "name": "section35aYes",
+      "label": "section35aYes",
+      "question": "La vision corrigée du patient est-elle inférieure à 0.33 ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section35aYes",
+      "acroform_name": "topmostSubform[0].page2[0].section35aYes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.25",
+      "name": "section35bYes",
+      "label": "section35bYes",
+      "question": "Le besoin d'agrandissement du patient est-il supérieur à 1.25 ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section35bYes",
+      "acroform_name": "topmostSubform[0].page2[0].section35bYes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.26",
+      "name": "section35cYes",
+      "label": "section35cYes",
+      "question": "Le champ visuel horizontal du patient est-il inférieur à 25° ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section35cYes",
+      "acroform_name": "topmostSubform[0].page2[0].section35cYes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.27",
+      "name": "section36Yes",
+      "label": "section36Yes",
+      "question": "Le patient a-t-il une cavité mastoïdienne radicale, un état défectueux post-traumatique ou des cicatrices ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section36Yes",
+      "acroform_name": "topmostSubform[0].page2[0].section36Yes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.28",
+      "name": "section37Yes",
+      "label": "section37Yes",
+      "question": "Le patient a-t-il un handicap moteur et/ou mental ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section37Yes",
+      "acroform_name": "topmostSubform[0].page2[0].section37Yes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.29",
+      "name": "section38Yes",
+      "label": "section38Yes",
+      "question": "Le patient a-t-il des restrictions cognitives marquées (par ex. syndrome psycho-organique post-traumatique) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section38Yes",
+      "acroform_name": "topmostSubform[0].page2[0].section38Yes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.30",
+      "name": "section39Yes",
+      "label": "section39Yes",
+      "question": "Le patient a-t-il des exigences professionnelles particulières justifiant un appareillage complexe ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section39Yes",
+      "acroform_name": "topmostSubform[0].page2[0].section39Yes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.31",
+      "name": "section39Reasoning",
+      "label": "section39Reasoning",
+      "question": "Quelle est la motivation des exigences professionnelles particulières du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section39Reasoning",
+      "acroform_name": "topmostSubform[0].page2[0].section39Reasoning[0]"
+    },
+    {
+      "id": "2.32",
+      "name": "section310Yes",
+      "label": "section310Yes",
+      "question": "Un appareillage combiné avec bruiteur est-il indiqué ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section310Yes",
+      "acroform_name": "topmostSubform[0].page2[0].section310Yes[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.33",
+      "name": "section310Reasoning",
+      "label": "section310Reasoning",
+      "question": "Quelle est la motivation de l'appareillage combiné avec bruiteur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/section310Reasoning",
+      "acroform_name": "topmostSubform[0].page2[0].section310Reasoning[0]"
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "section41Reasoning",
+      "label": "section41Reasoning",
+      "question": "Quelle est la motivation d'une adaptation spéciale de l'embout ou de la coque, d'un appareillage CROS ou d'un appareillage Bi-CROS ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/section41Reasoning",
+      "acroform_name": "topmostSubform[0].page3[0].section41Reasoning[0]"
+    },
+    {
+      "id": "3.2",
+      "name": "section42Right",
+      "label": "section42Right",
+      "question": "Un bruiteur seul est-il indiqué pour l'oreille droite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/section42Right",
+      "acroform_name": "topmostSubform[0].page3[0].section42Right[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.3",
+      "name": "section42Left",
+      "label": "section42Left",
+      "question": "Un bruiteur seul est-il indiqué pour l'oreille gauche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/section42Left",
+      "acroform_name": "topmostSubform[0].page3[0].section42Left[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.4",
+      "name": "section42Reasoning",
+      "label": "section42Reasoning",
+      "question": "Quelle est la motivation du bruiteur seul ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/section42Reasoning",
+      "acroform_name": "topmostSubform[0].page3[0].section42Reasoning[0]"
+    },
+    {
+      "id": "3.5",
+      "name": "section51Reasoning",
+      "label": "section51Reasoning",
+      "question": "Quels sont la description et la motivation des mesures complémentaires (lecture labiale, entraînement auditif, installations FM ou autres moyens auxiliaires ALD) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/section51Reasoning",
+      "acroform_name": "topmostSubform[0].page3[0].section51Reasoning[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "section61Reasoning",
+      "label": "section61Reasoning",
+      "question": "Quelles données ou remarques supplémentaires le médecin expert ajoute-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/section61Reasoning",
+      "acroform_name": "topmostSubform[0].page3[0].section61Reasoning[0]"
+    }
+  ]
+}
