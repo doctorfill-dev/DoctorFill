@@ -1,0 +1,1171 @@
+{
+  "_generated_from": "medforms.40.50.20.5160_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5160_fr",
+  "_title": "Questionnaire Atteinte Thyroïdienne",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.20",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.21",
+      "name": "diagnosisDate",
+      "label": "diagnosisDate",
+      "question": "À quelle date la maladie thyroïdienne du patient a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.22",
+      "name": "lastTreatmentDate",
+      "label": "lastTreatmentDate",
+      "question": "À quelle date a eu lieu la dernière consultation du patient pour sa maladie thyroïdienne ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastTreatmentDate",
+      "acroform_name": "topmostSubform[0].page1[0].lastTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.23",
+      "name": "anamnesisAtrialFibrillationChoice",
+      "label": "anamnesisAtrialFibrillationChoice",
+      "question": "Le patient présente-t-il ou a-t-il présenté une fibrillation auriculaire en lien avec sa maladie thyroïdienne ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisAtrialFibrillationChoice",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisAtrialFibrillationChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.24",
+      "name": "diagnosisOtherThyroiditisName",
+      "label": "diagnosisOtherThyroiditisName",
+      "question": "De quelle autre thyroïdite (autre que Hashimoto) le patient est-il atteint ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisOtherThyroiditisName",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisOtherThyroiditisName[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "anamesisHeartFailureChoice",
+      "label": "anamesisHeartFailureChoice",
+      "question": "Le patient présente-t-il des signes d'insuffisance cardiaque en lien avec sa maladie thyroïdienne ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamesisHeartFailureChoice",
+      "acroform_name": "topmostSubform[0].page1[0].anamesisHeartFailureChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.26",
+      "name": "anamnesisCretinismChoice",
+      "label": "anamnesisCretinismChoice",
+      "question": "Le patient présente-t-il des signes physiques persistants de crétinisme ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisCretinismChoice",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisCretinismChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.27",
+      "name": "anamnesisOcularInvolvementChoice",
+      "label": "anamnesisOcularInvolvementChoice",
+      "question": "Le patient présente-t-il une maladie ophtalmologique d'origine thyroïdienne ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisOcularInvolvementChoice",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisOcularInvolvementChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.28",
+      "name": "drugTreatmentInterruptReason",
+      "label": "drugTreatmentInterruptReason",
+      "question": "Pour quelles raisons le traitement médical de la maladie thyroïdienne a-t-il été interrompu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentInterruptReason",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentInterruptReason[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "diagnosisHyperthyroidismChoice",
+      "label": "diagnosisHyperthyroidismChoice",
+      "question": "Le patient a-t-il une hyperthyroïdie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisHyperthyroidismChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisHyperthyroidismChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.30",
+      "name": "diagnosisMBasedowChoice",
+      "label": "diagnosisMBasedowChoice",
+      "question": "Le patient a-t-il une maladie de Basedow ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisMBasedowChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisMBasedowChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.31",
+      "name": "diagnosisThyroidNoduleChoice",
+      "label": "diagnosisThyroidNoduleChoice",
+      "question": "Le patient a-t-il un nodule thyroïdien solitaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisThyroidNoduleChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisThyroidNoduleChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.32",
+      "name": "diagnosisHashimotoThyroiditisChoice",
+      "label": "diagnosisHashimotoThyroiditisChoice",
+      "question": "Le patient a-t-il une thyroïdite de Hashimoto ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisHashimotoThyroiditisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisHashimotoThyroiditisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.33",
+      "name": "diagnosisHypothyroidismChoice",
+      "label": "diagnosisHypothyroidismChoice",
+      "question": "Le patient a-t-il une hypothyroïdie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisHypothyroidismChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisHypothyroidismChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.34",
+      "name": "diagnosisMBasedowSizeChoice",
+      "label": "diagnosisMBasedowSizeChoice",
+      "question": "La thyroïde du patient atteint de la maladie de Basedow a-t-elle une dimension stable ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisMBasedowSizeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisMBasedowSizeChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.35",
+      "name": "diagnosisMBasedowSizeDate",
+      "label": "diagnosisMBasedowSizeDate",
+      "question": "Depuis quelle date la dimension de la thyroïde (maladie de Basedow) est-elle stable ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisMBasedowSizeDate",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisMBasedowSizeDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.36",
+      "name": "diagnosisThyroidNoduleSizeChoice",
+      "label": "diagnosisThyroidNoduleSizeChoice",
+      "question": "Le nodule thyroïdien solitaire du patient a-t-il une dimension stable ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisThyroidNoduleSizeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisThyroidNoduleSizeChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.37",
+      "name": "diagnosisThyroidNoduleSizeDate",
+      "label": "diagnosisThyroidNoduleSizeDate",
+      "question": "Depuis quelle date la dimension du nodule thyroïdien solitaire est-elle stable ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisThyroidNoduleSizeDate",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisThyroidNoduleSizeDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.38",
+      "name": "diagnosisThyroidNoduleState",
+      "label": "diagnosisThyroidNoduleState",
+      "question": "Le nodule thyroïdien solitaire du patient est-il hyperfonctionnel (chaud) ou hypofonctionnel ou normal (froid) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisThyroidNoduleState",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisThyroidNoduleState[0]",
+      "type": "choice",
+      "options": [
+        "hyperfonctionnel",
+        "hypofonctionnel"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.39",
+      "name": "diagnosisOtherThyroiditisChoice",
+      "label": "diagnosisOtherThyroiditisChoice",
+      "question": "Le patient a-t-il une autre thyroïdite (autre que la thyroïdite de Hashimoto) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisOtherThyroiditisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisOtherThyroiditisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.40",
+      "name": "diagnosisEuthyroidismChoice",
+      "label": "diagnosisEuthyroidismChoice",
+      "question": "Le patient est-il en euthyroïdie (fonction thyroïdienne normale) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisEuthyroidismChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisEuthyroidismChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.41",
+      "name": "diagnosisGoiterChoice",
+      "label": "diagnosisGoiterChoice",
+      "question": "Le patient a-t-il un goître ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisGoiterChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisGoiterChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.42",
+      "name": "diagnosisGoiterState",
+      "label": "diagnosisGoiterState",
+      "question": "Le goître du patient est-il toxique, non toxique ou multinodulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisGoiterState",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisGoiterState[0]",
+      "type": "choice",
+      "options": [
+        "toxique",
+        "non toxique",
+        "multinodulaire"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "1.43",
+      "name": "anamnesisOther",
+      "label": "anamnesisOther",
+      "question": "Y a-t-il d'autres éléments d'anamnèse à signaler ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisOther",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisOther[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "diagnosisTumorChoice",
+      "label": "diagnosisTumorChoice",
+      "question": "Le patient a-t-il une tumeur de la thyroïde ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisTumorChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisTumorChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.45",
+      "name": "diagnosisTumorName",
+      "label": "diagnosisTumorName",
+      "question": "Quel genre de tumeur de la thyroïde le patient a-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisTumorName",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisTumorName[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "diagnosisTumorStage",
+      "label": "diagnosisTumorStage",
+      "question": "Quel est le stade TNM de la tumeur de la thyroïde du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisTumorStage",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisTumorStage[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "diagnosisOther",
+      "label": "diagnosisOther",
+      "question": "Quel autre diagnostic thyroïdien le patient a-t-il (champ « autres ») ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisOther",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisOther[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "drugTreatmentName",
+      "label": "drugTreatmentName",
+      "question": "Quel médicament le patient prend-il pour sa maladie thyroïdienne (traitement médical) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentName",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentName[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "drugTreatmentComplianceChoice",
+      "label": "drugTreatmentComplianceChoice",
+      "question": "L'observance du traitement médical de la thyroïde par le patient est-elle bonne ou mauvaise ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentComplianceChoice",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentComplianceChoice[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "drugTreatmentDate",
+      "label": "drugTreatmentDate",
+      "question": "Depuis quelle date le patient suit-il ce traitement médical de la thyroïde ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentDate",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.51",
+      "name": "drugTreatmentInterruptDate",
+      "label": "drugTreatmentInterruptDate",
+      "question": "Depuis quelle date le traitement médical de la thyroïde est-il interrompu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentInterruptDate",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentInterruptDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.52",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient ? Répondre par le nombre seul, en cm.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.53",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.54",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la pression artérielle systolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la pression artérielle diastolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.57",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la pression artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.58",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient fume-t-il actuellement (tabagisme) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.59",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Répondre par le type de tabac, ou laisser vide s'il ne fume pas.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.60",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour (nombre de cigarettes ou autre par jour) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.61",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il une cigarette électronique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.62",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur (a-t-il arrêté de fumer) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.63",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Y a-t-il d'autres remarques ou commentaires du médecin sur l'état de santé du patient à communiquer au service médical de l'assureur ? Répondre par le texte libre.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherRemarks",
+      "acroform_name": "topmostSubform[0].page2[0].otherRemarks[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.10",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page2[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page2[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "lipidDyslipidemiaChoice",
+      "label": "lipidDyslipidemiaChoice",
+      "question": "Le patient a-t-il une hyperlipidémie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lipidDyslipidemiaChoice",
+      "acroform_name": "topmostSubform[0].page2[0].lipidDyslipidemiaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.14",
+      "name": "surgeryData",
+      "label": "surgeryData",
+      "question": "Quel traitement chirurgical de la thyroïde le patient a-t-il eu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryData",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryData[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "surgeryDate",
+      "label": "surgeryDate",
+      "question": "À quelle date le traitement chirurgical de la thyroïde a-t-il eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryDate",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.16",
+      "name": "thyroidFunctionChoice",
+      "label": "thyroidFunctionChoice",
+      "question": "Des tests de la fonction thyroïdienne ont-ils été réalisés au cours des 12 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/thyroidFunctionChoice",
+      "acroform_name": "topmostSubform[0].page2[0].thyroidFunctionChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.17",
+      "name": "thyroidFunctionResultChoice",
+      "label": "thyroidFunctionResultChoice",
+      "question": "Le résultat des tests de la fonction thyroïdienne est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/thyroidFunctionResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].thyroidFunctionResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.18",
+      "name": "thyroidFunctionDate",
+      "label": "thyroidFunctionDate",
+      "question": "À quelle date les tests de la fonction thyroïdienne ont-ils été réalisés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/thyroidFunctionDate",
+      "acroform_name": "topmostSubform[0].page2[0].thyroidFunctionDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.19",
+      "name": "restingECGChoice",
+      "label": "restingECGChoice",
+      "question": "Un ECG de repos a-t-il été réalisé au cours des 12 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/restingECGChoice",
+      "acroform_name": "topmostSubform[0].page2[0].restingECGChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.20",
+      "name": "restingECGResultChoice",
+      "label": "restingECGResultChoice",
+      "question": "Le résultat de l'ECG de repos est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/restingECGResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].restingECGResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.21",
+      "name": "restingECGDate",
+      "label": "restingECGDate",
+      "question": "À quelle date l'ECG de repos a-t-il été réalisé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/restingECGDate",
+      "acroform_name": "topmostSubform[0].page2[0].restingECGDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.22",
+      "name": "lipidTreatmentDate",
+      "label": "lipidTreatmentDate",
+      "question": "Depuis quelle date le patient est-il traité pour son hyperlipidémie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lipidTreatmentDate",
+      "acroform_name": "topmostSubform[0].page2[0].lipidTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.23",
+      "name": "examinationOtherData",
+      "label": "examinationOtherData",
+      "question": "Quel autre examen a été réalisé au cours des 12 derniers mois pour la maladie thyroïdienne du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/examinationOtherData",
+      "acroform_name": "topmostSubform[0].page2[0].examinationOtherData[0]"
+    },
+    {
+      "id": "2.24",
+      "name": "surgeryConsequences",
+      "label": "surgeryConsequences",
+      "question": "Quelles séquelles le patient garde-t-il de l'opération de la thyroïde ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryConsequences",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryConsequences[0]"
+    },
+    {
+      "id": "2.25",
+      "name": "surgeryChoice",
+      "label": "surgeryChoice",
+      "question": "Le patient a-t-il eu un traitement chirurgical de la thyroïde ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.26",
+      "name": "thyroidFunctionTSHValue",
+      "label": "thyroidFunctionTSHValue",
+      "question": "Quelle est la valeur de la TSH du patient (tests de la fonction thyroïdienne) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/thyroidFunctionTSHValue",
+      "acroform_name": "topmostSubform[0].page2[0].thyroidFunctionTSHValue[0]"
+    },
+    {
+      "id": "2.27",
+      "name": "thyroidFunctionT3Value",
+      "label": "thyroidFunctionT3Value",
+      "question": "Quelle est la valeur de la T3 du patient (tests de la fonction thyroïdienne) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/thyroidFunctionT3Value",
+      "acroform_name": "topmostSubform[0].page2[0].thyroidFunctionT3Value[0]"
+    },
+    {
+      "id": "2.28",
+      "name": "thyroidFunctionT4Value",
+      "label": "thyroidFunctionT4Value",
+      "question": "Quelle est la valeur de la T4 du patient (tests de la fonction thyroïdienne) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/thyroidFunctionT4Value",
+      "acroform_name": "topmostSubform[0].page2[0].thyroidFunctionT4Value[0]"
+    },
+    {
+      "id": "2.29",
+      "name": "examinationOtherResult",
+      "label": "examinationOtherResult",
+      "question": "Quel est le résultat de cet autre examen ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/examinationOtherResult",
+      "acroform_name": "topmostSubform[0].page2[0].examinationOtherResult[0]"
+    },
+    {
+      "id": "2.30",
+      "name": "examinationOtherDate",
+      "label": "examinationOtherDate",
+      "question": "À quelle date cet autre examen a-t-il été réalisé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/examinationOtherDate",
+      "acroform_name": "topmostSubform[0].page2[0].examinationOtherDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.31",
+      "name": "lipidCholesterolValue",
+      "label": "lipidCholesterolValue",
+      "question": "Quel est le cholestérol total du patient ? Répondre par le nombre seul, en mmol/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lipidCholesterolValue",
+      "acroform_name": "topmostSubform[0].page2[0].lipidCholesterolValue[0]"
+    },
+    {
+      "id": "2.32",
+      "name": "lipidChoice",
+      "label": "lipidChoice",
+      "question": "Une mesure des lipides sanguins a-t-elle été réalisée au cours des 12 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lipidChoice",
+      "acroform_name": "topmostSubform[0].page2[0].lipidChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.33",
+      "name": "lipidDate",
+      "label": "lipidDate",
+      "question": "À quelle date les lipides sanguins ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lipidDate",
+      "acroform_name": "topmostSubform[0].page2[0].lipidDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.34",
+      "name": "lipidHDLValue",
+      "label": "lipidHDLValue",
+      "question": "Quel est le cholestérol HDL du patient ? Répondre par le nombre seul, en mmol/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lipidHDLValue",
+      "acroform_name": "topmostSubform[0].page2[0].lipidHDLValue[0]"
+    },
+    {
+      "id": "2.35",
+      "name": "lipidTriglyceridesValue",
+      "label": "lipidTriglyceridesValue",
+      "question": "Quel est le taux de triglycérides du patient ? Répondre par le nombre seul, en mmol/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lipidTriglyceridesValue",
+      "acroform_name": "topmostSubform[0].page2[0].lipidTriglyceridesValue[0]"
+    },
+    {
+      "id": "2.36",
+      "name": "ergometryChoice",
+      "label": "ergometryChoice",
+      "question": "Une ergométrie a-t-elle été réalisée au cours des 12 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ergometryChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ergometryChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.37",
+      "name": "ergometryResultChoice",
+      "label": "ergometryResultChoice",
+      "question": "Le résultat de l'ergométrie est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ergometryResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ergometryResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.38",
+      "name": "ergometryDate",
+      "label": "ergometryDate",
+      "question": "À quelle date l'ergométrie a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ergometryDate",
+      "acroform_name": "topmostSubform[0].page2[0].ergometryDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.39",
+      "name": "lipidTreatment",
+      "label": "lipidTreatment",
+      "question": "Quels traitements le patient reçoit-il pour son hyperlipidémie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lipidTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].lipidTreatment[0]"
+    }
+  ]
+}

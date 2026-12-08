@@ -1,0 +1,917 @@
+{
+  "_generated_from": "medforms.40.50.20.5010_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5010_fr",
+  "_title": "Rapport confidentiel",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.20",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.21",
+      "name": "symptoms",
+      "label": "symptoms",
+      "question": "Quels sont les diagnostics du patient, avec leur date et leurs symptômes ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/symptoms",
+      "acroform_name": "topmostSubform[0].page1[0].symptoms[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient en kg ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la valeur systolique (la plus haute) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la valeur diastolique (la plus basse) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.27",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la tension artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.28",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient est-il fumeur actuellement ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.29",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Si le patient ne fume pas, laisser vide.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour ? Répondre par le nombre seul (cigarettes ou unités par jour).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il la cigarette électronique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.32",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.33",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "treatments",
+      "label": "treatments",
+      "question": "Quels sont les traitements et/ou médicaments du patient (nature, nom, date, durée et cause) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatments",
+      "acroform_name": "topmostSubform[0].page2[0].treatments[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "complicationsChoice",
+      "label": "complicationsChoice",
+      "question": "Le patient présente-t-il des complications ou des séquelles ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.3",
+      "name": "complications",
+      "label": "complications",
+      "question": "Quelles complications ou séquelles le patient présente-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complications",
+      "acroform_name": "topmostSubform[0].page2[0].complications[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "beginDate",
+      "label": "beginDate",
+      "question": "Quelle est la date de début de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct/beginDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[0].beginDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.5",
+      "name": "endDate",
+      "label": "endDate",
+      "question": "Quelle est la date de fin de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct/endDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[0].endDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.6",
+      "name": "percentageNum",
+      "label": "percentageNum",
+      "question": "Quel est le taux d'incapacité de travail sur cette période, en pourcentage ? Répondre par le nombre seul (100 pour une incapacité totale).",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct/percentageNum",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[0].percentageNum[0]",
+      "type": "percent"
+    },
+    {
+      "id": "2.7",
+      "name": "remark",
+      "label": "remark",
+      "question": "Y a-t-il une remarque particulière à signaler ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct/remark",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[0].remark[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur cette période d'incapacité de travail ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct/input",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[0].input[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "beginDate",
+      "label": "beginDate",
+      "question": "Quelle est la date de début de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[1]/beginDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[1].beginDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.10",
+      "name": "endDate",
+      "label": "endDate",
+      "question": "Quelle est la date de fin de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[1]/endDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[1].endDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.11",
+      "name": "percentageNum",
+      "label": "percentageNum",
+      "question": "Quel est le taux d'incapacité de travail sur cette période, en pourcentage ? Répondre par le nombre seul (100 pour une incapacité totale).",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[1]/percentageNum",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[1].percentageNum[0]",
+      "type": "percent"
+    },
+    {
+      "id": "2.12",
+      "name": "remark",
+      "label": "remark",
+      "question": "Y a-t-il une remarque particulière à signaler ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[1]/remark",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[1].remark[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur cette période d'incapacité de travail ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[1]/input",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[1].input[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "beginDate",
+      "label": "beginDate",
+      "question": "Quelle est la date de début de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[2]/beginDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[2].beginDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.15",
+      "name": "endDate",
+      "label": "endDate",
+      "question": "Quelle est la date de fin de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[2]/endDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[2].endDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.16",
+      "name": "percentageNum",
+      "label": "percentageNum",
+      "question": "Quel est le taux d'incapacité de travail sur cette période, en pourcentage ? Répondre par le nombre seul (100 pour une incapacité totale).",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[2]/percentageNum",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[2].percentageNum[0]",
+      "type": "percent"
+    },
+    {
+      "id": "2.17",
+      "name": "remark",
+      "label": "remark",
+      "question": "Y a-t-il une remarque particulière à signaler ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[2]/remark",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[2].remark[0]"
+    },
+    {
+      "id": "2.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur cette période d'incapacité de travail ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[2]/input",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[2].input[0]"
+    },
+    {
+      "id": "2.19",
+      "name": "beginDate",
+      "label": "beginDate",
+      "question": "Quelle est la date de début de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[3]/beginDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[3].beginDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.20",
+      "name": "endDate",
+      "label": "endDate",
+      "question": "Quelle est la date de fin de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[3]/endDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[3].endDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.21",
+      "name": "percentageNum",
+      "label": "percentageNum",
+      "question": "Quel est le taux d'incapacité de travail sur cette période, en pourcentage ? Répondre par le nombre seul (100 pour une incapacité totale).",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[3]/percentageNum",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[3].percentageNum[0]",
+      "type": "percent"
+    },
+    {
+      "id": "2.22",
+      "name": "remark",
+      "label": "remark",
+      "question": "Y a-t-il une remarque particulière à signaler ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[3]/remark",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[3].remark[0]"
+    },
+    {
+      "id": "2.23",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur cette période d'incapacité de travail ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[3]/input",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[3].input[0]"
+    },
+    {
+      "id": "2.24",
+      "name": "beginDate",
+      "label": "beginDate",
+      "question": "Quelle est la date de début de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[4]/beginDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[4].beginDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.25",
+      "name": "endDate",
+      "label": "endDate",
+      "question": "Quelle est la date de fin de la période concernée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[4]/endDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[4].endDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.26",
+      "name": "percentageNum",
+      "label": "percentageNum",
+      "question": "Quel est le taux d'incapacité de travail sur cette période, en pourcentage ? Répondre par le nombre seul (100 pour une incapacité totale).",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[4]/percentageNum",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[4].percentageNum[0]",
+      "type": "percent"
+    },
+    {
+      "id": "2.27",
+      "name": "remark",
+      "label": "remark",
+      "question": "Y a-t-il une remarque particulière à signaler ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[4]/remark",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[4].remark[0]"
+    },
+    {
+      "id": "2.28",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur cette période d'incapacité de travail ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityS1Struct[4]/input",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityS1Struct[4].input[0]"
+    },
+    {
+      "id": "2.29",
+      "name": "lastVisitDate",
+      "label": "lastVisitDate",
+      "question": "À quelle date a eu lieu la dernière consultation du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lastVisitDate",
+      "acroform_name": "topmostSubform[0].page2[0].lastVisitDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.30",
+      "name": "lastConsultationReason",
+      "label": "lastConsultationReason",
+      "question": "Quelle était la raison de la dernière consultation du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lastConsultationReason",
+      "acroform_name": "topmostSubform[0].page2[0].lastConsultationReason[0]"
+    },
+    {
+      "id": "2.31",
+      "name": "lastVisitText",
+      "label": "lastVisitText",
+      "question": "Quel a été le résultat de la dernière consultation du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lastVisitText",
+      "acroform_name": "topmostSubform[0].page2[0].lastVisitText[0]"
+    },
+    {
+      "id": "2.32",
+      "name": "allDiagnosisKnown",
+      "label": "allDiagnosisKnown",
+      "question": "Tous les diagnostics sont-ils connus du patient (la personne à assurer) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/allDiagnosisKnown",
+      "acroform_name": "topmostSubform[0].page2[0].allDiagnosisKnown[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "importantDiseasesChoice",
+      "label": "importantDiseasesChoice",
+      "question": "Y a-t-il d'autres maladies, accidents ou éléments de risque traités par le médecin ou par d'autres médecins (hors amygdales, appendicite, grippe, maladies infantiles courantes, contraceptifs, accouchement, contrôles gynécologiques normaux) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/importantDiseasesChoice",
+      "acroform_name": "topmostSubform[0].page3[0].importantDiseasesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.2",
+      "name": "importantDiseases",
+      "label": "importantDiseases",
+      "question": "Quelles sont ces autres maladies, accidents ou éléments de risque (lesquels, date, durée, nom et adresse du médecin si ce n'est pas le médecin qui remplit) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/importantDiseases",
+      "acroform_name": "topmostSubform[0].page3[0].importantDiseases[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "importantDiseasesTreatment",
+      "label": "importantDiseasesTreatment",
+      "question": "Quels traitements ou médicaments ont été prescrits pour ces autres maladies, accidents ou éléments de risque ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/importantDiseasesTreatment",
+      "acroform_name": "topmostSubform[0].page3[0].importantDiseasesTreatment[0]"
+    },
+    {
+      "comments": "Section 4 — page4"
+    },
+    {
+      "id": "4.1",
+      "name": "otherRemarksChoice",
+      "label": "otherRemarksChoice",
+      "question": "Y a-t-il d'autres observations à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/otherRemarksChoice",
+      "acroform_name": "topmostSubform[0].page4[0].otherRemarksChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.2",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Quelles sont les autres observations du médecin à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/otherRemarks",
+      "acroform_name": "topmostSubform[0].page4[0].otherRemarks[0]"
+    },
+    {
+      "id": "4.3",
+      "name": "pricingChoice",
+      "label": "pricingChoice",
+      "question": "Quel type de rapport médical le médecin facture-t-il (court, détaillé, complexe ou autre montant) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/pricingChoice",
+      "acroform_name": "topmostSubform[0].page4[0].pricingChoice[0]",
+      "type": "choice",
+      "options": [
+        "Rapport médical court: CHF 60.-",
+        "Rapport médical détaillé: CHF 80.-",
+        "Rapport médical complexe: CHF 140.-",
+        "Autre montant: CHF"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "4.4",
+      "name": "invoiceAmount",
+      "label": "invoiceAmount",
+      "question": "Quel est le montant des honoraires en CHF si un autre montant est facturé ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/invoiceAmount",
+      "acroform_name": "topmostSubform[0].page4[0].invoiceAmount[0]",
+      "type": "int"
+    },
+    {
+      "id": "4.5",
+      "name": "iban",
+      "label": "iban",
+      "question": "Quel est l'IBAN du compte du médecin pour le paiement des honoraires ? (un QR-IBAN ne convient pas)",
+      "required": false,
+      "xml_path": "topmostSubform/page4/iban",
+      "acroform_name": "topmostSubform[0].page4[0].iban[0]"
+    },
+    {
+      "id": "4.6",
+      "name": "paymentComment",
+      "label": "paymentComment",
+      "question": "Quelle note ou référence de paiement le médecin souhaite-t-il indiquer pour le paiement des honoraires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/paymentComment",
+      "acroform_name": "topmostSubform[0].page4[0].paymentComment[0]"
+    },
+    {
+      "id": "4.7",
+      "name": "doPaymentChoice",
+      "label": "doPaymentChoice",
+      "question": "Le médecin demande-t-il le paiement des honoraires par virement sur son compte (IBAN) plutôt que par facture papier ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/doPaymentChoice",
+      "acroform_name": "topmostSubform[0].page4[0].doPaymentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ],
+      "preset": "/0"
+    },
+    {
+      "id": "4.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page4[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "4.9",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page4[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "4.10",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page4[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "4.11",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page4[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "4.12",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page4[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "4.13",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page4[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "4.14",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page4[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "4.15",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page4[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "4.16",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page4[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "4.17",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page4/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page4[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "4.18",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page4/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page4[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    }
+  ]
+}

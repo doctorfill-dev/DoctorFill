@@ -1,0 +1,2161 @@
+{
+  "_generated_from": "medforms.40.50.20.5020_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5020_fr",
+  "_title": "Questionnaire de diabète",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient en kg ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la valeur systolique (la plus haute) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la valeur diastolique (la plus basse) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "measurementDate",
+      "label": "measurementDate",
+      "question": "À quelle date la tension artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.14",
+      "name": "bdIsTreated",
+      "label": "traitée",
+      "question": "La tension artérielle du patient est-elle traitée par médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bdIsTreated",
+      "acroform_name": "topmostSubform[0].page1[0].bdIsTreated[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.15",
+      "name": "diagnosis",
+      "label": "diagnosis",
+      "question": "Quel est le diagnostic posé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosis[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "diangosisDate",
+      "label": "diangosisDate",
+      "question": "À quelle date le diabète a-t-il été diagnostiqué ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diangosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].diangosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.17",
+      "name": "lastVisit",
+      "label": "lastVisit",
+      "question": "À quelle date a eu lieu la dernière consultation du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastVisit",
+      "acroform_name": "topmostSubform[0].page1[0].lastVisit[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.18",
+      "name": "value1",
+      "label": "value1",
+      "question": "Quel est le taux du 1er (le plus récent) dosage récent de la glycémie à jeun ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucoseSet/value1",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucoseSet[0].value1[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "date1",
+      "label": "date1",
+      "question": "À quelle date a été fait le 1er (le plus récent) dosage récent de la glycémie à jeun ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucoseSet/date1",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucoseSet[0].date1[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.20",
+      "name": "value2",
+      "label": "value2",
+      "question": "Quel est le taux du 2e dosage récent de la glycémie à jeun ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucoseSet/value2",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucoseSet[0].value2[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "date2",
+      "label": "date2",
+      "question": "À quelle date a été fait le 2e dosage récent de la glycémie à jeun ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucoseSet/date2",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucoseSet[0].date2[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.22",
+      "name": "value3",
+      "label": "value3",
+      "question": "Quel est le taux du 3e dosage récent de la glycémie à jeun ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucoseSet/value3",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucoseSet[0].value3[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "date3",
+      "label": "date3",
+      "question": "À quelle date a été fait le 3e dosage récent de la glycémie à jeun ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucoseSet/date3",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucoseSet[0].date3[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.24",
+      "name": "value1",
+      "label": "value1",
+      "question": "Quel est le taux du 1er (le plus récent) dosage récent de la glycémie 2 h postprandiale ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucoseSet/value1",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucoseSet[0].value1[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "date1",
+      "label": "date1",
+      "question": "À quelle date a été fait le 1er (le plus récent) dosage récent de la glycémie 2 h postprandiale ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucoseSet/date1",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucoseSet[0].date1[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.26",
+      "name": "value2",
+      "label": "value2",
+      "question": "Quel est le taux du 2e dosage récent de la glycémie 2 h postprandiale ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucoseSet/value2",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucoseSet[0].value2[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "date2",
+      "label": "date2",
+      "question": "À quelle date a été fait le 2e dosage récent de la glycémie 2 h postprandiale ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucoseSet/date2",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucoseSet[0].date2[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.28",
+      "name": "value3",
+      "label": "value3",
+      "question": "Quel est le taux du 3e dosage récent de la glycémie 2 h postprandiale ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucoseSet/value3",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucoseSet[0].value3[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "date3",
+      "label": "date3",
+      "question": "À quelle date a été fait le 3e dosage récent de la glycémie 2 h postprandiale ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucoseSet/date3",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucoseSet[0].date3[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.30",
+      "name": "value1",
+      "label": "value1",
+      "question": "Quel est le taux du 1er (le plus récent) dosage récent de l'hémoglobine glycosylée HbA1c ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hba1cSet/value1",
+      "acroform_name": "topmostSubform[0].page1[0].hba1cSet[0].value1[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "date1",
+      "label": "date1",
+      "question": "À quelle date a été fait le 1er (le plus récent) dosage récent de l'hémoglobine glycosylée HbA1c ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hba1cSet/date1",
+      "acroform_name": "topmostSubform[0].page1[0].hba1cSet[0].date1[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.32",
+      "name": "value2",
+      "label": "value2",
+      "question": "Quel est le taux du 2e dosage récent de l'hémoglobine glycosylée HbA1c ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hba1cSet/value2",
+      "acroform_name": "topmostSubform[0].page1[0].hba1cSet[0].value2[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "date2",
+      "label": "date2",
+      "question": "À quelle date a été fait le 2e dosage récent de l'hémoglobine glycosylée HbA1c ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hba1cSet/date2",
+      "acroform_name": "topmostSubform[0].page1[0].hba1cSet[0].date2[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.34",
+      "name": "value3",
+      "label": "value3",
+      "question": "Quel est le taux du 3e dosage récent de l'hémoglobine glycosylée HbA1c ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hba1cSet/value3",
+      "acroform_name": "topmostSubform[0].page1[0].hba1cSet[0].value3[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "date3",
+      "label": "date3",
+      "question": "À quelle date a été fait le 3e dosage récent de l'hémoglobine glycosylée HbA1c ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hba1cSet/date3",
+      "acroform_name": "topmostSubform[0].page1[0].hba1cSet[0].date3[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.36",
+      "name": "value1",
+      "label": "value1",
+      "question": "Quel est le taux du 1er (le plus récent) dosage récent de la fructosamine ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fructosamineSet/value1",
+      "acroform_name": "topmostSubform[0].page1[0].fructosamineSet[0].value1[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "date1",
+      "label": "date1",
+      "question": "À quelle date a été fait le 1er (le plus récent) dosage récent de la fructosamine ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fructosamineSet/date1",
+      "acroform_name": "topmostSubform[0].page1[0].fructosamineSet[0].date1[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.38",
+      "name": "value2",
+      "label": "value2",
+      "question": "Quel est le taux du 2e dosage récent de la fructosamine ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fructosamineSet/value2",
+      "acroform_name": "topmostSubform[0].page1[0].fructosamineSet[0].value2[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "date2",
+      "label": "date2",
+      "question": "À quelle date a été fait le 2e dosage récent de la fructosamine ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fructosamineSet/date2",
+      "acroform_name": "topmostSubform[0].page1[0].fructosamineSet[0].date2[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.40",
+      "name": "value3",
+      "label": "value3",
+      "question": "Quel est le taux du 3e dosage récent de la fructosamine ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fructosamineSet/value3",
+      "acroform_name": "topmostSubform[0].page1[0].fructosamineSet[0].value3[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "date3",
+      "label": "date3",
+      "question": "À quelle date a été fait le 3e dosage récent de la fructosamine ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fructosamineSet/date3",
+      "acroform_name": "topmostSubform[0].page1[0].fructosamineSet[0].date3[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.42",
+      "name": "value1",
+      "label": "value1",
+      "question": "Quel est le taux du 1er (le plus récent) dosage récent de la glycosurie à jeun ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucosuriaSet/value1",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucosuriaSet[0].value1[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "date1",
+      "label": "date1",
+      "question": "À quelle date a été fait le 1er (le plus récent) dosage récent de la glycosurie à jeun ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucosuriaSet/date1",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucosuriaSet[0].date1[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.44",
+      "name": "value2",
+      "label": "value2",
+      "question": "Quel est le taux du 2e dosage récent de la glycosurie à jeun ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucosuriaSet/value2",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucosuriaSet[0].value2[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "date2",
+      "label": "date2",
+      "question": "À quelle date a été fait le 2e dosage récent de la glycosurie à jeun ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucosuriaSet/date2",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucosuriaSet[0].date2[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.46",
+      "name": "value3",
+      "label": "value3",
+      "question": "Quel est le taux du 3e dosage récent de la glycosurie à jeun ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucosuriaSet/value3",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucosuriaSet[0].value3[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "date3",
+      "label": "date3",
+      "question": "À quelle date a été fait le 3e dosage récent de la glycosurie à jeun ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingGlucosuriaSet/date3",
+      "acroform_name": "topmostSubform[0].page1[0].fastingGlucosuriaSet[0].date3[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.48",
+      "name": "value1",
+      "label": "value1",
+      "question": "Quel est le taux du 1er (le plus récent) dosage récent de la glycosurie 2 h postprandiale ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucosuriaSet/value1",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucosuriaSet[0].value1[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "date1",
+      "label": "date1",
+      "question": "À quelle date a été fait le 1er (le plus récent) dosage récent de la glycosurie 2 h postprandiale ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucosuriaSet/date1",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucosuriaSet[0].date1[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.50",
+      "name": "value2",
+      "label": "value2",
+      "question": "Quel est le taux du 2e dosage récent de la glycosurie 2 h postprandiale ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucosuriaSet/value2",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucosuriaSet[0].value2[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "date2",
+      "label": "date2",
+      "question": "À quelle date a été fait le 2e dosage récent de la glycosurie 2 h postprandiale ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucosuriaSet/date2",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucosuriaSet[0].date2[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.52",
+      "name": "value3",
+      "label": "value3",
+      "question": "Quel est le taux du 3e dosage récent de la glycosurie 2 h postprandiale ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucosuriaSet/value3",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucosuriaSet[0].value3[0]"
+    },
+    {
+      "id": "1.53",
+      "name": "date3",
+      "label": "date3",
+      "question": "À quelle date a été fait le 3e dosage récent de la glycosurie 2 h postprandiale ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/postbrandialGlucosuriaSet/date3",
+      "acroform_name": "topmostSubform[0].page1[0].postbrandialGlucosuriaSet[0].date3[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.54",
+      "name": "value1",
+      "label": "value1",
+      "question": "Quel est le taux du 1er (le plus récent) dosage récent de la protéinurie ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/proteinuriaSet/value1",
+      "acroform_name": "topmostSubform[0].page1[0].proteinuriaSet[0].value1[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "date1",
+      "label": "date1",
+      "question": "À quelle date a été fait le 1er (le plus récent) dosage récent de la protéinurie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/proteinuriaSet/date1",
+      "acroform_name": "topmostSubform[0].page1[0].proteinuriaSet[0].date1[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.56",
+      "name": "value2",
+      "label": "value2",
+      "question": "Quel est le taux du 2e dosage récent de la protéinurie ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/proteinuriaSet/value2",
+      "acroform_name": "topmostSubform[0].page1[0].proteinuriaSet[0].value2[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "date2",
+      "label": "date2",
+      "question": "À quelle date a été fait le 2e dosage récent de la protéinurie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/proteinuriaSet/date2",
+      "acroform_name": "topmostSubform[0].page1[0].proteinuriaSet[0].date2[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.58",
+      "name": "value3",
+      "label": "value3",
+      "question": "Quel est le taux du 3e dosage récent de la protéinurie ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/proteinuriaSet/value3",
+      "acroform_name": "topmostSubform[0].page1[0].proteinuriaSet[0].value3[0]"
+    },
+    {
+      "id": "1.59",
+      "name": "date3",
+      "label": "date3",
+      "question": "À quelle date a été fait le 3e dosage récent de la protéinurie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/proteinuriaSet/date3",
+      "acroform_name": "topmostSubform[0].page1[0].proteinuriaSet[0].date3[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.60",
+      "name": "value1",
+      "label": "value1",
+      "question": "Quel est le taux du 1er (le plus récent) dosage récent de la microalbuminurie ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/microalbuminuriaSet/value1",
+      "acroform_name": "topmostSubform[0].page1[0].microalbuminuriaSet[0].value1[0]"
+    },
+    {
+      "id": "1.61",
+      "name": "date1",
+      "label": "date1",
+      "question": "À quelle date a été fait le 1er (le plus récent) dosage récent de la microalbuminurie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/microalbuminuriaSet/date1",
+      "acroform_name": "topmostSubform[0].page1[0].microalbuminuriaSet[0].date1[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.62",
+      "name": "value2",
+      "label": "value2",
+      "question": "Quel est le taux du 2e dosage récent de la microalbuminurie ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/microalbuminuriaSet/value2",
+      "acroform_name": "topmostSubform[0].page1[0].microalbuminuriaSet[0].value2[0]"
+    },
+    {
+      "id": "1.63",
+      "name": "date2",
+      "label": "date2",
+      "question": "À quelle date a été fait le 2e dosage récent de la microalbuminurie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/microalbuminuriaSet/date2",
+      "acroform_name": "topmostSubform[0].page1[0].microalbuminuriaSet[0].date2[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.64",
+      "name": "value3",
+      "label": "value3",
+      "question": "Quel est le taux du 3e dosage récent de la microalbuminurie ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/microalbuminuriaSet/value3",
+      "acroform_name": "topmostSubform[0].page1[0].microalbuminuriaSet[0].value3[0]"
+    },
+    {
+      "id": "1.65",
+      "name": "date3",
+      "label": "date3",
+      "question": "À quelle date a été fait le 3e dosage récent de la microalbuminurie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/microalbuminuriaSet/date3",
+      "acroform_name": "topmostSubform[0].page1[0].microalbuminuriaSet[0].date3[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.66",
+      "name": "value1",
+      "label": "value1",
+      "question": "Quel est le taux du 1er (le plus récent) dosage récent de l'acétonurie ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/acetonuriaSet/value1",
+      "acroform_name": "topmostSubform[0].page1[0].acetonuriaSet[0].value1[0]"
+    },
+    {
+      "id": "1.67",
+      "name": "date1",
+      "label": "date1",
+      "question": "À quelle date a été fait le 1er (le plus récent) dosage récent de l'acétonurie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/acetonuriaSet/date1",
+      "acroform_name": "topmostSubform[0].page1[0].acetonuriaSet[0].date1[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.68",
+      "name": "value2",
+      "label": "value2",
+      "question": "Quel est le taux du 2e dosage récent de l'acétonurie ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/acetonuriaSet/value2",
+      "acroform_name": "topmostSubform[0].page1[0].acetonuriaSet[0].value2[0]"
+    },
+    {
+      "id": "1.69",
+      "name": "date2",
+      "label": "date2",
+      "question": "À quelle date a été fait le 2e dosage récent de l'acétonurie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/acetonuriaSet/date2",
+      "acroform_name": "topmostSubform[0].page1[0].acetonuriaSet[0].date2[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.70",
+      "name": "value3",
+      "label": "value3",
+      "question": "Quel est le taux du 3e dosage récent de l'acétonurie ? Répondre par la valeur seule, avec l'unité de mesure si elle figure au dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/acetonuriaSet/value3",
+      "acroform_name": "topmostSubform[0].page1[0].acetonuriaSet[0].value3[0]"
+    },
+    {
+      "id": "1.71",
+      "name": "date3",
+      "label": "date3",
+      "question": "À quelle date a été fait le 3e dosage récent de l'acétonurie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/acetonuriaSet/date3",
+      "acroform_name": "topmostSubform[0].page1[0].acetonuriaSet[0].date3[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.72",
+      "name": "maxHBA1CDate",
+      "label": "maxHBA1CDate",
+      "question": "À quelle date a-t-on relevé la glycémie ou l'HbA1c la plus élevée des 6 derniers mois ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/maxHBA1CDate",
+      "acroform_name": "topmostSubform[0].page1[0].maxHBA1CDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.73",
+      "name": "maxHBA1CText",
+      "label": "maxHBA1CText",
+      "question": "Quelles sont les valeurs de glycémie ou d'HbA1c supérieures à la cible relevées au cours des 6 derniers mois, avec informations complémentaires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/maxHBA1CText",
+      "acroform_name": "topmostSubform[0].page1[0].maxHBA1CText[0]"
+    },
+    {
+      "id": "1.74",
+      "name": "maxHBA1CChoice",
+      "label": "maxHBA1CChoice",
+      "question": "Y a-t-il eu, au cours des 6 derniers mois, une glycémie ou une HbA1c supérieure à la valeur cible ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/maxHBA1CChoice",
+      "acroform_name": "topmostSubform[0].page1[0].maxHBA1CChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.75",
+      "name": "medicalControlDate",
+      "label": "medicalControlDate",
+      "question": "Depuis quelle date le patient est-il sous surveillance médicale pour son diabète ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/medicalControlDate",
+      "acroform_name": "topmostSubform[0].page1[0].medicalControlDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.76",
+      "name": "medicalControlText",
+      "label": "medicalControlText",
+      "question": "Quelles informations complémentaires y a-t-il sur la surveillance médicale du diabète du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/medicalControlText",
+      "acroform_name": "topmostSubform[0].page1[0].medicalControlText[0]"
+    },
+    {
+      "id": "1.77",
+      "name": "medicalControlChoice",
+      "label": "medicalControlChoice",
+      "question": "Le patient est-il sous surveillance médicale pour son diabète ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/medicalControlChoice",
+      "acroform_name": "topmostSubform[0].page1[0].medicalControlChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.78",
+      "name": "complianceDate",
+      "label": "complianceDate",
+      "question": "Depuis quelle date le diabète du patient est-il contrôlé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/complianceDate",
+      "acroform_name": "topmostSubform[0].page1[0].complianceDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.79",
+      "name": "complianceText",
+      "label": "complianceText",
+      "question": "Quelles informations complémentaires y a-t-il sur le contrôle du diabète du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/complianceText",
+      "acroform_name": "topmostSubform[0].page1[0].complianceText[0]"
+    },
+    {
+      "id": "1.80",
+      "name": "complianceChoice",
+      "label": "complianceChoice",
+      "question": "Le diabète du patient est-il contrôlé ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/complianceChoice",
+      "acroform_name": "topmostSubform[0].page1[0].complianceChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.81",
+      "name": "oralantidiabeticsDate",
+      "label": "oralantidiabeticsDate",
+      "question": "Depuis quelle date le patient prend-il des antidiabétiques oraux ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/oralantidiabeticsDate",
+      "acroform_name": "topmostSubform[0].page1[0].oralantidiabeticsDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.82",
+      "name": "oralantidiabeticsDrug",
+      "label": "oralantidiabeticsDrug",
+      "question": "Quel antidiabétique oral le patient prend-il (médicament) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/oralantidiabeticsDrug",
+      "acroform_name": "topmostSubform[0].page1[0].oralantidiabeticsDrug[0]"
+    },
+    {
+      "id": "1.83",
+      "name": "oralAntidiabeticsChoice",
+      "label": "oralAntidiabeticsChoice",
+      "question": "Le patient prend-il des antidiabétiques oraux ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/oralAntidiabeticsChoice",
+      "acroform_name": "topmostSubform[0].page1[0].oralAntidiabeticsChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.84",
+      "name": "oralantidiabeticsDosage",
+      "label": "oralantidiabeticsDosage",
+      "question": "Quelle est la posologie de l'antidiabétique oral du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/oralantidiabeticsDosage",
+      "acroform_name": "topmostSubform[0].page1[0].oralantidiabeticsDosage[0]"
+    },
+    {
+      "id": "1.85",
+      "name": "insulinDate",
+      "label": "insulinDate",
+      "question": "Depuis quelle date le patient est-il sous insulinothérapie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insulinDate",
+      "acroform_name": "topmostSubform[0].page1[0].insulinDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.86",
+      "name": "insulinDosage",
+      "label": "insulinDosage",
+      "question": "Quelle est la posologie de l'insuline du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insulinDosage",
+      "acroform_name": "topmostSubform[0].page1[0].insulinDosage[0]"
+    },
+    {
+      "id": "1.87",
+      "name": "insulinDrug",
+      "label": "insulinDrug",
+      "question": "Quelle insuline le patient utilise-t-il (médicament) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insulinDrug",
+      "acroform_name": "topmostSubform[0].page1[0].insulinDrug[0]"
+    },
+    {
+      "id": "1.88",
+      "name": "insulin",
+      "label": "insulin",
+      "question": "Le patient est-il actuellement sous insulinothérapie ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insulin",
+      "acroform_name": "topmostSubform[0].page1[0].insulin[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.89",
+      "name": "dietDate",
+      "label": "dietDate",
+      "question": "Depuis quelle date le patient suit-il cet autre traitement (régime) du diabète ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dietDate",
+      "acroform_name": "topmostSubform[0].page1[0].dietDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.90",
+      "name": "dietText",
+      "label": "dietText",
+      "question": "Quel autre traitement du diabète (par exemple un régime) le patient suit-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dietText",
+      "acroform_name": "topmostSubform[0].page1[0].dietText[0]"
+    },
+    {
+      "id": "1.91",
+      "name": "dietChoice",
+      "label": "dietChoice",
+      "question": "Le patient suit-il un autre traitement du diabète, par exemple un régime (diète) ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dietChoice",
+      "acroform_name": "topmostSubform[0].page1[0].dietChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.92",
+      "name": "otherDrugs",
+      "label": "otherDrugs",
+      "question": "Quels autres médicaments le patient prend-il, et pour quelle indication ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherDrugs",
+      "acroform_name": "topmostSubform[0].page1[0].otherDrugs[0]"
+    },
+    {
+      "id": "1.93",
+      "name": "ecgRestingChoice",
+      "label": "ecgRestingChoice",
+      "question": "L'ECG de repos du patient est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecgRestingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecgRestingChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.94",
+      "name": "ecgRestingValue",
+      "label": "ecgRestingValue",
+      "question": "Quel est le résultat de l'ECG de repos du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecgRestingValue",
+      "acroform_name": "topmostSubform[0].page1[0].ecgRestingValue[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "pathologique"
+      ],
+      "option_values": [
+        "normal",
+        "pathological"
+      ]
+    },
+    {
+      "id": "1.95",
+      "name": "ecgErgoDate",
+      "label": "ecgErgoDate",
+      "question": "À quelle date l'ECG d'effort a-t-il été fait ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecgErgoDate",
+      "acroform_name": "topmostSubform[0].page1[0].ecgErgoDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.96",
+      "name": "ecgErgoChoice",
+      "label": "ecgErgoChoice",
+      "question": "L'ECG d'effort du patient est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecgErgoChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecgErgoChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.97",
+      "name": "ecgErgoValue",
+      "label": "ecgErgoValue",
+      "question": "Quel est le résultat de l'ECG d'effort du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecgErgoValue",
+      "acroform_name": "topmostSubform[0].page1[0].ecgErgoValue[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "pathologique"
+      ],
+      "option_values": [
+        "normal",
+        "pathological"
+      ]
+    },
+    {
+      "id": "1.98",
+      "name": "ecgRestingDate",
+      "label": "ecgRestingDate",
+      "question": "À quelle date l'ECG de repos a-t-il été fait ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecgRestingDate",
+      "acroform_name": "topmostSubform[0].page1[0].ecgRestingDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.99",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.100",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.101",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.102",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.103",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.104",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.105",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.106",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.107",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.108",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.109",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.110",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "complicationsDate",
+      "label": "complicationsDate",
+      "question": "À quelle date les complications du diabète sont-elles apparues ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsDate",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.2",
+      "name": "complicationsText",
+      "label": "complicationsText",
+      "question": "Quelles complications du diabète le patient a-t-il (informations complémentaires) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsText",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsText[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "complicationsChoice",
+      "label": "complicationsChoice",
+      "question": "Le patient a-t-il des complications du diabète ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.4",
+      "name": "retinopathyDate",
+      "label": "retinopathyDate",
+      "question": "À quelle date une rétinopathie diabétique a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/retinopathyDate",
+      "acroform_name": "topmostSubform[0].page2[0].retinopathyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.5",
+      "name": "retinopathyText",
+      "label": "retinopathyText",
+      "question": "Quelles informations complémentaires y a-t-il sur une rétinopathie diabétique du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/retinopathyText",
+      "acroform_name": "topmostSubform[0].page2[0].retinopathyText[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "retinopathyChoice",
+      "label": "retinopathyChoice",
+      "question": "Le patient a-t-il une rétinopathie diabétique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/retinopathyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].retinopathyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.7",
+      "name": "coronaryHeartDiseaseDate",
+      "label": "coronaryHeartDiseaseDate",
+      "question": "À quelle date une maladie coronaire a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/coronaryHeartDiseaseDate",
+      "acroform_name": "topmostSubform[0].page2[0].coronaryHeartDiseaseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.8",
+      "name": "coronaryHeartDiseaseText",
+      "label": "coronaryHeartDiseaseText",
+      "question": "Quelles informations complémentaires y a-t-il sur une maladie coronaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/coronaryHeartDiseaseText",
+      "acroform_name": "topmostSubform[0].page2[0].coronaryHeartDiseaseText[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "coronaryHeartDiseaseChoice",
+      "label": "coronaryHeartDiseaseChoice",
+      "question": "Le patient a-t-il une maladie coronaire ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/coronaryHeartDiseaseChoice",
+      "acroform_name": "topmostSubform[0].page2[0].coronaryHeartDiseaseChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.10",
+      "name": "cerebrovascularDate",
+      "label": "cerebrovascularDate",
+      "question": "À quelle date une maladie cérébrovasculaire a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/cerebrovascularDate",
+      "acroform_name": "topmostSubform[0].page2[0].cerebrovascularDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.11",
+      "name": "cerebrovascularText",
+      "label": "cerebrovascularText",
+      "question": "Quelles informations complémentaires y a-t-il sur une maladie cérébrovasculaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/cerebrovascularText",
+      "acroform_name": "topmostSubform[0].page2[0].cerebrovascularText[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "cerebrovascularChoice",
+      "label": "cerebrovascularChoice",
+      "question": "Le patient a-t-il une maladie cérébrovasculaire ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/cerebrovascularChoice",
+      "acroform_name": "topmostSubform[0].page2[0].cerebrovascularChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.13",
+      "name": "peripheralArterialDiseaseDate",
+      "label": "peripheralArterialDiseaseDate",
+      "question": "À quelle date une maladie des artères périphériques a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/peripheralArterialDiseaseDate",
+      "acroform_name": "topmostSubform[0].page2[0].peripheralArterialDiseaseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.14",
+      "name": "peripheralArterialDiseaseText",
+      "label": "peripheralArterialDiseaseText",
+      "question": "Quelles informations complémentaires y a-t-il sur une maladie des artères périphériques du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/peripheralArterialDiseaseText",
+      "acroform_name": "topmostSubform[0].page2[0].peripheralArterialDiseaseText[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "peripheralArterialDiseaseChoice",
+      "label": "peripheralArterialDiseaseChoice",
+      "question": "Le patient a-t-il une maladie des artères périphériques ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/peripheralArterialDiseaseChoice",
+      "acroform_name": "topmostSubform[0].page2[0].peripheralArterialDiseaseChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.16",
+      "name": "nephropathyDate",
+      "label": "nephropathyDate",
+      "question": "À quelle date une néphropathie diabétique a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/nephropathyDate",
+      "acroform_name": "topmostSubform[0].page2[0].nephropathyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.17",
+      "name": "nephropathyText",
+      "label": "nephropathyText",
+      "question": "Quelles informations complémentaires y a-t-il sur une néphropathie diabétique du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/nephropathyText",
+      "acroform_name": "topmostSubform[0].page2[0].nephropathyText[0]"
+    },
+    {
+      "id": "2.18",
+      "name": "nephropathyChoice",
+      "label": "nephropathyChoice",
+      "question": "Le patient a-t-il une néphropathie diabétique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/nephropathyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].nephropathyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.19",
+      "name": "proteinuriaDate",
+      "label": "proteinuriaDate",
+      "question": "À quelle date la protéinurie inexpliquée a-t-elle été constatée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/proteinuriaDate",
+      "acroform_name": "topmostSubform[0].page2[0].proteinuriaDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.20",
+      "name": "proteinuriaText",
+      "label": "proteinuriaText",
+      "question": "Quelles informations complémentaires y a-t-il sur une protéinurie inexpliquée du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/proteinuriaText",
+      "acroform_name": "topmostSubform[0].page2[0].proteinuriaText[0]"
+    },
+    {
+      "id": "2.21",
+      "name": "proteinuriaChoice",
+      "label": "proteinuriaChoice",
+      "question": "Le patient a-t-il une protéinurie inexpliquée ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/proteinuriaChoice",
+      "acroform_name": "topmostSubform[0].page2[0].proteinuriaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.22",
+      "name": "neuropathyDate",
+      "label": "neuropathyDate",
+      "question": "À quelle date une neuropathie diabétique autonome a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/neuropathyDate",
+      "acroform_name": "topmostSubform[0].page2[0].neuropathyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.23",
+      "name": "neuropathyText",
+      "label": "neuropathyText",
+      "question": "Quelles informations complémentaires y a-t-il sur une neuropathie diabétique autonome du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/neuropathyText",
+      "acroform_name": "topmostSubform[0].page2[0].neuropathyText[0]"
+    },
+    {
+      "id": "2.24",
+      "name": "neuropathyChoice",
+      "label": "neuropathyChoice",
+      "question": "Le patient a-t-il une neuropathie diabétique autonome ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/neuropathyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].neuropathyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.25",
+      "name": "peripheralNeuropathyDate",
+      "label": "peripheralNeuropathyDate",
+      "question": "À quelle date une neuropathie diabétique périphérique invalidante a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/peripheralNeuropathyDate",
+      "acroform_name": "topmostSubform[0].page2[0].peripheralNeuropathyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.26",
+      "name": "peripheralNeuropathyText",
+      "label": "peripheralNeuropathyText",
+      "question": "Quelles informations complémentaires y a-t-il sur une neuropathie diabétique périphérique invalidante du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/peripheralNeuropathyText",
+      "acroform_name": "topmostSubform[0].page2[0].peripheralNeuropathyText[0]"
+    },
+    {
+      "id": "2.27",
+      "name": "peripheralNeuropathyChoice",
+      "label": "peripheralNeuropathyChoice",
+      "question": "Le patient a-t-il une neuropathie diabétique périphérique invalidante ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/peripheralNeuropathyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].peripheralNeuropathyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.28",
+      "name": "comaDate",
+      "label": "comaDate",
+      "question": "À quelle date a eu lieu le dernier épisode d'acido-cétose (coma) ou d'état hyperosmolaire non cétosique ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/comaDate",
+      "acroform_name": "topmostSubform[0].page2[0].comaDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.29",
+      "name": "comaText",
+      "label": "comaText",
+      "question": "Combien d'épisodes d'acido-cétose (coma) ou d'état hyperosmolaire non cétosique le patient a-t-il eus ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/comaText",
+      "acroform_name": "topmostSubform[0].page2[0].comaText[0]"
+    },
+    {
+      "id": "2.30",
+      "name": "comaChoice",
+      "label": "comaChoice",
+      "question": "Le patient a-t-il des antécédents d'acido-cétose (coma) ou d'état hyperosmolaire non cétosique récidivant ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/comaChoice",
+      "acroform_name": "topmostSubform[0].page2[0].comaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.31",
+      "name": "familiyAnamnesisChoice",
+      "label": "familiyAnamnesisChoice",
+      "question": "Y a-t-il eu, chez les ascendants ou collatéraux du patient, un cas de maladie coronaire, cérébrovasculaire ou des artères périphériques survenu avant l'âge de 60 ans ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/familiyAnamnesisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].familiyAnamnesisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.32",
+      "name": "familiyAnamnesisFather",
+      "label": "familiyAnamnesisFather",
+      "question": "Le père du patient a-t-il eu une maladie coronaire, cérébrovasculaire ou des artères périphériques avant l'âge de 60 ans ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/familiyAnamnesisFather",
+      "acroform_name": "topmostSubform[0].page2[0].familiyAnamnesisFather[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.33",
+      "name": "familiyAnamnesisMother",
+      "label": "familiyAnamnesisMother",
+      "question": "La mère du patient a-t-elle eu une maladie coronaire, cérébrovasculaire ou des artères périphériques avant l'âge de 60 ans ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/familiyAnamnesisMother",
+      "acroform_name": "topmostSubform[0].page2[0].familiyAnamnesisMother[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.34",
+      "name": "familiyAnamnesisSiblings",
+      "label": "familiyAnamnesisSiblings",
+      "question": "Un frère ou une sœur du patient a-t-il eu une maladie coronaire, cérébrovasculaire ou des artères périphériques avant l'âge de 60 ans ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/familiyAnamnesisSiblings",
+      "acroform_name": "topmostSubform[0].page2[0].familiyAnamnesisSiblings[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.35",
+      "name": "hosptializationDate",
+      "label": "hosptializationDate",
+      "question": "À quelle date le patient a-t-il été hospitalisé à cause du diabète ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hosptializationDate",
+      "acroform_name": "topmostSubform[0].page2[0].hosptializationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.36",
+      "name": "hospitalizationText",
+      "label": "hospitalizationText",
+      "question": "Pour quelle raison le patient a-t-il été hospitalisé à cause du diabète ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalizationText",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalizationText[0]"
+    },
+    {
+      "id": "2.37",
+      "name": "hospitalizationChoice",
+      "label": "hospitalizationChoice",
+      "question": "Le patient a-t-il été hospitalisé à cause du diabète ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalizationChoice",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalizationChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.38",
+      "name": "smokerCigarettesChoice",
+      "label": "smokerCigarettesChoice",
+      "question": "Le patient fume-t-il des cigarettes ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/smokerCigarettesChoice",
+      "acroform_name": "topmostSubform[0].page2[0].smokerCigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.39",
+      "name": "smokerOtherChoice",
+      "label": "smokerOtherChoice",
+      "question": "Le patient fume-t-il la pipe ou d'autres produits du tabac ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/smokerOtherChoice",
+      "acroform_name": "topmostSubform[0].page2[0].smokerOtherChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.40",
+      "name": "cigarettesPerDay",
+      "label": "cigarettesPerDay",
+      "question": "Combien de cigarettes le patient fume-t-il par jour ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/cigarettesPerDay",
+      "acroform_name": "topmostSubform[0].page2[0].cigarettesPerDay[0]"
+    },
+    {
+      "id": "2.41",
+      "name": "smokerOtherPerDay",
+      "label": "smokerOtherPerDay",
+      "question": "Combien de pipes ou d'autres produits du tabac le patient fume-t-il par jour ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/smokerOtherPerDay",
+      "acroform_name": "topmostSubform[0].page2[0].smokerOtherPerDay[0]"
+    },
+    {
+      "id": "2.42",
+      "name": "formerSmokerChoice",
+      "label": "formerSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formerSmokerChoice",
+      "acroform_name": "topmostSubform[0].page2[0].formerSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.43",
+      "name": "formerSmokerCigarettes",
+      "label": "formerSmokerCigarettes",
+      "question": "L'ancien fumeur fumait-il des cigarettes ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formerSmokerCigarettes",
+      "acroform_name": "topmostSubform[0].page2[0].formerSmokerCigarettes[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.44",
+      "name": "formerSmokerCigarettesPerDay",
+      "label": "formerSmokerCigarettesPerDay",
+      "question": "Combien de cigarettes l'ancien fumeur fumait-il par jour ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formerSmokerCigarettesPerDay",
+      "acroform_name": "topmostSubform[0].page2[0].formerSmokerCigarettesPerDay[0]"
+    },
+    {
+      "id": "2.45",
+      "name": "formerSmokerSinceWhen",
+      "label": "formerSmokerSinceWhen",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formerSmokerSinceWhen",
+      "acroform_name": "topmostSubform[0].page2[0].formerSmokerSinceWhen[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.46",
+      "name": "hyperlipdemiaChoice",
+      "label": "hyperlipdemiaChoice",
+      "question": "Le patient a-t-il une hyperlipidémie ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hyperlipdemiaChoice",
+      "acroform_name": "topmostSubform[0].page2[0].hyperlipdemiaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.47",
+      "name": "cholesterolTotalCheck",
+      "label": "cholesterolTotalCheck",
+      "question": "Un dosage du cholestérol total est-il disponible dans le dossier ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/cholesterolTotalCheck",
+      "acroform_name": "topmostSubform[0].page2[0].cholesterolTotalCheck[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.48",
+      "name": "cholesterolTotalAmount",
+      "label": "cholesterolTotalAmount",
+      "question": "Quel est le taux de cholestérol total du patient en g/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/cholesterolTotalAmount",
+      "acroform_name": "topmostSubform[0].page2[0].cholesterolTotalAmount[0]"
+    },
+    {
+      "id": "2.49",
+      "name": "cholesterolDate",
+      "label": "cholesterolDate",
+      "question": "À quelle date le cholestérol total a-t-il été dosé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/cholesterolDate",
+      "acroform_name": "topmostSubform[0].page2[0].cholesterolDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.50",
+      "name": "hdlCholesterolDate",
+      "label": "hdlCholesterolDate",
+      "question": "À quelle date le cholestérol HDL a-t-il été dosé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hdlCholesterolDate",
+      "acroform_name": "topmostSubform[0].page2[0].hdlCholesterolDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.51",
+      "name": "hdlCholesterolAmount",
+      "label": "hdlCholesterolAmount",
+      "question": "Quel est le taux de cholestérol HDL (fraction HDL-C) du patient en g/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hdlCholesterolAmount",
+      "acroform_name": "topmostSubform[0].page2[0].hdlCholesterolAmount[0]"
+    },
+    {
+      "id": "2.52",
+      "name": "hdlCholesterolCheck",
+      "label": "hdlCholesterolCheck",
+      "question": "Un dosage du cholestérol HDL (fraction HDL-C) est-il disponible dans le dossier ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hdlCholesterolCheck",
+      "acroform_name": "topmostSubform[0].page2[0].hdlCholesterolCheck[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.53",
+      "name": "tryglyceridesDate",
+      "label": "tryglyceridesDate",
+      "question": "À quelle date les triglycérides ont-ils été dosés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/tryglyceridesDate",
+      "acroform_name": "topmostSubform[0].page2[0].tryglyceridesDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.54",
+      "name": "triglyceridesAmount",
+      "label": "triglyceridesAmount",
+      "question": "Quel est le taux de triglycérides du patient en g/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/triglyceridesAmount",
+      "acroform_name": "topmostSubform[0].page2[0].triglyceridesAmount[0]"
+    },
+    {
+      "id": "2.55",
+      "name": "triglyceridesCheck",
+      "label": "triglyceridesCheck",
+      "question": "Un dosage des triglycérides est-il disponible dans le dossier ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/triglyceridesCheck",
+      "acroform_name": "topmostSubform[0].page2[0].triglyceridesCheck[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.56",
+      "name": "hyperlipTreatmentDate",
+      "label": "hyperlipTreatmentDate",
+      "question": "Depuis quelle date le patient est-il traité pour son hyperlipidémie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hyperlipTreatmentDate",
+      "acroform_name": "topmostSubform[0].page2[0].hyperlipTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.57",
+      "name": "hyperlipTreatmentRemark",
+      "label": "hyperlipTreatmentRemark",
+      "question": "Quel traitement le patient suit-il pour son hyperlipidémie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hyperlipTreatmentRemark",
+      "acroform_name": "topmostSubform[0].page2[0].hyperlipTreatmentRemark[0]"
+    },
+    {
+      "id": "2.58",
+      "name": "syndromeXChoice",
+      "label": "syndromeXChoice",
+      "question": "Le patient a-t-il un syndrome X (syndrome métabolique) ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/syndromeXChoice",
+      "acroform_name": "topmostSubform[0].page2[0].syndromeXChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.59",
+      "name": "alcoholChoice",
+      "label": "alcoholChoice",
+      "question": "Le patient consomme-t-il quotidiennement des boissons alcoolisées ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/alcoholChoice",
+      "acroform_name": "topmostSubform[0].page2[0].alcoholChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.60",
+      "name": "wineCheck",
+      "label": "wineCheck",
+      "question": "Le patient boit-il quotidiennement du vin ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/wineCheck",
+      "acroform_name": "topmostSubform[0].page2[0].wineCheck[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.61",
+      "name": "wineAmount",
+      "label": "wineAmount",
+      "question": "Quelle quantité de vin le patient boit-il par jour, en ml ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/wineAmount",
+      "acroform_name": "topmostSubform[0].page2[0].wineAmount[0]"
+    },
+    {
+      "id": "2.62",
+      "name": "aperoCheck",
+      "label": "aperoCheck",
+      "question": "Le patient boit-il quotidiennement des apéritifs ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/aperoCheck",
+      "acroform_name": "topmostSubform[0].page2[0].aperoCheck[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.63",
+      "name": "aperoAmount",
+      "label": "aperoAmount",
+      "question": "Quelle quantité d'apéritif le patient boit-il par jour, en ml ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/aperoAmount",
+      "acroform_name": "topmostSubform[0].page2[0].aperoAmount[0]"
+    },
+    {
+      "id": "2.64",
+      "name": "beerAmount",
+      "label": "beerAmount",
+      "question": "Quelle quantité de bière le patient boit-il par jour, en ml ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/beerAmount",
+      "acroform_name": "topmostSubform[0].page2[0].beerAmount[0]"
+    },
+    {
+      "id": "2.65",
+      "name": "spiritsAmount",
+      "label": "spiritsAmount",
+      "question": "Quelle quantité d'alcool fort le patient boit-il par jour, en ml ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/spiritsAmount",
+      "acroform_name": "topmostSubform[0].page2[0].spiritsAmount[0]"
+    },
+    {
+      "id": "2.66",
+      "name": "spiritsCheck",
+      "label": "spiritsCheck",
+      "question": "Le patient boit-il quotidiennement de l'alcool fort (spiritueux) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/spiritsCheck",
+      "acroform_name": "topmostSubform[0].page2[0].spiritsCheck[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.67",
+      "name": "beerCheck",
+      "label": "beerCheck",
+      "question": "Le patient boit-il quotidiennement de la bière ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/beerCheck",
+      "acroform_name": "topmostSubform[0].page2[0].beerCheck[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.68",
+      "name": "otherDiseasesChoice",
+      "label": "otherDiseasesChoice",
+      "question": "Y a-t-il d'autres maladies ou troubles connus chez le patient ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherDiseasesChoice",
+      "acroform_name": "topmostSubform[0].page2[0].otherDiseasesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.69",
+      "name": "hyperlipTreatmentText",
+      "label": "hyperlipTreatmentText",
+      "question": "Quelles sont les autres maladies ou troubles connus chez le patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hyperlipTreatmentText",
+      "acroform_name": "topmostSubform[0].page2[0].hyperlipTreatmentText[0]"
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "otherRemarksChoice",
+      "label": "otherRemarksChoice",
+      "question": "Y a-t-il d'autres remarques ou commentaires à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarksChoice",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarksChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.2",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Quelles sont les autres remarques ou commentaires du médecin à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarks",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarks[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "3.4",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "3.5",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "3.8",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "3.10",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "3.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "3.12",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.13",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    }
+  ]
+}

@@ -1,0 +1,1352 @@
+{
+  "_generated_from": "medforms.40.50.20.5150_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5150_fr",
+  "_title": "Questionnaire Maladie chronique inflammatoire intestinale/Maladie de Crohn /Rectocolite hémorragique",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient ? Répondre par le nombre seul, en cm.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.12",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.18",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.19",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.20",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.23",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.24",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient fume-t-il actuellement (tabagisme) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.25",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Répondre par le type de tabac, ou laisser vide s'il ne fume pas.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour (nombre de cigarettes ou autre par jour) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il une cigarette électronique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.28",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur (a-t-il arrêté de fumer) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.29",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.30",
+      "name": "diagnosisDate",
+      "label": "diagnosisDate",
+      "question": "À quelle date la MICI du patient (maladie de Crohn, rectocolite hémorragique ou autre) a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.31",
+      "name": "diagnosisOtherData",
+      "label": "diagnosisOtherData",
+      "question": "Quelle est la localisation de la MICI du patient dans l'intestin (champ « Localisation ») ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisOtherData",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisOtherData[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "lastTreatmentDate",
+      "label": "lastTreatmentDate",
+      "question": "À quelle date a eu lieu la dernière consultation du patient pour sa MICI ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastTreatmentDate",
+      "acroform_name": "topmostSubform[0].page1[0].lastTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.33",
+      "name": "diagnosisSymptoms",
+      "label": "diagnosisSymptoms",
+      "question": "Quels symptômes le patient présente-t-il en lien avec sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisSymptoms",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisSymptoms[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "localizationProctocolitisChoice",
+      "label": "localizationProctocolitisChoice",
+      "question": "La MICI du patient est-elle une rectite (atteinte du rectum) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localizationProctocolitisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].localizationProctocolitisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.35",
+      "name": "diagnosisEpisodeLastDate",
+      "label": "diagnosisEpisodeLastDate",
+      "question": "À quelle date a eu lieu le dernier épisode (poussée) de la MICI du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisEpisodeLastDate",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisEpisodeLastDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.36",
+      "name": "diagnosisEpisodeFrequency",
+      "label": "diagnosisEpisodeFrequency",
+      "question": "Combien d'épisodes (poussées) de MICI le patient a-t-il par an ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisEpisodeFrequency",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisEpisodeFrequency[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "localizationRectosigmoiditisChoice",
+      "label": "localizationRectosigmoiditisChoice",
+      "question": "La MICI du patient est-elle une rectosigmoïdite (rectum et colon sigmoïde) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localizationRectosigmoiditisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].localizationRectosigmoiditisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.38",
+      "name": "localizationLeftColitisChoice",
+      "label": "localizationLeftColitisChoice",
+      "question": "La MICI du patient est-elle une colite gauche ou une maladie gauche segmentaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localizationLeftColitisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].localizationLeftColitisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.39",
+      "name": "localizationPancolitisChoice",
+      "label": "localizationPancolitisChoice",
+      "question": "La MICI du patient est-elle une pancolite (atteinte totale du colon) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localizationPancolitisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].localizationPancolitisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.40",
+      "name": "localizationPancolitisStoolChoice",
+      "label": "localizationPancolitisStoolChoice",
+      "question": "Le patient a-t-il des selles quotidiennes avec présence de sang ou de glaires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localizationPancolitisStoolChoice",
+      "acroform_name": "topmostSubform[0].page1[0].localizationPancolitisStoolChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.41",
+      "name": "localizationUnknownExtensionChoice",
+      "label": "localizationUnknownExtensionChoice",
+      "question": "L'étendue de la MICI du patient est-elle inconnue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localizationUnknownExtensionChoice",
+      "acroform_name": "topmostSubform[0].page1[0].localizationUnknownExtensionChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.42",
+      "name": "localizationHeavyColitisChoice",
+      "label": "localizationHeavyColitisChoice",
+      "question": "Le patient a-t-il une colite sévère ou fulminante ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localizationHeavyColitisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].localizationHeavyColitisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.43",
+      "name": "drugTreatmentChoice",
+      "label": "drugTreatmentChoice",
+      "question": "Le patient suit-il un traitement médical pour sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentChoice",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.44",
+      "name": "drugTreatmentOtherDrug",
+      "label": "drugTreatmentOtherDrug",
+      "question": "Quels autres médicaments le patient prend-il pour sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentOtherDrug",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentOtherDrug[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "diagnosisChoice",
+      "label": "diagnosisChoice",
+      "question": "Quel est le diagnostic du patient : maladie de Crohn, rectocolite hémorragique, colite fulminante ou autre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisChoice[0]",
+      "type": "choice",
+      "options": [
+        "maladie de Crohn",
+        "rectocolite hémorragique",
+        "fulminante",
+        "autre"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.46",
+      "name": "diagnosisComplianceChoice",
+      "label": "diagnosisComplianceChoice",
+      "question": "Le patient est-il compliant (observant) à son traitement de la MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisComplianceChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisComplianceChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.47",
+      "name": "diagnosisDiseaseStateChoice",
+      "label": "diagnosisDiseaseStateChoice",
+      "question": "La MICI du patient est-elle active ou en rémission ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisDiseaseStateChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisDiseaseStateChoice[0]",
+      "type": "choice",
+      "options": [
+        "active",
+        "en rémission"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.48",
+      "name": "diagnosisDiseaseRemissionDate",
+      "label": "diagnosisDiseaseRemissionDate",
+      "question": "Depuis quelle date la MICI du patient est-elle en rémission ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisDiseaseRemissionDate",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisDiseaseRemissionDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.49",
+      "name": "localizationPancolitisStoolFrequency",
+      "label": "localizationPancolitisStoolFrequency",
+      "question": "Combien de selles par jour avec présence de sang ou de glaires le patient a-t-il ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localizationPancolitisStoolFrequency",
+      "acroform_name": "topmostSubform[0].page1[0].localizationPancolitisStoolFrequency[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "localizationPancolitisActiveChoice",
+      "label": "localizationPancolitisActiveChoice",
+      "question": "Le patient a-t-il un symptôme continu (symptômes présents en permanence) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localizationPancolitisActiveChoice",
+      "acroform_name": "topmostSubform[0].page1[0].localizationPancolitisActiveChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.51",
+      "name": "localizationProctitisChoice",
+      "label": "localizationProctitisChoice",
+      "question": "La MICI du patient est-elle une proctite ou une proctosigmoïdite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localizationProctitisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].localizationProctitisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.52",
+      "name": "drugTreatmentAntibioticsChoice",
+      "label": "drugTreatmentAntibioticsChoice",
+      "question": "Le patient prend-il de l'acide 5-aminosalicylique ou des antibiotiques oraux pour sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentAntibioticsChoice",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentAntibioticsChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.53",
+      "name": "drugTreatmentDrug1Name",
+      "label": "drugTreatmentDrug1Name",
+      "question": "Quels sont les noms des médicaments (acide 5-aminosalicylique ou antibiotiques oraux) pris par le patient pour sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentDrug1Name",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentDrug1Name[0]"
+    },
+    {
+      "id": "1.54",
+      "name": "drugTreatmentDrug2Name",
+      "label": "drugTreatmentDrug2Name",
+      "question": "Quels sont les noms des médicaments (corticostéroïdes, immunosuppresseurs ou agents anti-TNF) pris par le patient pour sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentDrug2Name",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentDrug2Name[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "drugTreatmentTNFChoice",
+      "label": "drugTreatmentTNFChoice",
+      "question": "Le patient prend-il des corticostéroïdes, des immunosuppresseurs ou des agents anti-TNF pour sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugTreatmentTNFChoice",
+      "acroform_name": "topmostSubform[0].page1[0].drugTreatmentTNFChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.56",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la pression artérielle systolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la pression artérielle diastolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.58",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la pression artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Y a-t-il d'autres remarques ou commentaires du médecin sur l'état de santé du patient à communiquer au service médical de l'assureur ? Répondre par le texte libre.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherRemarks",
+      "acroform_name": "topmostSubform[0].page2[0].otherRemarks[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.10",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page2[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page2[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "complicationsChoice",
+      "label": "complicationsChoice",
+      "question": "Le patient a-t-il des complications de sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.14",
+      "name": "hyperlipidaemiaChoice",
+      "label": "hyperlipidaemiaChoice",
+      "question": "Des examens ont-ils été réalisés au cours des 6 derniers mois pour la MICI du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hyperlipidaemiaChoice",
+      "acroform_name": "topmostSubform[0].page2[0].hyperlipidaemiaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.15",
+      "name": "surgeryRecurrenceChoice",
+      "label": "surgeryRecurrenceChoice",
+      "question": "Y a-t-il eu une récidive de la MICI après une intervention chirurgicale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryRecurrenceChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryRecurrenceChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.16",
+      "name": "hemoglobinResult",
+      "label": "hemoglobinResult",
+      "question": "Quel est le résultat de l'hémoglobine du patient ? Répondre par le nombre seul, en g/dl.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hemoglobinResult",
+      "acroform_name": "topmostSubform[0].page2[0].hemoglobinResult[0]"
+    },
+    {
+      "id": "2.17",
+      "name": "hemoglobinChoice",
+      "label": "hemoglobinChoice",
+      "question": "Une mesure de l'hémoglobine a-t-elle été réalisée au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hemoglobinChoice",
+      "acroform_name": "topmostSubform[0].page2[0].hemoglobinChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.18",
+      "name": "surgeryColectomyChoice",
+      "label": "surgeryColectomyChoice",
+      "question": "Le patient a-t-il eu une colectomie avec anastomose iléorectale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryColectomyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryColectomyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.19",
+      "name": "surgeryProctocolectomyChoice",
+      "label": "surgeryProctocolectomyChoice",
+      "question": "Le patient a-t-il eu une proctocolectomie avec iléostomie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryProctocolectomyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryProctocolectomyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.20",
+      "name": "surgeryExcisionChoice",
+      "label": "surgeryExcisionChoice",
+      "question": "Le patient a-t-il eu une exérèse simple, une stricturoplastie ou une cure de fistule ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryExcisionChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryExcisionChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.21",
+      "name": "surgeryProctocolectomyDate",
+      "label": "surgeryProctocolectomyDate",
+      "question": "À quelle date la proctocolectomie avec iléostomie a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryProctocolectomyDate",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryProctocolectomyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.22",
+      "name": "surgeryOtherData",
+      "label": "surgeryOtherData",
+      "question": "Quelles autres interventions chirurgicales le patient a-t-il eues pour sa MICI, et quand ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryOtherData",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryOtherData[0]"
+    },
+    {
+      "id": "2.23",
+      "name": "surgeryExcisionDate",
+      "label": "surgeryExcisionDate",
+      "question": "À quelle date l'exérèse simple, la stricturoplastie ou la cure de fistule a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryExcisionDate",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryExcisionDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.24",
+      "name": "surgeryColectomyDate",
+      "label": "surgeryColectomyDate",
+      "question": "À quelle date la colectomie avec anastomose iléorectale a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryColectomyDate",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryColectomyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.25",
+      "name": "surgeryDate",
+      "label": "surgeryDate",
+      "question": "À quelle date la récidive de la MICI après intervention chirurgicale a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryDate",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.26",
+      "name": "surgeryPlannedChoice",
+      "label": "surgeryPlannedChoice",
+      "question": "Une chirurgie est-elle envisagée pour la MICI du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryPlannedChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryPlannedChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.27",
+      "name": "endoscopyChoice",
+      "label": "endoscopyChoice",
+      "question": "Une endoscopie a-t-elle été réalisée au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endoscopyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].endoscopyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.28",
+      "name": "enoscopyResultChoice",
+      "label": "enoscopyResultChoice",
+      "question": "Le résultat de l'endoscopie est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/enoscopyResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].enoscopyResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.29",
+      "name": "endoscopyDate",
+      "label": "endoscopyDate",
+      "question": "À quelle date l'endoscopie a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endoscopyDate",
+      "acroform_name": "topmostSubform[0].page2[0].endoscopyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.30",
+      "name": "crpChoice",
+      "label": "crpChoice",
+      "question": "Une mesure de la VSG ou de la CRP a-t-elle été réalisée au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/crpChoice",
+      "acroform_name": "topmostSubform[0].page2[0].crpChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.31",
+      "name": "crpResultChoice",
+      "label": "crpResultChoice",
+      "question": "Le résultat de la VSG ou de la CRP est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/crpResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].crpResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.32",
+      "name": "crpDate",
+      "label": "crpDate",
+      "question": "À quelle date la VSG ou la CRP a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/crpDate",
+      "acroform_name": "topmostSubform[0].page2[0].crpDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.33",
+      "name": "hemoglobinDate",
+      "label": "hemoglobinDate",
+      "question": "À quelle date l'hémoglobine a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hemoglobinDate",
+      "acroform_name": "topmostSubform[0].page2[0].hemoglobinDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.34",
+      "name": "examinationOtherData",
+      "label": "examinationOtherData",
+      "question": "Quels autres examens ont été réalisés au cours des 6 derniers mois, avec quel résultat et à quelle date ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/examinationOtherData",
+      "acroform_name": "topmostSubform[0].page2[0].examinationOtherData[0]"
+    },
+    {
+      "id": "2.35",
+      "name": "complicationsExtraintestinalDate",
+      "label": "complicationsExtraintestinalDate",
+      "question": "À quelle date les manifestations extra-coliques sont-elles apparues ou ont-elles été constatées ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsExtraintestinalDate",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsExtraintestinalDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.36",
+      "name": "complicationsExtraintestinalChoice",
+      "label": "complicationsExtraintestinalChoice",
+      "question": "Le patient présente-t-il des manifestations extra-coliques de sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsExtraintestinalChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsExtraintestinalChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.37",
+      "name": "complicationsExtraintestinalWhich",
+      "label": "complicationsExtraintestinalWhich",
+      "question": "Quelles manifestations extra-coliques le patient présente-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsExtraintestinalWhich",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsExtraintestinalWhich[0]"
+    },
+    {
+      "id": "2.38",
+      "name": "complicationsMalabsorptionChoice",
+      "label": "complicationsMalabsorptionChoice",
+      "question": "Le patient a-t-il un syndrome de malabsorption ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsMalabsorptionChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsMalabsorptionChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.39",
+      "name": "complicationsLiverDiseaseChoice",
+      "label": "complicationsLiverDiseaseChoice",
+      "question": "Le patient a-t-il une pathologie hépatique en lien avec sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsLiverDiseaseChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsLiverDiseaseChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.40",
+      "name": "complicationsALATDate",
+      "label": "complicationsALATDate",
+      "question": "À quelle date le SGOT a-t-il été mesuré ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsALATDate",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsALATDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.41",
+      "name": "complicationsALATValue",
+      "label": "complicationsALATValue",
+      "question": "Quelle est la valeur du SGOT du patient ? Répondre par le nombre seul, en U/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsALATValue",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsALATValue[0]"
+    },
+    {
+      "id": "2.42",
+      "name": "complicationsASATDate",
+      "label": "complicationsASATDate",
+      "question": "À quelle date le SGPT a-t-il été mesuré ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsASATDate",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsASATDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.43",
+      "name": "complicationsASATValue",
+      "label": "complicationsASATValue",
+      "question": "Quelle est la valeur du SGPT du patient ? Répondre par le nombre seul, en U/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsASATValue",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsASATValue[0]"
+    },
+    {
+      "id": "2.44",
+      "name": "complicationsGGTDate",
+      "label": "complicationsGGTDate",
+      "question": "À quelle date la gamma-GT a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsGGTDate",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsGGTDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.45",
+      "name": "complicationsGGTValue",
+      "label": "complicationsGGTValue",
+      "question": "Quelle est la valeur de la gamma-GT du patient ? Répondre par le nombre seul, en U/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsGGTValue",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsGGTValue[0]"
+    },
+    {
+      "id": "2.46",
+      "name": "complicationsLiverDiseaseSteatosisChoice",
+      "label": "complicationsLiverDiseaseSteatosisChoice",
+      "question": "Le patient a-t-il une stéatose hépatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsLiverDiseaseSteatosisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsLiverDiseaseSteatosisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.47",
+      "name": "complicationsLiverDiseaseHepatitisChoice",
+      "label": "complicationsLiverDiseaseHepatitisChoice",
+      "question": "Le patient a-t-il une hépatite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsLiverDiseaseHepatitisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsLiverDiseaseHepatitisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.48",
+      "name": "complicationsLiverDiseaseCirrhosisChoice",
+      "label": "complicationsLiverDiseaseCirrhosisChoice",
+      "question": "Le patient a-t-il une cirrhose ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsLiverDiseaseCirrhosisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsLiverDiseaseCirrhosisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.49",
+      "name": "complicationsPericholangitisChoice",
+      "label": "complicationsPericholangitisChoice",
+      "question": "Le patient a-t-il une péricholangite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsPericholangitisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsPericholangitisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.50",
+      "name": "complicationsCholangitisChoice",
+      "label": "complicationsCholangitisChoice",
+      "question": "Le patient a-t-il une cholangite sclérosante ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsCholangitisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsCholangitisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.51",
+      "name": "complicationsLesionsChoice",
+      "label": "complicationsLesionsChoice",
+      "question": "Le patient a-t-il des lésions malignes ou dysplasiques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsLesionsChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsLesionsChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.52",
+      "name": "complicationsNutritionChoice",
+      "label": "complicationsNutritionChoice",
+      "question": "Le patient est-il alimenté par voie entérale ou parentérale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsNutritionChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsNutritionChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.53",
+      "name": "complicationsOtherData",
+      "label": "complicationsOtherData",
+      "question": "Quelles autres complications de la MICI le patient a-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsOtherData",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsOtherData[0]"
+    },
+    {
+      "id": "2.54",
+      "name": "surgeryChoice",
+      "label": "surgeryChoice",
+      "question": "Le patient a-t-il eu un traitement chirurgical pour sa MICI ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    }
+  ]
+}

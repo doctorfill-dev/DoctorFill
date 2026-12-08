@@ -1,0 +1,2017 @@
+{
+  "_generated_from": "medforms.40.50.20.5080_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5080_fr",
+  "_title": "Questionnaire Insuffisance rénale et transplantation",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.20",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.21",
+      "name": "diabetesTypeChoice",
+      "label": "diabetesTypeChoice",
+      "question": "Si la maladie systémique est un diabète, de quel type s'agit-il (diabète de type 1 ou diabète de type 2) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diabetesTypeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].diabetesTypeChoice[0]",
+      "type": "choice",
+      "options": [
+        "simple",
+        "complexe"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.22",
+      "name": "epilepsyDiagnosisDate",
+      "label": "epilepsyDiagnosisDate",
+      "question": "À quelle date la maladie à l'origine de l'insuffisance rénale a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/epilepsyDiagnosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].epilepsyDiagnosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.23",
+      "name": "primaryRenalInsufficiencyChoice",
+      "label": "primaryRenalInsufficiencyChoice",
+      "question": "L'insuffisance rénale est-elle due à une maladie rénale primitive ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/primaryRenalInsufficiencyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].primaryRenalInsufficiencyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.24",
+      "name": "systemicDiseaseChoice",
+      "label": "systemicDiseaseChoice",
+      "question": "L'insuffisance rénale est-elle due à une maladie systémique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systemicDiseaseChoice",
+      "acroform_name": "topmostSubform[0].page1[0].systemicDiseaseChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.25",
+      "name": "glomerularDiseaseWhich",
+      "label": "glomerularDiseaseWhich",
+      "question": "Quel est le type exact de la maladie glomérulaire ou non glomérulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/glomerularDiseaseWhich",
+      "acroform_name": "topmostSubform[0].page1[0].glomerularDiseaseWhich[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "glomerularDiseaseChoice",
+      "label": "glomerularDiseaseChoice",
+      "question": "La maladie à l'origine de l'insuffisance rénale est-elle glomérulaire ou non glomérulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/glomerularDiseaseChoice",
+      "acroform_name": "topmostSubform[0].page1[0].glomerularDiseaseChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.27",
+      "name": "bloodExaminationChoice",
+      "label": "bloodExaminationChoice",
+      "question": "Des examens sanguins ont-ils été faits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bloodExaminationChoice",
+      "acroform_name": "topmostSubform[0].page1[0].bloodExaminationChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.28",
+      "name": "creatinineChoice",
+      "label": "creatinineChoice",
+      "question": "Un dosage sanguin de la créatinine sérique a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/creatinineChoice",
+      "acroform_name": "topmostSubform[0].page1[0].creatinineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.29",
+      "name": "glucoseChoice",
+      "label": "glucoseChoice",
+      "question": "Un dosage sanguin de la glycémie à jeun a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/glucoseChoice",
+      "acroform_name": "topmostSubform[0].page1[0].glucoseChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.30",
+      "name": "hba1cChoice",
+      "label": "hba1cChoice",
+      "question": "Un dosage sanguin de l'HbA1c a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hba1cChoice",
+      "acroform_name": "topmostSubform[0].page1[0].hba1cChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.31",
+      "name": "bloodExaminationDate",
+      "label": "bloodExaminationDate",
+      "question": "À quelle date les examens sanguins ont-ils été faits ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bloodExaminationDate",
+      "acroform_name": "topmostSubform[0].page1[0].bloodExaminationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.32",
+      "name": "hivTestChoice",
+      "label": "hivTestChoice",
+      "question": "Quel est le résultat du test VIH du patient, négatif ou positif ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hivTestChoice",
+      "acroform_name": "topmostSubform[0].page1[0].hivTestChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.33",
+      "name": "primaryRenalInsufficiencyWhich",
+      "label": "primaryRenalInsufficiencyWhich",
+      "question": "Quelle est la maladie rénale primitive à l'origine de l'insuffisance rénale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/primaryRenalInsufficiencyWhich",
+      "acroform_name": "topmostSubform[0].page1[0].primaryRenalInsufficiencyWhich[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "sstemicDiseaseWhich",
+      "label": "sstemicDiseaseWhich",
+      "question": "Quelle est la maladie systémique à l'origine de l'insuffisance rénale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sstemicDiseaseWhich",
+      "acroform_name": "topmostSubform[0].page1[0].sstemicDiseaseWhich[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "creatinineMeasurement",
+      "label": "creatinineMeasurement",
+      "question": "Quelle est la valeur sanguine de la créatinine sérique en µmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/creatinineMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].creatinineMeasurement[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "totalCholesterolChoice",
+      "label": "totalCholesterolChoice",
+      "question": "Un dosage sanguin de le cholestérol total a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/totalCholesterolChoice",
+      "acroform_name": "topmostSubform[0].page1[0].totalCholesterolChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.37",
+      "name": "hdlCholesterolChoice",
+      "label": "hdlCholesterolChoice",
+      "question": "Un dosage sanguin de le cholestérol HDL a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hdlCholesterolChoice",
+      "acroform_name": "topmostSubform[0].page1[0].hdlCholesterolChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.38",
+      "name": "triglyceridesChoice",
+      "label": "triglyceridesChoice",
+      "question": "Un dosage sanguin de les triglycérides a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/triglyceridesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].triglyceridesChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.39",
+      "name": "liverEnzymesChoice",
+      "label": "liverEnzymesChoice",
+      "question": "Un dosage des enzymes hépatiques a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/liverEnzymesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].liverEnzymesChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.40",
+      "name": "glucoseMeasurement",
+      "label": "glucoseMeasurement",
+      "question": "Quelle est la valeur sanguine de la glycémie à jeun en mmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/glucoseMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].glucoseMeasurement[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "hba1cMeasurement",
+      "label": "hba1cMeasurement",
+      "question": "Quelle est la valeur sanguine de l'HbA1c en % ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hba1cMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].hba1cMeasurement[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "totalCholesterolMeasurement",
+      "label": "totalCholesterolMeasurement",
+      "question": "Quelle est la valeur sanguine de le cholestérol total en mmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/totalCholesterolMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].totalCholesterolMeasurement[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "hdlCholesterolMeasurement",
+      "label": "hdlCholesterolMeasurement",
+      "question": "Quelle est la valeur sanguine de le cholestérol HDL en mmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hdlCholesterolMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].hdlCholesterolMeasurement[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "triglyceridesMeasurement",
+      "label": "triglyceridesMeasurement",
+      "question": "Quelle est la valeur sanguine de les triglycérides en mmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/triglyceridesMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].triglyceridesMeasurement[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "leucocytesMeasurement",
+      "label": "leucocytesMeasurement",
+      "question": "Quelle est la valeur sanguine de les leucocytes (sang) en g/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/leucocytesMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].leucocytesMeasurement[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "asatMeasurement",
+      "label": "asatMeasurement",
+      "question": "Quelle est la valeur de l'ASAT (enzyme hépatique) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/asatMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].asatMeasurement[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "alatMeasurement",
+      "label": "alatMeasurement",
+      "question": "Quelle est la valeur de l'ALAT (enzyme hépatique) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/alatMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].alatMeasurement[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "ggtMeasurement",
+      "label": "ggtMeasurement",
+      "question": "Quelle est la valeur des gamma-GT ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ggtMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].ggtMeasurement[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "hemoglobinChoice",
+      "label": "hemoglobinChoice",
+      "question": "Un dosage sanguin de l'hémoglobine a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hemoglobinChoice",
+      "acroform_name": "topmostSubform[0].page1[0].hemoglobinChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.50",
+      "name": "hemoglobinMeasurement",
+      "label": "hemoglobinMeasurement",
+      "question": "Quelle est la valeur sanguine de l'hémoglobine en g/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hemoglobinMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].hemoglobinMeasurement[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "leucocytesChoice",
+      "label": "leucocytesChoice",
+      "question": "Un dosage sanguin de les leucocytes (sang) a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/leucocytesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].leucocytesChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.52",
+      "name": "naChoice",
+      "label": "naChoice",
+      "question": "Un dosage sanguin de le sodium a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/naChoice",
+      "acroform_name": "topmostSubform[0].page1[0].naChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.53",
+      "name": "kaChoice",
+      "label": "kaChoice",
+      "question": "Un dosage sanguin de le potassium a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/kaChoice",
+      "acroform_name": "topmostSubform[0].page1[0].kaChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.54",
+      "name": "hco3Choice",
+      "label": "hco3Choice",
+      "question": "Un dosage sanguin de les bicarbonates a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hco3Choice",
+      "acroform_name": "topmostSubform[0].page1[0].hco3Choice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.55",
+      "name": "po4Choice",
+      "label": "po4Choice",
+      "question": "Un dosage sanguin de les phosphates a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/po4Choice",
+      "acroform_name": "topmostSubform[0].page1[0].po4Choice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.56",
+      "name": "naMeasurement",
+      "label": "naMeasurement",
+      "question": "Quelle est la valeur sanguine de le sodium en mmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/naMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].naMeasurement[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "kaMeasurement",
+      "label": "kaMeasurement",
+      "question": "Quelle est la valeur sanguine de le potassium en mmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/kaMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].kaMeasurement[0]"
+    },
+    {
+      "id": "1.58",
+      "name": "hco3Measurement",
+      "label": "hco3Measurement",
+      "question": "Quelle est la valeur sanguine de les bicarbonates en mmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hco3Measurement",
+      "acroform_name": "topmostSubform[0].page1[0].hco3Measurement[0]"
+    },
+    {
+      "id": "1.59",
+      "name": "po4Measurement",
+      "label": "po4Measurement",
+      "question": "Quelle est la valeur sanguine de les phosphates en mmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/po4Measurement",
+      "acroform_name": "topmostSubform[0].page1[0].po4Measurement[0]"
+    },
+    {
+      "id": "1.60",
+      "name": "otherMeasurementsChoice",
+      "label": "otherMeasurementsChoice",
+      "question": "D'autres examens sanguins ont-ils été faits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherMeasurementsChoice",
+      "acroform_name": "topmostSubform[0].page1[0].otherMeasurementsChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.61",
+      "name": "otherMeasurements",
+      "label": "otherMeasurements",
+      "question": "Quels sont les autres examens sanguins faits et leurs résultats ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherMeasurements",
+      "acroform_name": "topmostSubform[0].page1[0].otherMeasurements[0]"
+    },
+    {
+      "id": "1.62",
+      "name": "urographyChoice",
+      "label": "urographyChoice",
+      "question": "Une urographie intraveineuse a-t-elle été faite ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/urographyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].urographyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.63",
+      "name": "cytoscopyChoice",
+      "label": "cytoscopyChoice",
+      "question": "Une cystoscopie a-t-elle été faite ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cytoscopyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].cytoscopyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.64",
+      "name": "renalBiopsyChoice",
+      "label": "renalBiopsyChoice",
+      "question": "Une biopsie rénale a-t-elle été faite ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/renalBiopsyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].renalBiopsyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.65",
+      "name": "urographyDate",
+      "label": "urographyDate",
+      "question": "À quelle date l'urographie intraveineuse a-t-elle été faite ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/urographyDate",
+      "acroform_name": "topmostSubform[0].page1[0].urographyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.66",
+      "name": "urographyMeasurement",
+      "label": "urographyMeasurement",
+      "question": "Quel est le résultat de l'urographie intraveineuse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/urographyMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].urographyMeasurement[0]"
+    },
+    {
+      "id": "1.67",
+      "name": "cytoscopyDate",
+      "label": "cytoscopyDate",
+      "question": "À quelle date la cystoscopie a-t-elle été faite ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cytoscopyDate",
+      "acroform_name": "topmostSubform[0].page1[0].cytoscopyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.68",
+      "name": "cytoscopyMeasurement",
+      "label": "cytoscopyMeasurement",
+      "question": "Quel est le résultat de la cystoscopie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cytoscopyMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].cytoscopyMeasurement[0]"
+    },
+    {
+      "id": "1.69",
+      "name": "renalBiopsyDate",
+      "label": "renalBiopsyDate",
+      "question": "À quelle date la biopsie rénale a-t-elle été faite ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/renalBiopsyDate",
+      "acroform_name": "topmostSubform[0].page1[0].renalBiopsyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.70",
+      "name": "renalBiopsyMeasurement",
+      "label": "renalBiopsyMeasurement",
+      "question": "Quel est le résultat de la biopsie rénale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/renalBiopsyMeasurement",
+      "acroform_name": "topmostSubform[0].page1[0].renalBiopsyMeasurement[0]"
+    },
+    {
+      "id": "1.71",
+      "name": "otherEtiologyChoice",
+      "label": "otherEtiologyChoice",
+      "question": "L'insuffisance rénale a-t-elle une autre étiologie (cause) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherEtiologyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].otherEtiologyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.72",
+      "name": "otherEtiologyWhich",
+      "label": "otherEtiologyWhich",
+      "question": "Quelle est l'autre étiologie de l'insuffisance rénale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherEtiologyWhich",
+      "acroform_name": "topmostSubform[0].page1[0].otherEtiologyWhich[0]"
+    },
+    {
+      "id": "1.73",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.74",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient en kg ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.75",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la valeur systolique (la plus haute) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.76",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la valeur diastolique (la plus basse) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.77",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.78",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la tension artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.79",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient est-il fumeur actuellement ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.80",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Si le patient ne fume pas, laisser vide.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.81",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour ? Répondre par le nombre seul (cigarettes ou unités par jour).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.82",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il la cigarette électronique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.83",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.84",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "drugTreatmentWhich",
+      "label": "drugTreatmentWhich",
+      "question": "Quels médicaments le patient prend-il pour son insuffisance rénale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentWhich",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentWhich[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "drugTreatmentDate",
+      "label": "drugTreatmentDate",
+      "question": "Depuis quelle date le patient suit-il ce traitement médicamenteux ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentDate",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.3",
+      "name": "lastAttackDate",
+      "label": "lastAttackDate",
+      "question": "À quelle date la dialyse du patient a-t-elle commencé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lastAttackDate",
+      "acroform_name": "topmostSubform[0].page2[0].lastAttackDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.4",
+      "name": "dialysisTreatmentDate",
+      "label": "dialysisTreatmentDate",
+      "question": "Quel est le début de la dialyse, tel qu'indiqué au dossier (mois et année ou date) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/dialysisTreatmentDate",
+      "acroform_name": "topmostSubform[0].page2[0].dialysisTreatmentDate[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "livingDonatorRelativeChoice",
+      "label": "livingDonatorRelativeChoice",
+      "question": "Le donneur vivant est-il un parent du patient ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/livingDonatorRelativeChoice",
+      "acroform_name": "topmostSubform[0].page2[0].livingDonatorRelativeChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.6",
+      "name": "drugTreatmentChoice",
+      "label": "drugTreatmentChoice",
+      "question": "Le patient suit-il un traitement médicamenteux pour son insuffisance rénale ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentChoice",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.7",
+      "name": "dialysisTreatmentComplicationsWhich",
+      "label": "dialysisTreatmentComplicationsWhich",
+      "question": "Quelles complications de la dialyse le patient a-t-il eues ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/dialysisTreatmentComplicationsWhich",
+      "acroform_name": "topmostSubform[0].page2[0].dialysisTreatmentComplicationsWhich[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "postopRejectionTreatment",
+      "label": "postopRejectionTreatment",
+      "question": "Quels traitements ont été donnés pour les crises de rejet ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/postopRejectionTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].postopRejectionTreatment[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "livingDonatorAge",
+      "label": "livingDonatorAge",
+      "question": "Quel était l'âge du donneur vivant au moment de la transplantation rénale ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/livingDonatorAge",
+      "acroform_name": "topmostSubform[0].page2[0].livingDonatorAge[0]"
+    },
+    {
+      "id": "2.10",
+      "name": "gfrChoice",
+      "label": "gfrChoice",
+      "question": "Le débit de filtration glomérulaire (GFR) a-t-il été calculé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/gfrChoice",
+      "acroform_name": "topmostSubform[0].page2[0].gfrChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.11",
+      "name": "gfrMeasurement",
+      "label": "gfrMeasurement",
+      "question": "Quel est le GFR du patient en ml/min/1.73m2 ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/gfrMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].gfrMeasurement[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "gfrCalcChoice",
+      "label": "gfrCalcChoice",
+      "question": "Selon quelle formule le GFR a-t-il été calculé (CKD-EPI, MDRD ou Cockcroft et Gault) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/gfrCalcChoice",
+      "acroform_name": "topmostSubform[0].page2[0].gfrCalcChoice[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "creatinineUrineChoice",
+      "label": "creatinineUrineChoice",
+      "question": "Un dosage urinaire de la créatinine urinaire a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/creatinineUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].creatinineUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.14",
+      "name": "albumineUrineChoice",
+      "label": "albumineUrineChoice",
+      "question": "Un dosage urinaire de l'albumine urinaire a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/albumineUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].albumineUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.15",
+      "name": "proteineUrineChoice",
+      "label": "proteineUrineChoice",
+      "question": "Un dosage urinaire de la protéine urinaire a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/proteineUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].proteineUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.16",
+      "name": "pkRatioUrineChoice",
+      "label": "pkRatioUrineChoice",
+      "question": "Un dosage urinaire de le rapport protéine/créatinine (P/C) urinaire a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pkRatioUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].pkRatioUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.17",
+      "name": "creatinineUrineMeasurement",
+      "label": "creatinineUrineMeasurement",
+      "question": "Quelle est la valeur de la créatinine urinaire en mmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/creatinineUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].creatinineUrineMeasurement[0]"
+    },
+    {
+      "id": "2.18",
+      "name": "albuminUrineMeasurement",
+      "label": "albuminUrineMeasurement",
+      "question": "Quelle est la valeur de l'albumine urinaire en mg/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/albuminUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].albuminUrineMeasurement[0]"
+    },
+    {
+      "id": "2.19",
+      "name": "protenineUrineMeasurement",
+      "label": "protenineUrineMeasurement",
+      "question": "Quelle est la valeur de la protéine urinaire en mg/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/protenineUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].protenineUrineMeasurement[0]"
+    },
+    {
+      "id": "2.20",
+      "name": "pkRatioUrineMeasurement",
+      "label": "pkRatioUrineMeasurement",
+      "question": "Quelle est la valeur du rapport protéine/créatinine (P/C) urinaire en mg/mmol ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pkRatioUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].pkRatioUrineMeasurement[0]"
+    },
+    {
+      "id": "2.21",
+      "name": "akRatioUrineChoice",
+      "label": "akRatioUrineChoice",
+      "question": "Un dosage urinaire de le rapport albumine/créatinine (A/C) urinaire a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/akRatioUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].akRatioUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.22",
+      "name": "akRatioUrineMeasurement",
+      "label": "akRatioUrineMeasurement",
+      "question": "Quelle est la valeur du rapport albumine/créatinine (A/C) urinaire en mg/mmol ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/akRatioUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].akRatioUrineMeasurement[0]"
+    },
+    {
+      "id": "2.23",
+      "name": "glucoseUrineChoice",
+      "label": "glucoseUrineChoice",
+      "question": "Un dosage urinaire de le glucose urinaire a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/glucoseUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].glucoseUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.24",
+      "name": "hematuriaUrineChoice",
+      "label": "hematuriaUrineChoice",
+      "question": "Un examen de l'hématurie (sang dans les urines) a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hematuriaUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].hematuriaUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.25",
+      "name": "leucocytesUrineChoice",
+      "label": "leucocytesUrineChoice",
+      "question": "Un examen des leucocytes urinaires a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/leucocytesUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].leucocytesUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.26",
+      "name": "clucoseUrineMeasurement",
+      "label": "clucoseUrineMeasurement",
+      "question": "Quelle est la valeur du glucose urinaire en mmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/clucoseUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].clucoseUrineMeasurement[0]"
+    },
+    {
+      "id": "2.27",
+      "name": "hematuriaUrineMeasurement",
+      "label": "hematuriaUrineMeasurement",
+      "question": "Quel est le résultat de l'hématurie aux urines (négatif, +, ++ ou plus) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hematuriaUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].hematuriaUrineMeasurement[0]",
+      "type": "choice",
+      "options": [
+        "négatif",
+        "positif (+)",
+        "positif (++)"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.28",
+      "name": "leucocytesUrineMeasurement",
+      "label": "leucocytesUrineMeasurement",
+      "question": "Quel est le résultat des leucocytes aux urines (négatif, +, ++ ou plus) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/leucocytesUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].leucocytesUrineMeasurement[0]",
+      "type": "choice",
+      "options": [
+        "négatif",
+        "positif (+)",
+        "positif (++)"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.29",
+      "name": "erythrocytesUrineChoice",
+      "label": "erythrocytesUrineChoice",
+      "question": "Un examen des érythrocytes urinaires a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/erythrocytesUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].erythrocytesUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.30",
+      "name": "erythrocytesUrineMeasurement",
+      "label": "erythrocytesUrineMeasurement",
+      "question": "Quel est le nombre d'érythrocytes dans les urines, en /µl ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/erythrocytesUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].erythrocytesUrineMeasurement[0]"
+    },
+    {
+      "id": "2.31",
+      "name": "erythrocytesVisUrineMeasurement",
+      "label": "erythrocytesVisUrineMeasurement",
+      "question": "Quel est le nombre d'érythrocytes dans les urines par champ (/champs) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/erythrocytesVisUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].erythrocytesVisUrineMeasurement[0]"
+    },
+    {
+      "id": "2.32",
+      "name": "sedimentsUrineChoice",
+      "label": "sedimentsUrineChoice",
+      "question": "Un examen du sédiment urinaire a-t-il été fait ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/sedimentsUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].sedimentsUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.33",
+      "name": "sedimentsUrineMeasurement",
+      "label": "sedimentsUrineMeasurement",
+      "question": "Quel est le résultat du sédiment urinaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/sedimentsUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].sedimentsUrineMeasurement[0]"
+    },
+    {
+      "id": "2.34",
+      "name": "otherUrineChoice",
+      "label": "otherUrineChoice",
+      "question": "D'autres examens des urines ont-ils été faits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherUrineChoice",
+      "acroform_name": "topmostSubform[0].page2[0].otherUrineChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.35",
+      "name": "otherUrineMeasurement",
+      "label": "otherUrineMeasurement",
+      "question": "Quels sont les résultats des autres examens des urines ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherUrineMeasurement",
+      "acroform_name": "topmostSubform[0].page2[0].otherUrineMeasurement[0]"
+    },
+    {
+      "id": "2.36",
+      "name": "drugTreatmentDosage",
+      "label": "drugTreatmentDosage",
+      "question": "Quel est le dosage des médicaments pris par le patient pour son insuffisance rénale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentDosage",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentDosage[0]"
+    },
+    {
+      "id": "2.37",
+      "name": "dialysisTreatmentChoice",
+      "label": "dialysisTreatmentChoice",
+      "question": "Le patient est-il dialysé ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/dialysisTreatmentChoice",
+      "acroform_name": "topmostSubform[0].page2[0].dialysisTreatmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.38",
+      "name": "dialysisTreatmentComplications",
+      "label": "dialysisTreatmentComplications",
+      "question": "Y a-t-il des complications de la dialyse ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/dialysisTreatmentComplications",
+      "acroform_name": "topmostSubform[0].page2[0].dialysisTreatmentComplications[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.39",
+      "name": "otherTreatmentChoice",
+      "label": "otherTreatmentChoice",
+      "question": "Le patient suit-il d'autres traitements au long cours ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherTreatmentChoice",
+      "acroform_name": "topmostSubform[0].page2[0].otherTreatmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.40",
+      "name": "otherTreatmentWhich",
+      "label": "otherTreatmentWhich",
+      "question": "Quels autres traitements au long cours le patient suit-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherTreatmentWhich",
+      "acroform_name": "topmostSubform[0].page2[0].otherTreatmentWhich[0]"
+    },
+    {
+      "id": "2.41",
+      "name": "renalTransplantDate",
+      "label": "renalTransplantDate",
+      "question": "Quelle est la date de la dernière transplantation rénale ? Répondre par le mois et l'année. [format : MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/renalTransplantDate",
+      "acroform_name": "topmostSubform[0].page2[0].renalTransplantDate[0]"
+    },
+    {
+      "id": "2.42",
+      "name": "renalTransplantChoice",
+      "label": "renalTransplantChoice",
+      "question": "Le patient a-t-il eu une transplantation rénale ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/renalTransplantChoice",
+      "acroform_name": "topmostSubform[0].page2[0].renalTransplantChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.43",
+      "name": "livingDonationChoice",
+      "label": "livingDonationChoice",
+      "question": "Le donneur de la transplantation rénale est-il un donneur vivant ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/livingDonationChoice",
+      "acroform_name": "topmostSubform[0].page2[0].livingDonationChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.44",
+      "name": "renalTransplantNumber",
+      "label": "renalTransplantNumber",
+      "question": "Combien de transplantations rénales le patient a-t-il eues ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/renalTransplantNumber",
+      "acroform_name": "topmostSubform[0].page2[0].renalTransplantNumber[0]"
+    },
+    {
+      "id": "2.45",
+      "name": "renalTransplant2BeDate",
+      "label": "renalTransplant2BeDate",
+      "question": "Si une nouvelle transplantation rénale est prévue, quelle est la date prévue ? [format : MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/renalTransplant2BeDate",
+      "acroform_name": "topmostSubform[0].page2[0].renalTransplant2BeDate[0]"
+    },
+    {
+      "id": "2.46",
+      "name": "postopRejectionChoice",
+      "label": "postopRejectionChoice",
+      "question": "Le patient a-t-il eu des crises de rejet après la transplantation ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/postopRejectionChoice",
+      "acroform_name": "topmostSubform[0].page2[0].postopRejectionChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.47",
+      "name": "glomerulonephritisChoice",
+      "label": "glomerulonephritisChoice",
+      "question": "Y a-t-il des signes de rejet chronique ou de glomérulonéphrite du greffon ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/glomerulonephritisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].glomerulonephritisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.48",
+      "name": "glomerulonephritisDate",
+      "label": "glomerulonephritisDate",
+      "question": "À quelle date a eu lieu la dernière biopsie du greffon ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/glomerulonephritisDate",
+      "acroform_name": "topmostSubform[0].page2[0].glomerulonephritisDate[0]"
+    },
+    {
+      "id": "2.49",
+      "name": "glomerulonephritisResults",
+      "label": "glomerulonephritisResults",
+      "question": "Quel est le résultat de la dernière biopsie du greffon ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/glomerulonephritisResults",
+      "acroform_name": "topmostSubform[0].page2[0].glomerulonephritisResults[0]"
+    },
+    {
+      "id": "2.50",
+      "name": "postopRejectionDate",
+      "label": "postopRejectionDate",
+      "question": "À quelle date a eu lieu la dernière crise de rejet ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/postopRejectionDate",
+      "acroform_name": "topmostSubform[0].page2[0].postopRejectionDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.51",
+      "name": "glomerulonephritisComments",
+      "label": "glomerulonephritisComments",
+      "question": "Quels commentaires y a-t-il sur le rejet chronique ou la glomérulonéphrite du greffon ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/glomerulonephritisComments",
+      "acroform_name": "topmostSubform[0].page2[0].glomerulonephritisComments[0]"
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Quelles sont les autres remarques ou commentaires du médecin à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarks",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarks[0]"
+    },
+    {
+      "id": "3.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "3.4",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "3.5",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "3.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.10",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "3.12",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "3.13",
+      "name": "postopSepsisChoice",
+      "label": "postopSepsisChoice",
+      "question": "Le patient a-t-il eu des épisodes d'infection grave ou de sepsis ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/postopSepsisChoice",
+      "acroform_name": "topmostSubform[0].page3[0].postopSepsisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.14",
+      "name": "immunosuppressiveTherapyDate",
+      "label": "immunosuppressiveTherapyDate",
+      "question": "Depuis quelle date le patient prend-il ce traitement immunosuppresseur ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/immunosuppressiveTherapyDate",
+      "acroform_name": "topmostSubform[0].page3[0].immunosuppressiveTherapyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.15",
+      "name": "postopSepsisDate",
+      "label": "postopSepsisDate",
+      "question": "À quelle date a eu lieu le dernier épisode d'infection grave ou de sepsis ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/postopSepsisDate",
+      "acroform_name": "topmostSubform[0].page3[0].postopSepsisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.16",
+      "name": "complicationsOtherWhich",
+      "label": "complicationsOtherWhich",
+      "question": "Quelles autres complications vasculaires rénales le patient a-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/complicationsOtherWhich",
+      "acroform_name": "topmostSubform[0].page3[0].complicationsOtherWhich[0]"
+    },
+    {
+      "id": "3.17",
+      "name": "coronaryHeartDiseaseChoice",
+      "label": "coronaryHeartDiseaseChoice",
+      "question": "Le patient a-t-il une coronaropathie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/coronaryHeartDiseaseChoice",
+      "acroform_name": "topmostSubform[0].page3[0].coronaryHeartDiseaseChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.18",
+      "name": "vascularComplicationsChoice",
+      "label": "vascularComplicationsChoice",
+      "question": "Le patient a-t-il des complications vasculaires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/vascularComplicationsChoice",
+      "acroform_name": "topmostSubform[0].page3[0].vascularComplicationsChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.19",
+      "name": "hypertensionChoice",
+      "label": "hypertensionChoice",
+      "question": "Le patient a-t-il une hypertension ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hypertensionChoice",
+      "acroform_name": "topmostSubform[0].page3[0].hypertensionChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.20",
+      "name": "diabetesMellitusChoice",
+      "label": "diabetesMellitusChoice",
+      "question": "Le patient a-t-il un diabète ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/diabetesMellitusChoice",
+      "acroform_name": "topmostSubform[0].page3[0].diabetesMellitusChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.21",
+      "name": "otherDiseasesChoice",
+      "label": "otherDiseasesChoice",
+      "question": "Le patient a-t-il d'autres maladies ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherDiseasesChoice",
+      "acroform_name": "topmostSubform[0].page3[0].otherDiseasesChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.22",
+      "name": "otherDiseasesResults",
+      "label": "otherDiseasesResults",
+      "question": "Quelles autres maladies le patient a-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherDiseasesResults",
+      "acroform_name": "topmostSubform[0].page3[0].otherDiseasesResults[0]"
+    },
+    {
+      "id": "3.23",
+      "name": "complicationsRenalVesselsChoice",
+      "label": "complicationsRenalVesselsChoice",
+      "question": "Le patient a-t-il des complications vasculaires rénales ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/complicationsRenalVesselsChoice",
+      "acroform_name": "topmostSubform[0].page3[0].complicationsRenalVesselsChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.24",
+      "name": "complicationsStenosisChoice",
+      "label": "complicationsStenosisChoice",
+      "question": "Le patient a-t-il une sténose significative ou une occlusion de l'artère rénale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/complicationsStenosisChoice",
+      "acroform_name": "topmostSubform[0].page3[0].complicationsStenosisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.25",
+      "name": "complicationsOtherChoice",
+      "label": "complicationsOtherChoice",
+      "question": "Le patient a-t-il d'autres complications vasculaires rénales ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/complicationsOtherChoice",
+      "acroform_name": "topmostSubform[0].page3[0].complicationsOtherChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.26",
+      "name": "postopTreatment",
+      "label": "postopTreatment",
+      "question": "Quels traitements ont été donnés pour les épisodes d'infection grave ou de sepsis ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/postopTreatment",
+      "acroform_name": "topmostSubform[0].page3[0].postopTreatment[0]"
+    },
+    {
+      "id": "3.27",
+      "name": "transplantStabilityChoice",
+      "label": "transplantStabilityChoice",
+      "question": "Quelle est la qualité et la stabilité de la fonction du greffon (bonne, suboptimale, diminuée, stable, en voie d'amélioration, en voie de détérioration) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/transplantStabilityChoice",
+      "acroform_name": "topmostSubform[0].page3[0].transplantStabilityChoice[0]"
+    },
+    {
+      "id": "3.28",
+      "name": "recentDialysisChoice",
+      "label": "recentDialysisChoice",
+      "question": "Des dialyses sont-elles à nouveau nécessaires après la transplantation ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/recentDialysisChoice",
+      "acroform_name": "topmostSubform[0].page3[0].recentDialysisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.29",
+      "name": "recentDialysisDate",
+      "label": "recentDialysisDate",
+      "question": "À quelle date des dialyses sont-elles redevenues nécessaires ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/recentDialysisDate",
+      "acroform_name": "topmostSubform[0].page3[0].recentDialysisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.30",
+      "name": "immunosuppressiveTherapyChoice",
+      "label": "immunosuppressiveTherapyChoice",
+      "question": "Le patient suit-il un traitement immunosuppresseur au long cours ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/immunosuppressiveTherapyChoice",
+      "acroform_name": "topmostSubform[0].page3[0].immunosuppressiveTherapyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.31",
+      "name": "immunosuppressiveTherapyResults",
+      "label": "immunosuppressiveTherapyResults",
+      "question": "Quel médicament immunosuppresseur le patient prend-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/immunosuppressiveTherapyResults",
+      "acroform_name": "topmostSubform[0].page3[0].immunosuppressiveTherapyResults[0]"
+    },
+    {
+      "id": "3.32",
+      "name": "immunosuppressiveTherapySideeffects",
+      "label": "immunosuppressiveTherapySideeffects",
+      "question": "Quels effets secondaires le traitement immunosuppresseur a-t-il provoqués ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/immunosuppressiveTherapySideeffects",
+      "acroform_name": "topmostSubform[0].page3[0].immunosuppressiveTherapySideeffects[0]"
+    },
+    {
+      "id": "3.33",
+      "name": "immunosuppressiveComplianceChoice",
+      "label": "immunosuppressiveComplianceChoice",
+      "question": "L'observance du traitement immunosuppresseur est-elle bonne ou mauvaise ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/immunosuppressiveComplianceChoice",
+      "acroform_name": "topmostSubform[0].page3[0].immunosuppressiveComplianceChoice[0]",
+      "type": "choice",
+      "options": [
+        "bonne",
+        "mauvaise"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.34",
+      "name": "immunosuppressiveTherapyNo",
+      "label": "immunosuppressiveTherapyNo",
+      "question": "Si le patient ne suit pas de traitement immunosuppresseur, quelles en sont les raisons ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/immunosuppressiveTherapyNo",
+      "acroform_name": "topmostSubform[0].page3[0].immunosuppressiveTherapyNo[0]"
+    }
+  ]
+}
