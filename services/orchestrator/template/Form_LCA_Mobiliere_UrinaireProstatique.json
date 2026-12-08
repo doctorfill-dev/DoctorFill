@@ -33,10 +33,10 @@
       "id": "1.3",
       "name": "street",
       "label": "street",
-      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
       "required": false,
       "xml_path": "topmostSubform/page1/consumerS1Address/street",
-      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "computed": ""
     },
     {
       "id": "1.4",
@@ -351,7 +351,7 @@
       "type": "choice",
       "options": [
         "non",
-        "présent",
+        "existant",
         "en rémission"
       ],
       "option_values": [
@@ -394,10 +394,10 @@
       "acroform_name": "topmostSubform[0].page1[0].glomerulonephritisThinMembranState[0]",
       "type": "choice",
       "options": [
-        "minime",
-        "léger",
-        "modérée",
-        "sévère"
+        "minces",
+        "légers",
+        "modérés",
+        "sévères"
       ],
       "option_values": [
         "0",
@@ -447,8 +447,8 @@
       "type": "choice",
       "options": [
         "non",
-        "une fois",
-        "plusieurs fois"
+        "unique",
+        "plusieurs épisodes"
       ],
       "option_values": [
         "0",
@@ -476,8 +476,8 @@
       "type": "choice",
       "options": [
         "non",
-        "une fois",
-        "plusieurs fois"
+        "unique",
+        "plusieurs épisodes"
       ],
       "option_values": [
         "0",
@@ -599,7 +599,7 @@
         "non",
         "hypertensive",
         "maligne",
-        "bénigne"
+        "bénigne ou sénile"
       ],
       "option_values": [
         "0",
@@ -674,8 +674,8 @@
       "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
@@ -710,8 +710,8 @@
       "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
@@ -728,8 +728,8 @@
       "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
@@ -967,7 +967,7 @@
       "type": "choice",
       "options": [
         "chronique",
-        "aigu"
+        "aiguë"
       ],
       "option_values": [
         "0",
@@ -1017,8 +1017,8 @@
       "acroform_name": "topmostSubform[0].page2[0].renalStenosisLesionsState[0]",
       "type": "choice",
       "options": [
-        "unilatéral",
-        "bilatéral"
+        "unilatérale",
+        "bilatérale"
       ],
       "option_values": [
         "0",
@@ -1050,8 +1050,8 @@
       "acroform_name": "topmostSubform[0].page2[0].renalStenosisDysplasiaState[0]",
       "type": "choice",
       "options": [
-        "unilatéral",
-        "bilatéral"
+        "unilatérale",
+        "bilatérale"
       ],
       "option_values": [
         "0",
@@ -1122,8 +1122,8 @@
       "acroform_name": "topmostSubform[0].page2[0].hydronephrosisState[0]",
       "type": "choice",
       "options": [
-        "unilatéral",
-        "bilatéral"
+        "unilatérale",
+        "bilatérale"
       ],
       "option_values": [
         "0",
@@ -1257,8 +1257,8 @@
       "acroform_name": "topmostSubform[0].page2[0].renalCystOccurrenceChoice[0]",
       "type": "choice",
       "options": [
-        "unique",
-        "plusieurs fois"
+        "solitaire",
+        "multiples"
       ],
       "option_values": [
         "0",
@@ -1570,7 +1570,7 @@
       "type": "choice",
       "options": [
         "chronique",
-        "aigu"
+        "aiguë"
       ],
       "option_values": [
         "0",
@@ -1693,7 +1693,7 @@
       "id": "3.29",
       "name": "proteineUrineMeasurement",
       "label": "proteineUrineMeasurement",
-      "question": "Quelle est la valeur du taux de protéines dans les urines du patient ? Répondre par le nombre seul, en mg/l.",
+      "question": "Quelle est la valeur du taux de protéines dans les urines du patient ? Indiquer la valeur avec l'unité utilisée dans le dossier.",
       "required": false,
       "xml_path": "topmostSubform/page3/proteineUrineMeasurement",
       "acroform_name": "topmostSubform[0].page3[0].proteineUrineMeasurement[0]"
@@ -1717,7 +1717,7 @@
       "id": "3.31",
       "name": "albumineUrineMeasurement",
       "label": "albumineUrineMeasurement",
-      "question": "Quelle est la valeur du taux d'albumine dans les urines du patient ? Répondre par le nombre seul, en mg/l.",
+      "question": "Quelle est la valeur du taux d'albumine dans les urines du patient ? Indiquer la valeur avec l'unité utilisée dans le dossier.",
       "required": false,
       "xml_path": "topmostSubform/page3/albumineUrineMeasurement",
       "acroform_name": "topmostSubform[0].page3[0].albumineUrineMeasurement[0]"
@@ -1796,8 +1796,8 @@
       "type": "choice",
       "options": [
         "négatif",
-        "positif (+)",
-        "positif (++)"
+        "+",
+        "++ ou plus"
       ],
       "option_values": [
         "0",
@@ -1833,7 +1833,7 @@
       "id": "3.40",
       "name": "leucocytesBloodMeasurement",
       "label": "leucocytesBloodMeasurement",
-      "question": "Quelle est la valeur du taux de leucocytes dans le sang du patient ? Répondre par le nombre seul, en g/l.",
+      "question": "Quelle est la valeur du taux de leucocytes dans le sang du patient ? Indiquer la valeur avec l'unité utilisée dans le dossier.",
       "required": false,
       "xml_path": "topmostSubform/page3/leucocytesBloodMeasurement",
       "acroform_name": "topmostSubform[0].page3[0].leucocytesBloodMeasurement[0]"
@@ -1857,7 +1857,7 @@
       "id": "3.42",
       "name": "hemoglobinBloodMeasurement",
       "label": "hemoglobinBloodMeasurement",
-      "question": "Quelle est la valeur du taux d'hémoglobine dans le sang du patient ? Répondre par le nombre seul, en g/l.",
+      "question": "Quelle est la valeur du taux d'hémoglobine dans le sang du patient ? Indiquer la valeur avec l'unité utilisée dans le dossier.",
       "required": false,
       "xml_path": "topmostSubform/page3/hemoglobinBloodMeasurement",
       "acroform_name": "topmostSubform[0].page3[0].hemoglobinBloodMeasurement[0]"

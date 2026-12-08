@@ -426,8 +426,8 @@
       "acroform_name": "topmostSubform[0].page2[0].therapySuccess[0]",
       "type": "choice",
       "options": [
-        "après 6 mois",
-        "après 12 mois"
+        "après 24 semaines",
+        "tous les ans"
       ],
       "option_values": [
         "0",
@@ -444,8 +444,8 @@
       "acroform_name": "topmostSubform[0].page2[0].exacerbationReduction[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "ne s’applique pas",
+        "s’applique"
       ],
       "option_values": [
         "0",

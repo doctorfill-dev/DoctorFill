@@ -245,16 +245,7 @@
       "question": "S'agit-il d'un début du traitement par Camzyos ou d'une continuation du traitement (réponse au traitement) ? Répondre par « Début du traitement » ou « Continuation du traitement ».",
       "required": false,
       "xml_path": "topmostSubform/page1/therapyType",
-      "acroform_name": "topmostSubform[0].page1[0].therapyType[0]",
-      "type": "choice",
-      "options": [
-        "début du traitement",
-        "poursuite du traitement"
-      ],
-      "option_values": [
-        "0",
-        "1"
-      ]
+      "acroform_name": "topmostSubform[0].page1[0].therapyType[0]"
     },
     {
       "id": "1.13",

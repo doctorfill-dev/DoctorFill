@@ -33,10 +33,10 @@
       "id": "1.3",
       "name": "street",
       "label": "street",
-      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
       "required": false,
       "xml_path": "topmostSubform/page1/consumerS1Address/street",
-      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "computed": ""
     },
     {
       "id": "1.4",
@@ -580,7 +580,7 @@
       "acroform_name": "topmostSubform[0].page1[0].boneMarrowTransplantType[0]",
       "type": "choice",
       "options": [
-        "allogène",
+        "allogénique",
         "autologue"
       ],
       "option_values": [

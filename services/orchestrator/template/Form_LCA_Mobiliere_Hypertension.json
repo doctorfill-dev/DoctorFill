@@ -33,10 +33,10 @@
       "id": "1.3",
       "name": "street",
       "label": "street",
-      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
       "required": false,
       "xml_path": "topmostSubform/page1/consumerS1Address/street",
-      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "computed": ""
     },
     {
       "id": "1.4",
@@ -221,8 +221,8 @@
       "acroform_name": "topmostSubform[0].page1[0].hypertensionTypeChoice[0]",
       "type": "choice",
       "options": [
-        "moins de 2 jours par semaine",
-        "plus de 2 jours par semaine"
+        "primaire",
+        "secondaire"
       ],
       "option_values": [
         "0",
@@ -422,8 +422,8 @@
       "acroform_name": "topmostSubform[0].page1[0].treatmentChoice[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
@@ -478,8 +478,8 @@
       "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
@@ -532,8 +532,8 @@
       "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
@@ -563,11 +563,11 @@
       "acroform_name": "topmostSubform[0].page2[0].cardiovascularDiseasesType[0]",
       "type": "choice",
       "options": [
-        "maladie coronarienne",
-        "maladie cérébrovasculaire",
-        "artériopathie oblitérante périphérique",
-        "sténose carotidienne",
-        "autre maladie"
+        "Maladie coronarienne",
+        "Maladie cérébrovasculaire",
+        "Artériopathie périphérique",
+        "Sténose carotidienne",
+        "Autres:"
       ],
       "option_values": [
         "0",
@@ -662,8 +662,8 @@
       "acroform_name": "topmostSubform[0].page2[0].cardiovascularDiseasesChoice[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
@@ -716,8 +716,8 @@
       "acroform_name": "topmostSubform[0].page2[0].dyslipidaemiaChoice[0]",
       "type": "choice",
       "options": [
-        "léger",
-        "moyen"
+        "non",
+        "oui"
       ],
       "option_values": [
         "0",
@@ -761,8 +761,8 @@
       "acroform_name": "topmostSubform[0].page2[0].diabetesChoice[0]",
       "type": "choice",
       "options": [
-        "léger",
-        "moyen"
+        "non",
+        "oui"
       ],
       "option_values": [
         "0",
@@ -779,12 +779,12 @@
       "acroform_name": "topmostSubform[0].page2[0].diabetesTypeChoice[0]",
       "type": "choice",
       "options": [
-        "diabète de type 1",
-        "diabète de type 2",
-        "hyperglycémie",
+        "type 1",
+        "type 2",
+        "hyperglycémie modérée à jeun",
         "diabète gestationnel",
         "prédiabète",
-        "autre diabète"
+        "autre types de diabète (MODY, secondaires, etc.)"
       ],
       "option_values": [
         "0",
@@ -863,8 +863,8 @@
       "acroform_name": "topmostSubform[0].page2[0].diabetesComplianceChoice[0]",
       "type": "choice",
       "options": [
-        "léger",
-        "moyen"
+        "non",
+        "oui"
       ],
       "option_values": [
         "0",
@@ -900,8 +900,8 @@
       "acroform_name": "topmostSubform[0].page2[0].proteinMeasurementChoice[0]",
       "type": "choice",
       "options": [
-        "léger",
-        "moyen"
+        "non",
+        "oui"
       ],
       "option_values": [
         "0",
@@ -919,9 +919,9 @@
       "type": "choice",
       "options": [
         "négatif",
-        "positif (+)",
-        "positif (++)",
-        "positif (+++)"
+        "1+",
+        "2+",
+        "3+"
       ],
       "option_values": [
         "0",
@@ -1164,9 +1164,9 @@
       "acroform_name": "topmostSubform[0].page3[0].nephropathyChoice[0]",
       "type": "choice",
       "options": [
-        "léger",
-        "moyen",
-        "sévère"
+        "non",
+        "oui",
+        "inconnu"
       ],
       "option_values": [
         "0",
@@ -1222,9 +1222,9 @@
       "acroform_name": "topmostSubform[0].page3[0].retinopathyChoice[0]",
       "type": "choice",
       "options": [
-        "léger",
-        "moyen",
-        "sévère"
+        "non",
+        "oui",
+        "inconnu"
       ],
       "option_values": [
         "0",
@@ -1242,9 +1242,9 @@
       "acroform_name": "topmostSubform[0].page3[0].neuropathyChoice[0]",
       "type": "choice",
       "options": [
-        "léger",
-        "moyen",
-        "sévère"
+        "non",
+        "oui",
+        "inconnu"
       ],
       "option_values": [
         "0",
@@ -1262,8 +1262,8 @@
       "acroform_name": "topmostSubform[0].page3[0].retinopathyType[0]",
       "type": "choice",
       "options": [
-        "débutante",
-        "proliférante"
+        "débutante (microanévrysmes, exsudats)",
+        "proliférante (hémorragie)"
       ],
       "option_values": [
         "0",
@@ -1277,7 +1277,18 @@
       "question": "La neuropathie du patient est-elle périphérique sensitive, autonome ou cardiovasculaire (y compris hypotension orthostatique) ?",
       "required": false,
       "xml_path": "topmostSubform/page3/neuropathyType",
-      "acroform_name": "topmostSubform[0].page3[0].neuropathyType[0]"
+      "acroform_name": "topmostSubform[0].page3[0].neuropathyType[0]",
+      "type": "choice",
+      "options": [
+        "périphérique sensitive",
+        "autonome",
+        "cardiovasculaire y compris hypotension orthostatique"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
     },
     {
       "id": "3.31",
@@ -1289,8 +1300,8 @@
       "acroform_name": "topmostSubform[0].page3[0].otherComplicationChoice[0]",
       "type": "choice",
       "options": [
-        "léger",
-        "moyen"
+        "non",
+        "oui"
       ],
       "option_values": [
         "0",
@@ -1307,8 +1318,8 @@
       "acroform_name": "topmostSubform[0].page3[0].familyAnamesisChoice[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "négative",
+        "positive"
       ],
       "option_values": [
         "0",

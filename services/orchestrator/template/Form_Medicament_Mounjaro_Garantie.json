@@ -915,7 +915,16 @@
       "question": "Le suivi diététique est-il assuré par un·e diététicien·ne au centre ou en externe ? Répondre par « au centre » ou « en externe ».",
       "required": false,
       "xml_path": "topmostSubform/page2/ask4Nutritionist",
-      "acroform_name": "topmostSubform[0].page2[0].ask4Nutritionist[0]"
+      "acroform_name": "topmostSubform[0].page2[0].ask4Nutritionist[0]",
+      "type": "choice",
+      "options": [
+        "au centre",
+        "en externe, nom du/de la diététicien·ne externe:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
     },
     {
       "id": "2.21",
@@ -936,8 +945,8 @@
       "acroform_name": "topmostSubform[0].page2[0].isPsychiatricNet[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
@@ -954,8 +963,8 @@
       "acroform_name": "topmostSubform[0].page2[0].isPhysiotherapyNet[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
@@ -972,8 +981,8 @@
       "acroform_name": "topmostSubform[0].page2[0].treatmentMin300[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
@@ -999,8 +1008,8 @@
       "acroform_name": "topmostSubform[0].page2[0].smobAcknowledged[0]",
       "type": "choice",
       "options": [
-        "non",
-        "oui"
+        "Non",
+        "Oui"
       ],
       "option_values": [
         "0",
