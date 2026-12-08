@@ -1,0 +1,1082 @@
+{
+  "_generated_from": "medforms.40.50.20.5060_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5060_fr",
+  "_title": "Questionnaire Epilepsie",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.20",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.21",
+      "name": "focalTypeChoice",
+      "label": "focalTypeChoice",
+      "question": "L'épilepsie focale du patient est-elle faite de crises partielles simples ou de crises partielles complexes ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/focalTypeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].focalTypeChoice[0]",
+      "type": "choice",
+      "options": [
+        "Crises partielles simples",
+        "Crises partielles complexes"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.22",
+      "name": "otherEpilepsyTypes",
+      "label": "otherEpilepsyTypes",
+      "question": "De quel autre type d'épilepsie s'agit-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherEpilepsyTypes",
+      "acroform_name": "topmostSubform[0].page1[0].otherEpilepsyTypes[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "epilepsyDiagnosisDate",
+      "label": "epilepsyDiagnosisDate",
+      "question": "À quelle date l'épilepsie a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/epilepsyDiagnosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].epilepsyDiagnosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.24",
+      "name": "epilepsyReason",
+      "label": "epilepsyReason",
+      "question": "Quelle est la cause de l'épilepsie du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/epilepsyReason",
+      "acroform_name": "topmostSubform[0].page1[0].epilepsyReason[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "secondaryEpilepsyChoice",
+      "label": "secondaryEpilepsyChoice",
+      "question": "Le patient a-t-il une épilepsie cryptogénique ou secondaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/secondaryEpilepsyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].secondaryEpilepsyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.26",
+      "name": "ideopathicEpilepsyChoice",
+      "label": "ideopathicEpilepsyChoice",
+      "question": "Le patient a-t-il une épilepsie idiopathique généralisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ideopathicEpilepsyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ideopathicEpilepsyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.27",
+      "name": "absencesChoice",
+      "label": "absencesChoice",
+      "question": "Le patient a-t-il des absences typiques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/absencesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].absencesChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.28",
+      "name": "generalizedAttacksChoice",
+      "label": "generalizedAttacksChoice",
+      "question": "Le patient a-t-il des crises motrices généralisées ou myocloniques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/generalizedAttacksChoice",
+      "acroform_name": "topmostSubform[0].page1[0].generalizedAttacksChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.29",
+      "name": "statusEpilepticusChoice",
+      "label": "statusEpilepticusChoice",
+      "question": "Le patient a-t-il eu un mal épileptique (état de mal) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statusEpilepticusChoice",
+      "acroform_name": "topmostSubform[0].page1[0].statusEpilepticusChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.30",
+      "name": "statusEpilepticusAttacks",
+      "label": "statusEpilepticusAttacks",
+      "question": "Combien d'épisodes de mal épileptique le patient a-t-il eus ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statusEpilepticusAttacks",
+      "acroform_name": "topmostSubform[0].page1[0].statusEpilepticusAttacks[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "myoclonicAttacksChoice",
+      "label": "myoclonicAttacksChoice",
+      "question": "L'épilepsie du patient comporte-t-elle des crises myocloniques ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/myoclonicAttacksChoice",
+      "acroform_name": "topmostSubform[0].page1[0].myoclonicAttacksChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.32",
+      "name": "focalEpilepsyChoice",
+      "label": "focalEpilepsyChoice",
+      "question": "Le patient a-t-il une épilepsie focale (partielle) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/focalEpilepsyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].focalEpilepsyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.33",
+      "name": "otherIdiopathicEpilepsyChoice",
+      "label": "otherIdiopathicEpilepsyChoice",
+      "question": "Le patient a-t-il un autre type d'épilepsie idiopathique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherIdiopathicEpilepsyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].otherIdiopathicEpilepsyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.34",
+      "name": "feverChoice",
+      "label": "feverChoice",
+      "question": "Le patient a-t-il des convulsions fébriles ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/feverChoice",
+      "acroform_name": "topmostSubform[0].page1[0].feverChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.35",
+      "name": "nigthlyAttacksChoice",
+      "label": "nigthlyAttacksChoice",
+      "question": "Le patient a-t-il des crises nocturnes ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nigthlyAttacksChoice",
+      "acroform_name": "topmostSubform[0].page1[0].nigthlyAttacksChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.36",
+      "name": "reflexAttacksChoice",
+      "label": "reflexAttacksChoice",
+      "question": "Le patient a-t-il des crises réflexes ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reflexAttacksChoice",
+      "acroform_name": "topmostSubform[0].page1[0].reflexAttacksChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.37",
+      "name": "otherEpilepsyChoice",
+      "label": "otherEpilepsyChoice",
+      "question": "Le patient a-t-il un autre type d'épilepsie (autres) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherEpilepsyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].otherEpilepsyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.38",
+      "name": "tumorChoice",
+      "label": "tumorChoice",
+      "question": "L'épilepsie du patient est-elle d'origine tumorale ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/tumorChoice",
+      "acroform_name": "topmostSubform[0].page1[0].tumorChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.39",
+      "name": "lastConsultationDate",
+      "label": "lastConsultationDate",
+      "question": "À quelle date a eu lieu la dernière consultation du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastConsultationDate",
+      "acroform_name": "topmostSubform[0].page1[0].lastConsultationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.40",
+      "name": "tumorData",
+      "label": "tumorData",
+      "question": "Quelles précisions y a-t-il sur l'origine tumorale de l'épilepsie du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/tumorData",
+      "acroform_name": "topmostSubform[0].page1[0].tumorData[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "cerebralMalformationsChoice",
+      "label": "cerebralMalformationsChoice",
+      "question": "Le patient a-t-il des lésions vasculaires intracrâniennes ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cerebralMalformationsChoice",
+      "acroform_name": "topmostSubform[0].page1[0].cerebralMalformationsChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.42",
+      "name": "cerebralMalformationsData",
+      "label": "cerebralMalformationsData",
+      "question": "Quelles précisions y a-t-il sur les lésions vasculaires intracrâniennes du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cerebralMalformationsData",
+      "acroform_name": "topmostSubform[0].page1[0].cerebralMalformationsData[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient en kg ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la valeur systolique (la plus haute) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la valeur diastolique (la plus basse) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.48",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la tension artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.49",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient est-il fumeur actuellement ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.50",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Si le patient ne fume pas, laisser vide.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour ? Répondre par le nombre seul (cigarettes ou unités par jour).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.52",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il la cigarette électronique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.53",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.54",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "mentalDisorderChoice",
+      "label": "mentalDisorderChoice",
+      "question": "Le patient présente-t-il des signes de troubles mentaux ou un retard intellectuel ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/mentalDisorderChoice",
+      "acroform_name": "topmostSubform[0].page2[0].mentalDisorderChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.2",
+      "name": "treatmentChoice",
+      "label": "treatmentChoice",
+      "question": "Le patient suit-il un traitement pour son épilepsie ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentChoice",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.3",
+      "name": "whichTreatment",
+      "label": "whichTreatment",
+      "question": "Quel traitement le patient suit-il pour son épilepsie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/whichTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].whichTreatment[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "treatmentBeginDate",
+      "label": "treatmentBeginDate",
+      "question": "À quelle date le traitement de l'épilepsie a-t-il débuté ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentBeginDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentBeginDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.5",
+      "name": "lastAttackDate",
+      "label": "lastAttackDate",
+      "question": "À quelle date a eu lieu la dernière crise d'épilepsie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lastAttackDate",
+      "acroform_name": "topmostSubform[0].page2[0].lastAttackDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.6",
+      "name": "behaviorChangesChoice",
+      "label": "behaviorChangesChoice",
+      "question": "Le patient présente-t-il des changements de comportement ou de personnalité ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/behaviorChangesChoice",
+      "acroform_name": "topmostSubform[0].page2[0].behaviorChangesChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.7",
+      "name": "numAttacksPerYear",
+      "label": "numAttacksPerYear",
+      "question": "Combien de crises d'épilepsie le patient a-t-il par an ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/numAttacksPerYear",
+      "acroform_name": "topmostSubform[0].page2[0].numAttacksPerYear[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "hospitalizationByAttackChoice",
+      "label": "hospitalizationByAttackChoice",
+      "question": "Le patient a-t-il été hospitalisé pour un mal épileptique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalizationByAttackChoice",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalizationByAttackChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.9",
+      "name": "hospitalizationByAttackDate",
+      "label": "hospitalizationByAttackDate",
+      "question": "À quelle date le patient a-t-il été hospitalisé pour un mal épileptique ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalizationByAttackDate",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalizationByAttackDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.10",
+      "name": "treatmentComplianceReason",
+      "label": "treatmentComplianceReason",
+      "question": "Si le patient ne suit pas bien son traitement, quelle en est la raison ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentComplianceReason",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentComplianceReason[0]"
+    },
+    {
+      "id": "2.11",
+      "name": "treatmentEndDate",
+      "label": "treatmentEndDate",
+      "question": "À quelle date le traitement s'est-il terminé ou doit-il se terminer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentEndDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentEndDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.12",
+      "name": "treatmentComplianceChoice",
+      "label": "treatmentComplianceChoice",
+      "question": "Le patient suit-il bien son traitement de l'épilepsie (compliance) ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentComplianceChoice",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentComplianceChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.13",
+      "name": "behaviorChangesReason",
+      "label": "behaviorChangesReason",
+      "question": "Quels changements de comportement ou de personnalité le patient présente-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/behaviorChangesReason",
+      "acroform_name": "topmostSubform[0].page2[0].behaviorChangesReason[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "mentalDisorderReason",
+      "label": "mentalDisorderReason",
+      "question": "Quels signes de troubles mentaux ou de retard intellectuel le patient présente-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/mentalDisorderReason",
+      "acroform_name": "topmostSubform[0].page2[0].mentalDisorderReason[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "dailyAlcoholChoice",
+      "label": "dailyAlcoholChoice",
+      "question": "Le patient consomme-t-il quotidiennement des boissons alcoolisées ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/dailyAlcoholChoice",
+      "acroform_name": "topmostSubform[0].page2[0].dailyAlcoholChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.16",
+      "name": "whichAlcoholReason",
+      "label": "whichAlcoholReason",
+      "question": "Quelles boissons alcoolisées le patient consomme-t-il quotidiennement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/whichAlcoholReason",
+      "acroform_name": "topmostSubform[0].page2[0].whichAlcoholReason[0]"
+    },
+    {
+      "id": "2.17",
+      "name": "numAlcoholPerDay",
+      "label": "numAlcoholPerDay",
+      "question": "Quelle quantité de boissons alcoolisées le patient consomme-t-il par jour, en dl ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/numAlcoholPerDay",
+      "acroform_name": "topmostSubform[0].page2[0].numAlcoholPerDay[0]"
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Quelles sont les autres remarques ou commentaires du médecin à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarks",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarks[0]"
+    },
+    {
+      "id": "3.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "3.4",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "3.5",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "3.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.10",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "3.12",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "3.13",
+      "name": "otherInfluencingFactors",
+      "label": "otherInfluencingFactors",
+      "question": "Quels autres facteurs (profession, sport, loisirs, environnement) peuvent influencer le pronostic de l'épilepsie du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherInfluencingFactors",
+      "acroform_name": "topmostSubform[0].page3[0].otherInfluencingFactors[0]"
+    },
+    {
+      "id": "3.14",
+      "name": "cannabisUseChoice",
+      "label": "cannabisUseChoice",
+      "question": "Le patient consomme-t-il du cannabis thérapeutique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/cannabisUseChoice",
+      "acroform_name": "topmostSubform[0].page3[0].cannabisUseChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.15",
+      "name": "canabisRecipeChoice",
+      "label": "canabisRecipeChoice",
+      "question": "Le patient a-t-il une prescription valide pour le cannabis thérapeutique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/canabisRecipeChoice",
+      "acroform_name": "topmostSubform[0].page3[0].canabisRecipeChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.16",
+      "name": "usedMeasurements",
+      "label": "usedMeasurements",
+      "question": "Quels produits de cannabis thérapeutique le patient utilise-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/usedMeasurements",
+      "acroform_name": "topmostSubform[0].page3[0].usedMeasurements[0]"
+    },
+    {
+      "id": "3.17",
+      "name": "numCanabisPerWeek",
+      "label": "numCanabisPerWeek",
+      "question": "Combien de fois par semaine le patient consomme-t-il du cannabis thérapeutique ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/numCanabisPerWeek",
+      "acroform_name": "topmostSubform[0].page3[0].numCanabisPerWeek[0]"
+    },
+    {
+      "id": "3.18",
+      "name": "frequencyCanabisPerWeek",
+      "label": "frequencyCanabisPerWeek",
+      "question": "Quelle quantité de cannabis thérapeutique le patient consomme-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/frequencyCanabisPerWeek",
+      "acroform_name": "topmostSubform[0].page3[0].frequencyCanabisPerWeek[0]"
+    },
+    {
+      "id": "3.19",
+      "name": "usedMeasurementsChoice",
+      "label": "usedMeasurementsChoice",
+      "question": "Des examens (électroencéphalogramme, tomodensitométrie, IRM, etc.) ont-ils été pratiqués ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/usedMeasurementsChoice",
+      "acroform_name": "topmostSubform[0].page3[0].usedMeasurementsChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.20",
+      "name": "usedMeasurementsDate",
+      "label": "usedMeasurementsDate",
+      "question": "À quelle date ces examens ont-ils été pratiqués ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/usedMeasurementsDate",
+      "acroform_name": "topmostSubform[0].page3[0].usedMeasurementsDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.21",
+      "name": "usedMeasurementsResults",
+      "label": "usedMeasurementsResults",
+      "question": "Quels sont les résultats de ces examens (électroencéphalogramme, tomodensitométrie, IRM, etc.) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/usedMeasurementsResults",
+      "acroform_name": "topmostSubform[0].page3[0].usedMeasurementsResults[0]"
+    }
+  ]
+}

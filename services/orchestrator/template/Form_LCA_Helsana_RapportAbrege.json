@@ -1,0 +1,708 @@
+{
+  "_generated_from": "medforms.40.50.50.5010_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.50.5010_fr",
+  "_title": "Rapport médical abrégé",
+  "_category": "LCA / Helsana",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Helsana Versicherung AG"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "preset": "Zürichstrasse 130"
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "8600"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Dübendorf"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "berichte@helsana.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003002775"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003002775#@##@##@##@##@#company#@#Helsana Versicherung AG#@##@##@##@##@#8600#@#Dübendorf#@##@##@##@##@##@##@##@#berichte@helsana.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[1]"
+    },
+    {
+      "id": "1.18",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.20",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].departmentName[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "employmentType",
+      "label": "employmentType",
+      "question": "La profession exercée par la personne assurée est-elle plutôt intellectuelle ou physique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employmentType",
+      "acroform_name": "topmostSubform[0].page1[0].employmentType[0]",
+      "type": "choice",
+      "options": [
+        "intellectuelle",
+        "physique"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.30",
+      "name": "reason",
+      "label": "reason",
+      "question": "Quel est le motif de ce rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reason",
+      "acroform_name": "topmostSubform[0].page1[0].reason[0]",
+      "type": "choice",
+      "options": [
+        "Maladie",
+        "Accident",
+        "Grossesse"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "1.31",
+      "name": "pregnancyDueDate",
+      "label": "pregnancyDueDate",
+      "question": "Quelle est la date prévue de l'accouchement ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/pregnancyDueDate",
+      "acroform_name": "topmostSubform[0].page1[0].pregnancyDueDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.32",
+      "name": "diagnosis",
+      "label": "diagnosis",
+      "question": "Quel est le diagnostic posé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosis[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "otherDoctorsChoice",
+      "label": "otherDoctorsChoice",
+      "question": "D'autres médecins sont-ils impliqués dans la prise en charge de la personne assurée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherDoctorsChoice",
+      "acroform_name": "topmostSubform[0].page1[0].otherDoctorsChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui, nom, adresse, spécialité et, si disponibles, leurs rapports médicaux"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.34",
+      "name": "otherDoctors",
+      "label": "otherDoctors",
+      "question": "Quels sont le nom, l'adresse et la spécialité des autres médecins impliqués dans la prise en charge de la personne assurée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherDoctors",
+      "acroform_name": "topmostSubform[0].page1[0].otherDoctors[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "hospitalisation",
+      "label": "hospitalisation",
+      "question": "La personne assurée est-elle ou sera-t-elle hospitalisée, et sous quelle forme (opération, stationnaire, partiellement stationnaire, non) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalisation",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalisation[0]",
+      "type": "choice",
+      "options": [
+        "opération",
+        "stationnaire",
+        "partiellement stationnaire",
+        "non"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.36",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].departmentName[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].street[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].city[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].email[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'hôpital ou de la clinique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalS1Address[0].input[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "hospitalizationDate",
+      "label": "hospitalizationDate",
+      "question": "À quelle date l'hospitalisation de la personne assurée a-t-elle lieu ou est-elle prévue ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hospitalizationDate",
+      "acroform_name": "topmostSubform[0].page1[0].hospitalizationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.46",
+      "name": "returnedToWorkDate",
+      "label": "returnedToWorkDate",
+      "question": "À quelle date la capacité de travail de la personne assurée est-elle déjà acquise (reprise déjà effectuée) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/returnedToWorkDate",
+      "acroform_name": "topmostSubform[0].page1[0].returnedToWorkDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.47",
+      "name": "returnToWork",
+      "label": "returnToWork",
+      "question": "Quelle est la prévision de durée de l'incapacité de travail de la personne assurée (déjà terminée, 0 à 2 mois, 2 à 4 mois, 4 à 6 mois, plus de 6 mois) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/returnToWork",
+      "acroform_name": "topmostSubform[0].page1[0].returnToWork[0]",
+      "type": "choice",
+      "options": [
+        "déjà acquise au",
+        "dans 0 – 2 mois",
+        "dans 2 – 4 mois",
+        "dans 4 – 6 mois",
+        "dans > 6 mois"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "1.48",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page1[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "icd10Code",
+      "label": "icd10Code",
+      "question": "Quel est le code de diagnostic ICD-10 justifiant l'incapacité de travail de la personne assurée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/icd10Code",
+      "acroform_name": "topmostSubform[0].page1[0].icd10Code[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "startWorkingDate",
+      "label": "startWorkingDate",
+      "question": "À partir de quelle date la reprise du travail est-elle prévue, à temps partiel (activité actuelle) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/startWorkingDate",
+      "acroform_name": "topmostSubform[0].page1[0].startWorkingDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.52",
+      "name": "workingHoursPerDay",
+      "label": "workingHoursPerDay",
+      "question": "Pour la reprise du travail prévue, à raison de combien d'heures par jour la personne assurée reprendra-t-elle ? Répondre par le nombre seul (heures par jour).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/workingHoursPerDay",
+      "acroform_name": "topmostSubform[0].page1[0].workingHoursPerDay[0]"
+    },
+    {
+      "id": "1.53",
+      "name": "fromUnemployabilityDate",
+      "label": "fromUnemployabilityDate",
+      "question": "À partir de quelle date l'incapacité de travail de la 1re ligne du tableau commence-t-elle (« Incapacité de travail du ») ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fromUnemployabilityDate",
+      "acroform_name": "topmostSubform[0].page1[0].fromUnemployabilityDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.54",
+      "name": "toUnemployabilityDate",
+      "label": "toUnemployabilityDate",
+      "question": "Jusqu'à quelle date l'incapacité de travail de la 1re ligne du tableau dure-t-elle (« Incapacité de travail au ») ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/toUnemployabilityDate",
+      "acroform_name": "topmostSubform[0].page1[0].toUnemployabilityDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.55",
+      "name": "percentageUnemployability",
+      "label": "percentageUnemployability",
+      "question": "Quel est le taux d'incapacité de travail (IdT) en pour cent de la 1re ligne du tableau ? Répondre par le nombre seul (%).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/percentageUnemployability",
+      "acroform_name": "topmostSubform[0].page1[0].percentageUnemployability[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "percentageResilience",
+      "label": "percentageResilience",
+      "question": "Quelle charge de travail raisonnablement exigible, en pour cent de la charge habituelle, est retenue pour la 1re ligne du tableau ? Répondre par le nombre seul (%).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/percentageResilience",
+      "acroform_name": "topmostSubform[0].page1[0].percentageResilience[0]",
+      "type": "int"
+    },
+    {
+      "id": "1.57",
+      "name": "percentageAttendance",
+      "label": "percentageAttendance",
+      "question": "Quelle présence raisonnablement exigible dans l'entreprise, en heures par jour, est retenue pour la 1re ligne du tableau ? Répondre par le nombre seul (heures par jour).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/percentageAttendance",
+      "acroform_name": "topmostSubform[0].page1[0].percentageAttendance[0]"
+    },
+    {
+      "id": "1.58",
+      "name": "returnToWorkDate",
+      "label": "returnToWorkDate",
+      "question": "À quelle date la reprise du travail est-elle prévue ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/returnToWorkDate",
+      "acroform_name": "topmostSubform[0].page1[0].returnToWorkDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.9",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.10",
+      "name": "remarks",
+      "label": "remarks",
+      "question": "Quelles remarques complémentaires le médecin souhaite-t-il ajouter à ce rapport médical abrégé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/remarks",
+      "acroform_name": "topmostSubform[0].page2[0].remarks[0]"
+    }
+  ]
+}

@@ -1,0 +1,1262 @@
+{
+  "_generated_from": "medforms.50.10.110.5020_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.50.10.110.5020_fr",
+  "_title": "Passage au traitement sous Mounjaro",
+  "_category": "CH / EliLilly",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "isTherapyChange",
+      "label": "isTherapyChange",
+      "question": "S'agit-il d'une demande de garantie de prise en charge de Mounjaro pour un passage d'un agoniste du récepteur du GLP-1 (Wegovy ou Saxenda) utilisé pour la réduction du poids ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isTherapyChange",
+      "acroform_name": "topmostSubform[0].page1[0].isTherapyChange[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.2",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.5",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.7",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.8",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.9",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "insuredID",
+      "label": "insuredID",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "KVG",
+        "VVG",
+        "UVG",
+        "IVG",
+        "MVG",
+        "ORG"
+      ],
+      "preset": "KVG"
+    },
+    {
+      "id": "1.18",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.20",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "institution",
+      "label": "institution",
+      "question": "Quel est le nom de l'institution du médecin prescripteur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/institution",
+      "acroform_name": "topmostSubform[0].page1[0].institution[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "isEndocrinologist",
+      "label": "isEndocrinologist",
+      "question": "Le médecin prescripteur est-il spécialiste FMH en endocrinologie/diabétologie et traite-t-il au moins 100 patients atteints d'obésité par période de 12 mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isEndocrinologist",
+      "acroform_name": "topmostSubform[0].page1[0].isEndocrinologist[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.32",
+      "name": "isAdipositasSpecialist",
+      "label": "isAdipositasSpecialist",
+      "question": "Le médecin prescripteur exerce-t-il dans un centre d'obésité remplissant les critères de la limitation ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isAdipositasSpecialist",
+      "acroform_name": "topmostSubform[0].page1[0].isAdipositasSpecialist[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.33",
+      "name": "adipositasCenter",
+      "label": "adipositasCenter",
+      "question": "Quel est le nom du centre de l'obésité ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/adipositasCenter",
+      "acroform_name": "topmostSubform[0].page1[0].adipositasCenter[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "adipositasCenter1MDName",
+      "label": "adipositasCenter1MDName",
+      "question": "Quel est le nom du médecin responsable du centre de l'obésité ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/adipositasCenter1MDName",
+      "acroform_name": "topmostSubform[0].page1[0].adipositasCenter1MDName[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "adipositasCenter1MDGLN",
+      "label": "adipositasCenter1MDGLN",
+      "question": "Quel est le n° GLN du médecin responsable du centre de l'obésité ? Répondre par le numéro seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/adipositasCenter1MDGLN",
+      "acroform_name": "topmostSubform[0].page1[0].adipositasCenter1MDGLN[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "member1OfASEMO",
+      "label": "member1OfASEMO",
+      "question": "Le médecin responsable du centre de l'obésité est-il membre de l'ASEMO ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/member1OfASEMO",
+      "acroform_name": "topmostSubform[0].page1[0].member1OfASEMO[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.37",
+      "name": "member1OfSGED",
+      "label": "member1OfSGED",
+      "question": "Le médecin responsable du centre de l'obésité est-il membre de la SSED ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/member1OfSGED",
+      "acroform_name": "topmostSubform[0].page1[0].member1OfSGED[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.38",
+      "name": "member1OfSMOB",
+      "label": "member1OfSMOB",
+      "question": "Le médecin responsable du centre de l'obésité est-il membre de la SMOB ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/member1OfSMOB",
+      "acroform_name": "topmostSubform[0].page1[0].member1OfSMOB[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.39",
+      "name": "specialty1Surgery",
+      "label": "specialty1Surgery",
+      "question": "Le médecin responsable du centre de l'obésité a-t-il le titre de spécialiste en chirurgie avec spécialisation en chirurgie viscérale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/specialty1Surgery",
+      "acroform_name": "topmostSubform[0].page1[0].specialty1Surgery[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.40",
+      "name": "specialty1InternalMed",
+      "label": "specialty1InternalMed",
+      "question": "Le médecin responsable du centre de l'obésité a-t-il le titre de spécialiste en médecine interne générale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/specialty1InternalMed",
+      "acroform_name": "topmostSubform[0].page1[0].specialty1InternalMed[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.41",
+      "name": "specialty1Endocrinology",
+      "label": "specialty1Endocrinology",
+      "question": "Le médecin responsable du centre de l'obésité a-t-il le titre de spécialiste en endocrinologie/diabétologie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/specialty1Endocrinology",
+      "acroform_name": "topmostSubform[0].page1[0].specialty1Endocrinology[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.42",
+      "name": "adipositasCenter2MDGLN",
+      "label": "adipositasCenter2MDGLN",
+      "question": "Quel est le n° GLN du 2e médecin spécialiste du centre de l'obésité ? Répondre par le numéro seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/adipositasCenter2MDGLN",
+      "acroform_name": "topmostSubform[0].page1[0].adipositasCenter2MDGLN[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "adipositasCenter2MDName",
+      "label": "adipositasCenter2MDName",
+      "question": "Quel est le nom du 2e médecin spécialiste du centre de l'obésité ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/adipositasCenter2MDName",
+      "acroform_name": "topmostSubform[0].page1[0].adipositasCenter2MDName[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "member2OfASEMO",
+      "label": "member2OfASEMO",
+      "question": "Le 2e médecin du centre de l'obésité est-il membre de l'ASEMO ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/member2OfASEMO",
+      "acroform_name": "topmostSubform[0].page1[0].member2OfASEMO[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.45",
+      "name": "member2OfSGED",
+      "label": "member2OfSGED",
+      "question": "Le 2e médecin du centre de l'obésité est-il membre de la SSED ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/member2OfSGED",
+      "acroform_name": "topmostSubform[0].page1[0].member2OfSGED[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.46",
+      "name": "member2OfSMOB",
+      "label": "member2OfSMOB",
+      "question": "Le 2e médecin du centre de l'obésité est-il membre de la SMOB ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/member2OfSMOB",
+      "acroform_name": "topmostSubform[0].page1[0].member2OfSMOB[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.47",
+      "name": "specialty2Surgery",
+      "label": "specialty2Surgery",
+      "question": "Le 2e médecin du centre de l'obésité a-t-il le titre de spécialiste en chirurgie avec spécialisation en chirurgie viscérale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/specialty2Surgery",
+      "acroform_name": "topmostSubform[0].page1[0].specialty2Surgery[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.48",
+      "name": "specialty2InternalMed",
+      "label": "specialty2InternalMed",
+      "question": "Le 2e médecin du centre de l'obésité a-t-il le titre de spécialiste en médecine interne générale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/specialty2InternalMed",
+      "acroform_name": "topmostSubform[0].page1[0].specialty2InternalMed[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.49",
+      "name": "specialty2Endocrinology",
+      "label": "specialty2Endocrinology",
+      "question": "Le 2e médecin du centre de l'obésité a-t-il le titre de spécialiste en endocrinologie/diabétologie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/specialty2Endocrinology",
+      "acroform_name": "topmostSubform[0].page1[0].specialty2Endocrinology[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "preTreatmentWeight",
+      "label": "preTreatmentWeight",
+      "question": "Quel est le poids du patient lors du traitement préalable (Wegovy ou Saxenda) ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/preTreatmentWeight",
+      "acroform_name": "topmostSubform[0].page2[0].preTreatmentWeight[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "preTreatmentBMI",
+      "label": "preTreatmentBMI",
+      "question": "Quel est l'IMC du patient lors du traitement préalable (Wegovy ou Saxenda) ? Répondre par le nombre seul, en kg/m².",
+      "required": false,
+      "xml_path": "topmostSubform/page2/preTreatmentBMI",
+      "acroform_name": "topmostSubform[0].page2[0].preTreatmentBMI[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "wegovyPreTreatment",
+      "label": "wegovyPreTreatment",
+      "question": "Le traitement préalable du patient était-il sous Wegovy ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/wegovyPreTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].wegovyPreTreatment[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.4",
+      "name": "saxendaPreTreatment",
+      "label": "saxendaPreTreatment",
+      "question": "Le traitement préalable du patient était-il sous Saxenda ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/saxendaPreTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].saxendaPreTreatment[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.5",
+      "name": "preTreatmentCreditKVG",
+      "label": "preTreatmentCreditKVG",
+      "question": "Le traitement préalable a-t-il été pris en charge avec garantie de l'assurance de base ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/preTreatmentCreditKVG",
+      "acroform_name": "topmostSubform[0].page2[0].preTreatmentCreditKVG[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.6",
+      "name": "preTreatmentCreditOther",
+      "label": "preTreatmentCreditOther",
+      "question": "Le traitement préalable a-t-il été pris en charge autrement (par ex. sur la base du tiers payant) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/preTreatmentCreditOther",
+      "acroform_name": "topmostSubform[0].page2[0].preTreatmentCreditOther[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.7",
+      "name": "therapyChangeConditionOK",
+      "label": "therapyChangeConditionOK",
+      "question": "Le patient remplissait-il les critères de la limitation de Mounjaro au début du traitement préalable ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/therapyChangeConditionOK",
+      "acroform_name": "topmostSubform[0].page2[0].therapyChangeConditionOK[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.8",
+      "name": "bmiBeforeInterruption",
+      "label": "bmiBeforeInterruption",
+      "question": "Quel est l'IMC à la dernière mesure avant l'interruption du traitement ? Répondre par le nombre seul, en kg/m².",
+      "required": false,
+      "xml_path": "topmostSubform/page2/bmiBeforeInterruption",
+      "acroform_name": "topmostSubform[0].page2[0].bmiBeforeInterruption[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "weightBeforeInterruption",
+      "label": "weightBeforeInterruption",
+      "question": "Quel est le dernier poids mesuré avant l'interruption du traitement ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/weightBeforeInterruption",
+      "acroform_name": "topmostSubform[0].page2[0].weightBeforeInterruption[0]"
+    },
+    {
+      "id": "2.10",
+      "name": "beforeInterruptionlDate",
+      "label": "beforeInterruptionlDate",
+      "question": "À quelle date le dernier poids avant l'interruption du traitement a-t-il été mesuré ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/beforeInterruptionlDate",
+      "acroform_name": "topmostSubform[0].page2[0].beforeInterruptionlDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.11",
+      "name": "remark",
+      "label": "remark",
+      "question": "Y a-t-il une remarque particulière à signaler ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/remark",
+      "acroform_name": "topmostSubform[0].page2[0].remark[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "ask4Nutritionist",
+      "label": "ask4Nutritionist",
+      "question": "Le suivi diététique est-il assuré par un·e diététicien·ne au centre ou en externe ? Répondre par « au centre » ou « en externe ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ask4Nutritionist",
+      "acroform_name": "topmostSubform[0].page2[0].ask4Nutritionist[0]",
+      "type": "choice",
+      "options": [
+        "au centre",
+        "en externe, nom du/de la diététicien·ne externe:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.13",
+      "name": "outsideNutritionistName",
+      "label": "outsideNutritionistName",
+      "question": "Quel est le nom du/de la diététicien·ne externe qui collabore avec le centre de l'obésité ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/outsideNutritionistName",
+      "acroform_name": "topmostSubform[0].page2[0].outsideNutritionistName[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "isPsychiatricNet",
+      "label": "isPsychiatricNet",
+      "question": "Le réseau interdisciplinaire comprend-il un·e psychiatre ou psychologue clinicien·ne ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/isPsychiatricNet",
+      "acroform_name": "topmostSubform[0].page2[0].isPsychiatricNet[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.15",
+      "name": "isPhysiotherapyNet",
+      "label": "isPhysiotherapyNet",
+      "question": "Le réseau interdisciplinaire comprend-il un·e physiothérapeute certifié·e ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/isPhysiotherapyNet",
+      "acroform_name": "topmostSubform[0].page2[0].isPhysiotherapyNet[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.16",
+      "name": "treatmentMin300",
+      "label": "treatmentMin300",
+      "question": "Au moins 300 patients atteints d'obésité sont-ils traités par an dans l'établissement ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentMin300",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentMin300[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.17",
+      "name": "smobCenterName",
+      "label": "smobCenterName",
+      "question": "Quel est le nom du centre bariatrique reconnu par la SMOB du réseau interdisciplinaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/smobCenterName",
+      "acroform_name": "topmostSubform[0].page2[0].smobCenterName[0]"
+    },
+    {
+      "id": "2.18",
+      "name": "smobAcknowledged",
+      "label": "smobAcknowledged",
+      "question": "Le réseau comprend-il un centre bariatrique reconnu par la SMOB ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/smobAcknowledged",
+      "acroform_name": "topmostSubform[0].page2[0].smobAcknowledged[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.19",
+      "name": "isPreTreatment",
+      "label": "isPreTreatment",
+      "question": "Le patient a-t-il reçu un traitement préalable par Wegovy ou Saxenda ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/isPreTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].isPreTreatment[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.20",
+      "name": "preTreatmentStartDate",
+      "label": "preTreatmentStartDate",
+      "question": "À quelle date le traitement préalable (Wegovy ou Saxenda) a-t-il débuté ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/preTreatmentStartDate",
+      "acroform_name": "topmostSubform[0].page2[0].preTreatmentStartDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.21",
+      "name": "bmiAtStart",
+      "label": "bmiAtStart",
+      "question": "Quel est l'IMC initial du patient au début du traitement préalable ? Répondre par le nombre seul, en kg/m².",
+      "required": false,
+      "xml_path": "topmostSubform/page2/bmiAtStart",
+      "acroform_name": "topmostSubform[0].page2[0].bmiAtStart[0]"
+    },
+    {
+      "id": "2.22",
+      "name": "heightAtStart",
+      "label": "heightAtStart",
+      "question": "Quelle est la taille du patient ? Répondre par le nombre seul, en cm.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/heightAtStart",
+      "acroform_name": "topmostSubform[0].page2[0].heightAtStart[0]"
+    },
+    {
+      "id": "2.23",
+      "name": "weightAtStart",
+      "label": "weightAtStart",
+      "question": "Quel est le poids initial du patient au début du traitement préalable ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/weightAtStart",
+      "acroform_name": "topmostSubform[0].page2[0].weightAtStart[0]"
+    },
+    {
+      "id": "2.24",
+      "name": "plannedTherapyStartDate",
+      "label": "plannedTherapyStartDate",
+      "question": "À quelle date le traitement par Mounjaro admis par les caisses-maladie a-t-il commencé ou est-il planifié ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/plannedTherapyStartDate",
+      "acroform_name": "topmostSubform[0].page2[0].plannedTherapyStartDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.25",
+      "name": "isInInitialTreatment",
+      "label": "isInInitialTreatment",
+      "question": "Le patient se trouve-t-il dans la phase initiale de traitement (10 premiers mois) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/isInInitialTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].isInInitialTreatment[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.26",
+      "name": "saxendaTreatmentInterruption",
+      "label": "saxendaTreatmentInterruption",
+      "question": "Le traitement sous Saxenda a-t-il été interrompu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/saxendaTreatmentInterruption",
+      "acroform_name": "topmostSubform[0].page2[0].saxendaTreatmentInterruption[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.27",
+      "name": "wegovyTreatmentInterruption",
+      "label": "wegovyTreatmentInterruption",
+      "question": "Le traitement sous Wegovy a-t-il été interrompu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/wegovyTreatmentInterruption",
+      "acroform_name": "topmostSubform[0].page2[0].wegovyTreatmentInterruption[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.28",
+      "name": "therapyInterruption",
+      "label": "therapyInterruption",
+      "question": "Le traitement préalable a-t-il été interrompu de manière justifiée entre deux dates ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/therapyInterruption",
+      "acroform_name": "topmostSubform[0].page2[0].therapyInterruption[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.29",
+      "name": "saxendaTherapyInterruption",
+      "label": "saxendaTherapyInterruption",
+      "question": "L'interruption justifiée concerne-t-elle le traitement sous Saxenda ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/saxendaTherapyInterruption",
+      "acroform_name": "topmostSubform[0].page2[0].saxendaTherapyInterruption[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.30",
+      "name": "wegovyTherapyInterruption",
+      "label": "wegovyTherapyInterruption",
+      "question": "L'interruption justifiée concerne-t-elle le traitement sous Wegovy ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/wegovyTherapyInterruption",
+      "acroform_name": "topmostSubform[0].page2[0].wegovyTherapyInterruption[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.31",
+      "name": "interruptionFromDate",
+      "label": "interruptionFromDate",
+      "question": "À quelle date l'interruption justifiée du traitement préalable a-t-elle débuté ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/interruptionFromDate",
+      "acroform_name": "topmostSubform[0].page2[0].interruptionFromDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.32",
+      "name": "interruptionToDate",
+      "label": "interruptionToDate",
+      "question": "À quelle date l'interruption justifiée du traitement préalable a-t-elle pris fin ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/interruptionToDate",
+      "acroform_name": "topmostSubform[0].page2[0].interruptionToDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.33",
+      "name": "therapyChange",
+      "label": "therapyChange",
+      "question": "Le traitement a-t-il été changé (passage à Mounjaro) en accord avec la caisse-maladie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/therapyChange",
+      "acroform_name": "topmostSubform[0].page2[0].therapyChange[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.34",
+      "name": "therapyChangeDate",
+      "label": "therapyChangeDate",
+      "question": "À quelle date le traitement a-t-il été changé (date de début du changement) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/therapyChangeDate",
+      "acroform_name": "topmostSubform[0].page2[0].therapyChangeDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.35",
+      "name": "therapyChangeToDate",
+      "label": "therapyChangeToDate",
+      "question": "Pour quelle date le changement de traitement vers Mounjaro est-il prévu (date « pour le ») ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/therapyChangeToDate",
+      "acroform_name": "topmostSubform[0].page2[0].therapyChangeToDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.36",
+      "name": "therapyChangeByKVG",
+      "label": "therapyChangeByKVG",
+      "question": "Le changement de traitement s'est-il fait en accord avec la caisse-maladie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/therapyChangeByKVG",
+      "acroform_name": "topmostSubform[0].page2[0].therapyChangeByKVG[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.37",
+      "name": "interruptionByDelivery",
+      "label": "interruptionByDelivery",
+      "question": "Le motif de l'interruption est-il une situation de livraison (rupture d'approvisionnement) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/interruptionByDelivery",
+      "acroform_name": "topmostSubform[0].page2[0].interruptionByDelivery[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.38",
+      "name": "interruptionByOther",
+      "label": "interruptionByOther",
+      "question": "L'interruption du traitement a-t-elle un autre motif que la situation de livraison ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/interruptionByOther",
+      "acroform_name": "topmostSubform[0].page2[0].interruptionByOther[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.39",
+      "name": "interruptionReason",
+      "label": "interruptionReason",
+      "question": "Quel est le motif de l'interruption du traitement, s'il est autre que la situation de livraison ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/interruptionReason",
+      "acroform_name": "topmostSubform[0].page2[0].interruptionReason[0]"
+    },
+    {
+      "id": "2.40",
+      "name": "weightAfterInterruption",
+      "label": "weightAfterInterruption",
+      "question": "Quel est le poids actuel (ou dernier poids mesuré après l'interruption du traitement) ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/weightAfterInterruption",
+      "acroform_name": "topmostSubform[0].page2[0].weightAfterInterruption[0]"
+    },
+    {
+      "id": "2.41",
+      "name": "afterInterruptionlDate",
+      "label": "afterInterruptionlDate",
+      "question": "À quelle date le poids après l'interruption du traitement a-t-il été mesuré ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/afterInterruptionlDate",
+      "acroform_name": "topmostSubform[0].page2[0].afterInterruptionlDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.42",
+      "name": "bmiAfterInterruption",
+      "label": "bmiAfterInterruption",
+      "question": "Quel est l'IMC actuel (ou à la dernière mesure après l'interruption du traitement) ? Répondre par le nombre seul, en kg/m².",
+      "required": false,
+      "xml_path": "topmostSubform/page2/bmiAfterInterruption",
+      "acroform_name": "topmostSubform[0].page2[0].bmiAfterInterruption[0]"
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "continuationBMI28To35",
+      "label": "continuationBMI28To35",
+      "question": "Pour le passage à Mounjaro (poursuite du traitement), l'IMC initial du patient était-il ≥ 28 et < 35 kg/m² ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/continuationBMI28To35",
+      "acroform_name": "topmostSubform[0].page3[0].continuationBMI28To35[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.2",
+      "name": "continuationBMIGreater35",
+      "label": "continuationBMIGreater35",
+      "question": "Pour le passage à Mounjaro (poursuite du traitement), l'IMC initial du patient était-il ≥ 35 kg/m² ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/continuationBMIGreater35",
+      "acroform_name": "topmostSubform[0].page3[0].continuationBMIGreater35[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.3",
+      "name": "continuationSubchoice11",
+      "label": "continuationSubchoice11",
+      "question": "Le patient (IMC initial ≥ 28 et < 35) a-t-il atteint l'objectif de poids d'au moins 10 % de réduction par rapport au poids initial et l'a-t-il respecté depuis lors ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/continuationSubchoice11",
+      "acroform_name": "topmostSubform[0].page3[0].continuationSubchoice11[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.4",
+      "name": "continuationSubchoice21",
+      "label": "continuationSubchoice21",
+      "question": "Le patient (IMC initial ≥ 35) a-t-il atteint l'objectif de poids d'au moins 12 % de réduction par rapport au poids initial et l'a-t-il respecté depuis lors ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/continuationSubchoice21",
+      "acroform_name": "topmostSubform[0].page3[0].continuationSubchoice21[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.5",
+      "name": "continuationDoAdipositasProgramm",
+      "label": "continuationDoAdipositasProgramm",
+      "question": "Le patient continue-t-il de participer à un programme de mesures contre l'obésité (régime avec déficit de 500 kcal/jour, conseils nutritionnels, activité physique renforcée) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/continuationDoAdipositasProgramm",
+      "acroform_name": "topmostSubform[0].page3[0].continuationDoAdipositasProgramm[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.6",
+      "name": "monitoringAfter16W",
+      "label": "monitoringAfter16W",
+      "question": "S'agit-il du suivi 16 semaines après le début du traitement par Mounjaro ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/monitoringAfter16W",
+      "acroform_name": "topmostSubform[0].page3[0].monitoringAfter16W[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.7",
+      "name": "monitoringAfter16WCondition",
+      "label": "monitoringAfter16WCondition",
+      "question": "Le patient a-t-il obtenu la réduction de poids requise d'au moins 5 % ou 7 % du poids initial après 16 semaines et continue-t-il de participer au programme de mesures contre l'obésité ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/monitoringAfter16WCondition",
+      "acroform_name": "topmostSubform[0].page3[0].monitoringAfter16WCondition[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.8",
+      "name": "bmiMonitoringAfter16W",
+      "label": "bmiMonitoringAfter16W",
+      "question": "Quel est l'IMC du patient lors du suivi après 16 semaines de traitement par Mounjaro ? Répondre par le nombre seul, en kg/m².",
+      "required": false,
+      "xml_path": "topmostSubform/page3/bmiMonitoringAfter16W",
+      "acroform_name": "topmostSubform[0].page3[0].bmiMonitoringAfter16W[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "monitoringAfter16WDate",
+      "label": "monitoringAfter16WDate",
+      "question": "À quelle date le contrôle après 16 semaines de traitement par Mounjaro a-t-il eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/monitoringAfter16WDate",
+      "acroform_name": "topmostSubform[0].page3[0].monitoringAfter16WDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.10",
+      "name": "weightMonitoringAfter16W",
+      "label": "weightMonitoringAfter16W",
+      "question": "Quel est le poids du patient lors du suivi après 16 semaines de traitement par Mounjaro ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/weightMonitoringAfter16W",
+      "acroform_name": "topmostSubform[0].page3[0].weightMonitoringAfter16W[0]"
+    },
+    {
+      "id": "3.11",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.12",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.13",
+      "name": "therapyContinuation",
+      "label": "therapyContinuation",
+      "question": "Le patient se trouve-t-il dans la phase de traitement ultérieur (après les 10 premiers mois) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/therapyContinuation",
+      "acroform_name": "topmostSubform[0].page3[0].therapyContinuation[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    }
+  ]
+}

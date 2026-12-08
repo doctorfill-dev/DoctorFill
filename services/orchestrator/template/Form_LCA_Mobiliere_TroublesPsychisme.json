@@ -1,0 +1,957 @@
+{
+  "_generated_from": "medforms.40.50.20.5030_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5030_fr",
+  "_title": "Questionnaire Troubles du psychisme",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.20",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient en kg ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "diagnosis",
+      "label": "diagnosis",
+      "question": "Quel est le diagnostic posé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosis[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "diangosisDate",
+      "label": "diangosisDate",
+      "question": "À quelle date le trouble psychique du patient a-t-il été diagnostiqué ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diangosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].diangosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.23",
+      "name": "lastVisit",
+      "label": "lastVisit",
+      "question": "À quelle date a eu lieu la dernière consultation du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastVisit",
+      "acroform_name": "topmostSubform[0].page1[0].lastVisit[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.24",
+      "name": "mentalDisorderDate",
+      "label": "mentalDisorderDate",
+      "question": "À quelle date les troubles psychiques ont-ils débuté ou ont-ils été constatés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/mentalDisorderDate",
+      "acroform_name": "topmostSubform[0].page1[0].mentalDisorderDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.25",
+      "name": "mentalDisorderText",
+      "label": "mentalDisorderText",
+      "question": "Quelles informations complémentaires y a-t-il sur les troubles psychiques du patient (type du trouble) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/mentalDisorderText",
+      "acroform_name": "topmostSubform[0].page1[0].mentalDisorderText[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "mentalDisorderChoice",
+      "label": "mentalDisorderChoice",
+      "question": "Le patient présente-t-il des troubles psychiques ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/mentalDisorderChoice",
+      "acroform_name": "topmostSubform[0].page1[0].mentalDisorderChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.27",
+      "name": "uniqueEventDate",
+      "label": "uniqueEventDate",
+      "question": "À quelle date a eu lieu l'épisode psychique unique ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/uniqueEventDate",
+      "acroform_name": "topmostSubform[0].page1[0].uniqueEventDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.28",
+      "name": "uniqueEventText",
+      "label": "uniqueEventText",
+      "question": "Quelles informations complémentaires y a-t-il sur l'épisode psychique unique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/uniqueEventText",
+      "acroform_name": "topmostSubform[0].page1[0].uniqueEventText[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "uniqueEventChoice",
+      "label": "uniqueEventChoice",
+      "question": "S'agit-il d'un épisode unique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/uniqueEventChoice",
+      "acroform_name": "topmostSubform[0].page1[0].uniqueEventChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.30",
+      "name": "multipleEventsLast",
+      "label": "multipleEventsLast",
+      "question": "À quelle date a eu lieu le dernier épisode psychique récidivant ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/multipleEventsLast",
+      "acroform_name": "topmostSubform[0].page1[0].multipleEventsLast[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.31",
+      "name": "multipleEventsAmount",
+      "label": "multipleEventsAmount",
+      "question": "Combien d'épisodes psychiques récidivants le patient a-t-il eus ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/multipleEventsAmount",
+      "acroform_name": "topmostSubform[0].page1[0].multipleEventsAmount[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "multipleEventsChoice",
+      "label": "multipleEventsChoice",
+      "question": "Les troubles psychiques du patient sont-ils récidivants ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/multipleEventsChoice",
+      "acroform_name": "topmostSubform[0].page1[0].multipleEventsChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.33",
+      "name": "symptoms",
+      "label": "symptoms",
+      "question": "Quels symptômes psychiques se sont manifestés chez le patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/symptoms",
+      "acroform_name": "topmostSubform[0].page1[0].symptoms[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "mentalStatus",
+      "label": "mentalStatus",
+      "question": "Quel est l'état mental actuel du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/mentalStatus",
+      "acroform_name": "topmostSubform[0].page1[0].mentalStatus[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "reactionText",
+      "label": "reactionText",
+      "question": "Quels sont les faits concomitants ayant déclenché la maladie psychique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reactionText",
+      "acroform_name": "topmostSubform[0].page1[0].reactionText[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "reactionChoice",
+      "label": "reactionChoice",
+      "question": "La maladie psychique s'est-elle développée à la suite de faits concomitants (événement déclenchant) ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reactionChoice",
+      "acroform_name": "topmostSubform[0].page1[0].reactionChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.37",
+      "name": "suicideMethodText",
+      "label": "suicideMethodText",
+      "question": "Quelle était la nature de l'acte (méthode) lors de la ou des tentatives de suicide du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/suicideMethodText",
+      "acroform_name": "topmostSubform[0].page1[0].suicideMethodText[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "suicideTemptationChoice",
+      "label": "suicideTemptationChoice",
+      "question": "La motivation suicidaire est-elle toujours présente chez le patient ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/suicideTemptationChoice",
+      "acroform_name": "topmostSubform[0].page1[0].suicideTemptationChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.39",
+      "name": "suicideAttemptsDate",
+      "label": "suicideAttemptsDate",
+      "question": "À quelle date a eu lieu la dernière tentative de suicide du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/suicideAttemptsDate",
+      "acroform_name": "topmostSubform[0].page1[0].suicideAttemptsDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.40",
+      "name": "suicideAttemptsText",
+      "label": "suicideAttemptsText",
+      "question": "Combien de tentatives de suicide le patient a-t-il faites ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/suicideAttemptsText",
+      "acroform_name": "topmostSubform[0].page1[0].suicideAttemptsText[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "suicideAttemptsChoice",
+      "label": "suicideAttemptsChoice",
+      "question": "Le patient a-t-il fait une ou plusieurs tentatives de suicide ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/suicideAttemptsChoice",
+      "acroform_name": "topmostSubform[0].page1[0].suicideAttemptsChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.42",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.43",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "hospitalizationDate",
+      "label": "hospitalizationDate",
+      "question": "À quelle date le patient est-il sorti de l'hospitalisation en milieu psychiatrique ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalizationDate",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalizationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.2",
+      "name": "hospitalizationText",
+      "label": "hospitalizationText",
+      "question": "Quelles informations complémentaires y a-t-il sur l'hospitalisation du patient en milieu psychiatrique (lieu, motif) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalizationText",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalizationText[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "hospitalizationDuration",
+      "label": "hospitalizationDuration",
+      "question": "Quelle a été la durée de l'hospitalisation du patient en milieu psychiatrique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalizationDuration",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalizationDuration[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "hospitalizationChoice",
+      "label": "hospitalizationChoice",
+      "question": "Le patient a-t-il été hospitalisé en milieu psychiatrique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalizationChoice",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalizationChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.5",
+      "name": "currentDrugsDate",
+      "label": "currentDrugsDate",
+      "question": "Depuis quelle date le patient prend-il son traitement médicamenteux actuel pour ses troubles psychiques ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/currentDrugsDate",
+      "acroform_name": "topmostSubform[0].page2[0].currentDrugsDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.6",
+      "name": "currentDrugsText",
+      "label": "currentDrugsText",
+      "question": "Quels médicaments le patient prend-il actuellement pour ses troubles psychiques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/currentDrugsText",
+      "acroform_name": "topmostSubform[0].page2[0].currentDrugsText[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "currentDrugsChoice",
+      "label": "currentDrugsChoice",
+      "question": "Le patient suit-il actuellement un traitement médicamenteux pour ses troubles psychiques ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/currentDrugsChoice",
+      "acroform_name": "topmostSubform[0].page2[0].currentDrugsChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.8",
+      "name": "treatmentTypeFamilyDoctor",
+      "label": "treatmentTypeFamilyDoctor",
+      "question": "Le patient est-il suivi pour ses troubles psychiques par un médecin généraliste ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentTypeFamilyDoctor",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentTypeFamilyDoctor[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.9",
+      "name": "treatmentTypePsychologist",
+      "label": "treatmentTypePsychologist",
+      "question": "Le patient est-il suivi pour ses troubles psychiques par un psychologue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentTypePsychologist",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentTypePsychologist[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.10",
+      "name": "treatmentTypePsychiatrist",
+      "label": "treatmentTypePsychiatrist",
+      "question": "Le patient est-il suivi pour ses troubles psychiques par un psychiatre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentTypePsychiatrist",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentTypePsychiatrist[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.11",
+      "name": "currentTreatmentDate",
+      "label": "currentTreatmentDate",
+      "question": "Depuis quelle date le patient suit-il cet autre traitement actuel pour ses troubles psychiques ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/currentTreatmentDate",
+      "acroform_name": "topmostSubform[0].page2[0].currentTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.12",
+      "name": "currentTreatmentText",
+      "label": "currentTreatmentText",
+      "question": "Quel autre suivi ou traitement (hors médicaments) le patient suit-il actuellement pour ses troubles psychiques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/currentTreatmentText",
+      "acroform_name": "topmostSubform[0].page2[0].currentTreatmentText[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "currentTreatmentChoice",
+      "label": "currentTreatmentChoice",
+      "question": "Le patient suit-il actuellement un autre type de suivi ou de traitement pour ses troubles psychiques (hors médicaments) ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/currentTreatmentChoice",
+      "acroform_name": "topmostSubform[0].page2[0].currentTreatmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.14",
+      "name": "previousDrugsDate",
+      "label": "previousDrugsDate",
+      "question": "Depuis quelle date le patient avait-il commencé son traitement médicamenteux passé pour ses troubles psychiques ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/previousDrugsDate",
+      "acroform_name": "topmostSubform[0].page2[0].previousDrugsDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.15",
+      "name": "previousDrugsText",
+      "label": "previousDrugsText",
+      "question": "Quels médicaments le patient a-t-il pris dans le passé pour ses troubles psychiques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/previousDrugsText",
+      "acroform_name": "topmostSubform[0].page2[0].previousDrugsText[0]"
+    },
+    {
+      "id": "2.16",
+      "name": "previousDrugsChoice",
+      "label": "previousDrugsChoice",
+      "question": "Le patient a-t-il déjà suivi dans le passé un traitement médicamenteux pour ses troubles psychiques ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/previousDrugsChoice",
+      "acroform_name": "topmostSubform[0].page2[0].previousDrugsChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.17",
+      "name": "previousTreatmentDate",
+      "label": "previousTreatmentDate",
+      "question": "Depuis quelle date le patient avait-il commencé cet autre traitement passé pour ses troubles psychiques ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/previousTreatmentDate",
+      "acroform_name": "topmostSubform[0].page2[0].previousTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.18",
+      "name": "previousTreatmentText",
+      "label": "previousTreatmentText",
+      "question": "Quel autre traitement (hors médicaments) le patient a-t-il suivi dans le passé pour ses troubles psychiques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/previousTreatmentText",
+      "acroform_name": "topmostSubform[0].page2[0].previousTreatmentText[0]"
+    },
+    {
+      "id": "2.19",
+      "name": "previousTreatmentChoice",
+      "label": "previousTreatmentChoice",
+      "question": "Le patient a-t-il déjà suivi dans le passé un autre type de traitement (hors médicaments) pour ses troubles psychiques ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/previousTreatmentChoice",
+      "acroform_name": "topmostSubform[0].page2[0].previousTreatmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.20",
+      "name": "psychUnemployabilityText",
+      "label": "psychUnemployabilityText",
+      "question": "Combien d'arrêts d'activité pour troubles psychiques le patient a-t-il eus ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/psychUnemployabilityText",
+      "acroform_name": "topmostSubform[0].page2[0].psychUnemployabilityText[0]"
+    },
+    {
+      "id": "2.21",
+      "name": "psychUnemployabilityChoice",
+      "label": "psychUnemployabilityChoice",
+      "question": "Le patient a-t-il arrêté ses activités (travail) à cause de troubles psychiques ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/psychUnemployabilityChoice",
+      "acroform_name": "topmostSubform[0].page2[0].psychUnemployabilityChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.22",
+      "name": "psychUnemployabilityDuration",
+      "label": "psychUnemployabilityDuration",
+      "question": "Quelle a été la durée de l'arrêt des activités du patient pour troubles psychiques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/psychUnemployabilityDuration",
+      "acroform_name": "topmostSubform[0].page2[0].psychUnemployabilityDuration[0]"
+    },
+    {
+      "id": "2.23",
+      "name": "unemployabilityLastDate",
+      "label": "unemployabilityLastDate",
+      "question": "À quelle date a eu lieu le dernier arrêt des activités du patient pour troubles psychiques ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityLastDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityLastDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.24",
+      "name": "employmentSince",
+      "label": "employmentSince",
+      "question": "Depuis quelle date le patient a-t-il repris ses activités normales ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/employmentSince",
+      "acroform_name": "topmostSubform[0].page2[0].employmentSince[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.25",
+      "name": "employmentChoice",
+      "label": "employmentChoice",
+      "question": "Le patient a-t-il repris ses activités normales ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/employmentChoice",
+      "acroform_name": "topmostSubform[0].page2[0].employmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.26",
+      "name": "otherDiseasesText",
+      "label": "otherDiseasesText",
+      "question": "Quelles sont les autres maladies ou troubles connus chez le patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherDiseasesText",
+      "acroform_name": "topmostSubform[0].page2[0].otherDiseasesText[0]"
+    },
+    {
+      "id": "2.27",
+      "name": "otherDiseasesChoice",
+      "label": "otherDiseasesChoice",
+      "question": "Y a-t-il d'autres maladies ou troubles connus chez le patient ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherDiseasesChoice",
+      "acroform_name": "topmostSubform[0].page2[0].otherDiseasesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.28",
+      "name": "fullRecoverySince",
+      "label": "fullRecoverySince",
+      "question": "Depuis quelle date les troubles psychiques du patient sont-ils guéris ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/fullRecoverySince",
+      "acroform_name": "topmostSubform[0].page2[0].fullRecoverySince[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.29",
+      "name": "fullRecoveryChoice",
+      "label": "fullRecoveryChoice",
+      "question": "Les troubles psychiques du patient sont-ils guéris ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/fullRecoveryChoice",
+      "acroform_name": "topmostSubform[0].page2[0].fullRecoveryChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "otherRemarksChoice",
+      "label": "otherRemarksChoice",
+      "question": "Y a-t-il d'autres remarques ou commentaires à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarksChoice",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarksChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.2",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Quelles sont les autres remarques ou commentaires du médecin à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarks",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarks[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "3.4",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "3.5",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "3.8",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "3.10",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.11",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    }
+  ]
+}

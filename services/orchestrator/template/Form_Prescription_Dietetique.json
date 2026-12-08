@@ -1,0 +1,752 @@
+{
+  "_generated_from": "medforms.20.60.5010_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.20.60.5010_fr",
+  "_title": "Prescription Diététique",
+  "_category": "Nutritionnist, Diététicien",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du destinataire du formulaire (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.2",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est le titre ou la civilité du destinataire du formulaire (Dr, Prof., Madame, Monsieur) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/title",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].title[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "pobox",
+      "label": "pobox",
+      "question": "Quelle est la case postale de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/pobox",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].pobox[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.7",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.8",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.9",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.10",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[1]",
+      "computed": ""
+    },
+    {
+      "id": "1.11",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone[2]",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[2]",
+      "computed": ""
+    },
+    {
+      "id": "1.12",
+      "name": "fax",
+      "label": "fax",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].fax[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.13",
+      "name": "email",
+      "label": "email",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.14",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.19",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.20",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].street[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].city[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "LaMal",
+        "LCA",
+        "LAA",
+        "LAI",
+        "LAM",
+        "ORG"
+      ]
+    },
+    {
+      "id": "1.33",
+      "name": "insuredID",
+      "label": "insuredID",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.36",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse complète (nom, rue, NPA, lieu) du diététicien à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nutritionistS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].nutritionistS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "email",
+      "label": "email",
+      "question": "Quel est l'adresse e-mail du diététicien à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nutritionistS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].nutritionistS1Address[0].email[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN du diététicien à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nutritionistS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].nutritionistS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du diététicien à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nutritionistS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].nutritionistS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du diététicien à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nutritionistS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].nutritionistS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du diététicien à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nutritionistS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].nutritionistS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "input",
+      "label": "input",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nutritionistS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].nutritionistS1Address[0].input[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.44",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.45",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.46",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "metabolicDisorder",
+      "label": "metabolicDisorder",
+      "question": "Le patient présente-t-il des troubles du métabolisme (maladie) justifiant la consultation diététique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/metabolicDisorder",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].metabolicDisorder[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.52",
+      "name": "adipositasAdult",
+      "label": "adipositasAdult",
+      "question": "Le patient adulte présente-t-il un surpoids avec IMC supérieur ou égal à 30 kg/m2 ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/adipositasAdult",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].adipositasAdult[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.53",
+      "name": "adipositasBMI25",
+      "label": "adipositasBMI25",
+      "question": "Le patient présente-t-il un surpoids avec IMC supérieur ou égal à 25 kg/m2 associé à une affection secondaire sur laquelle la perte de poids peut avoir une influence favorable ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/adipositasBMI25",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].adipositasBMI25[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.54",
+      "name": "adipositasChild",
+      "label": "adipositasChild",
+      "question": "S'agit-il d'une obésité d'un enfant ou adolescent (IMC supérieur au 97e percentile, ou supérieur au 90e avec maladies concomitantes, selon l'OPAS) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/adipositasChild",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].adipositasChild[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.55",
+      "name": "childIndividualTherapy",
+      "label": "childIndividualTherapy",
+      "question": "Pour l'obésité de l'enfant, une thérapie individuelle (max. 6 consultations en 6 mois) est-elle prescrite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/childIndividualTherapy",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].childIndividualTherapy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.56",
+      "name": "childMultiprofessionalTherapy",
+      "label": "childMultiprofessionalTherapy",
+      "question": "Pour l'obésité de l'enfant, un traitement multiprofessionnel structuré individuel (MSIT) est-il prescrit ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/childMultiprofessionalTherapy",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].childMultiprofessionalTherapy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.57",
+      "name": "cardiovascularDisease",
+      "label": "cardiovascularDisease",
+      "question": "Le patient présente-t-il une maladie cardio-vasculaire justifiant la consultation diététique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/cardiovascularDisease",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].cardiovascularDisease[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.58",
+      "name": "gastrointestinalDisease",
+      "label": "gastrointestinalDisease",
+      "question": "Le patient présente-t-il une maladie du système digestif justifiant la consultation diététique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/gastrointestinalDisease",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].gastrointestinalDisease[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.59",
+      "name": "renalDisease",
+      "label": "renalDisease",
+      "question": "Le patient présente-t-il une maladie des reins justifiant la consultation diététique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/renalDisease",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].renalDisease[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.60",
+      "name": "malnutrition",
+      "label": "malnutrition",
+      "question": "Le patient présente-t-il un état de malnutrition ou de dénutrition ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/malnutrition",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].malnutrition[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.61",
+      "name": "foodAllergy",
+      "label": "foodAllergy",
+      "question": "Le patient présente-t-il une allergie alimentaire ou des réactions allergiques dues à l'alimentation ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anamnesisStruct/foodAllergy",
+      "acroform_name": "topmostSubform[0].page1[0].anamnesisStruct[0].foodAllergy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.62",
+      "name": "byWriting",
+      "label": "par écrit",
+      "question": "Le diététicien doit-il transmettre son rapport par écrit ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reportingStruct/byWriting",
+      "acroform_name": "topmostSubform[0].page1[0].reportingStruct[0].byWriting[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.63",
+      "name": "byPhone",
+      "label": "par téléphone",
+      "question": "Le diététicien doit-il transmettre son rapport par téléphone ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reportingStruct/byPhone",
+      "acroform_name": "topmostSubform[0].page1[0].reportingStruct[0].byPhone[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.64",
+      "name": "drugAndLab",
+      "label": "drugAndLab",
+      "question": "Quels sont les médicaments actuels du patient et ses résultats d'analyse utiles au diététicien ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/drugAndLab",
+      "acroform_name": "topmostSubform[0].page1[0].drugAndLab[0]"
+    },
+    {
+      "id": "1.65",
+      "name": "diagnosis",
+      "label": "diagnosis",
+      "question": "Quel est le diagnostic posé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosis[0]"
+    },
+    {
+      "id": "1.66",
+      "name": "languageOfPatient",
+      "label": "languageOfPatient",
+      "question": "Quelle est la langue du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/languageOfPatient",
+      "acroform_name": "topmostSubform[0].page1[0].languageOfPatient[0]"
+    },
+    {
+      "id": "1.67",
+      "name": "remark",
+      "label": "remark",
+      "question": "Y a-t-il une remarque particulière à signaler ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/remark",
+      "acroform_name": "topmostSubform[0].page1[0].remark[0]"
+    },
+    {
+      "id": "1.68",
+      "name": "numSessions",
+      "label": "numSessions",
+      "question": "Combien de séances sont prescrites ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/numSessions",
+      "acroform_name": "topmostSubform[0].page1[0].numSessions[0]",
+      "type": "int"
+    },
+    {
+      "id": "1.69",
+      "name": "hasIncreasedWork",
+      "label": "hasIncreasedWork",
+      "question": "Des conseils avec travail supplémentaire (consultation plus longue) sont-ils prescrits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hasIncreasedWork",
+      "acroform_name": "topmostSubform[0].page1[0].hasIncreasedWork[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.70",
+      "name": "allow2Consultation",
+      "label": "allow2Consultation",
+      "question": "Deux consultations par jour sont-elles autorisées en cas de besoin ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/allow2Consultation",
+      "acroform_name": "topmostSubform[0].page1[0].allow2Consultation[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    }
+  ]
+}

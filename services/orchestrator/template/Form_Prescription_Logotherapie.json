@@ -1,0 +1,789 @@
+{
+  "_generated_from": "medforms.20.80.5010_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.20.80.5010_fr",
+  "_title": "Prescription pour la Logothérapie",
+  "_category": "Logopédiste",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "formRemark",
+      "label": "formRemark",
+      "question": "Y a-t-il une remarque générale à joindre au formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formRemark",
+      "acroform_name": "topmostSubform[0].page1[0].formRemark[0]"
+    },
+    {
+      "id": "1.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du destinataire du formulaire (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est le titre ou la civilité du destinataire du formulaire (Dr, Prof., Madame, Monsieur) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/title",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].title[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "pobox",
+      "label": "pobox",
+      "question": "Quelle est la case postale de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/pobox",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].pobox[0]"
+    },
+    {
+      "id": "1.7",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.8",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.9",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.11",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[1]",
+      "computed": ""
+    },
+    {
+      "id": "1.12",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone[2]",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[2]",
+      "computed": ""
+    },
+    {
+      "id": "1.13",
+      "name": "fax",
+      "label": "fax",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].fax[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.14",
+      "name": "email",
+      "label": "email",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.15",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.20",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.23",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.24",
+      "name": "ssn",
+      "label": "ssn",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/ssn",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].street[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].city[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "LaMal",
+        "LCA",
+        "LAA",
+        "LAI",
+        "LAM"
+      ]
+    },
+    {
+      "id": "1.41",
+      "name": "insuredID",
+      "label": "insuredID",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.44",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse complète (nom, rue, NPA, lieu) du logopédiste à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/logotherapistS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].logotherapistS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "email",
+      "label": "email",
+      "question": "Quel est l'adresse e-mail du logopédiste à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/logotherapistS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].logotherapistS1Address[0].email[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du logopédiste à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/logotherapistS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].logotherapistS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du logopédiste à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/logotherapistS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].logotherapistS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du logopédiste à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/logotherapistS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].logotherapistS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN du logopédiste à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/logotherapistS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].logotherapistS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "input",
+      "label": "input",
+      "required": false,
+      "xml_path": "topmostSubform/page1/logotherapistS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].logotherapistS1Address[0].input[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.52",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.53",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.54",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.58",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.59",
+      "name": "withInfectiousCause",
+      "label": "withInfectiousCause",
+      "question": "L'atteinte cérébrale à l'origine des troubles du langage, de la parole, de la voix, du débit ou de la déglutition est-elle d'origine infectieuse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/brainDamage/withInfectiousCause",
+      "acroform_name": "topmostSubform[0].page1[0].brainDamage[0].withInfectiousCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.60",
+      "name": "withTraumaticCause",
+      "label": "withTraumaticCause",
+      "question": "L'atteinte cérébrale à l'origine des troubles du langage, de la parole, de la voix, du débit ou de la déglutition est-elle d'origine traumatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/brainDamage/withTraumaticCause",
+      "acroform_name": "topmostSubform[0].page1[0].brainDamage[0].withTraumaticCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.61",
+      "name": "withToxicCause",
+      "label": "withToxicCause",
+      "question": "L'atteinte cérébrale à l'origine des troubles du langage, de la parole, de la voix, du débit ou de la déglutition est-elle d'origine toxique (intoxication) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/brainDamage/withToxicCause",
+      "acroform_name": "topmostSubform[0].page1[0].brainDamage[0].withToxicCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.62",
+      "name": "withTumoralCause",
+      "label": "withTumoralCause",
+      "question": "L'atteinte cérébrale à l'origine des troubles du langage, de la parole, de la voix, du débit ou de la déglutition est-elle d'origine tumorale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/brainDamage/withTumoralCause",
+      "acroform_name": "topmostSubform[0].page1[0].brainDamage[0].withTumoralCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.63",
+      "name": "withVascularCause",
+      "label": "withVascularCause",
+      "question": "L'atteinte cérébrale à l'origine des troubles du langage, de la parole, de la voix, du débit ou de la déglutition est-elle d'origine vasculaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/brainDamage/withVascularCause",
+      "acroform_name": "topmostSubform[0].page1[0].brainDamage[0].withVascularCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.64",
+      "name": "withSurgicalCause",
+      "label": "withSurgicalCause",
+      "question": "L'atteinte cérébrale à l'origine des troubles du langage, de la parole, de la voix, du débit ou de la déglutition est-elle une séquelle post-opératoire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/brainDamage/withSurgicalCause",
+      "acroform_name": "topmostSubform[0].page1[0].brainDamage[0].withSurgicalCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.65",
+      "name": "withHypoxicCause",
+      "label": "withHypoxicCause",
+      "question": "L'atteinte cérébrale à l'origine des troubles du langage, de la parole, de la voix, du débit ou de la déglutition est-elle d'origine hypoxique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/brainDamage/withHypoxicCause",
+      "acroform_name": "topmostSubform[0].page1[0].brainDamage[0].withHypoxicCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.66",
+      "name": "withDegenerativeCause",
+      "label": "withDegenerativeCause",
+      "question": "L'atteinte cérébrale à l'origine des troubles du langage, de la parole, de la voix, du débit ou de la déglutition est-elle d'origine dégénérative ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/brainDamage/withDegenerativeCause",
+      "acroform_name": "topmostSubform[0].page1[0].brainDamage[0].withDegenerativeCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.67",
+      "name": "deformationLipPalateJaw",
+      "label": "deformationLipPalateJaw",
+      "question": "Le patient présente-t-il une malformation partielle ou totale des lèvres, de la langue, du palais, de la mâchoire ou du larynx (affection phoniatrique) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/phoniatricCondition/deformationLipPalateJaw",
+      "acroform_name": "topmostSubform[0].page1[0].phoniatricCondition[0].deformationLipPalateJaw[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.68",
+      "name": "problemOfTongueMobility",
+      "label": "problemOfTongueMobility",
+      "question": "Le patient présente-t-il une altération de la musculature oro-faciale ou de la fonction du larynx (affection phoniatrique, d'origine infectieuse, traumatique, tumorale, fonctionnelle ou post-opératoire) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/phoniatricCondition/problemOfTongueMobility",
+      "acroform_name": "topmostSubform[0].page1[0].phoniatricCondition[0].problemOfTongueMobility[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.69",
+      "name": "medicalDiagnosis",
+      "label": "medicalDiagnosis",
+      "question": "Quel est le diagnostic médical justifiant la prescription de logopédie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/medicalDiagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].medicalDiagnosis[0]"
+    },
+    {
+      "id": "1.70",
+      "name": "treatmentReason",
+      "label": "treatmentReason",
+      "question": "Quel est le motif du traitement ou de la consultation ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentReason",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentReason[0]",
+      "type": "choice",
+      "options": [
+        "Maladie",
+        "Accident",
+        "Grossesse",
+        "Prévention",
+        "Infirmité congénitale",
+        "Inconnu"
+      ]
+    },
+    {
+      "id": "1.71",
+      "name": "numSessions",
+      "label": "numSessions",
+      "question": "Combien de séances sont prescrites ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/numSessions",
+      "acroform_name": "topmostSubform[0].page1[0].numSessions[0]",
+      "type": "int",
+      "options": [
+        "1 consultation",
+        "2 consultations",
+        "3 consultations",
+        "4 consultations",
+        "5 consultations",
+        "6 consultations",
+        "7 consultations",
+        "8 consultations",
+        "9 consultations",
+        "10 consultations",
+        "11 consultations",
+        "12 consultations"
+      ]
+    },
+    {
+      "id": "1.72",
+      "name": "doDomicileTherapy",
+      "label": "doDomicileTherapy",
+      "question": "La thérapie de logopédie doit-elle avoir lieu à domicile ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/doDomicileTherapy",
+      "acroform_name": "topmostSubform[0].page1[0].doDomicileTherapy[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.73",
+      "name": "contactBehavior",
+      "label": "contactBehavior",
+      "question": "Le médecin souhaite-t-il une information sur le déroulement du traitement (souhaitée ou pas nécessaire) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/contactBehavior",
+      "acroform_name": "topmostSubform[0].page1[0].contactBehavior[0]",
+      "type": "choice",
+      "options": [
+        "pas nécessaire",
+        "souhaitée"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    }
+  ]
+}

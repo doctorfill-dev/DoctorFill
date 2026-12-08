@@ -1,0 +1,724 @@
+{
+  "_generated_from": "medforms.40.50.20.5090_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5090_fr",
+  "_title": "Questionnaire Atteintes gynécologiques",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.20",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.21",
+      "name": "diagnosisDate",
+      "label": "diagnosisDate",
+      "question": "À quelle date le diagnostic gynécologique a-t-il été posé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.22",
+      "name": "diagnosisData",
+      "label": "diagnosisData",
+      "question": "Quel est le diagnostic gynécologique de la patiente ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisData",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisData[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "treatmentTypeChoice",
+      "label": "treatmentTypeChoice",
+      "question": "Les traitements gynécologiques effectués ou planifiés sont-ils médicaux ou chirurgicaux ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentTypeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentTypeChoice[0]",
+      "type": "choice",
+      "options": [
+        "médicaux",
+        "chirurgicaux"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.24",
+      "name": "examinationData",
+      "label": "examinationData",
+      "question": "Quels examens gynécologiques ont été effectués ou sont planifiés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/examinationData",
+      "acroform_name": "topmostSubform[0].page1[0].examinationData[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "examinationDate",
+      "label": "examinationDate",
+      "question": "À quelle date le patient a-t-il été examiné ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/examinationDate",
+      "acroform_name": "topmostSubform[0].page1[0].examinationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.26",
+      "name": "examinationResults",
+      "label": "examinationResults",
+      "question": "Quels sont les résultats des examens gynécologiques effectués ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/examinationResults",
+      "acroform_name": "topmostSubform[0].page1[0].examinationResults[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "treatmentResults",
+      "label": "treatmentResults",
+      "question": "Quels sont les résultats des traitements gynécologiques effectués ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentResults",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentResults[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "treatmentDate",
+      "label": "treatmentDate",
+      "question": "À quelle date le traitement gynécologique a-t-il été effectué ou est-il planifié ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentDate",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.29",
+      "name": "treatmentData",
+      "label": "treatmentData",
+      "question": "Quels traitements gynécologiques ont été effectués ou sont planifiés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentData",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentData[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient en kg ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la valeur systolique (la plus haute) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la valeur diastolique (la plus basse) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.35",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la tension artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.36",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient est-il fumeur actuellement ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.37",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Si le patient ne fume pas, laisser vide.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour ? Répondre par le nombre seul (cigarettes ou unités par jour).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il la cigarette électronique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.40",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.41",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Quelles sont les autres remarques ou commentaires du médecin à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherRemarks",
+      "acroform_name": "topmostSubform[0].page2[0].otherRemarks[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.10",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page2[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page2[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "papSmearResults",
+      "label": "papSmearResults",
+      "question": "Quels sont les résultats du frottis PAP ou du test de dépistage cervical ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/papSmearResults",
+      "acroform_name": "topmostSubform[0].page2[0].papSmearResults[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "papSmearChoice",
+      "label": "papSmearChoice",
+      "question": "La patiente a-t-elle des antécédents de frottis PAP ou de test de dépistage cervical ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/papSmearChoice",
+      "acroform_name": "topmostSubform[0].page2[0].papSmearChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.15",
+      "name": "papSmearDate",
+      "label": "papSmearDate",
+      "question": "À quelle date a eu lieu le frottis PAP ou le test de dépistage cervical ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/papSmearDate",
+      "acroform_name": "topmostSubform[0].page2[0].papSmearDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.16",
+      "name": "papSmearTreatment",
+      "label": "papSmearTreatment",
+      "question": "Quel traitement a été fait à la suite du frottis PAP ou du test de dépistage cervical ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/papSmearTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].papSmearTreatment[0]"
+    },
+    {
+      "id": "2.17",
+      "name": "hysterectomyChoice",
+      "label": "hysterectomyChoice",
+      "question": "La patiente a-t-elle subi une hystérectomie ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hysterectomyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].hysterectomyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.18",
+      "name": "hysterectomyReasons",
+      "label": "hysterectomyReasons",
+      "question": "Pour quelles raisons l'hystérectomie a-t-elle été faite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hysterectomyReasons",
+      "acroform_name": "topmostSubform[0].page2[0].hysterectomyReasons[0]"
+    },
+    {
+      "id": "2.19",
+      "name": "hysterectomyDate",
+      "label": "hysterectomyDate",
+      "question": "À quelle date l'hystérectomie a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hysterectomyDate",
+      "acroform_name": "topmostSubform[0].page2[0].hysterectomyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.20",
+      "name": "hysterectomyHistology",
+      "label": "hysterectomyHistology",
+      "question": "Quelle est l'histologie de l'hystérectomie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hysterectomyHistology",
+      "acroform_name": "topmostSubform[0].page2[0].hysterectomyHistology[0]"
+    },
+    {
+      "id": "2.21",
+      "name": "possibleMalignityResults",
+      "label": "possibleMalignityResults",
+      "question": "Quelle est l'histologie précise de toute exérèse ou chirurgie faite en cas de suspicion de malignité ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/possibleMalignityResults",
+      "acroform_name": "topmostSubform[0].page2[0].possibleMalignityResults[0]"
+    },
+    {
+      "id": "2.22",
+      "name": "possibleMalignityChoice",
+      "label": "possibleMalignityChoice",
+      "question": "Y a-t-il une suspicion de malignité chez la patiente ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/possibleMalignityChoice",
+      "acroform_name": "topmostSubform[0].page2[0].possibleMalignityChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.23",
+      "name": "curedMalignityChoice",
+      "label": "curedMalignityChoice",
+      "question": "La patiente est-elle aujourd'hui complètement guérie ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/curedMalignityChoice",
+      "acroform_name": "topmostSubform[0].page2[0].curedMalignityChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.24",
+      "name": "lastMalignityTreatmentDate",
+      "label": "lastMalignityTreatmentDate",
+      "question": "À quelle date le suivi médical de la malignité s'est-il terminé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lastMalignityTreatmentDate",
+      "acroform_name": "topmostSubform[0].page2[0].lastMalignityTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.25",
+      "name": "noncuredMalignitySymptoms",
+      "label": "noncuredMalignitySymptoms",
+      "question": "Quels sont les symptômes persistants de la patiente qui n'est pas complètement guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/noncuredMalignitySymptoms",
+      "acroform_name": "topmostSubform[0].page2[0].noncuredMalignitySymptoms[0]"
+    },
+    {
+      "id": "2.26",
+      "name": "lastMalignitySymtomsDate",
+      "label": "lastMalignitySymtomsDate",
+      "question": "À quelle date les symptômes ont-ils eu leur dernière manifestation chez la patiente guérie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lastMalignitySymtomsDate",
+      "acroform_name": "topmostSubform[0].page2[0].lastMalignitySymtomsDate[0]"
+    },
+    {
+      "id": "2.27",
+      "name": "noncuredMalignityPrognosis",
+      "label": "noncuredMalignityPrognosis",
+      "question": "Quel est le pronostic pour la patiente qui n'est pas complètement guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/noncuredMalignityPrognosis",
+      "acroform_name": "topmostSubform[0].page2[0].noncuredMalignityPrognosis[0]"
+    }
+  ]
+}

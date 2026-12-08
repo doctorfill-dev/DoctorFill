@@ -1,0 +1,1254 @@
+{
+  "_generated_from": "medforms.40.40.10.5050_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.40.10.5050_fr",
+  "_title": "Questionnaire traumatisme de l'épaule",
+  "_category": "LAA / Suva",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.2",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "LaMal",
+        "LCA",
+        "LAA",
+        "LAI",
+        "LAM",
+        "ORG"
+      ],
+      "preset": "LAA"
+    },
+    {
+      "id": "1.4",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "accidentDetails",
+      "label": "accidentDetails",
+      "question": "Quelles sont les circonstances détaillées de l'accident ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/accidentDetails",
+      "acroform_name": "topmostSubform[0].page1[0].accidentDetails[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].condensedName[0]",
+      "preset": "Suva · Elektronische Kommunikation"
+    },
+    {
+      "id": "1.7",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète du destinataire du formulaire (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].condensedAddress[0]",
+      "preset": "Fluhmattstrasse 1 · 6002 Luzern"
+    },
+    {
+      "id": "1.8",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000078"
+    },
+    {
+      "id": "1.9",
+      "name": "email",
+      "label": "email",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.10",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[0]",
+      "preset": "041 4195111"
+    },
+    {
+      "id": "1.11",
+      "name": "fax",
+      "label": "fax",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].fax[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.12",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000078#@##@##@##@##@#company#@#Suva#@#Elektronische Kommunikation#@##@##@#Fluhmattstrasse 1#@#6002#@#Luzern#@#LU#@#CH#@#041 4195111#@##@##@##@#041 4195828#@##@#www.suva.ch#@##@#"
+    },
+    {
+      "id": "1.13",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedName[0]",
+      "preset": "Suva Schadencenter Region Mitte"
+    },
+    {
+      "id": "1.14",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète de l'assureur (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedAddress[0]",
+      "preset": "Postfach · 6009 Luzern"
+    },
+    {
+      "id": "1.15",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]",
+      "preset": "7601003000078"
+    },
+    {
+      "id": "1.16",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].email[0]",
+      "preset": "suva.mitte@suva.ch"
+    },
+    {
+      "id": "1.17",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].phone[0]",
+      "preset": "058 411 12 13"
+    },
+    {
+      "id": "1.18",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].fax[0]",
+      "preset": "061 278 46 21"
+    },
+    {
+      "id": "1.19",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000078#@##@##@##@##@#company#@#Suva Schadencenter Region Mitte#@##@##@#Postfach#@##@#6009#@#Luzern#@##@##@#058 411 12 13#@##@##@##@#061 278 46 21#@#suva.mitte@suva.ch#@##@#"
+    },
+    {
+      "id": "1.20",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].zip[0]",
+      "type": "int"
+    },
+    {
+      "id": "1.23",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "nif",
+      "label": "nif",
+      "question": "Quel est le numéro d'identification de l'entreprise (IDE/NIF) de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/nif",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].nif[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]",
+      "type": "int"
+    },
+    {
+      "id": "1.30",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "ssn",
+      "label": "ssn",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/ssn",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.33",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.34",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "profession",
+      "label": "profession",
+      "question": "Quelle est la profession exercée par le patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/profession",
+      "acroform_name": "topmostSubform[0].page1[0].profession[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "treatmentDate",
+      "label": "treatmentDate",
+      "question": "À quelle date l'épaule du patient a-t-elle été examinée (date de l'examen) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentDate",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.37",
+      "name": "externalInjurySigns",
+      "label": "externalInjurySigns",
+      "question": "Le patient présente-t-il des signes externes de lésion à l'épaule (contusions, écorchures, hématomes, etc.) ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/externalInjurySigns",
+      "acroform_name": "topmostSubform[0].page1[0].externalInjurySigns[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.38",
+      "name": "externalInjurySignsDetails",
+      "label": "externalInjurySignsDetails",
+      "question": "Quels signes externes de lésion (contusions, écorchures, hématomes, etc.) le patient présente-t-il à l'épaule ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/externalInjurySignsDetails",
+      "acroform_name": "topmostSubform[0].page1[0].externalInjurySignsDetails[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "pressureDolensity",
+      "label": "pressureDolensity",
+      "question": "Le patient a-t-il des douleurs à la pression locale de l'épaule ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/pressureDolensity",
+      "acroform_name": "topmostSubform[0].page1[0].pressureDolensity[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.40",
+      "name": "pressureDolensityDetails",
+      "label": "pressureDolensityDetails",
+      "question": "Quelles sont les douleurs à la pression locale (siège) constatées à l'épaule ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/pressureDolensityDetails",
+      "acroform_name": "topmostSubform[0].page1[0].pressureDolensityDetails[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "neurologyState",
+      "label": "neurologyState",
+      "question": "L'examen neurologique d'orientation de l'épaule est-il normal ou pathologique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/neurologyState",
+      "acroform_name": "topmostSubform[0].page1[0].neurologyState[0]",
+      "type": "choice",
+      "options": [
+        "normale",
+        "pathologique"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.42",
+      "name": "accidentTime",
+      "label": "accidentTime",
+      "question": "À quelle heure l'accident est-il survenu ? [format : HH:MM]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/accidentTime",
+      "acroform_name": "topmostSubform[0].page1[0].accidentTime[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "consultationFirstDate",
+      "label": "consultationFirstDate",
+      "question": "À quelle date le patient a-t-il consulté un médecin pour la première fois après l'accident ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consultationFirstDate",
+      "acroform_name": "topmostSubform[0].page1[0].consultationFirstDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.44",
+      "name": "firstTreater",
+      "label": "firstTreater",
+      "question": "Chez quel médecin le patient a-t-il consulté en premier après l'accident ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/firstTreater",
+      "acroform_name": "topmostSubform[0].page1[0].firstTreater[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "continueWorking",
+      "label": "continueWorking",
+      "question": "Après l'événement, le patient a-t-il poursuivi son activité ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/continueWorking",
+      "acroform_name": "topmostSubform[0].page1[0].continueWorking[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.46",
+      "name": "continueWorkingActivity",
+      "label": "continueWorkingActivity",
+      "question": "Comme quoi (type d'activité) le patient a-t-il poursuivi son activité après l'événement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/continueWorkingActivity",
+      "acroform_name": "topmostSubform[0].page1[0].continueWorkingActivity[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "stopWorking",
+      "label": "stopWorking",
+      "question": "Après l'événement, le patient a-t-il mis son activité en pause ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/stopWorking",
+      "acroform_name": "topmostSubform[0].page1[0].stopWorking[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.48",
+      "name": "stopWorkingActivity",
+      "label": "stopWorkingActivity",
+      "question": "Comme quoi (type d'activité) le patient a-t-il mis son activité en pause après l'événement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/stopWorkingActivity",
+      "acroform_name": "topmostSubform[0].page1[0].stopWorkingActivity[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "otherWorking",
+      "label": "otherWorking",
+      "question": "Le comportement du patient après l'événement relève-t-il d'une autre catégorie (rubrique « Autres ») ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherWorking",
+      "acroform_name": "topmostSubform[0].page1[0].otherWorking[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.50",
+      "name": "otherWorkingActivity",
+      "label": "otherWorkingActivity",
+      "question": "Quel autre comportement le patient a-t-il eu après l'événement (rubrique « Autres ») ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherWorkingActivity",
+      "acroform_name": "topmostSubform[0].page1[0].otherWorkingActivity[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "wayHomeDetails",
+      "label": "wayHomeDetails",
+      "question": "Quand et comment le patient est-il rentré à son domicile après l'accident ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/wayHomeDetails",
+      "acroform_name": "topmostSubform[0].page1[0].wayHomeDetails[0]"
+    },
+    {
+      "id": "1.52",
+      "name": "previousDisorders",
+      "label": "previousDisorders",
+      "question": "Le patient avait-il des troubles antérieurs à la même épaule ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/previousDisorders",
+      "acroform_name": "topmostSubform[0].page1[0].previousDisorders[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.53",
+      "name": "additionalDisorders",
+      "label": "additionalDisorders",
+      "question": "L'accident actuel a-t-il causé d'autres troubles ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/additionalDisorders",
+      "acroform_name": "topmostSubform[0].page1[0].additionalDisorders[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.54",
+      "name": "additionalDisorderDetails",
+      "label": "additionalDisorderDetails",
+      "question": "Quels autres troubles l'accident actuel a-t-il causés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/additionalDisorderDetails",
+      "acroform_name": "topmostSubform[0].page1[0].additionalDisorderDetails[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "neurologyDetails",
+      "label": "neurologyDetails",
+      "question": "Quelles sont les anomalies neurologiques constatées (examen neurologique pathologique) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/neurologyDetails",
+      "acroform_name": "topmostSubform[0].page1[0].neurologyDetails[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "radiologyResultState",
+      "label": "radiologyResultState",
+      "question": "Si une radiographie a été effectuée, les constatations sont-elles normales ou pathologiques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/radiologyResultState",
+      "acroform_name": "topmostSubform[0].page1[0].radiologyResultState[0]",
+      "type": "choice",
+      "options": [
+        "normales",
+        "pathologiques"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.57",
+      "name": "radiologyDetails",
+      "label": "radiologyDetails",
+      "question": "Quelles sont les constatations pathologiques de la radiographie de l'épaule ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/radiologyDetails",
+      "acroform_name": "topmostSubform[0].page1[0].radiologyDetails[0]"
+    },
+    {
+      "id": "1.58",
+      "name": "radiologyChoice",
+      "label": "radiologyChoice",
+      "question": "Une radiographie de l'épaule a-t-elle été effectuée ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/radiologyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].radiologyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.59",
+      "name": "radiologyDate",
+      "label": "radiologyDate",
+      "question": "À quelle date la radiographie de l'épaule a-t-elle été effectuée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/radiologyDate",
+      "acroform_name": "topmostSubform[0].page1[0].radiologyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.60",
+      "name": "radiologyInstitute",
+      "label": "radiologyInstitute",
+      "question": "Quel est le nom de l'institut radiologique qui a effectué la radiographie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/radiologyInstitute",
+      "acroform_name": "topmostSubform[0].page1[0].radiologyInstitute[0]"
+    },
+    {
+      "id": "1.61",
+      "name": "rightSide",
+      "label": "rightSide",
+      "question": "L'épaule droite est-elle l'épaule blessée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rightSide",
+      "acroform_name": "topmostSubform[0].page1[0].rightSide[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.62",
+      "name": "leftSide",
+      "label": "leftSide",
+      "question": "L'épaule gauche est-elle l'épaule blessée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/leftSide",
+      "acroform_name": "topmostSubform[0].page1[0].leftSide[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "formRemark",
+      "label": "formRemark",
+      "question": "Y a-t-il une remarque générale à joindre au formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formRemark",
+      "acroform_name": "topmostSubform[0].page2[0].formRemark[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.3",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.4",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/street",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].street[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zip[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.7",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/city",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].city[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "2.10",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "2.11",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "q1Choice",
+      "label": "q1Choice",
+      "question": "L'élévation active au-dessus de l'horizontale est-elle possible ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q1Choice",
+      "acroform_name": "topmostSubform[0].page2[0].q1Choice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.14",
+      "name": "injuredShoulder",
+      "label": "injuredShoulder",
+      "question": "Quelle est l'épaule blessée du patient (mesure des mouvements) ? Répondre par Droite ou Gauche.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/injuredShoulder",
+      "acroform_name": "topmostSubform[0].page2[0].injuredShoulder[0]",
+      "type": "choice",
+      "options": [
+        "Droite",
+        "Gauche"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.15",
+      "name": "q1Value1",
+      "label": "q1Value1",
+      "question": "Quelle est la 1re des trois valeurs, selon la méthode du zéro neutre, pour l'élévation active de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q1Value1",
+      "acroform_name": "topmostSubform[0].page2[0].q1Value1[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.16",
+      "name": "q1Value2",
+      "label": "q1Value2",
+      "question": "Quelle est la 2e des trois valeurs, selon la méthode du zéro neutre, pour l'élévation active de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q1Value2",
+      "acroform_name": "topmostSubform[0].page2[0].q1Value2[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.17",
+      "name": "q1Value3",
+      "label": "q1Value3",
+      "question": "Quelle est la 3e des trois valeurs, selon la méthode du zéro neutre, pour l'élévation active de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q1Value3",
+      "acroform_name": "topmostSubform[0].page2[0].q1Value3[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.18",
+      "name": "q1Value4",
+      "label": "q1Value4",
+      "question": "Quelle est la 1re des trois valeurs, selon la méthode du zéro neutre, pour l'élévation active du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q1Value4",
+      "acroform_name": "topmostSubform[0].page2[0].q1Value4[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.19",
+      "name": "q1Value5",
+      "label": "q1Value5",
+      "question": "Quelle est la 2e des trois valeurs, selon la méthode du zéro neutre, pour l'élévation active du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q1Value5",
+      "acroform_name": "topmostSubform[0].page2[0].q1Value5[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.20",
+      "name": "q1Value6",
+      "label": "q1Value6",
+      "question": "Quelle est la 3e des trois valeurs, selon la méthode du zéro neutre, pour l'élévation active du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q1Value6",
+      "acroform_name": "topmostSubform[0].page2[0].q1Value6[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.21",
+      "name": "q2Choice",
+      "label": "q2Choice",
+      "question": "L'élévation passive au-dessus de l'horizontale est-elle possible ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q2Choice",
+      "acroform_name": "topmostSubform[0].page2[0].q2Choice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.22",
+      "name": "q2Value1",
+      "label": "q2Value1",
+      "question": "Quelle est la 1re des trois valeurs, selon la méthode du zéro neutre, pour l'élévation passive de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q2Value1",
+      "acroform_name": "topmostSubform[0].page2[0].q2Value1[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.23",
+      "name": "q2Value2",
+      "label": "q2Value2",
+      "question": "Quelle est la 2e des trois valeurs, selon la méthode du zéro neutre, pour l'élévation passive de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q2Value2",
+      "acroform_name": "topmostSubform[0].page2[0].q2Value2[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.24",
+      "name": "q2Value3",
+      "label": "q2Value3",
+      "question": "Quelle est la 3e des trois valeurs, selon la méthode du zéro neutre, pour l'élévation passive de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q2Value3",
+      "acroform_name": "topmostSubform[0].page2[0].q2Value3[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.25",
+      "name": "q2Value4",
+      "label": "q2Value4",
+      "question": "Quelle est la 1re des trois valeurs, selon la méthode du zéro neutre, pour l'élévation passive du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q2Value4",
+      "acroform_name": "topmostSubform[0].page2[0].q2Value4[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.26",
+      "name": "q2Value5",
+      "label": "q2Value5",
+      "question": "Quelle est la 2e des trois valeurs, selon la méthode du zéro neutre, pour l'élévation passive du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q2Value5",
+      "acroform_name": "topmostSubform[0].page2[0].q2Value5[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.27",
+      "name": "q2Value6",
+      "label": "q2Value6",
+      "question": "Quelle est la 3e des trois valeurs, selon la méthode du zéro neutre, pour l'élévation passive du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q2Value6",
+      "acroform_name": "topmostSubform[0].page2[0].q2Value6[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.28",
+      "name": "q3Choice",
+      "label": "q3Choice",
+      "question": "L'abduction active au-dessus de l'horizontale est-elle possible ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q3Choice",
+      "acroform_name": "topmostSubform[0].page2[0].q3Choice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.29",
+      "name": "q3Value1",
+      "label": "q3Value1",
+      "question": "Quelle est la 1re des trois valeurs, selon la méthode du zéro neutre, pour l'abduction active de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q3Value1",
+      "acroform_name": "topmostSubform[0].page2[0].q3Value1[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.30",
+      "name": "q3Value2",
+      "label": "q3Value2",
+      "question": "Quelle est la 2e des trois valeurs, selon la méthode du zéro neutre, pour l'abduction active de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q3Value2",
+      "acroform_name": "topmostSubform[0].page2[0].q3Value2[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.31",
+      "name": "q3Value3",
+      "label": "q3Value3",
+      "question": "Quelle est la 3e des trois valeurs, selon la méthode du zéro neutre, pour l'abduction active de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q3Value3",
+      "acroform_name": "topmostSubform[0].page2[0].q3Value3[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.32",
+      "name": "q3Value4",
+      "label": "q3Value4",
+      "question": "Quelle est la 1re des trois valeurs, selon la méthode du zéro neutre, pour l'abduction active du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q3Value4",
+      "acroform_name": "topmostSubform[0].page2[0].q3Value4[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.33",
+      "name": "q3Value5",
+      "label": "q3Value5",
+      "question": "Quelle est la 2e des trois valeurs, selon la méthode du zéro neutre, pour l'abduction active du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q3Value5",
+      "acroform_name": "topmostSubform[0].page2[0].q3Value5[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.34",
+      "name": "q3Value6",
+      "label": "q3Value6",
+      "question": "Quelle est la 3e des trois valeurs, selon la méthode du zéro neutre, pour l'abduction active du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q3Value6",
+      "acroform_name": "topmostSubform[0].page2[0].q3Value6[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.35",
+      "name": "q4Choice",
+      "label": "q4Choice",
+      "question": "L'abduction passive au-dessus de l'horizontale est-elle possible ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q4Choice",
+      "acroform_name": "topmostSubform[0].page2[0].q4Choice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.36",
+      "name": "q4Value1",
+      "label": "q4Value1",
+      "question": "Quelle est la 1re des trois valeurs, selon la méthode du zéro neutre, pour l'abduction passive de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q4Value1",
+      "acroform_name": "topmostSubform[0].page2[0].q4Value1[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.37",
+      "name": "q4Value2",
+      "label": "q4Value2",
+      "question": "Quelle est la 2e des trois valeurs, selon la méthode du zéro neutre, pour l'abduction passive de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q4Value2",
+      "acroform_name": "topmostSubform[0].page2[0].q4Value2[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.38",
+      "name": "q4Value3",
+      "label": "q4Value3",
+      "question": "Quelle est la 3e des trois valeurs, selon la méthode du zéro neutre, pour l'abduction passive de l'épaule blessée ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q4Value3",
+      "acroform_name": "topmostSubform[0].page2[0].q4Value3[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.39",
+      "name": "q4Value4",
+      "label": "q4Value4",
+      "question": "Quelle est la 1re des trois valeurs, selon la méthode du zéro neutre, pour l'abduction passive du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q4Value4",
+      "acroform_name": "topmostSubform[0].page2[0].q4Value4[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.40",
+      "name": "q4Value5",
+      "label": "q4Value5",
+      "question": "Quelle est la 2e des trois valeurs, selon la méthode du zéro neutre, pour l'abduction passive du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q4Value5",
+      "acroform_name": "topmostSubform[0].page2[0].q4Value5[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.41",
+      "name": "q4Value6",
+      "label": "q4Value6",
+      "question": "Quelle est la 3e des trois valeurs, selon la méthode du zéro neutre, pour l'abduction passive du côté opposé ? Répondre par le nombre seul, en degrés.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q4Value6",
+      "acroform_name": "topmostSubform[0].page2[0].q4Value6[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.42",
+      "name": "q5Choice",
+      "label": "q5Choice",
+      "question": "La main peut-elle être activement retirée du dos (test lift off) ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q5Choice",
+      "acroform_name": "topmostSubform[0].page2[0].q5Choice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.43",
+      "name": "otherTherapyDetails",
+      "label": "otherTherapyDetails",
+      "question": "Quelle thérapie est mise en œuvre pour l'épaule du patient, et auprès de qui ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherTherapyDetails",
+      "acroform_name": "topmostSubform[0].page2[0].otherTherapyDetails[0]"
+    },
+    {
+      "id": "2.44",
+      "name": "unemployabilityChoice",
+      "label": "unemployabilityChoice",
+      "question": "Le patient est-il en incapacité de travail à la suite de cet accident ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityChoice",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.45",
+      "name": "unemployableAs",
+      "label": "unemployableAs",
+      "question": "Comme quoi (profession ou activité) le patient est-il en incapacité de travail ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployableAs",
+      "acroform_name": "topmostSubform[0].page2[0].unemployableAs[0]"
+    },
+    {
+      "id": "2.46",
+      "name": "unemployabilityPercentageNum",
+      "label": "%",
+      "question": "Quel est le taux d'incapacité de travail du patient, en pourcentage ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityPercentageNum",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityPercentageNum[0]",
+      "type": "int"
+    },
+    {
+      "id": "2.47",
+      "name": "referralChoice",
+      "label": "referralChoice",
+      "question": "Un adressage à un spécialiste et/ou un diagnostic complémentaire est-il nécessaire ou prévu ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/referralChoice",
+      "acroform_name": "topmostSubform[0].page2[0].referralChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.48",
+      "name": "specialistName",
+      "label": "specialistName",
+      "question": "Quel est le nom du spécialiste auquel le patient est adressé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/specialistName",
+      "acroform_name": "topmostSubform[0].page2[0].specialistName[0]"
+    },
+    {
+      "id": "2.49",
+      "name": "fillerName",
+      "label": "fillerName",
+      "question": "Qui a rempli ce formulaire ? Indiquer le nom de la personne.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/fillerName",
+      "acroform_name": "topmostSubform[0].page2[0].fillerName[0]"
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "addendum",
+      "label": "addendum",
+      "question": "Y a-t-il une information complémentaire à ajouter au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addendum",
+      "acroform_name": "topmostSubform[0].page3[0].addendum[0]"
+    }
+  ]
+}

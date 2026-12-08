@@ -1,0 +1,513 @@
+{
+  "_generated_from": "medforms.50.10.40.5050_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.50.10.40.5050_fr",
+  "_title": "Demande de garantie Wegovy pour adolescentes",
+  "_category": "CH / Novo Nordisk",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "isTherapyStart",
+      "label": "isTherapyStart",
+      "question": "S'agit-il d'une demande de garantie de prise en charge au début du traitement par Wegovy (adolescent) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isTherapyStart",
+      "acroform_name": "topmostSubform[0].page1[0].isTherapyStart[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.2",
+      "name": "isMonitoring28Week",
+      "label": "isMonitoring28Week",
+      "question": "S'agit-il d'une prise de connaissance du suivi 28 semaines après le début du traitement par Wegovy ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isMonitoring28Week",
+      "acroform_name": "topmostSubform[0].page1[0].isMonitoring28Week[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.3",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.6",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.7",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.8",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.9",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.10",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient, en kg (poids initial de la demande) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]",
+      "type": "text"
+    },
+    {
+      "id": "1.12",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].street[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].city[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "insuredID",
+      "label": "insuredID",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "KVG",
+        "VVG",
+        "UVG",
+        "IVG",
+        "MVG",
+        "ORG"
+      ],
+      "preset": "KVG"
+    },
+    {
+      "id": "1.20",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.22",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "firstname",
+      "label": "firstname",
+      "question": "Quel est le prénom du médecin prescripteur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/firstname",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].firstname[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "institution",
+      "label": "institution",
+      "question": "Quel est le nom de l'institution du médecin prescripteur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/institution",
+      "acroform_name": "topmostSubform[0].page1[0].institution[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "isEndocrinologist",
+      "label": "Spécialistes en médecine de le? nfant et de l’adolescent avec une spécialisation en endocrinologie pédiatrique et en diabétologie",
+      "question": "Le médecin prescripteur est-il spécialiste en médecine de l'enfant et de l'adolescent avec une spécialisation en endocrinologie pédiatrique et en diabétologie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isEndocrinologist",
+      "acroform_name": "topmostSubform[0].page1[0].isEndocrinologist[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.34",
+      "name": "isAdipositasSpecialist",
+      "label": "isAdipositasSpecialist",
+      "question": "Le médecin prescripteur est-il accrédité comme responsable de programme de thérapie individuelle multiprofessionnelle structurée pour enfants et adolescents (MSIT, règlement de certification A) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isAdipositasSpecialist",
+      "acroform_name": "topmostSubform[0].page1[0].isAdipositasSpecialist[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.35",
+      "name": "remark",
+      "label": "remark",
+      "question": "Y a-t-il une remarque particulière à signaler ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/remark",
+      "acroform_name": "topmostSubform[0].page1[0].remark[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient, en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]",
+      "type": "text"
+    },
+    {
+      "id": "1.37",
+      "name": "bmi",
+      "label": "bmi",
+      "question": "Quel est l'IMC du patient, en kg/m² ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bmi",
+      "acroform_name": "topmostSubform[0].page1[0].bmi[0]",
+      "type": "text"
+    },
+    {
+      "id": "1.38",
+      "name": "isAdipositasCenter",
+      "label": "isAdipositasCenter",
+      "question": "Le médecin prescripteur exerce-t-il dans un centre de référence en obésité pédiatrique (règlement de certification C de la SGP et de l'AKJ) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isAdipositasCenter",
+      "acroform_name": "topmostSubform[0].page1[0].isAdipositasCenter[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "complyLimitatioChoice",
+      "label": "complyLimitatioChoice",
+      "question": "Les critères de la limitation de la liste des spécialités sont-ils respectés pour le début du traitement par Wegovy ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complyLimitatioChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complyLimitatioChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.2",
+      "name": "complyLimitatioCondition1Choice",
+      "label": "complyLimitatioCondition1Choice",
+      "question": "Le patient avait-il, au début du traitement, un poids corporel d'au moins 60 kg et une obésité selon les valeurs limites internationales (équivalent d'un IMC ≥ 35 kg/m² chez l'adulte) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complyLimitatioCondition1Choice",
+      "acroform_name": "topmostSubform[0].page2[0].complyLimitatioCondition1Choice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.3",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.4",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.5",
+      "name": "complyTherapyContinuation",
+      "label": "complyTherapyContinuation",
+      "question": "S'agit-il du suivi 28 semaines après le début du traitement par Wegovy (partie données médicales) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complyTherapyContinuation",
+      "acroform_name": "topmostSubform[0].page2[0].complyTherapyContinuation[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.6",
+      "name": "complyLimitatioCondition2Choice",
+      "label": "complyLimitatioCondition2Choice",
+      "question": "Le traitement de base (alimentation, activité physique, santé psychique) est-il contrôlé au moins tous les 3 mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complyLimitatioCondition2Choice",
+      "acroform_name": "topmostSubform[0].page2[0].complyLimitatioCondition2Choice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.7",
+      "name": "complyTherapyContinuation1Choice",
+      "label": "complyTherapyContinuation1Choice",
+      "question": "Le patient a-t-il obtenu une réduction d'au moins 5 % de l'IMC ou de la valeur Z de l'IMC 28 semaines après le début du traitement et continue-t-il de participer à un programme de lutte contre l'obésité ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complyTherapyContinuation1Choice",
+      "acroform_name": "topmostSubform[0].page2[0].complyTherapyContinuation1Choice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.8",
+      "name": "complyTherapyContinuationDate",
+      "label": "complyTherapyContinuationDate",
+      "question": "À quelle date le contrôle du suivi 28 semaines a-t-il eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complyTherapyContinuationDate",
+      "acroform_name": "topmostSubform[0].page2[0].complyTherapyContinuationDate[0]",
+      "type": "date"
+    }
+  ]
+}

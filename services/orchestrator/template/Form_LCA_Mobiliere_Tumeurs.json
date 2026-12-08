@@ -1,0 +1,1140 @@
+{
+  "_generated_from": "medforms.40.50.20.5040_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5040_fr",
+  "_title": "Questionnaire Tumeurs",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient en kg ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la valeur systolique (la plus haute) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la valeur diastolique (la plus basse) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "measurementDate",
+      "label": "measurementDate",
+      "question": "À quelle date la tension artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.14",
+      "name": "bdIsTreated",
+      "label": "traitée",
+      "question": "La tension artérielle du patient est-elle traitée par médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bdIsTreated",
+      "acroform_name": "topmostSubform[0].page1[0].bdIsTreated[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.15",
+      "name": "diagnosis",
+      "label": "diagnosis",
+      "question": "Quel est le diagnostic posé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosis[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "diangosisDate",
+      "label": "diangosisDate",
+      "question": "À quelle date la tumeur a-t-elle été découverte ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diangosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].diangosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.17",
+      "name": "lastVisit",
+      "label": "lastVisit",
+      "question": "À quelle date a eu lieu la dernière consultation du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastVisit",
+      "acroform_name": "topmostSubform[0].page1[0].lastVisit[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.18",
+      "name": "localisationText",
+      "label": "localisationText",
+      "question": "Quel organe ou appareil est atteint par la tumeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localisationText",
+      "acroform_name": "topmostSubform[0].page1[0].localisationText[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "benignDate",
+      "label": "benignDate",
+      "question": "À quelle date la tumeur bénigne a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/benignDate",
+      "acroform_name": "topmostSubform[0].page1[0].benignDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.20",
+      "name": "benignChoice",
+      "label": "benignChoice",
+      "question": "Le patient a-t-il une tumeur bénigne ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/benignChoice",
+      "acroform_name": "topmostSubform[0].page1[0].benignChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.21",
+      "name": "malignDate",
+      "label": "malignDate",
+      "question": "À quelle date la tumeur maligne a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/malignDate",
+      "acroform_name": "topmostSubform[0].page1[0].malignDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.22",
+      "name": "malignChoice",
+      "label": "malignChoice",
+      "question": "Le patient a-t-il une tumeur maligne ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/malignChoice",
+      "acroform_name": "topmostSubform[0].page1[0].malignChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.23",
+      "name": "radiotherapyDate",
+      "label": "radiotherapyDate",
+      "question": "À quelle date la radiothérapie a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/radiotherapyDate",
+      "acroform_name": "topmostSubform[0].page1[0].radiotherapyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.24",
+      "name": "radiotherapyChoice",
+      "label": "radiotherapyChoice",
+      "question": "Le patient a-t-il reçu une radiothérapie menée à terme ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/radiotherapyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].radiotherapyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.25",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.31",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.32",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.36",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.37",
+      "name": "histology",
+      "label": "histology",
+      "question": "Quel est le résultat de l'histologie de la tumeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/histology",
+      "acroform_name": "topmostSubform[0].page1[0].histology[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "metastasisDate",
+      "label": "metastasisDate",
+      "question": "À quelle date les métastases ont-elles été constatées ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/metastasisDate",
+      "acroform_name": "topmostSubform[0].page1[0].metastasisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.39",
+      "name": "metastasisChoice",
+      "label": "metastasisChoice",
+      "question": "Le patient a-t-il des métastases ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/metastasisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].metastasisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.40",
+      "name": "classificationText",
+      "label": "classificationText",
+      "question": "Quelle est la classification de la tumeur (T.N.M., FIGO, A.J.C.C.) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/classificationText",
+      "acroform_name": "topmostSubform[0].page1[0].classificationText[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "operationChoice",
+      "label": "operationChoice",
+      "question": "Le patient a-t-il subi une opération (chirurgie) pour la tumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/operationChoice",
+      "acroform_name": "topmostSubform[0].page1[0].operationChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.42",
+      "name": "operationText",
+      "label": "operationText",
+      "question": "Quelle intervention chirurgicale a été faite pour la tumeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/operationText",
+      "acroform_name": "topmostSubform[0].page1[0].operationText[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "operationDate",
+      "label": "operationDate",
+      "question": "À quelle date l'opération de la tumeur a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/operationDate",
+      "acroform_name": "topmostSubform[0].page1[0].operationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.44",
+      "name": "reoperationChoice",
+      "label": "reoperationChoice",
+      "question": "Une autre chirurgie est-elle prévue pour la tumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reoperationChoice",
+      "acroform_name": "topmostSubform[0].page1[0].reoperationChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.45",
+      "name": "reoperationText",
+      "label": "reoperationText",
+      "question": "Quelle autre chirurgie est prévue pour la tumeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reoperationText",
+      "acroform_name": "topmostSubform[0].page1[0].reoperationText[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "reoperationDate",
+      "label": "reoperationDate",
+      "question": "À quelle date l'autre chirurgie est-elle prévue ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reoperationDate",
+      "acroform_name": "topmostSubform[0].page1[0].reoperationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.47",
+      "name": "chemotherapyChoice",
+      "label": "chemotherapyChoice",
+      "question": "Le patient a-t-il reçu une chimiothérapie menée à terme ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/chemotherapyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].chemotherapyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.48",
+      "name": "chemotherapyCycles",
+      "label": "chemotherapyCycles",
+      "question": "Combien de cycles de chimiothérapie le patient a-t-il reçus ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/chemotherapyCycles",
+      "acroform_name": "topmostSubform[0].page1[0].chemotherapyCycles[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "chemotherapyDate",
+      "label": "chemotherapyDate",
+      "question": "À quelle date la chimiothérapie a-t-elle eu lieu (ou s'est-elle terminée) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/chemotherapyDate",
+      "acroform_name": "topmostSubform[0].page1[0].chemotherapyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.50",
+      "name": "boneMarrowTransplantDate",
+      "label": "boneMarrowTransplantDate",
+      "question": "À quelle date la greffe de moelle a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/boneMarrowTransplantDate",
+      "acroform_name": "topmostSubform[0].page1[0].boneMarrowTransplantDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.51",
+      "name": "boneMarrowTransplantChoice",
+      "label": "boneMarrowTransplantChoice",
+      "question": "Le patient a-t-il reçu une greffe de moelle menée à terme ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/boneMarrowTransplantChoice",
+      "acroform_name": "topmostSubform[0].page1[0].boneMarrowTransplantChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.52",
+      "name": "boneMarrowTransplantType",
+      "label": "boneMarrowTransplantType",
+      "question": "De quel type est la greffe de moelle du patient (allogénique ou autologue) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/boneMarrowTransplantType",
+      "acroform_name": "topmostSubform[0].page1[0].boneMarrowTransplantType[0]",
+      "type": "choice",
+      "options": [
+        "allogénique",
+        "autologue"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.53",
+      "name": "boneMarrowTransplantText",
+      "label": "boneMarrowTransplantText",
+      "question": "Quel est le résultat de la greffe de moelle du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/boneMarrowTransplantText",
+      "acroform_name": "topmostSubform[0].page1[0].boneMarrowTransplantText[0]"
+    },
+    {
+      "id": "1.54",
+      "name": "othersChoice",
+      "label": "othersChoice",
+      "question": "Le patient a-t-il reçu un autre traitement de la tumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/othersChoice",
+      "acroform_name": "topmostSubform[0].page1[0].othersChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.55",
+      "name": "othersText",
+      "label": "othersText",
+      "question": "Quel autre traitement de la tumeur le patient a-t-il reçu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/othersText",
+      "acroform_name": "topmostSubform[0].page1[0].othersText[0]"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "completeRemissionDate",
+      "label": "completeRemissionDate",
+      "question": "Depuis quelle date le patient est-il en rémission complète ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/completeRemissionDate",
+      "acroform_name": "topmostSubform[0].page2[0].completeRemissionDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.2",
+      "name": "completeRemission",
+      "label": "completeRemission",
+      "question": "Le patient est-il en rémission complète ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/completeRemission",
+      "acroform_name": "topmostSubform[0].page2[0].completeRemission[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.3",
+      "name": "relapseDate",
+      "label": "relapseDate",
+      "question": "À quelle date a eu lieu la dernière récidive de la tumeur ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/relapseDate",
+      "acroform_name": "topmostSubform[0].page2[0].relapseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.4",
+      "name": "relapseText",
+      "label": "relapseText",
+      "question": "Combien de récidives de la tumeur le patient a-t-il eues ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/relapseText",
+      "acroform_name": "topmostSubform[0].page2[0].relapseText[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "relapseChoice",
+      "label": "relapseChoice",
+      "question": "Le patient a-t-il eu une récidive de la tumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/relapseChoice",
+      "acroform_name": "topmostSubform[0].page2[0].relapseChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.6",
+      "name": "complicationsText",
+      "label": "complicationsText",
+      "question": "Quelles complications le patient a-t-il eues (tumeur ou traitement) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsText",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsText[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "complicationsChoice",
+      "label": "complicationsChoice",
+      "question": "Le patient a-t-il des complications liées à la tumeur ou à son traitement ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/complicationsChoice",
+      "acroform_name": "topmostSubform[0].page2[0].complicationsChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.8",
+      "name": "lastExamDate",
+      "label": "lastExamDate",
+      "question": "À quelle date ont eu lieu les derniers examens de surveillance (bilans) de la tumeur ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lastExamDate",
+      "acroform_name": "topmostSubform[0].page2[0].lastExamDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.9",
+      "name": "unemployabilityChoice",
+      "label": "unemployabilityChoice",
+      "question": "Le patient a-t-il une incapacité de travail due à la tumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityChoice",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.10",
+      "name": "unemployabilityType",
+      "label": "unemployabilityType",
+      "question": "L'incapacité de travail du patient est-elle complète ou partielle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityType",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityType[0]",
+      "type": "choice",
+      "options": [
+        "complète",
+        "partielle"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.11",
+      "name": "otherDiseasesText",
+      "label": "otherDiseasesText",
+      "question": "Quelles sont les autres maladies connues chez le patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherDiseasesText",
+      "acroform_name": "topmostSubform[0].page2[0].otherDiseasesText[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "otherDiseasesChoice",
+      "label": "otherDiseasesChoice",
+      "question": "Y a-t-il d'autres maladies connues chez le patient ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherDiseasesChoice",
+      "acroform_name": "topmostSubform[0].page2[0].otherDiseasesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.13",
+      "name": "rxDate",
+      "label": "rxDate",
+      "question": "À quelle date a eu lieu le dernier examen radiologique de surveillance ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/rxDate",
+      "acroform_name": "topmostSubform[0].page2[0].rxDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.14",
+      "name": "rxText",
+      "label": "rxText",
+      "question": "Quel organe a été examiné par radiologie lors de la surveillance de la tumeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/rxText",
+      "acroform_name": "topmostSubform[0].page2[0].rxText[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "rxChoice",
+      "label": "rxChoice",
+      "question": "Un examen radiologique de surveillance a-t-il été fait ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/rxChoice",
+      "acroform_name": "topmostSubform[0].page2[0].rxChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.16",
+      "name": "ctmriDate",
+      "label": "ctmriDate",
+      "question": "À quelle date a eu lieu le dernier scanner ou la dernière IRM de surveillance ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ctmriDate",
+      "acroform_name": "topmostSubform[0].page2[0].ctmriDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.17",
+      "name": "ctmriText",
+      "label": "ctmriText",
+      "question": "Quel organe a été examiné par scanner ou IRM lors de la surveillance de la tumeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ctmriText",
+      "acroform_name": "topmostSubform[0].page2[0].ctmriText[0]"
+    },
+    {
+      "id": "2.18",
+      "name": "ctmriChoice",
+      "label": "ctmriChoice",
+      "question": "Un scanner ou une IRM de surveillance a-t-il été fait ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ctmriChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ctmriChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.19",
+      "name": "endoscopyDate",
+      "label": "endoscopyDate",
+      "question": "À quelle date a eu lieu la dernière endoscopie de surveillance ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endoscopyDate",
+      "acroform_name": "topmostSubform[0].page2[0].endoscopyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.20",
+      "name": "endoscopyText",
+      "label": "endoscopyText",
+      "question": "Quel type d'endoscopie a été fait lors de la surveillance de la tumeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endoscopyText",
+      "acroform_name": "topmostSubform[0].page2[0].endoscopyText[0]"
+    },
+    {
+      "id": "2.21",
+      "name": "endoscopyChoice",
+      "label": "endoscopyChoice",
+      "question": "Une endoscopie de surveillance a-t-elle été faite ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endoscopyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].endoscopyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.22",
+      "name": "tumorMarkerDate",
+      "label": "tumorMarkerDate",
+      "question": "À quelle date a eu lieu le dernier dosage des marqueurs tumoraux ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/tumorMarkerDate",
+      "acroform_name": "topmostSubform[0].page2[0].tumorMarkerDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.23",
+      "name": "tumorMarkerText",
+      "label": "tumorMarkerText",
+      "question": "Quels marqueurs tumoraux ont été dosés et avec quel résultat ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/tumorMarkerText",
+      "acroform_name": "topmostSubform[0].page2[0].tumorMarkerText[0]"
+    },
+    {
+      "id": "2.24",
+      "name": "tumorMarkerChoice",
+      "label": "tumorMarkerChoice",
+      "question": "Des marqueurs tumoraux ont-ils été dosés lors de la surveillance ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/tumorMarkerChoice",
+      "acroform_name": "topmostSubform[0].page2[0].tumorMarkerChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.25",
+      "name": "otherExamDate",
+      "label": "otherExamDate",
+      "question": "À quelle date a eu lieu le dernier de ces autres examens de surveillance ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherExamDate",
+      "acroform_name": "topmostSubform[0].page2[0].otherExamDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.26",
+      "name": "otherExamText",
+      "label": "otherExamText",
+      "question": "Quels autres examens de surveillance de la tumeur ont été faits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherExamText",
+      "acroform_name": "topmostSubform[0].page2[0].otherExamText[0]"
+    },
+    {
+      "id": "2.27",
+      "name": "otherExamChoice",
+      "label": "otherExamChoice",
+      "question": "D'autres examens de surveillance ont-ils été faits ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherExamChoice",
+      "acroform_name": "topmostSubform[0].page2[0].otherExamChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.28",
+      "name": "employableSince",
+      "label": "employableSince",
+      "question": "À quelle date le patient a-t-il repris le travail ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/employableSince",
+      "acroform_name": "topmostSubform[0].page2[0].employableSince[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.29",
+      "name": "otherDiseasesDoctor",
+      "label": "otherDiseasesDoctor",
+      "question": "Quels sont les autres spécialistes traitants du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherDiseasesDoctor",
+      "acroform_name": "topmostSubform[0].page2[0].otherDiseasesDoctor[0]"
+    },
+    {
+      "id": "2.30",
+      "name": "completeRemissionText",
+      "label": "completeRemissionText",
+      "question": "Quels commentaires y a-t-il sur la rémission complète du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/completeRemissionText",
+      "acroform_name": "topmostSubform[0].page2[0].completeRemissionText[0]"
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "otherRemarksChoice",
+      "label": "otherRemarksChoice",
+      "question": "Y a-t-il d'autres remarques ou commentaires à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarksChoice",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarksChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.2",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Quelles sont les autres remarques ou commentaires du médecin à transmettre au service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarks",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarks[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "3.4",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "3.5",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "3.8",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "3.10",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "3.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "3.12",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.13",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    }
+  ]
+}

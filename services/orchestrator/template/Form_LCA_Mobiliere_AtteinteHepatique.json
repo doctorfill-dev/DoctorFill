@@ -1,0 +1,2199 @@
+{
+  "_generated_from": "medforms.40.50.20.5100_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5100_fr",
+  "_title": "Questionnaire Atteinte hépatique",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.20",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.21",
+      "name": "diagnosisDate",
+      "label": "diagnosisDate",
+      "question": "À quelle date l'atteinte hépatique du patient a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.22",
+      "name": "a1AntitrypsinCause",
+      "label": "a1AntitrypsinCause",
+      "question": "Le patient a-t-il un déficit en alpha 1-antitrypsine ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a1AntitrypsinCause",
+      "acroform_name": "topmostSubform[0].page1[0].a1AntitrypsinCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.23",
+      "name": "liverAbscessCause",
+      "label": "liverAbscessCause",
+      "question": "Le patient a-t-il eu un abcès hépatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/liverAbscessCause",
+      "acroform_name": "topmostSubform[0].page1[0].liverAbscessCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.24",
+      "name": "urographyDate",
+      "label": "urographyDate",
+      "question": "À quelle date l'abcès hépatique a-t-il eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/urographyDate",
+      "acroform_name": "topmostSubform[0].page1[0].urographyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.25",
+      "name": "liverAbscessEpisodes",
+      "label": "liverAbscessEpisodes",
+      "question": "Combien d'épisodes d'abcès hépatique le patient a-t-il eus ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/liverAbscessEpisodes",
+      "acroform_name": "topmostSubform[0].page1[0].liverAbscessEpisodes[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "diagnosisData",
+      "label": "diagnosisData",
+      "question": "Quel est le diagnostic hépatique du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisData",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisData[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "lastTreatmentDate",
+      "label": "lastTreatmentDate",
+      "question": "À quelle date a eu lieu la dernière consultation du patient pour son atteinte hépatique ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastTreatmentDate",
+      "acroform_name": "topmostSubform[0].page1[0].lastTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.28",
+      "name": "diagnosisReason",
+      "label": "diagnosisReason",
+      "question": "Quelle est la cause de l'atteinte hépatique du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisReason",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisReason[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "hepatomegalyChoice",
+      "label": "hepatomegalyChoice",
+      "question": "Le patient a-t-il une hépatomégalie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hepatomegalyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].hepatomegalyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.30",
+      "name": "hepatomegalyCauseData",
+      "label": "hepatomegalyCauseData",
+      "question": "Si la cause de l'hépatomégalie est connue, laquelle est-elle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hepatomegalyCauseData",
+      "acroform_name": "topmostSubform[0].page1[0].hepatomegalyCauseData[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "hepatomegalyCauseChoice",
+      "label": "hepatomegalyCauseChoice",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hepatomegalyCauseChoice",
+      "acroform_name": "topmostSubform[0].page1[0].hepatomegalyCauseChoice[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.32",
+      "name": "fldChoice",
+      "label": "fldChoice",
+      "question": "Le patient a-t-il une stéatose hépatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fldChoice",
+      "acroform_name": "topmostSubform[0].page1[0].fldChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.33",
+      "name": "fldCauseChoice",
+      "label": "fldCauseChoice",
+      "question": "Quelle est l'origine de la stéatose hépatique : alcoolique ou non alcoolique (NAFLD type 1 et 2) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fldCauseChoice",
+      "acroform_name": "topmostSubform[0].page1[0].fldCauseChoice[0]",
+      "type": "choice",
+      "options": [
+        "Alcoolique",
+        "non alcoolique (NAFLD type 1 et 2)"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.34",
+      "name": "morbusWilsonCause",
+      "label": "morbusWilsonCause",
+      "question": "Le patient a-t-il une maladie de Wilson ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/morbusWilsonCause",
+      "acroform_name": "topmostSubform[0].page1[0].morbusWilsonCause[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.35",
+      "name": "mbIntensityChoice",
+      "label": "mbIntensityChoice",
+      "question": "Quelle est l'intensité de la maladie de Wilson du patient : asymptomatique, légère, modérée ou sévère ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/mbIntensityChoice",
+      "acroform_name": "topmostSubform[0].page1[0].mbIntensityChoice[0]",
+      "type": "choice",
+      "options": [
+        "asymptomatique",
+        "légère",
+        "modérée",
+        "sévère"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.36",
+      "name": "moderateJaundiceChoice",
+      "label": "moderateJaundiceChoice",
+      "question": "Le patient a-t-il une jaunisse légère ou sans symptômes ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/moderateJaundiceChoice",
+      "acroform_name": "topmostSubform[0].page1[0].moderateJaundiceChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.37",
+      "name": "gilbertSyndromeChoice",
+      "label": "gilbertSyndromeChoice",
+      "question": "Le patient a-t-il un syndrome de Gilbert ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/gilbertSyndromeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].gilbertSyndromeChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.38",
+      "name": "dubinJohnsonSyndromeChoice",
+      "label": "dubinJohnsonSyndromeChoice",
+      "question": "Le patient a-t-il un syndrome de Dubin-Johnson ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dubinJohnsonSyndromeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].dubinJohnsonSyndromeChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.39",
+      "name": "rotorSyndromeChoice",
+      "label": "rotorSyndromeChoice",
+      "question": "Le patient a-t-il un syndrome de Rotor ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rotorSyndromeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].rotorSyndromeChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.40",
+      "name": "criglerNajjarSyndromeChoice",
+      "label": "criglerNajjarSyndromeChoice",
+      "question": "Le patient a-t-il un syndrome de Crigler-Najjar ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/criglerNajjarSyndromeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].criglerNajjarSyndromeChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.41",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient ? Répondre par le nombre seul, en cm.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la pression artérielle systolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la pression artérielle diastolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.46",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la pression artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.47",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient fume-t-il actuellement (tabagisme) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.48",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Répondre par le type de tabac, ou laisser vide s'il ne fume pas.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour (nombre de cigarettes ou autre par jour) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il une cigarette électronique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.51",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur (a-t-il arrêté de fumer) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.52",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.53",
+      "name": "hyperbiliChoice",
+      "label": "hyperbiliChoice",
+      "question": "Le patient a-t-il une hyperbilirubinémie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hyperbiliChoice",
+      "acroform_name": "topmostSubform[0].page1[0].hyperbiliChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "acoholAbususWhich",
+      "label": "acoholAbususWhich",
+      "question": "Quel alcool le patient consomme-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/acoholAbususWhich",
+      "acroform_name": "topmostSubform[0].page2[0].acoholAbususWhich[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "abstinenceAcoholDate",
+      "label": "abstinenceAcoholDate",
+      "question": "Depuis quelle date le patient est-il abstinent à l'alcool ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/abstinenceAcoholDate",
+      "acroform_name": "topmostSubform[0].page2[0].abstinenceAcoholDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.3",
+      "name": "drugAbususLastDate",
+      "label": "drugAbususLastDate",
+      "question": "Quelle est la date de la dernière consommation de substances du patient ? [format : MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususLastDate",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususLastDate[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "drugAbususTreatment",
+      "label": "drugAbususTreatment",
+      "question": "Quels traitements le patient a-t-il suivis pour sa toxicomanie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususTreatment[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "ldWithoutFibrosisChoice",
+      "label": "ldWithoutFibrosisChoice",
+      "question": "La maladie hépatique du patient est-elle sans fibrose ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldWithoutFibrosisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldWithoutFibrosisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.6",
+      "name": "ldFibrosisIntensityChoice",
+      "label": "ldFibrosisIntensityChoice",
+      "question": "Quelle est l'intensité de la fibrose du patient : légère, modérée ou sévère ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldFibrosisIntensityChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldFibrosisIntensityChoice[0]",
+      "type": "choice",
+      "options": [
+        "Léger",
+        "Modéré",
+        "Sévère"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.7",
+      "name": "ldWithFibrosisChoice",
+      "label": "ldWithFibrosisChoice",
+      "question": "La maladie hépatique du patient s'accompagne-t-elle d'une fibrose (portale, en pont ou cirrhose) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldWithFibrosisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldWithFibrosisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.8",
+      "name": "ldAlcoholChoice",
+      "label": "ldAlcoholChoice",
+      "question": "La maladie hépatique du patient est-elle d'origine alcoolique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldAlcoholChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldAlcoholChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.9",
+      "name": "ldVirusChoice",
+      "label": "ldVirusChoice",
+      "question": "La maladie hépatique du patient est-elle d'origine virale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldVirusChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldVirusChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.10",
+      "name": "ldVirusTypeUnknown",
+      "label": "ldVirusTypeUnknown",
+      "question": "Si le virus de l'hépatite n'est pas A, B, C, D ou E, de quel autre type s'agit-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldVirusTypeUnknown",
+      "acroform_name": "topmostSubform[0].page2[0].ldVirusTypeUnknown[0]"
+    },
+    {
+      "id": "2.11",
+      "name": "ldToxicChoice",
+      "label": "ldToxicChoice",
+      "question": "La maladie hépatique du patient est-elle d'origine toxique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldToxicChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldToxicChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.12",
+      "name": "ldAutoimmuneChoice",
+      "label": "ldAutoimmuneChoice",
+      "question": "La maladie hépatique du patient est-elle auto-immune ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldAutoimmuneChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldAutoimmuneChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.13",
+      "name": "ldVirusTypeChoice",
+      "label": "ldVirusTypeChoice",
+      "question": "De quel type d'hépatite virale le patient est-il atteint : A, B, C, D (delta) ou E ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldVirusTypeChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldVirusTypeChoice[0]",
+      "type": "choice",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D (delta)",
+        "E",
+        "autre:"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "2.14",
+      "name": "ldVirusOccurrenceChoice",
+      "label": "ldVirusOccurrenceChoice",
+      "question": "L'hépatite virale du patient est-elle aiguë, fulminante ou chronique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldVirusOccurrenceChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldVirusOccurrenceChoice[0]",
+      "type": "choice",
+      "options": [
+        "aigue",
+        "fulminante",
+        "chronique"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.15",
+      "name": "ldLiverCarcinomaChoice",
+      "label": "ldLiverCarcinomaChoice",
+      "question": "Le patient a-t-il un hépatocarcinome ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldLiverCarcinomaChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldLiverCarcinomaChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.16",
+      "name": "ldToxicCauses",
+      "label": "ldToxicCauses",
+      "question": "Quelle est la cause toxique de la maladie hépatique du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldToxicCauses",
+      "acroform_name": "topmostSubform[0].page2[0].ldToxicCauses[0]"
+    },
+    {
+      "id": "2.17",
+      "name": "ldOtherChoice",
+      "label": "ldOtherChoice",
+      "question": "La maladie hépatique du patient a-t-elle une autre origine que celles proposées ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldOtherChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldOtherChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.18",
+      "name": "ldOtherCauses",
+      "label": "ldOtherCauses",
+      "question": "Quelle est cette autre cause de la maladie hépatique du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldOtherCauses",
+      "acroform_name": "topmostSubform[0].page2[0].ldOtherCauses[0]"
+    },
+    {
+      "id": "2.19",
+      "name": "drugAbususSubstances",
+      "label": "drugAbususSubstances",
+      "question": "Quelles substances le patient consomme-t-il ou a-t-il consommées ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususSubstances",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususSubstances[0]"
+    },
+    {
+      "id": "2.20",
+      "name": "liverDiseaseChoice",
+      "label": "liverDiseaseChoice",
+      "question": "Le patient a-t-il une maladie hépatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/liverDiseaseChoice",
+      "acroform_name": "topmostSubform[0].page2[0].liverDiseaseChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.21",
+      "name": "acoholAbususChoice",
+      "label": "acoholAbususChoice",
+      "question": "Le patient consomme-t-il quotidiennement des boissons alcoolisées ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/acoholAbususChoice",
+      "acroform_name": "topmostSubform[0].page2[0].acoholAbususChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.22",
+      "name": "acoholAbususQuantity",
+      "label": "acoholAbususQuantity",
+      "question": "Quelle quantité d'alcool le patient consomme-t-il par semaine ? Répondre par le nombre seul, en dl.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/acoholAbususQuantity",
+      "acroform_name": "topmostSubform[0].page2[0].acoholAbususQuantity[0]"
+    },
+    {
+      "id": "2.23",
+      "name": "drugAbususChoice",
+      "label": "drugAbususChoice",
+      "question": "Le patient souffre-t-il d'une toxicomanie : aucune, actuelle ou antécédent ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususChoice",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "actuelle",
+        "antécédent, depuis quand:"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.24",
+      "name": "drugAbususStopDate",
+      "label": "drugAbususStopDate",
+      "question": "Si la toxicomanie du patient est un antécédent, depuis quand a-t-elle cessé ? [format : MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususStopDate",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususStopDate[0]"
+    },
+    {
+      "id": "2.25",
+      "name": "drugAbususTreatmentDate",
+      "label": "drugAbususTreatmentDate",
+      "question": "Quand le traitement de la toxicomanie a-t-il eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususTreatmentDate",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususTreatmentDate[0]"
+    },
+    {
+      "id": "2.26",
+      "name": "drugTreatmentNoAntiviralChoice",
+      "label": "drugTreatmentNoAntiviralChoice",
+      "question": "L'hépatite du patient n'a-t-elle jamais été traitée par anti-viraux ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentNoAntiviralChoice",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentNoAntiviralChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.27",
+      "name": "drugTreatmentFailureSelect",
+      "label": "drugTreatmentFailureSelect",
+      "question": "Y a-t-il eu échec ou récidive du traitement : oui ou non ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentFailureSelect",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentFailureSelect[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.28",
+      "name": "drugTreatmentAntiviralChoice",
+      "label": "drugTreatmentAntiviralChoice",
+      "question": "Le patient suit-il actuellement un traitement par anti-viraux ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentAntiviralChoice",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentAntiviralChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.29",
+      "name": "drugTreatmentNoAntiviralSelect",
+      "label": "drugTreatmentNoAntiviralSelect",
+      "question": "Pour le patient jamais traité par anti-viraux, l'Ag HBe est-il positif, négatif ou indéterminé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentNoAntiviralSelect",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentNoAntiviralSelect[0]",
+      "type": "choice",
+      "options": [
+        "Ag HBe positif",
+        "Ag HBe négatif",
+        "Ag HBe indéterminé"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.30",
+      "name": "drugTreatmentAntiviralSelect",
+      "label": "drugTreatmentAntiviralSelect",
+      "question": "Pour le patient sous traitement actuel par anti-viraux, l'Ag HBe est-il positif, négatif ou indéterminé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentAntiviralSelect",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentAntiviralSelect[0]",
+      "type": "choice",
+      "options": [
+        "Ag HBe positif",
+        "Ag HBe négatif",
+        "Ag HBe négatif au début du traitement",
+        "Ag HBe indéterminé"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "2.31",
+      "name": "drugTreatmentAntiviralSeroconversion",
+      "label": "drugTreatmentAntiviralSeroconversion",
+      "question": "Y a-t-il eu une séroconversion avec Ag HBe devenu négatif (antérieurement positif) après le début du traitement anti-viral actuel ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentAntiviralSeroconversion",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentAntiviralSeroconversion[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.32",
+      "name": "drugTreatmentInterruptChoice",
+      "label": "drugTreatmentInterruptChoice",
+      "question": "Le traitement anti-viral du patient a-t-il été interrompu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentInterruptChoice",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentInterruptChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.33",
+      "name": "drugTreatmentInterruptSelect",
+      "label": "drugTreatmentInterruptSelect",
+      "question": "Après interruption du traitement anti-viral, quel est l'état de l'Ag HBe : positif, négatif depuis moins de 6 mois, depuis plus de 6 mois, ou indéterminé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentInterruptSelect",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentInterruptSelect[0]",
+      "type": "choice",
+      "options": [
+        "Ag HBe positif",
+        "< 6mois",
+        "> 6mois",
+        "Ag HBe indéterminé"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "2.34",
+      "name": "drugTreatmentInterruptSeroconversion",
+      "label": "drugTreatmentInterruptSeroconversion",
+      "question": "Y a-t-il eu une séroconversion avec Ag HBe devenu négatif (antérieurement positif) après le début du traitement, chez le patient dont le traitement est interrompu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentInterruptSeroconversion",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentInterruptSeroconversion[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.35",
+      "name": "drugTreatmentNoImmunosuppressiveChoice",
+      "label": "drugTreatmentNoImmunosuppressiveChoice",
+      "question": "Le traitement immunosuppresseur du patient est-il suspendu, avec rémission complète ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentNoImmunosuppressiveChoice",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentNoImmunosuppressiveChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.36",
+      "name": "drugTreatmentNoImmunosuppressiveDate",
+      "label": "drugTreatmentNoImmunosuppressiveDate",
+      "question": "Depuis quelle date le traitement immunosuppresseur est-il suspendu avec rémission complète ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentNoImmunosuppressiveDate",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentNoImmunosuppressiveDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.37",
+      "name": "drugTreatmentImmunosuppressiveChoice",
+      "label": "drugTreatmentImmunosuppressiveChoice",
+      "question": "Le patient est-il sous traitement immunosuppresseur, en rémission complète ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentImmunosuppressiveChoice",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentImmunosuppressiveChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.38",
+      "name": "drugTreatmentImmunosuppressiveDuration",
+      "label": "drugTreatmentImmunosuppressiveDuration",
+      "question": "Depuis combien d'années le traitement immunosuppresseur a-t-il été instauré ? Répondre par le nombre seul, en années.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentImmunosuppressiveDuration",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentImmunosuppressiveDuration[0]"
+    },
+    {
+      "id": "2.39",
+      "name": "drugTreatmentFailureChoice",
+      "label": "drugTreatmentFailureChoice",
+      "question": "Le traitement du patient a-t-il connu un échec ou une récidive (case à cocher) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentFailureChoice",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentFailureChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.40",
+      "name": "drugTreatmentFailureDate",
+      "label": "drugTreatmentFailureDate",
+      "question": "À quelle date l'échec ou la récidive du traitement a-t-il eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentFailureDate",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentFailureDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.41",
+      "name": "drugTreatmentOtherChoice",
+      "label": "drugTreatmentOtherChoice",
+      "question": "Le patient suit-il d'autres traitements médicaux pour son atteinte hépatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentOtherChoice",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentOtherChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.42",
+      "name": "drugTreatmentOtherData",
+      "label": "drugTreatmentOtherData",
+      "question": "Quels autres traitements médicaux le patient suit-il pour son atteinte hépatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugTreatmentOtherData",
+      "acroform_name": "topmostSubform[0].page2[0].drugTreatmentOtherData[0]"
+    },
+    {
+      "id": "2.43",
+      "name": "surgicalTreatmentTransplantChoice",
+      "label": "surgicalTreatmentTransplantChoice",
+      "question": "Le patient a-t-il eu une transplantation (traitement chirurgical) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgicalTreatmentTransplantChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgicalTreatmentTransplantChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.44",
+      "name": "surgicalTreatmentTransplantDate",
+      "label": "surgicalTreatmentTransplantDate",
+      "question": "À quelle date la transplantation a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgicalTreatmentTransplantDate",
+      "acroform_name": "topmostSubform[0].page2[0].surgicalTreatmentTransplantDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.45",
+      "name": "surgicalTreatmentSclerotherapyChoice",
+      "label": "surgicalTreatmentSclerotherapyChoice",
+      "question": "Le patient a-t-il eu une sclérothérapie de varices oesophagiennes ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgicalTreatmentSclerotherapyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgicalTreatmentSclerotherapyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.46",
+      "name": "surgicalTreatmentSclerotherapyDate",
+      "label": "surgicalTreatmentSclerotherapyDate",
+      "question": "À quelle date la sclérothérapie de varices oesophagiennes a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgicalTreatmentSclerotherapyDate",
+      "acroform_name": "topmostSubform[0].page2[0].surgicalTreatmentSclerotherapyDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Y a-t-il d'autres remarques ou commentaires du médecin sur l'état de santé du patient à communiquer au service médical de l'assureur ? Répondre par le texte libre.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarks",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarks[0]"
+    },
+    {
+      "id": "3.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "3.4",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "3.5",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "3.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.10",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "3.12",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "3.13",
+      "name": "addexBiopsyDate",
+      "label": "addexBiopsyDate",
+      "question": "À quelle date la biopsie a-t-elle été effectuée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexBiopsyDate",
+      "acroform_name": "topmostSubform[0].page3[0].addexBiopsyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.14",
+      "name": "comorbidityChronicInfectionChoice",
+      "label": "comorbidityChronicInfectionChoice",
+      "question": "Le patient a-t-il une co-infection chronique par le VHC, le VHD ou le VIH ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/comorbidityChronicInfectionChoice",
+      "acroform_name": "topmostSubform[0].page3[0].comorbidityChronicInfectionChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.15",
+      "name": "comorbidityDiabetesChoice",
+      "label": "comorbidityDiabetesChoice",
+      "question": "Le patient a-t-il un diabète ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/comorbidityDiabetesChoice",
+      "acroform_name": "topmostSubform[0].page3[0].comorbidityDiabetesChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.16",
+      "name": "comorbidityXtrahepChoice",
+      "label": "comorbidityXtrahepChoice",
+      "question": "Le patient a-t-il des manifestations extra-hépatiques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/comorbidityXtrahepChoice",
+      "acroform_name": "topmostSubform[0].page3[0].comorbidityXtrahepChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.17",
+      "name": "comorbidityLiverCarcinomaChoice",
+      "label": "comorbidityLiverCarcinomaChoice",
+      "question": "Le patient a-t-il un antécédent familial de cancer hépatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/comorbidityLiverCarcinomaChoice",
+      "acroform_name": "topmostSubform[0].page3[0].comorbidityLiverCarcinomaChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.18",
+      "name": "liverTransplantReason",
+      "label": "liverTransplantReason",
+      "question": "Quelle est la raison (l'indication) de la transplantation hépatique du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/liverTransplantReason",
+      "acroform_name": "topmostSubform[0].page3[0].liverTransplantReason[0]"
+    },
+    {
+      "id": "3.19",
+      "name": "examinationTransaminaseChoice",
+      "label": "examinationTransaminaseChoice",
+      "question": "Les transaminases du patient ont-elles été mesurées au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationTransaminaseChoice",
+      "acroform_name": "topmostSubform[0].page3[0].examinationTransaminaseChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.20",
+      "name": "examinationTransaminaseALATDate",
+      "label": "examinationTransaminaseALATDate",
+      "question": "À quelle date l'ALAT (SGPT) a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationTransaminaseALATDate",
+      "acroform_name": "topmostSubform[0].page3[0].examinationTransaminaseALATDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.21",
+      "name": "examinationTransaminaseALATValue",
+      "label": "examinationTransaminaseALATValue",
+      "question": "Quelle est la valeur de l'ALAT (SGPT) du patient ? Répondre par le nombre seul, en U/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationTransaminaseALATValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationTransaminaseALATValue[0]"
+    },
+    {
+      "id": "3.22",
+      "name": "examinationTransaminaseASATDate",
+      "label": "examinationTransaminaseASATDate",
+      "question": "À quelle date l'ASAT (SGOT) a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationTransaminaseASATDate",
+      "acroform_name": "topmostSubform[0].page3[0].examinationTransaminaseASATDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.23",
+      "name": "examinationTransaminaseASATValue",
+      "label": "examinationTransaminaseASATValue",
+      "question": "Quelle est la valeur de l'ASAT (SGOT) du patient ? Répondre par le nombre seul, en U/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationTransaminaseASATValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationTransaminaseASATValue[0]"
+    },
+    {
+      "id": "3.24",
+      "name": "examinationTransaminaseGGTDate",
+      "label": "examinationTransaminaseGGTDate",
+      "question": "À quelle date la gamma-GT a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationTransaminaseGGTDate",
+      "acroform_name": "topmostSubform[0].page3[0].examinationTransaminaseGGTDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.25",
+      "name": "examinationTransaminaseGGTValue",
+      "label": "examinationTransaminaseGGTValue",
+      "question": "Quelle est la valeur de la gamma-GT du patient ? Répondre par le nombre seul, en U/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationTransaminaseGGTValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationTransaminaseGGTValue[0]"
+    },
+    {
+      "id": "3.26",
+      "name": "examinationA1PChoice",
+      "label": "examinationA1PChoice",
+      "question": "La concentration sérique d'alpha 1-antitrypsine (A1P) a-t-elle été mesurée au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationA1PChoice",
+      "acroform_name": "topmostSubform[0].page3[0].examinationA1PChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.27",
+      "name": "examinationA1PmolalValue",
+      "label": "examinationA1PmolalValue",
+      "question": "Quelle est la concentration sérique d'alpha 1-antitrypsine du patient, en mg/dl ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationA1PmolalValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationA1PmolalValue[0]"
+    },
+    {
+      "id": "3.28",
+      "name": "examinationA1PmolarValue",
+      "label": "examinationA1PmolarValue",
+      "question": "Quelle est la concentration sérique d'alpha 1-antitrypsine du patient, en µmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationA1PmolarValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationA1PmolarValue[0]"
+    },
+    {
+      "id": "3.29",
+      "name": "examinationA1PDate",
+      "label": "examinationA1PDate",
+      "question": "À quelle date la concentration sérique d'alpha 1-antitrypsine a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationA1PDate",
+      "acroform_name": "topmostSubform[0].page3[0].examinationA1PDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.30",
+      "name": "examinationPhosphataseDate",
+      "label": "examinationPhosphataseDate",
+      "question": "À quelle date la phosphatase alcaline a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationPhosphataseDate",
+      "acroform_name": "topmostSubform[0].page3[0].examinationPhosphataseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.31",
+      "name": "examinationPhosphataseValue",
+      "label": "examinationPhosphataseValue",
+      "question": "Quelle est la valeur de la phosphatase alcaline du patient ? Répondre par le nombre seul, en U/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationPhosphataseValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationPhosphataseValue[0]"
+    },
+    {
+      "id": "3.32",
+      "name": "examinationPhosphataseChoice",
+      "label": "examinationPhosphataseChoice",
+      "question": "La phosphatase alcaline a-t-elle été mesurée au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationPhosphataseChoice",
+      "acroform_name": "topmostSubform[0].page3[0].examinationPhosphataseChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.33",
+      "name": "examinationAlbuminChoice",
+      "label": "examinationAlbuminChoice",
+      "question": "L'albumine a-t-elle été mesurée au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationAlbuminChoice",
+      "acroform_name": "topmostSubform[0].page3[0].examinationAlbuminChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.34",
+      "name": "examinationAlbuminlValue",
+      "label": "examinationAlbuminlValue",
+      "question": "Quelle est la valeur de l'albumine du patient ? Indiquer la valeur avec l'unité utilisée dans le dossier.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationAlbuminlValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationAlbuminlValue[0]"
+    },
+    {
+      "id": "3.35",
+      "name": "examinationAlbuminDate",
+      "label": "examinationAlbuminDate",
+      "question": "À quelle date l'albumine a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationAlbuminDate",
+      "acroform_name": "topmostSubform[0].page3[0].examinationAlbuminDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.36",
+      "name": "examinationBilirubinChoice",
+      "label": "examinationBilirubinChoice",
+      "question": "La bilirubine totale a-t-elle été mesurée au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationBilirubinChoice",
+      "acroform_name": "topmostSubform[0].page3[0].examinationBilirubinChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.37",
+      "name": "examinationBilirubinmolalValue",
+      "label": "examinationBilirubinmolalValue",
+      "question": "Quelle est la bilirubine totale du patient, en mg/dl ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationBilirubinmolalValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationBilirubinmolalValue[0]"
+    },
+    {
+      "id": "3.38",
+      "name": "examinationBilirubinmolarValue",
+      "label": "examinationBilirubinmolarValue",
+      "question": "Quelle est la bilirubine totale du patient, en µmol/l ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationBilirubinmolarValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationBilirubinmolarValue[0]"
+    },
+    {
+      "id": "3.39",
+      "name": "examinationBilirubinDate",
+      "label": "examinationBilirubinDate",
+      "question": "À quelle date la bilirubine totale a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationBilirubinDate",
+      "acroform_name": "topmostSubform[0].page3[0].examinationBilirubinDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.40",
+      "name": "examinationRNADate",
+      "label": "examinationRNADate",
+      "question": "À quelle date l'ARN viral a-t-il été mesuré ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationRNADate",
+      "acroform_name": "topmostSubform[0].page3[0].examinationRNADate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.41",
+      "name": "examinationRNAValue",
+      "label": "examinationRNAValue",
+      "question": "Quelle est la valeur de l'ARN viral du patient ? Répondre par le nombre seul, en [iU]/ml.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationRNAValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationRNAValue[0]"
+    },
+    {
+      "id": "3.42",
+      "name": "examinationRNAChoice",
+      "label": "examinationRNAChoice",
+      "question": "L'ARN viral a-t-il été mesuré au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationRNAChoice",
+      "acroform_name": "topmostSubform[0].page3[0].examinationRNAChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.43",
+      "name": "examinationHCVDate",
+      "label": "examinationHCVDate",
+      "question": "À quelle date le VHC a-t-il été mesuré ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationHCVDate",
+      "acroform_name": "topmostSubform[0].page3[0].examinationHCVDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.44",
+      "name": "examinationHCVValue",
+      "label": "examinationHCVValue",
+      "question": "Quelle est la valeur du VHC du patient ? Répondre par le nombre seul, en [iU]/ml.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationHCVValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationHCVValue[0]"
+    },
+    {
+      "id": "3.45",
+      "name": "examinationHCVChoice",
+      "label": "examinationHCVChoice",
+      "question": "Le VHC (hépatite C) a-t-il été mesuré au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationHCVChoice",
+      "acroform_name": "topmostSubform[0].page3[0].examinationHCVChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.46",
+      "name": "examinationVirusloadHBVValue",
+      "label": "examinationVirusloadHBVValue",
+      "question": "Quelle est la charge virale du VHB du patient ? Répondre par le nombre seul, par ml.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationVirusloadHBVValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationVirusloadHBVValue[0]"
+    },
+    {
+      "id": "3.47",
+      "name": "examinationVirusloadHBVChoice",
+      "label": "examinationVirusloadHBVChoice",
+      "question": "La charge virale du VHB (hépatite B) a-t-elle été mesurée au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationVirusloadHBVChoice",
+      "acroform_name": "topmostSubform[0].page3[0].examinationVirusloadHBVChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.48",
+      "name": "examinationOtherChoice",
+      "label": "examinationOtherChoice",
+      "question": "D'autres examens biologiques ont-ils été réalisés au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationOtherChoice",
+      "acroform_name": "topmostSubform[0].page3[0].examinationOtherChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.49",
+      "name": "examinationOtherData",
+      "label": "examinationOtherData",
+      "question": "Quels autres examens biologiques ont été réalisés, et avec quel résultat ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationOtherData",
+      "acroform_name": "topmostSubform[0].page3[0].examinationOtherData[0]"
+    },
+    {
+      "id": "3.50",
+      "name": "comorbidityHemochromatosisChoice",
+      "label": "comorbidityHemochromatosisChoice",
+      "question": "Le patient a-t-il une hémochromatose ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/comorbidityHemochromatosisChoice",
+      "acroform_name": "topmostSubform[0].page3[0].comorbidityHemochromatosisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.51",
+      "name": "comorbidityMetabolicDisorderChoice",
+      "label": "comorbidityMetabolicDisorderChoice",
+      "question": "Le patient a-t-il un trouble du métabolisme ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/comorbidityMetabolicDisorderChoice",
+      "acroform_name": "topmostSubform[0].page3[0].comorbidityMetabolicDisorderChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.52",
+      "name": "comorbidityCholangitisChoice",
+      "label": "comorbidityCholangitisChoice",
+      "question": "Le patient a-t-il une cholangite sclérosante ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/comorbidityCholangitisChoice",
+      "acroform_name": "topmostSubform[0].page3[0].comorbidityCholangitisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.53",
+      "name": "addexUltrasoundDate",
+      "label": "addexUltrasoundDate",
+      "question": "À quelle date l'échographie hépato-vésiculaire a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexUltrasoundDate",
+      "acroform_name": "topmostSubform[0].page3[0].addexUltrasoundDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.54",
+      "name": "addexUltrasoundResult",
+      "label": "addexUltrasoundResult",
+      "question": "Quel est le résultat de l'échographie hépato-vésiculaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexUltrasoundResult",
+      "acroform_name": "topmostSubform[0].page3[0].addexUltrasoundResult[0]"
+    },
+    {
+      "id": "3.55",
+      "name": "addexUltrasoundChoice",
+      "label": "addexUltrasoundChoice",
+      "question": "Une échographie hépato-vésiculaire a-t-elle été réalisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexUltrasoundChoice",
+      "acroform_name": "topmostSubform[0].page3[0].addexUltrasoundChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.56",
+      "name": "addexLiverMRIDate",
+      "label": "addexLiverMRIDate",
+      "question": "À quelle date l'IRM hépatique a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexLiverMRIDate",
+      "acroform_name": "topmostSubform[0].page3[0].addexLiverMRIDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.57",
+      "name": "addexLiverMRIResult",
+      "label": "addexLiverMRIResult",
+      "question": "Quel est le résultat de l'IRM hépatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexLiverMRIResult",
+      "acroform_name": "topmostSubform[0].page3[0].addexLiverMRIResult[0]"
+    },
+    {
+      "id": "3.58",
+      "name": "addexLiverMRIChoice",
+      "label": "addexLiverMRIChoice",
+      "question": "Une IRM hépatique a-t-elle été réalisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexLiverMRIChoice",
+      "acroform_name": "topmostSubform[0].page3[0].addexLiverMRIChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.59",
+      "name": "addexLiverBiopsyDate",
+      "label": "addexLiverBiopsyDate",
+      "question": "À quelle date la biopsie hépatique a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexLiverBiopsyDate",
+      "acroform_name": "topmostSubform[0].page3[0].addexLiverBiopsyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.60",
+      "name": "addexLiverBiopsyMetavirResult",
+      "label": "addexLiverBiopsyMetavirResult",
+      "question": "Quel est le score Métavir de la biopsie hépatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexLiverBiopsyMetavirResult",
+      "acroform_name": "topmostSubform[0].page3[0].addexLiverBiopsyMetavirResult[0]"
+    },
+    {
+      "id": "3.61",
+      "name": "addexLiverBiopsyChoice",
+      "label": "addexLiverBiopsyChoice",
+      "question": "Une biopsie hépatique a-t-elle été réalisée (examens complémentaires) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexLiverBiopsyChoice",
+      "acroform_name": "topmostSubform[0].page3[0].addexLiverBiopsyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.62",
+      "name": "addexLiverBiopsyKnodellResult",
+      "label": "addexLiverBiopsyKnodellResult",
+      "question": "Quel est le score Knodell de la biopsie hépatique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexLiverBiopsyKnodellResult",
+      "acroform_name": "topmostSubform[0].page3[0].addexLiverBiopsyKnodellResult[0]"
+    },
+    {
+      "id": "3.63",
+      "name": "addexFibroTestDate",
+      "label": "addexFibroTestDate",
+      "question": "À quelle date le Fibrotest a-t-il été réalisé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexFibroTestDate",
+      "acroform_name": "topmostSubform[0].page3[0].addexFibroTestDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.64",
+      "name": "addexFibroTestWhich",
+      "label": "addexFibroTestWhich",
+      "question": "Quel est le stade ou le score de fibrose indiqué par le Fibrotest ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexFibroTestWhich",
+      "acroform_name": "topmostSubform[0].page3[0].addexFibroTestWhich[0]"
+    },
+    {
+      "id": "3.65",
+      "name": "addexFibroTestChoice",
+      "label": "addexFibroTestChoice",
+      "question": "Un Fibrotest a-t-il été réalisé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexFibroTestChoice",
+      "acroform_name": "topmostSubform[0].page3[0].addexFibroTestChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.66",
+      "name": "addexFibroTestlResult",
+      "label": "addexFibroTestlResult",
+      "question": "Quel est le résultat du Fibrotest ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexFibroTestlResult",
+      "acroform_name": "topmostSubform[0].page3[0].addexFibroTestlResult[0]"
+    },
+    {
+      "id": "3.67",
+      "name": "addexFibroScanDate",
+      "label": "addexFibroScanDate",
+      "question": "À quelle date le Fibroscan a-t-il été réalisé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexFibroScanDate",
+      "acroform_name": "topmostSubform[0].page3[0].addexFibroScanDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.68",
+      "name": "addexFibroScanWhich",
+      "label": "addexFibroScanWhich",
+      "question": "Quelle est la valeur mesurée par le Fibroscan (rigidité hépatique) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexFibroScanWhich",
+      "acroform_name": "topmostSubform[0].page3[0].addexFibroScanWhich[0]"
+    },
+    {
+      "id": "3.69",
+      "name": "addexFibroScanChoice",
+      "label": "addexFibroScanChoice",
+      "question": "Un Fibroscan a-t-il été réalisé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexFibroScanChoice",
+      "acroform_name": "topmostSubform[0].page3[0].addexFibroScanChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.70",
+      "name": "addexFibroScanResult",
+      "label": "addexFibroScanResult",
+      "question": "Quel est le résultat (interprétation) du Fibroscan ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexFibroScanResult",
+      "acroform_name": "topmostSubform[0].page3[0].addexFibroScanResult[0]"
+    },
+    {
+      "id": "3.71",
+      "name": "addexBileDuctMRIDate",
+      "label": "addexBileDuctMRIDate",
+      "question": "À quelle date la cholangio-IRM a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexBileDuctMRIDate",
+      "acroform_name": "topmostSubform[0].page3[0].addexBileDuctMRIDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.72",
+      "name": "addexBileDuctMRIResult",
+      "label": "addexBileDuctMRIResult",
+      "question": "Quel est le résultat de la cholangio-IRM ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexBileDuctMRIResult",
+      "acroform_name": "topmostSubform[0].page3[0].addexBileDuctMRIResult[0]"
+    },
+    {
+      "id": "3.73",
+      "name": "addexBileDuctMRIChoice",
+      "label": "addexBileDuctMRIChoice",
+      "question": "Une cholangio-IRM a-t-elle été réalisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexBileDuctMRIChoice",
+      "acroform_name": "topmostSubform[0].page3[0].addexBileDuctMRIChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.74",
+      "name": "addexBiopsyChoice",
+      "label": "addexBiopsyChoice",
+      "question": "Une biopsie a-t-elle été effectuée chez le patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexBiopsyChoice",
+      "acroform_name": "topmostSubform[0].page3[0].addexBiopsyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.75",
+      "name": "addexBiopsyResult",
+      "label": "addexBiopsyResult",
+      "question": "Quel est le résultat de la biopsie effectuée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexBiopsyResult",
+      "acroform_name": "topmostSubform[0].page3[0].addexBiopsyResult[0]"
+    },
+    {
+      "id": "3.76",
+      "name": "addexOtherData",
+      "label": "addexOtherData",
+      "question": "Quels autres examens complémentaires ont été réalisés, et avec quel résultat ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexOtherData",
+      "acroform_name": "topmostSubform[0].page3[0].addexOtherData[0]"
+    },
+    {
+      "id": "3.77",
+      "name": "addexOtherChoice",
+      "label": "addexOtherChoice",
+      "question": "D'autres examens complémentaires ont-ils été réalisés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/addexOtherChoice",
+      "acroform_name": "topmostSubform[0].page3[0].addexOtherChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.78",
+      "name": "liverTransplantChoice",
+      "label": "liverTransplantChoice",
+      "question": "Le patient a-t-il eu une transplantation hépatique, ou une indication de transplantation ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/liverTransplantChoice",
+      "acroform_name": "topmostSubform[0].page3[0].liverTransplantChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.79",
+      "name": "examinationAFetoDate",
+      "label": "examinationAFetoDate",
+      "question": "À quelle date l'alpha-foetoprotéine a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationAFetoDate",
+      "acroform_name": "topmostSubform[0].page3[0].examinationAFetoDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.80",
+      "name": "examinationAFetoValue",
+      "label": "examinationAFetoValue",
+      "question": "Quelle est la valeur de l'alpha-foetoprotéine du patient ? Répondre par le nombre seul, en ng/ml.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationAFetoValue",
+      "acroform_name": "topmostSubform[0].page3[0].examinationAFetoValue[0]"
+    },
+    {
+      "id": "3.81",
+      "name": "examinationAFetoChoice",
+      "label": "examinationAFetoChoice",
+      "question": "L'alpha-foetoprotéine a-t-elle été mesurée au cours des 6 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/examinationAFetoChoice",
+      "acroform_name": "topmostSubform[0].page3[0].examinationAFetoChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    }
+  ]
+}

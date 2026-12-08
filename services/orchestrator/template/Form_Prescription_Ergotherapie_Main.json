@@ -1,0 +1,985 @@
+{
+  "_generated_from": "medforms.20.50.5020_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.20.50.5020_fr",
+  "_title": "Ordonnance pour l'ergothérapie de la main",
+  "_category": "Ergothérapeute",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du destinataire du formulaire (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.2",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est le titre ou la civilité du destinataire du formulaire (Dr, Prof., Madame, Monsieur) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/title",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].title[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "pobox",
+      "label": "pobox",
+      "question": "Quelle est la case postale de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/pobox",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].pobox[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.7",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.8",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.9",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.10",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[1]",
+      "computed": ""
+    },
+    {
+      "id": "1.11",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone[2]",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[2]",
+      "computed": ""
+    },
+    {
+      "id": "1.12",
+      "name": "fax",
+      "label": "fax",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].fax[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.13",
+      "name": "email",
+      "label": "email",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.14",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.19",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.20",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "ssn",
+      "label": "ssn",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/ssn",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[1]"
+    },
+    {
+      "id": "1.26",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].street[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].city[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "email",
+      "label": "email",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].email[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.33",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "LaMal",
+        "LCA",
+        "LAA",
+        "LAI",
+        "LAM"
+      ]
+    },
+    {
+      "id": "1.41",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.42",
+      "name": "insuredID",
+      "label": "insuredID",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.46",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.47",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.52",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.53",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse complète (nom, rue, NPA, lieu) de l'ergothérapeute à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ergotherapistS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].ergotherapistS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.54",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN de l'ergothérapeute à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ergotherapistS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].ergotherapistS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone de l'ergothérapeute à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ergotherapistS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].ergotherapistS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "email",
+      "label": "email",
+      "question": "Quel est l'adresse e-mail de l'ergothérapeute à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ergotherapistS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].ergotherapistS1Address[0].email[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) de l'ergothérapeute à qui l'ordonnance est adressée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ergotherapistS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].ergotherapistS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.58",
+      "name": "input",
+      "label": "input",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ergotherapistS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].ergotherapistS1Address[0].input[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.59",
+      "name": "assessmentKVG",
+      "label": "assessmentKVG",
+      "question": "Une évaluation ergothérapeutique (2 séances) est-elle prescrite à charge de la LAMal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/assessmentKVG",
+      "acroform_name": "topmostSubform[0].page1[0].assessmentKVG[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.60",
+      "name": "oneTreatmentSeriesKVG",
+      "label": "oneTreatmentSeriesKVG",
+      "question": "Une série de traitements ergothérapeutiques (max. 9 séances) est-elle prescrite à charge de la LAMal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/oneTreatmentSeriesKVG",
+      "acroform_name": "topmostSubform[0].page1[0].oneTreatmentSeriesKVG[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.61",
+      "name": "multipleTreatmentSeriesKVG",
+      "label": "multipleTreatmentSeriesKVG",
+      "question": "Plusieurs séries de traitements ergothérapeutiques (max. 4) sont-elles prescrites à charge de la LAMal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/multipleTreatmentSeriesKVG",
+      "acroform_name": "topmostSubform[0].page1[0].multipleTreatmentSeriesKVG[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.62",
+      "name": "numTreatmentsKVG",
+      "label": "numTreatmentsKVG",
+      "question": "Combien de séries de traitements ergothérapeutiques (max. 4) sont prescrites à charge de la LAMal ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/numTreatmentsKVG",
+      "acroform_name": "topmostSubform[0].page1[0].numTreatmentsKVG[0]"
+    },
+    {
+      "id": "1.63",
+      "name": "oneTreatmentSeriesUVG",
+      "label": "oneTreatmentSeriesUVG",
+      "question": "Une série de traitements ergothérapeutiques (max. 9 séances) est-elle prescrite à charge de la LAA ou de l'assurance militaire (LAM) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/oneTreatmentSeriesUVG",
+      "acroform_name": "topmostSubform[0].page1[0].oneTreatmentSeriesUVG[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.64",
+      "name": "multipleTreatmentSeriesUVG",
+      "label": "multipleTreatmentSeriesUVG",
+      "question": "Plusieurs séries de traitements ergothérapeutiques (max. 4) sont-elles prescrites à charge de la LAA ou de l'assurance militaire (LAM) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/multipleTreatmentSeriesUVG",
+      "acroform_name": "topmostSubform[0].page1[0].multipleTreatmentSeriesUVG[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.65",
+      "name": "numTreatmentsUVG",
+      "label": "numTreatmentsUVG",
+      "question": "Combien de séries de traitements ergothérapeutiques (max. 4) sont prescrites à charge de la LAA ou de l'assurance militaire (LAM) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/numTreatmentsUVG",
+      "acroform_name": "topmostSubform[0].page1[0].numTreatmentsUVG[0]"
+    },
+    {
+      "id": "1.66",
+      "name": "longtermTreatmentSeriesUVG",
+      "label": "longtermTreatmentSeriesUVG",
+      "question": "Un traitement ergothérapeutique de longue durée (dès la 5e série, après consultation de l'assurance) est-il prescrit à charge de la LAA ou de l'assurance militaire (LAM) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/longtermTreatmentSeriesUVG",
+      "acroform_name": "topmostSubform[0].page1[0].longtermTreatmentSeriesUVG[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.67",
+      "name": "treatmentGoalPhysical",
+      "label": "treatmentGoalPhysical",
+      "question": "L'objectif du traitement est-il d'améliorer ou de maintenir les fonctions physiques pour favoriser l'autonomie dans les activités de la vie quotidienne ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentGoalPhysical",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentGoalPhysical[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.68",
+      "name": "treatmentGoalPsychic",
+      "label": "treatmentGoalPsychic",
+      "question": "L'objectif du traitement est-il de soulager une maladie psychique dans le cadre d'un traitement psychiatrique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentGoalPsychic",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentGoalPsychic[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.69",
+      "name": "treatmentReason",
+      "label": "treatmentReason",
+      "question": "Quel est le motif du traitement ou de la consultation ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentReason",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentReason[0]",
+      "type": "choice",
+      "options": [
+        "Maladie",
+        "Accident",
+        "Infirmité congéntiale"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "1.70",
+      "name": "diagnosis",
+      "label": "diagnosis",
+      "question": "Quel est le diagnostic posé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosis[0]"
+    },
+    {
+      "id": "1.71",
+      "name": "praxis",
+      "label": "centre, cabinet",
+      "question": "Le traitement ergothérapeutique doit-il avoir lieu au centre ou au cabinet de l'ergothérapeute ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentLocation/praxis",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentLocation[0].praxis[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.72",
+      "name": "home",
+      "label": "domicile",
+      "question": "Le traitement ergothérapeutique doit-il avoir lieu au domicile du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentLocation/home",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentLocation[0].home[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.73",
+      "name": "institution",
+      "label": "institution",
+      "question": "Le traitement ergothérapeutique doit-il avoir lieu dans une institution (home, établissement) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentLocation/institution",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentLocation[0].institution[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.74",
+      "name": "oneTreatmentSeriesIVG",
+      "label": "oneTreatmentSeriesIVG",
+      "question": "Une série de traitements ergothérapeutiques (max. 9 séances) est-elle prescrite à charge de l'AI (LAI) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/oneTreatmentSeriesIVG",
+      "acroform_name": "topmostSubform[0].page1[0].oneTreatmentSeriesIVG[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.75",
+      "name": "longtermTreatmentSeriesKVG",
+      "label": "longtermTreatmentSeriesKVG",
+      "question": "Un traitement ergothérapeutique de longue durée (dès la 5e série, après consultation de l'assurance) est-il prescrit à charge de la LAMal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/longtermTreatmentSeriesKVG",
+      "acroform_name": "topmostSubform[0].page1[0].longtermTreatmentSeriesKVG[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.76",
+      "name": "treatmentGoalFallPrevention",
+      "label": "treatmentGoalFallPrevention",
+      "question": "S'agit-il de mesures de prévention des chutes (LAMal uniquement) chez un patient de 65 ans ou plus à risque de chute modéré ou élevé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentGoalFallPrevention",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentGoalFallPrevention[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "immobilisation",
+      "label": "immobilisation",
+      "question": "Une immobilisation est-elle indiquée pour la main ou le membre traité ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/immobilisation",
+      "acroform_name": "topmostSubform[0].page2[0].immobilisation[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.2",
+      "name": "motionStable",
+      "label": "stable pour la mobilisation active",
+      "question": "La main est-elle stable pour la mobilisation active ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/motionStable",
+      "acroform_name": "topmostSubform[0].page2[0].motionStable[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.3",
+      "name": "fullyStressStable",
+      "label": "résistance/charge totale autorisée",
+      "question": "La résistance ou charge totale est-elle autorisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/fullyStressStable",
+      "acroform_name": "topmostSubform[0].page2[0].fullyStressStable[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.4",
+      "name": "consultationRequested",
+      "label": "Merci d’informer sur le déroulement du traitement",
+      "question": "Le médecin souhaite-t-il être informé du déroulement du traitement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/consultationRequested",
+      "acroform_name": "topmostSubform[0].page2[0].consultationRequested[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.5",
+      "name": "splint",
+      "label": "attelle",
+      "question": "Une attelle est-elle prescrite ou portée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/splint",
+      "acroform_name": "topmostSubform[0].page2[0].splint[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.6",
+      "name": "handDiagnosis",
+      "label": "handDiagnosis",
+      "question": "Quel est le diagnostic de la main (thérapie de la main) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/handDiagnosis",
+      "acroform_name": "topmostSubform[0].page2[0].handDiagnosis[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "caseBeginDate",
+      "label": "caseBeginDate",
+      "question": "Quelle est la date de l'accident ou du début de la maladie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/caseBeginDate",
+      "acroform_name": "topmostSubform[0].page2[0].caseBeginDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.8",
+      "name": "surgeryDate",
+      "label": "surgeryDate",
+      "question": "Quelle est la date de l'opération ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryDate",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.9",
+      "name": "surgery",
+      "label": "surgery",
+      "question": "Quelle opération a été réalisée sur la main ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgery",
+      "acroform_name": "topmostSubform[0].page2[0].surgery[0]"
+    },
+    {
+      "id": "2.10",
+      "name": "treatmentScheme",
+      "label": "treatmentScheme",
+      "question": "Quel est le protocole de traitement à suivre par l'ergothérapeute ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentScheme",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentScheme[0]"
+    },
+    {
+      "id": "2.11",
+      "name": "partiallyStressStable",
+      "label": "résistance/charge partielle autorisée",
+      "question": "La résistance ou charge partielle est-elle autorisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/partiallyStressStable",
+      "acroform_name": "topmostSubform[0].page2[0].partiallyStressStable[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.12",
+      "name": "splintDescription",
+      "label": "splintDescription",
+      "question": "Quelle est la description de l'attelle (type, port, durée) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/splintDescription",
+      "acroform_name": "topmostSubform[0].page2[0].splintDescription[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "therapyDetails",
+      "label": "therapyDetails",
+      "question": "Quelles informations sur la thérapie à réaliser sont utiles à l'ergothérapeute ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/therapyDetails",
+      "acroform_name": "topmostSubform[0].page2[0].therapyDetails[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "precautions",
+      "label": "precautions",
+      "question": "Quelles précautions l'ergothérapeute doit-il respecter pour ce traitement de la main ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/precautions",
+      "acroform_name": "topmostSubform[0].page2[0].precautions[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "comments",
+      "label": "comments",
+      "question": "Quelles autres remarques le médecin a-t-il pour l'ergothérapeute (thérapie de la main) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/comments",
+      "acroform_name": "topmostSubform[0].page2[0].comments[0]"
+    }
+  ]
+}

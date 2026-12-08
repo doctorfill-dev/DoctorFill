@@ -1,0 +1,575 @@
+{
+  "_generated_from": "medforms.20.40.5020_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.20.40.5020_fr",
+  "_title": "Rapport sur le traitement chiropratiques",
+  "_category": "Chiropraticien",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.2",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.4",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.5",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.7",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.8",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.9",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[1]"
+    },
+    {
+      "id": "1.10",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.12",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.13",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.20",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du destinataire du formulaire (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est le titre ou la civilité du destinataire du formulaire (Dr, Prof., Madame, Monsieur) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/title",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].title[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "pobox",
+      "label": "pobox",
+      "question": "Quelle est la case postale de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/pobox",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].pobox[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.29",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[1]",
+      "computed": ""
+    },
+    {
+      "id": "1.30",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/phone[2]",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].phone[2]",
+      "computed": ""
+    },
+    {
+      "id": "1.31",
+      "name": "fax",
+      "label": "fax",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].fax[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.32",
+      "name": "email",
+      "label": "email",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.33",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse complète (nom, rue, NPA, lieu) du chiropraticien destinataire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/chiropractorS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].chiropractorS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN du chiropraticien destinataire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/chiropractorS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].chiropractorS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du chiropraticien destinataire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/chiropractorS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].chiropractorS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du chiropraticien destinataire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/chiropractorS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].chiropractorS1Address[0].email[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du chiropraticien destinataire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/chiropractorS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].chiropractorS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du chiropraticien destinataire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/chiropractorS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].chiropractorS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "input",
+      "label": "input",
+      "required": false,
+      "xml_path": "topmostSubform/page1/chiropractorS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].chiropractorS1Address[0].input[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.42",
+      "name": "performedTreatment",
+      "label": "performedTreatment",
+      "question": "Quel traitement chiropratique a été appliqué au patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/performedTreatment",
+      "acroform_name": "topmostSubform[0].page1[0].performedTreatment[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "pain",
+      "label": "pain",
+      "question": "Les douleurs du patient sont-elles aiguës, sub-aiguës ou chroniques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/pain",
+      "acroform_name": "topmostSubform[0].page1[0].pain[0]",
+      "type": "choice",
+      "options": [
+        "aiguës",
+        "sub-aiguës",
+        "chroniques"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "1.44",
+      "name": "isHerniatedDisc",
+      "label": "isHerniatedDisc",
+      "question": "Une hernie discale est-elle probable ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isHerniatedDisc",
+      "acroform_name": "topmostSubform[0].page1[0].isHerniatedDisc[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.45",
+      "name": "isTrauma",
+      "label": "isTrauma",
+      "question": "Un traumatisme est-il probable ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isTrauma",
+      "acroform_name": "topmostSubform[0].page1[0].isTrauma[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.46",
+      "name": "csp",
+      "label": "rachis cervical",
+      "question": "Les troubles physiques concernent-ils le rachis cervical ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localisation/csp",
+      "acroform_name": "topmostSubform[0].page1[0].localisation[0].csp[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.47",
+      "name": "tsp",
+      "label": "rachis dorsal/côtes",
+      "question": "Les troubles physiques concernent-ils le rachis dorsal ou les côtes ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localisation/tsp",
+      "acroform_name": "topmostSubform[0].page1[0].localisation[0].tsp[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.48",
+      "name": "lsp",
+      "label": "rachis lombaire/ceinture pelvienne",
+      "question": "Les troubles physiques concernent-ils le rachis lombaire ou la ceinture pelvienne ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localisation/lsp",
+      "acroform_name": "topmostSubform[0].page1[0].localisation[0].lsp[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.49",
+      "name": "sij",
+      "label": "articulation sacro-iliaque",
+      "question": "Les troubles physiques concernent-ils l'articulation sacro-iliaque ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localisation/sij",
+      "acroform_name": "topmostSubform[0].page1[0].localisation[0].sij[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.50",
+      "name": "hipJoint",
+      "label": "hanche",
+      "question": "Les troubles physiques concernent-ils la hanche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localisation/hipJoint",
+      "acroform_name": "topmostSubform[0].page1[0].localisation[0].hipJoint[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.51",
+      "name": "extremities",
+      "label": "extrémités",
+      "question": "Les troubles physiques concernent-ils les extrémités ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localisation/extremities",
+      "acroform_name": "topmostSubform[0].page1[0].localisation[0].extremities[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.52",
+      "name": "tmj",
+      "label": "atm",
+      "question": "Les troubles physiques concernent-ils l'articulation temporo-mandibulaire (ATM) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localisation/tmj",
+      "acroform_name": "topmostSubform[0].page1[0].localisation[0].tmj[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.53",
+      "name": "other",
+      "label": "autre",
+      "question": "Les troubles physiques concernent-ils une autre localisation que celles listées ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localisation/other",
+      "acroform_name": "topmostSubform[0].page1[0].localisation[0].other[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    }
+  ]
+}

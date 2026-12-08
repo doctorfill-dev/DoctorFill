@@ -1,0 +1,2719 @@
+{
+  "_generated_from": "medforms.20.20.10.230.10.5010_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.20.20.10.230.10.5010_fr",
+  "_title": "Admission",
+  "_category": "Hôpital, Clinique, Institut / Administration, Médecine interne / VD / Hirslanden Clinique Bois-Cerf ; Hôpital, Clinique, Institut / Administration, Médecine interne / VD / Hirslanden Clinique Cecil",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.9",
+      "name": "organiseCaseManagement",
+      "label": "organiseCaseManagement",
+      "question": "Un case management est-il à organiser pour la réadaptation ou la cure prévue après la sortie du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/organiseCaseManagement",
+      "acroform_name": "topmostSubform[0].page1[0].organiseCaseManagement[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.10",
+      "name": "plannedRehabDesiredLocationText",
+      "label": "plannedRehabDesiredLocationText",
+      "question": "Quel est le lieu souhaité pour la réadaptation ou la cure prévue après la sortie du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/plannedRehabDesiredLocationText",
+      "acroform_name": "topmostSubform[0].page1[0].plannedRehabDesiredLocationText[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "countrycode",
+      "label": "countrycode",
+      "question": "Dans quel pays le patient est-il domicilié ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/countrycode",
+      "acroform_name": "topmostSubform[0].page1[0].countrycode[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "nationality",
+      "label": "nationality",
+      "question": "Quelle est la nationalité du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nationality",
+      "acroform_name": "topmostSubform[0].page1[0].nationality[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "parentName",
+      "label": "parentName",
+      "question": "Quels sont le nom et le prénom des parents ou représentants légaux du patient (uniquement s'il est mineur) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/parentName",
+      "acroform_name": "topmostSubform[0].page1[0].parentName[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.17",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F",
+        "Inconnu"
+      ]
+    },
+    {
+      "id": "1.18",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[1]"
+    },
+    {
+      "id": "1.20",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone[2]",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[2]"
+    },
+    {
+      "id": "1.21",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "ssn",
+      "label": "ssn",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/ssn",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "correspondanceLanguageChoice",
+      "label": "correspondanceLanguageChoice",
+      "question": "Dans quelle langue la correspondance avec le patient doit-elle se faire (allemand D, français F, italien I ou anglais E) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/correspondanceLanguageChoice",
+      "acroform_name": "topmostSubform[0].page1[0].correspondanceLanguageChoice[0]",
+      "type": "choice",
+      "options": [
+        "D",
+        "F",
+        "I",
+        "E"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.28",
+      "name": "admissionType",
+      "label": "admissionType",
+      "question": "L'admission est-elle due à une maladie, à un accident ou s'agit-il d'un transfert de moins de 24 heures ? Répondre par « Maladie », « Accident » ou « Transfert < 24 ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/admissionType",
+      "acroform_name": "topmostSubform[0].page1[0].admissionType[0]",
+      "type": "choice",
+      "options": [
+        "Maladie",
+        "Accident",
+        "Transfert < 24"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "1.29",
+      "name": "treatmentType",
+      "label": "treatmentType",
+      "question": "Le cas est-il stationnaire ou ambulatoire ? Répondre par « Stationnaire » ou « Ambulatoire ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentType",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentType[0]",
+      "type": "choice",
+      "options": [
+        "Ambulatoire",
+        "Stationnaire"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.30",
+      "name": "insuranceClass",
+      "label": "insuranceClass",
+      "question": "Dans quelle classe d'assurance le patient est-il hospitalisé (assurance de base, division commune Suisse entière, demi-privée ou privée) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceClass",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceClass[0]",
+      "type": "choice",
+      "options": [
+        "Assurance de base",
+        "Div. comm. CH entière",
+        "Demi-privée",
+        "Privée"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.31",
+      "name": "oneBedRoomCheckbox",
+      "label": "oneBedRoomCheckbox",
+      "question": "Le patient est-il hospitalisé en chambre individuelle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/oneBedRoomCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].oneBedRoomCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.32",
+      "name": "twoBedRoomCheckbox",
+      "label": "twoBedRoomCheckbox",
+      "question": "Le patient est-il hospitalisé en chambre double ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/twoBedRoomCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].twoBedRoomCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.33",
+      "name": "multiBedRoomCheckbox",
+      "label": "multiBedRoomCheckbox",
+      "question": "Le patient est-il hospitalisé en chambre à plusieurs lits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/multiBedRoomCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].multiBedRoomCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.34",
+      "name": "selfPayerCheckbox",
+      "label": "selfPayerCheckbox",
+      "question": "Le patient est-il payeur direct (paiement du séjour sans passer par un assureur) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/selfPayerCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].selfPayerCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.35",
+      "name": "classChangeFromToCheckbox",
+      "label": "classChangeFromToCheckbox",
+      "question": "Un changement de classe d'hospitalisation est-il prévu pour le patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/classChangeFromToCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].classChangeFromToCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.36",
+      "name": "classChangeFrom",
+      "label": "classChangeFrom",
+      "question": "De quelle classe d'hospitalisation le patient change-t-il (classe de départ) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/classChangeFrom",
+      "acroform_name": "topmostSubform[0].page1[0].classChangeFrom[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "classChangeTo",
+      "label": "classChangeTo",
+      "question": "Vers quelle classe d'hospitalisation le patient change-t-il (classe d'arrivée) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/classChangeTo",
+      "acroform_name": "topmostSubform[0].page1[0].classChangeTo[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "comfortAdditionCheckbox",
+      "label": "comfortAdditionCheckbox",
+      "question": "Le patient a-t-il un supplément confort ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/comfortAdditionCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].comfortAdditionCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.39",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète de l'assureur (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedAddress[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "insuredID",
+      "label": "insuredID",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "KVG",
+        "VVG",
+        "UVG",
+        "IVG",
+        "MVG",
+        "ORG"
+      ],
+      "preset": "KVG"
+    },
+    {
+      "id": "1.45",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "cardID",
+      "label": "cardID",
+      "question": "Quel est le numéro de la carte d'assuré du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cardS1Struct/cardID",
+      "acroform_name": "topmostSubform[0].page1[0].cardS1Struct[0].cardID[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque concernant la carte d'assuré ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cardS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].cardS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète de l'employeur (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].condensedAddress[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.52",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].caseID[0]"
+    },
+    {
+      "id": "1.53",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.54",
+      "name": "additionalInsuranceVVG",
+      "label": "additionalInsuranceVVG",
+      "question": "Quel est le nom de l'assurance complémentaire LCA du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/additionalInsuranceVVG",
+      "acroform_name": "topmostSubform[0].page1[0].additionalInsuranceVVG[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "insuredNumber",
+      "label": "insuredNumber",
+      "question": "Quel est le numéro d'assuré(e) du patient auprès de son assurance complémentaire LCA ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuredNumber",
+      "acroform_name": "topmostSubform[0].page1[0].insuredNumber[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "basicInsuranceUvgIvMv",
+      "label": "basicInsuranceUvgIvMv",
+      "question": "Quel est le nom de l'assurance de base LAA / AI / AM du patient (assurance accidents, invalidité ou militaire) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/basicInsuranceUvgIvMv",
+      "acroform_name": "topmostSubform[0].page1[0].basicInsuranceUvgIvMv[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "additionalInsuranceUV",
+      "label": "additionalInsuranceUV",
+      "question": "Quel est le nom de l'assurance complémentaire accident du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/additionalInsuranceUV",
+      "acroform_name": "topmostSubform[0].page1[0].additionalInsuranceUV[0]"
+    },
+    {
+      "id": "1.58",
+      "name": "caseNumber",
+      "label": "caseNumber",
+      "question": "Quel est le numéro de sinistre ou de décision de l'assurance LAA / AI / AM du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/caseNumber",
+      "acroform_name": "topmostSubform[0].page1[0].caseNumber[0]"
+    },
+    {
+      "id": "1.59",
+      "name": "admissionDate",
+      "label": "admissionDate",
+      "question": "Quelle est la date d'admission du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/admissionDate",
+      "acroform_name": "topmostSubform[0].page1[0].admissionDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.60",
+      "name": "entryTime",
+      "label": "entryTime",
+      "question": "À quelle heure le patient est-il admis ? Répondre par l'heure au format HH:MM.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryTime",
+      "acroform_name": "topmostSubform[0].page1[0].entryTime[0]",
+      "type": "text"
+    },
+    {
+      "id": "1.61",
+      "name": "previousDay",
+      "label": "previousDay",
+      "question": "Le patient est-il admis la veille de l'opération ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/previousDay",
+      "acroform_name": "topmostSubform[0].page1[0].previousDay[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.62",
+      "name": "lengthOfStay",
+      "label": "lengthOfStay",
+      "question": "Quelle est la durée prévue du séjour en jours ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lengthOfStay",
+      "acroform_name": "topmostSubform[0].page1[0].lengthOfStay[0]"
+    },
+    {
+      "id": "1.63",
+      "name": "opDate",
+      "label": "opDate",
+      "question": "Quelle est la date de l'opération ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/opDate",
+      "acroform_name": "topmostSubform[0].page1[0].opDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.64",
+      "name": "opDuration",
+      "label": "opDuration",
+      "question": "Quelle est la durée de l'opération, de l'incision à la suture ? Répondre par le nombre de minutes seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/opDuration",
+      "acroform_name": "topmostSubform[0].page1[0].opDuration[0]",
+      "type": "text"
+    },
+    {
+      "id": "1.65",
+      "name": "surgeon",
+      "label": "surgeon",
+      "question": "Quel est le nom de l'opérateur (chirurgien) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/surgeon",
+      "acroform_name": "topmostSubform[0].page1[0].surgeon[0]"
+    },
+    {
+      "id": "1.66",
+      "name": "assistance",
+      "label": "assistance",
+      "question": "Quel est le nom de l'assistant lors de l'opération ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/assistance",
+      "acroform_name": "topmostSubform[0].page1[0].assistance[0]"
+    },
+    {
+      "id": "1.67",
+      "name": "fastingChoice",
+      "label": "fastingChoice",
+      "question": "Le patient doit-il être à jeun à l'admission ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].fastingChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.68",
+      "name": "ICD01",
+      "label": "ICD01",
+      "question": "Quel est le code CIM-10 GM du diagnostic d'admission ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ICD01",
+      "acroform_name": "topmostSubform[0].page1[0].ICD01[0]"
+    },
+    {
+      "id": "1.69",
+      "name": "ICD02",
+      "label": "ICD02",
+      "question": "Quel est le code CIM-10 GM du 1er diagnostic annexe ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ICD02",
+      "acroform_name": "topmostSubform[0].page1[0].ICD02[0]"
+    },
+    {
+      "id": "1.70",
+      "name": "ICD03",
+      "label": "ICD03",
+      "question": "Quel est le code CIM-10 GM du 2e diagnostic annexe ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ICD03",
+      "acroform_name": "topmostSubform[0].page1[0].ICD03[0]"
+    },
+    {
+      "id": "1.71",
+      "name": "entryDiagnosisRow1Choice",
+      "label": "entryDiagnosisRow1Choice",
+      "question": "De quel côté se situe le diagnostic d'admission (gauche, droite, bilatéral ou sans objet) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryDiagnosisRow1Choice",
+      "acroform_name": "topmostSubform[0].page1[0].entryDiagnosisRow1Choice[0]",
+      "type": "choice",
+      "options": [
+        "gauche",
+        "droite",
+        "bilat.",
+        "s.o."
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.72",
+      "name": "sideDiagnosisRow1Choice",
+      "label": "sideDiagnosisRow1Choice",
+      "question": "De quel côté se situe le 1er diagnostic annexe (gauche, droite, bilatéral ou sans objet) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sideDiagnosisRow1Choice",
+      "acroform_name": "topmostSubform[0].page1[0].sideDiagnosisRow1Choice[0]",
+      "type": "choice",
+      "options": [
+        "gauche",
+        "droite",
+        "bilat.",
+        "s.o."
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.73",
+      "name": "sideDiagnosisRow2Choice",
+      "label": "sideDiagnosisRow2Choice",
+      "question": "De quel côté se situe le 2e diagnostic annexe (gauche, droite, bilatéral ou sans objet) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sideDiagnosisRow2Choice",
+      "acroform_name": "topmostSubform[0].page1[0].sideDiagnosisRow2Choice[0]",
+      "type": "choice",
+      "options": [
+        "gauche",
+        "droite",
+        "bilat.",
+        "s.o."
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.74",
+      "name": "CHOP01",
+      "label": "CHOP01",
+      "question": "Quel est le 1er code CHOP du traitement ou de l'opération prévu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/CHOP01",
+      "acroform_name": "topmostSubform[0].page1[0].CHOP01[0]"
+    },
+    {
+      "id": "1.75",
+      "name": "treatmentTherapyRow1",
+      "label": "treatmentTherapyRow1",
+      "question": "Quel est le 1er traitement ou thérapie prévu (libellé) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentTherapyRow1",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentTherapyRow1[0]"
+    },
+    {
+      "id": "1.76",
+      "name": "CHOP02",
+      "label": "CHOP02",
+      "question": "Quel est le 2e code CHOP du traitement ou de l'opération prévu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/CHOP02",
+      "acroform_name": "topmostSubform[0].page1[0].CHOP02[0]"
+    },
+    {
+      "id": "1.77",
+      "name": "treatmentTherapyRow2",
+      "label": "treatmentTherapyRow2",
+      "question": "Quel est le 2e traitement ou thérapie prévu (libellé) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentTherapyRow2",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentTherapyRow2[0]"
+    },
+    {
+      "id": "1.78",
+      "name": "CHOP3",
+      "label": "CHOP3",
+      "question": "Quel est le 3e code CHOP du traitement ou de l'opération prévu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/CHOP3",
+      "acroform_name": "topmostSubform[0].page1[0].CHOP3[0]"
+    },
+    {
+      "id": "1.79",
+      "name": "treatmentTherapyRow3",
+      "label": "treatmentTherapyRow3",
+      "question": "Quel est le 3e traitement ou thérapie prévu (libellé) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentTherapyRow3",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentTherapyRow3[0]"
+    },
+    {
+      "id": "1.80",
+      "name": "CHOP04",
+      "label": "CHOP04",
+      "question": "Quel est le 4e code CHOP du traitement ou de l'opération prévu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/CHOP04",
+      "acroform_name": "topmostSubform[0].page1[0].CHOP04[0]"
+    },
+    {
+      "id": "1.81",
+      "name": "treatmentTherapyRow4",
+      "label": "treatmentTherapyRow4",
+      "question": "Quel est le 4e traitement ou thérapie prévu (libellé) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentTherapyRow4",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentTherapyRow4[0]"
+    },
+    {
+      "id": "1.82",
+      "name": "specialText",
+      "label": "specialText",
+      "question": "Quelles particularités faut-il signaler (implants, appareils spéciaux, etc.) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/specialText",
+      "acroform_name": "topmostSubform[0].page1[0].specialText[0]"
+    },
+    {
+      "id": "1.83",
+      "name": "treatmentTherapyRow1Choice",
+      "label": "treatmentTherapyRow1Choice",
+      "question": "De quel côté porte le 1er traitement ou thérapie (gauche, droite, bilatéral ou sans objet) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentTherapyRow1Choice",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentTherapyRow1Choice[0]",
+      "type": "choice",
+      "options": [
+        "gauche",
+        "droite",
+        "bilat.",
+        "s.o."
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "id": "1.84",
+      "name": "treatmentTherapyRow2Choice",
+      "label": "treatmentTherapyRow2Choice",
+      "question": "De quel côté porte le 2e traitement ou thérapie (gauche, droite, bilatéral ou sans objet) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentTherapyRow2Choice",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentTherapyRow2Choice[0]",
+      "type": "choice",
+      "options": [
+        "gauche",
+        "droite",
+        "bilat.",
+        "s.o."
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "id": "1.85",
+      "name": "treatmentTherapyRow3Choice",
+      "label": "treatmentTherapyRow3Choice",
+      "question": "De quel côté porte le 3e traitement ou thérapie (gauche, droite, bilatéral ou sans objet) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentTherapyRow3Choice",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentTherapyRow3Choice[0]",
+      "type": "choice",
+      "options": [
+        "gauche",
+        "droite",
+        "bilat.",
+        "s.o."
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "id": "1.86",
+      "name": "treatmentTherapyRow4Choice",
+      "label": "treatmentTherapyRow4Choice",
+      "question": "De quel côté porte le 4e traitement ou thérapie (gauche, droite, bilatéral ou sans objet) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentTherapyRow4Choice",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentTherapyRow4Choice[0]",
+      "type": "choice",
+      "options": [
+        "gauche",
+        "droite",
+        "bilat.",
+        "s.o."
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "id": "1.87",
+      "name": "positionRlCheckbox",
+      "label": "positionRlCheckbox",
+      "question": "Le patient sera-t-il opéré en décubitus dorsal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/positionRlCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].positionRlCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.88",
+      "name": "positionSlLeftCheckbox",
+      "label": "positionSlLeftCheckbox",
+      "question": "Le patient sera-t-il opéré en décubitus latéral gauche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/positionSlLeftCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].positionSlLeftCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.89",
+      "name": "positionSlRightCheckbox",
+      "label": "positionSlRightCheckbox",
+      "question": "Le patient sera-t-il opéré en décubitus latéral droit ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/positionSlRightCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].positionSlRightCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.90",
+      "name": "positionBlCheckbox",
+      "label": "positionBlCheckbox",
+      "question": "Le patient sera-t-il opéré en décubitus ventral ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/positionBlCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].positionBlCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.91",
+      "name": "positionSslCheckbox",
+      "label": "positionSslCheckbox",
+      "question": "Le patient sera-t-il opéré en position gynécologique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/positionSslCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].positionSslCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.92",
+      "name": "positionBcCheckbox",
+      "label": "positionBcCheckbox",
+      "question": "Le patient sera-t-il opéré en position semi-assise (beach chair) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/positionBcCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].positionBcCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.93",
+      "name": "positionSittingCheckbox",
+      "label": "positionSittingCheckbox",
+      "question": "Le patient sera-t-il opéré en position assise ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/positionSittingCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].positionSittingCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.94",
+      "name": "positionOtherCheckbox",
+      "label": "positionOtherCheckbox",
+      "question": "Le patient sera-t-il opéré dans une autre position de positionnement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/positionOtherCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].positionOtherCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.95",
+      "name": "positionOther",
+      "label": "positionOther",
+      "question": "Quelle est cette autre position de positionnement pour l'opération ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/positionOther",
+      "acroform_name": "topmostSubform[0].page1[0].positionOther[0]"
+    },
+    {
+      "id": "1.96",
+      "name": "machinesCellsaverCheckbox",
+      "label": "machinesCellsaverCheckbox",
+      "question": "L'opération nécessite-t-elle un Cellsaver ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesCellsaverCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesCellsaverCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.97",
+      "name": "machinesDavinciCheckbox",
+      "label": "machinesDavinciCheckbox",
+      "question": "L'opération nécessite-t-elle le robot Da Vinci ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesDavinciCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesDavinciCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.98",
+      "name": "machinesPathoSsCheckbox",
+      "label": "machinesPathoSsCheckbox",
+      "question": "Un examen patho/extemporané est-il prévu pendant l'opération ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesPathoSsCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesPathoSsCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.99",
+      "name": "machinesOtherCheckbox",
+      "label": "machinesOtherCheckbox",
+      "question": "L'opération nécessite-t-elle un autre appareil non listé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesOtherCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesOtherCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.100",
+      "name": "machinesIORTCheckbox",
+      "label": "machinesIORTCheckbox",
+      "question": "L'opération nécessite-t-elle un appareil IORT ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesIORTCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesIORTCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.101",
+      "name": "machinesPOLESTARCheckbox",
+      "label": "machinesPOLESTARCheckbox",
+      "question": "L'opération nécessite-t-elle un appareil POLESTAR ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesPOLESTARCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesPOLESTARCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.102",
+      "name": "machinesBildverstaerkerCheckbox",
+      "label": "machinesBildverstaerkerCheckbox",
+      "question": "L'opération nécessite-t-elle un amplificateur de brillance ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesBildverstaerkerCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesBildverstaerkerCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.103",
+      "name": "machinesMicroscopeCheckbox",
+      "label": "machinesMicroscopeCheckbox",
+      "question": "L'opération nécessite-t-elle un microscope ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesMicroscopeCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesMicroscopeCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.104",
+      "name": "machinesTowerCheckbox",
+      "label": "machinesTowerCheckbox",
+      "question": "L'opération nécessite-t-elle une tour (laparoscopie / endoscopie) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesTowerCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesTowerCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.105",
+      "name": "machinesLaserCheckbox",
+      "label": "machinesLaserCheckbox",
+      "question": "L'opération nécessite-t-elle un laser ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesLaserCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesLaserCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.106",
+      "name": "machinesNeuronavigationCheckbox",
+      "label": "machinesNeuronavigationCheckbox",
+      "question": "L'opération nécessite-t-elle une neuronavigation ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesNeuronavigationCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].machinesNeuronavigationCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.107",
+      "name": "machinesOtherText",
+      "label": "machinesOtherText",
+      "question": "Quel autre appareil est nécessaire pour l'opération ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesOtherText",
+      "acroform_name": "topmostSubform[0].page1[0].machinesOtherText[0]"
+    },
+    {
+      "id": "1.108",
+      "name": "roomHKLCheckbox",
+      "label": "roomHKLCheckbox",
+      "question": "L'intervention aura-t-elle lieu en salle LCC (laboratoire de cathétérisme cardiaque) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/roomHKLCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].roomHKLCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.109",
+      "name": "roomHybridCheckbox",
+      "label": "roomHybridCheckbox",
+      "question": "L'intervention aura-t-elle lieu en salle Hybrid ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/roomHybridCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].roomHybridCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.110",
+      "name": "roomEPUCheckbox",
+      "label": "roomEPUCheckbox",
+      "question": "L'intervention est-elle un examen électrophysiologique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/roomEPUCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].roomEPUCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.111",
+      "name": "roomNeuroSuiteCheckbox",
+      "label": "roomNeuroSuiteCheckbox",
+      "question": "L'intervention aura-t-elle lieu en NeuroSuite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/roomNeuroSuiteCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].roomNeuroSuiteCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.112",
+      "name": "roomOSUCheckbox",
+      "label": "roomOSUCheckbox",
+      "question": "L'intervention aura-t-elle lieu au centre ambulatoire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/roomOSUCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].roomOSUCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.113",
+      "name": "anesthesiaGeneralPartialCheckbox",
+      "label": "anesthesiaGeneralPartialCheckbox",
+      "question": "Une anesthésie générale ou partielle est-elle prévue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anesthesiaGeneralPartialCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].anesthesiaGeneralPartialCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.114",
+      "name": "anesthesiaSedoanalgesieCheckbox",
+      "label": "anesthesiaSedoanalgesieCheckbox",
+      "question": "Une sédoanalgésie est-elle prévue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anesthesiaSedoanalgesieCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].anesthesiaSedoanalgesieCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.115",
+      "name": "anesthesiaLACheckbox",
+      "label": "anesthesiaLACheckbox",
+      "question": "Une anesthésie locale est-elle prévue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anesthesiaLACheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].anesthesiaLACheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.116",
+      "name": "ipsStayChoice",
+      "label": "ipsStayChoice",
+      "question": "Un séjour postopératoire aux soins intensifs (SI) est-il prévu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ipsStayChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ipsStayChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.117",
+      "name": "supervisedNightChoice",
+      "label": "supervisedNightChoice",
+      "question": "Un séjour postopératoire en soins intermédiaires (IMC) est-il prévu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/supervisedNightChoice",
+      "acroform_name": "topmostSubform[0].page1[0].supervisedNightChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.118",
+      "name": "previousDayEntryCheckbox",
+      "label": "previousDayEntryCheckbox",
+      "question": "Le patient est-il admis la veille pour la consultation d'anesthésie (prémédication en unité de lits) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/previousDayEntryCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].previousDayEntryCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.119",
+      "name": "optionalAnesthesiaTalkCheckbox",
+      "label": "optionalAnesthesiaTalkCheckbox",
+      "question": "La consultation d'anesthésie est-elle facultative pour ce patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/optionalAnesthesiaTalkCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].optionalAnesthesiaTalkCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.120",
+      "name": "fastingEntryCheckbox",
+      "label": "fastingEntryCheckbox",
+      "question": "Le patient est-il admis à jeun (consultation d'anesthésie le jour de l'admission) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/fastingEntryCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].fastingEntryCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.121",
+      "name": "ambulatoryAnesthesiaTalkCheckbox",
+      "label": "ambulatoryAnesthesiaTalkCheckbox",
+      "question": "La consultation d'anesthésie du patient se fera-t-elle en consultation ambulatoire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ambulatoryAnesthesiaTalkCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].ambulatoryAnesthesiaTalkCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.122",
+      "name": "phoneAnesthesiaTalkCheckbox",
+      "label": "phoneAnesthesiaTalkCheckbox",
+      "question": "La consultation d'anesthésie du patient se fera-t-elle par téléphone (ASA 1 ou 2, risque chirurgical ≤ B, accès Internet, parle français) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/phoneAnesthesiaTalkCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].phoneAnesthesiaTalkCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.123",
+      "name": "instituteSelector",
+      "label": "instituteSelector",
+      "question": "Dans quelle clinique le patient est-il admis (Hirslanden Clinique Bois-Cerf ou Hirslanden Clinique Cecil) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/instituteSelector",
+      "acroform_name": "topmostSubform[0].page1[0].instituteSelector[0]",
+      "type": "choice",
+      "options": [
+        "Choisir clinique",
+        "Hirslanden Clinique Bois-Cerf",
+        "Hirslanden Clinique Cecil"
+      ],
+      "preset": "Choisir clinique"
+    },
+    {
+      "id": "1.124",
+      "name": "entryFromHomeCheckbox",
+      "label": "entryFromHomeCheckbox",
+      "question": "Le patient est-il admis depuis son domicile ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromHomeCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromHomeCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.125",
+      "name": "entryFromNursingHomeCheckbox",
+      "label": "entryFromNursingHomeCheckbox",
+      "question": "Le patient est-il admis depuis une maison de soins ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromNursingHomeCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromNursingHomeCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.126",
+      "name": "entryFromRestHomeCheckbox",
+      "label": "entryFromRestHomeCheckbox",
+      "question": "Le patient est-il admis depuis une maison de retraite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromRestHomeCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromRestHomeCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.127",
+      "name": "entryFromPsychiatryCheckbox",
+      "label": "entryFromPsychiatryCheckbox",
+      "question": "Le patient est-il admis depuis une clinique psychiatrique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromPsychiatryCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromPsychiatryCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.128",
+      "name": "entryFromOtherHospitalCheckbox",
+      "label": "entryFromOtherHospitalCheckbox",
+      "question": "Le patient est-il admis depuis un autre hôpital ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromOtherHospitalCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromOtherHospitalCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.129",
+      "name": "entryFromElseCheckbox",
+      "label": "entryFromElseCheckbox",
+      "question": "Le patient est-il admis depuis un autre lieu (autres) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromElseCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromElseCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.130",
+      "name": "entryFromUnknownCheckbox",
+      "label": "entryFromUnknownCheckbox",
+      "question": "Le lieu de provenance du patient avant l'admission est-il inconnu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromUnknownCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromUnknownCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.131",
+      "name": "machinesRL",
+      "label": "machinesRL",
+      "required": false,
+      "xml_path": "topmostSubform/page1/machinesRL",
+      "acroform_name": "topmostSubform[0].page1[0].machinesRL[0]",
+      "computed": "",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.132",
+      "name": "sideDiagnosisRow2",
+      "label": "sideDiagnosisRow2",
+      "question": "Quel est le libellé du 2e diagnostic annexe (CIM-10 GM) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sideDiagnosisRow2",
+      "acroform_name": "topmostSubform[0].page1[0].sideDiagnosisRow2[0]"
+    },
+    {
+      "id": "1.133",
+      "name": "sideDiagnosisRow1",
+      "label": "sideDiagnosisRow1",
+      "question": "Quel est le libellé du 1er diagnostic annexe (CIM-10 GM) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sideDiagnosisRow1",
+      "acroform_name": "topmostSubform[0].page1[0].sideDiagnosisRow1[0]"
+    },
+    {
+      "id": "1.134",
+      "name": "entryDiagnosisRow1",
+      "label": "entryDiagnosisRow1",
+      "question": "Quel est le libellé du diagnostic d'admission ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryDiagnosisRow1",
+      "acroform_name": "topmostSubform[0].page1[0].entryDiagnosisRow1[0]"
+    },
+    {
+      "id": "1.135",
+      "name": "opTime",
+      "label": "opTime",
+      "question": "À quelle heure l'opération est-elle prévue ? Répondre par l'heure au format HH:MM.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/opTime",
+      "acroform_name": "topmostSubform[0].page1[0].opTime[0]",
+      "type": "text"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "internalCareChoice",
+      "label": "internalCareChoice",
+      "question": "Le patient nécessite-t-il une prise en charge en médecine interne (oui par la médecine interne / MES, autre, ou non) ? Surtout en cas de pneumopathie ou cardiopathie limitante, insuffisance rénale au moins moyenne, diabète sous insuline, anticoagulation orale, cirrhose, anorexie ou obésité > degré 2.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/internalCareChoice",
+      "acroform_name": "topmostSubform[0].page2[0].internalCareChoice[0]",
+      "type": "choice",
+      "options": [
+        "oui (interne/MES)",
+        "autre",
+        "non"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.2",
+      "name": "preoperativeClarificationNecessaryChoice",
+      "label": "preoperativeClarificationNecessaryChoice",
+      "question": "Des examens préopératoires sont-ils nécessaires pour le patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/preoperativeClarificationNecessaryChoice",
+      "acroform_name": "topmostSubform[0].page2[0].preoperativeClarificationNecessaryChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui, par"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.3",
+      "name": "preoperativeClarificationNecessaryText",
+      "label": "preoperativeClarificationNecessaryText",
+      "question": "Par qui les examens préopératoires nécessaires doivent-ils être faits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/preoperativeClarificationNecessaryText",
+      "acroform_name": "topmostSubform[0].page2[0].preoperativeClarificationNecessaryText[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "isolationIllnessText",
+      "label": "isolationIllnessText",
+      "question": "Le patient a-t-il une maladie nécessitant un isolement ? Si oui, laquelle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/isolationIllnessText",
+      "acroform_name": "topmostSubform[0].page2[0].isolationIllnessText[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "allergiesText",
+      "label": "allergiesText",
+      "question": "Quelles allergies le patient présente-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/allergiesText",
+      "acroform_name": "topmostSubform[0].page2[0].allergiesText[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "hospitalAbroadCheckbox",
+      "label": "hospitalAbroadCheckbox",
+      "question": "Le patient n'a-t-il pas été hospitalisé à l'étranger dans les 3 mois précédant l'admission ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalAbroadCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalAbroadCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.7",
+      "name": "hospitalAbroadYesCheckbox",
+      "label": "hospitalAbroadYesCheckbox",
+      "question": "Le patient a-t-il été hospitalisé à l'étranger dans les 3 mois précédant l'admission ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalAbroadYesCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalAbroadYesCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.8",
+      "name": "hospitalAbroadWhereText",
+      "label": "hospitalAbroadWhereText",
+      "question": "Dans quel pays ou quel établissement le patient a-t-il été hospitalisé à l'étranger dans les 3 mois précédant l'admission ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hospitalAbroadWhereText",
+      "acroform_name": "topmostSubform[0].page2[0].hospitalAbroadWhereText[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "heightValue",
+      "label": "heightValue",
+      "question": "Quelle est la taille du patient ? Répondre par le nombre seul (cm).",
+      "required": false,
+      "xml_path": "topmostSubform/page2/heightValue",
+      "acroform_name": "topmostSubform[0].page2[0].heightValue[0]"
+    },
+    {
+      "id": "2.10",
+      "name": "weightValue",
+      "label": "weightValue",
+      "question": "Quel est le poids du patient ? Répondre par le nombre seul (kg).",
+      "required": false,
+      "xml_path": "topmostSubform/page2/weightValue",
+      "acroform_name": "topmostSubform[0].page2[0].weightValue[0]"
+    },
+    {
+      "id": "2.11",
+      "name": "bmiValue",
+      "label": "bmiValue",
+      "required": false,
+      "xml_path": "topmostSubform/page2/bmiValue",
+      "acroform_name": "topmostSubform[0].page2[0].bmiValue[0]",
+      "computed": ""
+    },
+    {
+      "id": "2.12",
+      "name": "jehovasWitnessCheckbox",
+      "label": "jehovasWitnessCheckbox",
+      "question": "Le patient est-il témoin de Jéhovah ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/jehovasWitnessCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].jehovasWitnessCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.13",
+      "name": "desiredExaminationsOnEntryText",
+      "label": "desiredExaminationsOnEntryText",
+      "question": "Quels examens souhaite-t-on réaliser pour le patient après l'admission ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/desiredExaminationsOnEntryText",
+      "acroform_name": "topmostSubform[0].page2[0].desiredExaminationsOnEntryText[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "specialNeedsRemarksText",
+      "label": "specialNeedsRemarksText",
+      "question": "Quelles demandes particulières ou remarques (handicaps, etc.) concernent le patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/specialNeedsRemarksText",
+      "acroform_name": "topmostSubform[0].page2[0].specialNeedsRemarksText[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "coTreatingSurgeonText",
+      "label": "coTreatingSurgeonText",
+      "question": "Quel est le nom du médecin prenant part au traitement du patient (MCC) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/coTreatingSurgeonText",
+      "acroform_name": "topmostSubform[0].page2[0].coTreatingSurgeonText[0]"
+    },
+    {
+      "id": "2.16",
+      "name": "assigningDoctorText",
+      "label": "assigningDoctorText",
+      "question": "Quel est le nom du médecin référent (qui adresse le patient) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/assigningDoctorText",
+      "acroform_name": "topmostSubform[0].page2[0].assigningDoctorText[0]"
+    },
+    {
+      "id": "2.17",
+      "name": "gpText",
+      "label": "gpText",
+      "question": "Quel est le nom du médecin de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/gpText",
+      "acroform_name": "topmostSubform[0].page2[0].gpText[0]"
+    },
+    {
+      "id": "2.18",
+      "name": "selfAssignedCheckbox",
+      "label": "selfAssignedCheckbox",
+      "question": "Le patient est-il auto-référent (venu de lui-même, sans médecin référent) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/selfAssignedCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].selfAssignedCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.19",
+      "name": "kardiologieLinksherzinsuffizienzCheckbox",
+      "label": "kardiologieLinksherzinsuffizienzCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I50.19 Insuffisance ventriculaire gauche » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/kardiologieLinksherzinsuffizienzCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].kardiologieLinksherzinsuffizienzCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.20",
+      "name": "kardiologieGlobalRechtsherzinsuffizienzCheckbox",
+      "label": "kardiologieGlobalRechtsherzinsuffizienzCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I50.01 Insuffisance cardiaque globale / droite » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/kardiologieGlobalRechtsherzinsuffizienzCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].kardiologieGlobalRechtsherzinsuffizienzCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.21",
+      "name": "kardiologieHypertensiveHerzkrankheitCheckbox",
+      "label": "kardiologieHypertensiveHerzkrankheitCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I11.90 Cardiopathie hypertensive » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/kardiologieHypertensiveHerzkrankheitCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].kardiologieHypertensiveHerzkrankheitCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.22",
+      "name": "kardiologieAnginaPectorisCheckbox",
+      "label": "kardiologieAnginaPectorisCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I20.8 Angine de poitrine » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/kardiologieAnginaPectorisCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].kardiologieAnginaPectorisCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.23",
+      "name": "kardiologieArteriosklerotischeHerzkrankheitCheckbox",
+      "label": "kardiologieArteriosklerotischeHerzkrankheitCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I25.19 Cardiopathie artérioscléreuse » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/kardiologieArteriosklerotischeHerzkrankheitCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].kardiologieArteriosklerotischeHerzkrankheitCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.24",
+      "name": "kardiologieKardiomyopathieCheckbox",
+      "label": "kardiologieKardiomyopathieCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I42.9 Cardiomyopathie » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/kardiologieKardiomyopathieCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].kardiologieKardiomyopathieCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.25",
+      "name": "kardiologieAortenklapenstenoseCheckbox",
+      "label": "kardiologieAortenklapenstenoseCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I35.0 Sténose aortique » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/kardiologieAortenklapenstenoseCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].kardiologieAortenklapenstenoseCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.26",
+      "name": "kardiologieAortenklappeninsuffizienzCheckbox",
+      "label": "kardiologieAortenklappeninsuffizienzCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I35.1 Insuffisance aortique » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/kardiologieAortenklappeninsuffizienzCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].kardiologieAortenklappeninsuffizienzCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.27",
+      "name": "kardiologieMitralklappeninsuffizienzCheckbox",
+      "label": "kardiologieMitralklappeninsuffizienzCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I34.0 Insuffisance mitrale » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/kardiologieMitralklappeninsuffizienzCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].kardiologieMitralklappeninsuffizienzCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.28",
+      "name": "kardiologieAvBlockCheckbox",
+      "label": "kardiologieAvBlockCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I44.2 Bloc » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/kardiologieAvBlockCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].kardiologieAvBlockCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.29",
+      "name": "nephrologieChronischeNiereninsuffizienzCheckbox",
+      "label": "nephrologieChronischeNiereninsuffizienzCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « N18.9 Insuffisance rénale chronique » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/nephrologieChronischeNiereninsuffizienzCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].nephrologieChronischeNiereninsuffizienzCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.30",
+      "name": "nephrologieLangzeitabhängigkeitDialyseCheckbox",
+      "label": "nephrologieLangzeitabhängigkeitDialyseCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « Z99.2 Dialysé au long cours » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/nephrologieLangzeitabhängigkeitDialyseCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].nephrologieLangzeitabhängigkeitDialyseCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.31",
+      "name": "angiologieThromboseCheckbox",
+      "label": "angiologieThromboseCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I80.9 Thrombose, phlébite » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/angiologieThromboseCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].angiologieThromboseCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.32",
+      "name": "angiologieVarizenCheckbox",
+      "label": "angiologieVarizenCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I83.0 Varices avec ulcères » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/angiologieVarizenCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].angiologieVarizenCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.33",
+      "name": "angiologieArterioskleroseCheckbox",
+      "label": "angiologieArterioskleroseCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I70.23 Athérosclérose des artères distales » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/angiologieArterioskleroseCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].angiologieArterioskleroseCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.34",
+      "name": "angiologieAortenaneurysmaCheckbox",
+      "label": "angiologieAortenaneurysmaCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I71.9 Anévrisme de l'aorte » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/angiologieAortenaneurysmaCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].angiologieAortenaneurysmaCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.35",
+      "name": "pneumologieCopdCheckbox",
+      "label": "pneumologieCopdCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « J44.9 BPCO » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pneumologieCopdCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pneumologieCopdCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.36",
+      "name": "pneumologieBronchiektasenCheckbox",
+      "label": "pneumologieBronchiektasenCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « J47 Bronchectasie » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pneumologieBronchiektasenCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pneumologieBronchiektasenCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.37",
+      "name": "pneumologieLungenödemCheckbox",
+      "label": "pneumologieLungenödemCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « J81 Œdème pulmonaire » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pneumologieLungenödemCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pneumologieLungenödemCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.38",
+      "name": "pneumologiePleuraergussCheckbox",
+      "label": "pneumologiePleuraergussCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « J90 Épanchement pleural » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pneumologiePleuraergussCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pneumologiePleuraergussCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.39",
+      "name": "pneumologiePneumothoraxCheckbox",
+      "label": "pneumologiePneumothoraxCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « J93 Pneumothorax » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pneumologiePneumothoraxCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pneumologiePneumothoraxCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.40",
+      "name": "pneumologieLungenembolieCheckbox",
+      "label": "pneumologieLungenembolieCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I26.9 Embolie pulmonaire » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pneumologieLungenembolieCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pneumologieLungenembolieCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.41",
+      "name": "neurologieDemenzCheckbox",
+      "label": "neurologieDemenzCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « F00.9 Démence de la maladie d'Alzheimer » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/neurologieDemenzCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].neurologieDemenzCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.42",
+      "name": "neurologieParkinsonCheckbox",
+      "label": "neurologieParkinsonCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « G20.90 Syndrome de Parkinson primaire » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/neurologieParkinsonCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].neurologieParkinsonCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.43",
+      "name": "neurologieHemipareseCheckbox",
+      "label": "neurologieHemipareseCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « G81.9 Hémiparésie » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/neurologieHemipareseCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].neurologieHemipareseCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.44",
+      "name": "neurologieHirninfarktCheckbox",
+      "label": "neurologieHirninfarktCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I63.9 Infarctus cérébral » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/neurologieHirninfarktCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].neurologieHirninfarktCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.45",
+      "name": "neurologieAneurysmaCheckbox",
+      "label": "neurologieAneurysmaCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I67.10 Anévrisme cérébral » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/neurologieAneurysmaCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].neurologieAneurysmaCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.46",
+      "name": "neurologieVerschlussCheckbox",
+      "label": "neurologieVerschlussCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « I66.9 Obstruction / sténose artère cérébrale » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/neurologieVerschlussCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].neurologieVerschlussCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.47",
+      "name": "onkologieKarzinomCheckbox",
+      "label": "onkologieKarzinomCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « C80 Tumeur maligne / carcinome » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/onkologieKarzinomCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].onkologieKarzinomCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.48",
+      "name": "onkologieMetastasenCheckbox",
+      "label": "onkologieMetastasenCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « C79.88 Métastases » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/onkologieMetastasenCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].onkologieMetastasenCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.49",
+      "name": "onkologieTumoranämieCheckbox",
+      "label": "onkologieTumoranämieCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « D63 Anémie tumorale » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/onkologieTumoranämieCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].onkologieTumoranämieCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.50",
+      "name": "onkologieTumorkachexieCheckbox",
+      "label": "onkologieTumorkachexieCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « R64 Cachexie » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/onkologieTumorkachexieCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].onkologieTumorkachexieCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.51",
+      "name": "onkologieAnämieCheckbox",
+      "label": "onkologieAnämieCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « D61.10 Aplasie médullaire médicamenteuse due à un traitement cytostatique » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/onkologieAnämieCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].onkologieAnämieCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.52",
+      "name": "endokrinologieDiabetes1Checkbox",
+      "label": "endokrinologieDiabetes1Checkbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « E10.90 Diabète sucré, type 1 » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endokrinologieDiabetes1Checkbox",
+      "acroform_name": "topmostSubform[0].page2[0].endokrinologieDiabetes1Checkbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.53",
+      "name": "endokrinologieDiabetes2Checkbox",
+      "label": "endokrinologieDiabetes2Checkbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « E11.90 Diabète sucré, type 2 » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endokrinologieDiabetes2Checkbox",
+      "acroform_name": "topmostSubform[0].page2[0].endokrinologieDiabetes2Checkbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.54",
+      "name": "endokrinologieAdipositasCheckbox",
+      "label": "endokrinologieAdipositasCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « E66.99 Obésité » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endokrinologieAdipositasCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].endokrinologieAdipositasCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.55",
+      "name": "endokrinologieHyperthyreoseCheckbox",
+      "label": "endokrinologieHyperthyreoseCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « E05.9 Hyperthyroïdie » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endokrinologieHyperthyreoseCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].endokrinologieHyperthyreoseCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.56",
+      "name": "endokrinologieMangelernährungCheckbox",
+      "label": "endokrinologieMangelernährungCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « E46 Dénutrition » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endokrinologieMangelernährungCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].endokrinologieMangelernährungCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.57",
+      "name": "endokrinologieHypokaliämieCheckbox",
+      "label": "endokrinologieHypokaliämieCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « E87.6 Hypokaliémie » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endokrinologieHypokaliämieCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].endokrinologieHypokaliämieCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.58",
+      "name": "endokrinologieHyperparathyreoidismusCheckbox",
+      "label": "endokrinologieHyperparathyreoidismusCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « E20.9 Hyperparathyroïdie » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endokrinologieHyperparathyreoidismusCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].endokrinologieHyperparathyreoidismusCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.59",
+      "name": "endokrinologieB12MangelCheckbox",
+      "label": "endokrinologieB12MangelCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « E53.8 Déficit en vitamine B-12 » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endokrinologieB12MangelCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].endokrinologieB12MangelCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.60",
+      "name": "endokrinologieCushingsyndromCheckbox",
+      "label": "endokrinologieCushingsyndromCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « E24.9 Syndrome de Cushing » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endokrinologieCushingsyndromCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].endokrinologieCushingsyndromCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.61",
+      "name": "pflegerelevanteDiagnosenDekubitusCheckbox",
+      "label": "pflegerelevanteDiagnosenDekubitusCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « L89.99 Escarre » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pflegerelevanteDiagnosenDekubitusCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pflegerelevanteDiagnosenDekubitusCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.62",
+      "name": "pflegerelevanteDiagnosenStuhlinkontinenzCheckbox",
+      "label": "pflegerelevanteDiagnosenStuhlinkontinenzCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « R15 Incontinence fécale » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pflegerelevanteDiagnosenStuhlinkontinenzCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pflegerelevanteDiagnosenStuhlinkontinenzCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.63",
+      "name": "pflegerelevanteDiagnosenHarninkontinenzCheckbox",
+      "label": "pflegerelevanteDiagnosenHarninkontinenzCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « R32 Incontinence urinaire » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pflegerelevanteDiagnosenHarninkontinenzCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pflegerelevanteDiagnosenHarninkontinenzCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.64",
+      "name": "pflegerelevanteDiagnosenDysphasieCheckbox",
+      "label": "pflegerelevanteDiagnosenDysphasieCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « R47.0 Dysphasie / Aphasie » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pflegerelevanteDiagnosenDysphasieCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pflegerelevanteDiagnosenDysphasieCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.65",
+      "name": "pflegerelevanteDiagnosenHIVCheckbox",
+      "label": "pflegerelevanteDiagnosenHIVCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « Z21 VIH » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pflegerelevanteDiagnosenHIVCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pflegerelevanteDiagnosenHIVCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.66",
+      "name": "pflegerelevanteDiagnosenESBLCheckbox",
+      "label": "pflegerelevanteDiagnosenESBLCheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « Z22.3 / U80.4 ESBL » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pflegerelevanteDiagnosenESBLCheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pflegerelevanteDiagnosenESBLCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.67",
+      "name": "pflegerelevanteDiagnosenMRSACheckbox",
+      "label": "pflegerelevanteDiagnosenMRSACheckbox",
+      "question": "Le patient présente-t-il le diagnostic annexe pertinent pour le codage « Z22.3 / U80.00 MRSA » ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pflegerelevanteDiagnosenMRSACheckbox",
+      "acroform_name": "topmostSubform[0].page2[0].pflegerelevanteDiagnosenMRSACheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.68",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "2.69",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "2.70",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "2.71",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "2.72",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "2.73",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.74",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    }
+  ]
+}

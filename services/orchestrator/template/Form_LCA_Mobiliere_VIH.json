@@ -1,0 +1,903 @@
+{
+  "_generated_from": "medforms.40.50.20.5120_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5120_fr",
+  "_title": "Questionnaire VIH",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.20",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.21",
+      "name": "antiretroviralTherapyData",
+      "label": "antiretroviralTherapyData",
+      "question": "Quelle est la nature du traitement antirétroviral du patient (médicaments, schéma) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyData",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyData[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "hivInfectionDate",
+      "label": "hivInfectionDate",
+      "question": "À quelle date la séropositivité VIH du patient a-t-elle été découverte ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hivInfectionDate",
+      "acroform_name": "topmostSubform[0].page1[0].hivInfectionDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.23",
+      "name": "hivInfectionBy",
+      "label": "hivInfectionBy",
+      "question": "Quel est le mode de contamination par le VIH du patient, s'il est connu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hivInfectionBy",
+      "acroform_name": "topmostSubform[0].page1[0].hivInfectionBy[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "antiretroviralTherapyOtherReasons",
+      "label": "antiretroviralTherapyOtherReasons",
+      "question": "Quel est le motif du traitement antirétroviral du patient ou de l'absence de traitement ? Répondre par le motif indiqué sous « Motif ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyOtherReasons",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyOtherReasons[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "hivTreatmentDate",
+      "label": "hivTreatmentDate",
+      "question": "Depuis quelle date le patient est-il sous surveillance médicale pour le VIH ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hivTreatmentDate",
+      "acroform_name": "topmostSubform[0].page1[0].hivTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.26",
+      "name": "hivTreatmentChoice",
+      "label": "hivTreatmentChoice",
+      "question": "Le patient est-il sous surveillance médicale pour le VIH ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hivTreatmentChoice",
+      "acroform_name": "topmostSubform[0].page1[0].hivTreatmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.27",
+      "name": "antiretroviralTherapyStartDate",
+      "label": "antiretroviralTherapyStartDate",
+      "question": "À quelle date le traitement antirétroviral a-t-il été instauré ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyStartDate",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyStartDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.28",
+      "name": "antiretroviralTherapyChoice",
+      "label": "antiretroviralTherapyChoice",
+      "question": "Le patient suit-il un traitement antirétroviral ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.29",
+      "name": "antiretroviralTherapyInterruptChoice",
+      "label": "antiretroviralTherapyInterruptChoice",
+      "question": "Le traitement antirétroviral a-t-il été interrompu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyInterruptChoice",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyInterruptChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.30",
+      "name": "antiretroviralTherapyInterruptData",
+      "label": "antiretroviralTherapyInterruptData",
+      "question": "Pourquoi le traitement antirétroviral a-t-il été interrompu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyInterruptData",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyInterruptData[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "antiretroviralTherapyInterruptDate",
+      "label": "antiretroviralTherapyInterruptDate",
+      "question": "Quelle a été la durée de l'interruption du traitement antirétroviral ? Répondre par la durée (par ex. en jours, semaines ou mois).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyInterruptDate",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyInterruptDate[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "antiretroviralTherapyComplianceChoice",
+      "label": "antiretroviralTherapyComplianceChoice",
+      "question": "Le patient est-il compliant (observant) au traitement et à la surveillance du VIH ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyComplianceChoice",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyComplianceChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.33",
+      "name": "antiretroviralTherapyComplianceReasons",
+      "label": "antiretroviralTherapyComplianceReasons",
+      "question": "Si le patient n'est pas compliant au traitement et à la surveillance du VIH, pourquoi ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyComplianceReasons",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyComplianceReasons[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "antiretroviralTherapyComplianceDate",
+      "label": "antiretroviralTherapyComplianceDate",
+      "question": "Depuis quelle date le patient est-il compliant au traitement et à la surveillance du VIH ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyComplianceDate",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyComplianceDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.35",
+      "name": "antiretroviralTherapyOtherChoice",
+      "label": "antiretroviralTherapyOtherChoice",
+      "question": "Le patient a-t-il d'autres traitements en cours, en plus du traitement antirétroviral ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyOtherChoice",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyOtherChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.36",
+      "name": "antiretroviralTherapyOtherData",
+      "label": "antiretroviralTherapyOtherData",
+      "question": "Quels sont les autres traitements en cours du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyOtherData",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyOtherData[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "antiretroviralTherapyOtherDate",
+      "label": "antiretroviralTherapyOtherDate",
+      "question": "À quelle date ces autres traitements en cours ont-ils débuté ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiretroviralTherapyOtherDate",
+      "acroform_name": "topmostSubform[0].page1[0].antiretroviralTherapyOtherDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.38",
+      "name": "cd4CountStart",
+      "label": "cd4CountStart",
+      "question": "Quel était le taux de CD4 du patient à la découverte de la séropositivité ? Répondre par le nombre seul, en /mm3.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cd4CountStart",
+      "acroform_name": "topmostSubform[0].page1[0].cd4CountStart[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "cd4CountLowest",
+      "label": "cd4CountLowest",
+      "question": "Quel est le taux de CD4 le plus bas mesuré chez le patient ? Répondre par le nombre seul, en /mm3.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cd4CountLowest",
+      "acroform_name": "topmostSubform[0].page1[0].cd4CountLowest[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "cd4CountCurrent",
+      "label": "cd4CountCurrent",
+      "question": "Quel est le taux de CD4 actuel du patient ? Répondre par le nombre seul, en /mm3.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cd4CountCurrent",
+      "acroform_name": "topmostSubform[0].page1[0].cd4CountCurrent[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "viralLoadChoice",
+      "label": "viralLoadChoice",
+      "question": "La charge virale VIH actuelle du patient est-elle détectable ou indétectable ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/viralLoadChoice",
+      "acroform_name": "topmostSubform[0].page1[0].viralLoadChoice[0]",
+      "type": "choice",
+      "options": [
+        "indétectable",
+        "détectable - actuellement: nombre de copies:"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.42",
+      "name": "hivRNACopies",
+      "label": "hivRNACopies",
+      "question": "Si la charge virale VIH est détectable, quel est le nombre actuel de copies d'ARN du VIH par ml ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hivRNACopies",
+      "acroform_name": "topmostSubform[0].page1[0].hivRNACopies[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient ? Répondre par le nombre seul, en cm.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la pression artérielle systolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la pression artérielle diastolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.48",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la pression artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.49",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient fume-t-il actuellement (tabagisme) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.50",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Répondre par le type de tabac, ou laisser vide s'il ne fume pas.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour (nombre de cigarettes ou autre par jour) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.52",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il une cigarette électronique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.53",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur (a-t-il arrêté de fumer) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.54",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Y a-t-il d'autres remarques ou commentaires du médecin sur l'état de santé du patient à communiquer au service médical de l'assureur ? Répondre par le texte libre.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherRemarks",
+      "acroform_name": "topmostSubform[0].page2[0].otherRemarks[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.10",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page2[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page2[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "otherDiseases",
+      "label": "otherDiseases",
+      "question": "Quels autres traitements ou maladies connues le patient a-t-il (en dehors du VIH) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherDiseases",
+      "acroform_name": "topmostSubform[0].page2[0].otherDiseases[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "hcSerologyDate",
+      "label": "hcSerologyDate",
+      "question": "À quelle date la sérologie de l'hépatite C a-t-elle été faite ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hcSerologyDate",
+      "acroform_name": "topmostSubform[0].page2[0].hcSerologyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.15",
+      "name": "concomitantDiseasesWhich",
+      "label": "concomitantDiseasesWhich",
+      "question": "Quelles pathologies associées au VIH le patient présente-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/concomitantDiseasesWhich",
+      "acroform_name": "topmostSubform[0].page2[0].concomitantDiseasesWhich[0]"
+    },
+    {
+      "id": "2.16",
+      "name": "hcSerologyResults",
+      "label": "hcSerologyResults",
+      "question": "Quel est le résultat de la sérologie de l'hépatite C du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hcSerologyResults",
+      "acroform_name": "topmostSubform[0].page2[0].hcSerologyResults[0]"
+    },
+    {
+      "id": "2.17",
+      "name": "hbSerologyDate",
+      "label": "hbSerologyDate",
+      "question": "À quelle date la sérologie de l'hépatite B a-t-elle été faite ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hbSerologyDate",
+      "acroform_name": "topmostSubform[0].page2[0].hbSerologyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.18",
+      "name": "hbSerologyResults",
+      "label": "hbSerologyResults",
+      "question": "Quel est le résultat de la sérologie de l'hépatite B du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/hbSerologyResults",
+      "acroform_name": "topmostSubform[0].page2[0].hbSerologyResults[0]"
+    },
+    {
+      "id": "2.19",
+      "name": "concomitantDiseasesChoice",
+      "label": "concomitantDiseasesChoice",
+      "question": "Le patient présente-t-il des pathologies associées au VIH ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/concomitantDiseasesChoice",
+      "acroform_name": "topmostSubform[0].page2[0].concomitantDiseasesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.20",
+      "name": "concomitantDiseasesTreatmentDate",
+      "label": "concomitantDiseasesTreatmentDate",
+      "question": "Depuis quelle date les pathologies associées au VIH sont-elles présentes ou traitées ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/concomitantDiseasesTreatmentDate",
+      "acroform_name": "topmostSubform[0].page2[0].concomitantDiseasesTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.21",
+      "name": "concomitantDiseasesTreatment",
+      "label": "concomitantDiseasesTreatment",
+      "question": "Quels traitements le patient reçoit-il pour les pathologies associées au VIH, et pendant combien de temps ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/concomitantDiseasesTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].concomitantDiseasesTreatment[0]"
+    },
+    {
+      "id": "2.22",
+      "name": "otherTherapies",
+      "label": "otherTherapies",
+      "question": "Quels autres traitements le patient suit-il (autres traitements ou maladies connues) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherTherapies",
+      "acroform_name": "topmostSubform[0].page2[0].otherTherapies[0]"
+    },
+    {
+      "id": "2.23",
+      "name": "otherTherapiesDate",
+      "label": "otherTherapiesDate",
+      "question": "Depuis quelle date le patient suit-il ces autres traitements ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherTherapiesDate",
+      "acroform_name": "topmostSubform[0].page2[0].otherTherapiesDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.24",
+      "name": "otherDiseasesReasons",
+      "label": "otherDiseasesReasons",
+      "question": "Quelles sont les raisons de ces autres traitements ou maladies connues ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherDiseasesReasons",
+      "acroform_name": "topmostSubform[0].page2[0].otherDiseasesReasons[0]"
+    },
+    {
+      "id": "2.25",
+      "name": "drugAbususChoice",
+      "label": "drugAbususChoice",
+      "question": "Le patient souffre-t-il d'une toxicomanie : non, actuelle ou antécédent ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususChoice",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "actuelle",
+        "antécédent"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.26",
+      "name": "drugAbususPreviousDate",
+      "label": "drugAbususPreviousDate",
+      "question": "Si la toxicomanie du patient est un antécédent, quand a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususPreviousDate",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususPreviousDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.27",
+      "name": "drugAbususSubstances",
+      "label": "drugAbususSubstances",
+      "question": "Quelles substances le patient consomme-t-il ou a-t-il consommées (toxicomanie) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususSubstances",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususSubstances[0]"
+    },
+    {
+      "id": "2.28",
+      "name": "drugAbususLastDate",
+      "label": "drugAbususLastDate",
+      "question": "Quelle est la date de la dernière consommation de substances par le patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususLastDate",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususLastDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.29",
+      "name": "drugAbususTreatmentDate",
+      "label": "drugAbususTreatmentDate",
+      "question": "Quand le traitement de la toxicomanie du patient a-t-il eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususTreatmentDate",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.30",
+      "name": "drugAbususTreatment",
+      "label": "drugAbususTreatment",
+      "question": "Quels traitements le patient a-t-il suivis pour sa toxicomanie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/drugAbususTreatment",
+      "acroform_name": "topmostSubform[0].page2[0].drugAbususTreatment[0]"
+    }
+  ]
+}

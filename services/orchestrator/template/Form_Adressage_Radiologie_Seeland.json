@@ -1,0 +1,698 @@
+{
+  "_generated_from": "medforms.20.20.220.40.50.5010_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.20.20.220.40.50.5010_fr",
+  "_title": "Inscription de radiologie",
+  "_category": "Hôpital, Clinique, Institut / Radiologie / BE / Röntgeninstitut Seeland",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Dr. Kurz Röntgeninstitut AG"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Röntgeninstitut Seeland"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "preset": "Adam-Friedrich-Molz-Gasse 6"
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "2502"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Biel-Bienne"
+    },
+    {
+      "id": "1.6",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601002114790"
+    },
+    {
+      "id": "1.7",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601002114790#@##@##@##@##@#company#@#Dr. Kurz Röntgeninstitut AG#@#Röntgeninstitut Seeland#@##@##@#Adam-Friedrich-Molz-Gasse 6#@#2502#@#Biel-Bienne#@##@##@##@##@##@##@##@##@##@#"
+    },
+    {
+      "id": "1.8",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "ri-seeland@hin.ch"
+    },
+    {
+      "id": "1.9",
+      "name": "RX",
+      "label": "Radiographie",
+      "question": "Une radiographie est-elle demandée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/RX",
+      "acroform_name": "topmostSubform[0].page1[0].RX[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.10",
+      "name": "mammography",
+      "label": "Mammographie",
+      "question": "Une mammographie est-elle demandée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/mammography",
+      "acroform_name": "topmostSubform[0].page1[0].mammography[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.11",
+      "name": "sonography",
+      "label": "Échographie",
+      "question": "Une échographie est-elle demandée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sonography",
+      "acroform_name": "topmostSubform[0].page1[0].sonography[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.12",
+      "name": "magnetresonanceimaging",
+      "label": "Imagerie résonance magnetique (IRM)",
+      "question": "Une imagerie par résonance magnétique (IRM) est-elle demandée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/magnetresonanceimaging",
+      "acroform_name": "topmostSubform[0].page1[0].magnetresonanceimaging[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.13",
+      "name": "tomography",
+      "label": "Tomodensitométrie (CTscan)",
+      "question": "Une tomodensitométrie (CT-scan) est-elle demandée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/tomography",
+      "acroform_name": "topmostSubform[0].page1[0].tomography[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.14",
+      "name": "pregnancy",
+      "label": "Grossesse",
+      "question": "La patiente est-elle enceinte ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/pregnancy",
+      "acroform_name": "topmostSubform[0].page1[0].pregnancy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.15",
+      "name": "organAndRegion",
+      "label": "organAndRegion",
+      "question": "Quel organe ou quelle région doit être examiné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/organAndRegion",
+      "acroform_name": "topmostSubform[0].page1[0].organAndRegion[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "problem",
+      "label": "problem",
+      "question": "Quelles sont les informations cliniques et l'indication de l'examen demandé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/problem",
+      "acroform_name": "topmostSubform[0].page1[0].problem[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "contraindication",
+      "label": "contraindication",
+      "question": "Le patient a-t-il une allergie aux produits de contraste, une dysfonction rénale ou une hyperthyroïdie ? Préciser.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/contraindication",
+      "acroform_name": "topmostSubform[0].page1[0].contraindication[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "specialty",
+      "label": "specialty",
+      "question": "Y a-t-il d'autres particularités à signaler pour l'examen (patient couché, handicapé, en chaise roulante) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/specialty",
+      "acroform_name": "topmostSubform[0].page1[0].specialty[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "patientHasClaustrophobia",
+      "label": "Patient souffrant de claustrophobie",
+      "question": "Le patient souffre-t-il de claustrophobie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientHasClaustrophobia",
+      "acroform_name": "topmostSubform[0].page1[0].patientHasClaustrophobia[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.20",
+      "name": "film",
+      "label": "Film",
+      "question": "Les images doivent-elles être remises sur film ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/film",
+      "acroform_name": "topmostSubform[0].page1[0].film[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.21",
+      "name": "cd",
+      "label": "CD",
+      "question": "Les images doivent-elles être remises sur CD ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cd",
+      "acroform_name": "topmostSubform[0].page1[0].cd[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.22",
+      "name": "paper",
+      "label": "Papier",
+      "question": "Les images doivent-elles être remises sur papier ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/paper",
+      "acroform_name": "topmostSubform[0].page1[0].paper[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.23",
+      "name": "nopics",
+      "label": "Pas d'images",
+      "question": "Aucune image ne doit-elle être remise ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nopics",
+      "acroform_name": "topmostSubform[0].page1[0].nopics[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.24",
+      "name": "internetrequest",
+      "label": "Accés online aux images",
+      "question": "Un accès en ligne aux images doit-il être fourni ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/internetrequest",
+      "acroform_name": "topmostSubform[0].page1[0].internetrequest[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.25",
+      "name": "consultationDate",
+      "label": "Date, Heure",
+      "question": "À quelle date l'examen est-il prévu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consultationDate",
+      "acroform_name": "topmostSubform[0].page1[0].consultationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.26",
+      "name": "consultationTime",
+      "label": "consultationTime",
+      "question": "À quelle heure l'examen est-il prévu ? [format : HH:MM]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consultationTime",
+      "acroform_name": "topmostSubform[0].page1[0].consultationTime[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "invitePatient",
+      "label": "Fixer un rendez-vous",
+      "question": "Le patient doit-il être convoqué pour fixer un rendez-vous ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/invitePatient",
+      "acroform_name": "topmostSubform[0].page1[0].invitePatient[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.28",
+      "name": "giveImagesToPatient",
+      "label": "Rapport immédiat téléphonique",
+      "question": "Un rapport téléphonique immédiat est-il demandé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/giveImagesToPatient",
+      "acroform_name": "topmostSubform[0].page1[0].giveImagesToPatient[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.29",
+      "name": "lastName",
+      "label": "Nom",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "firstName",
+      "label": "Prénom",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "street",
+      "label": "Rue, No.",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "zip",
+      "label": "NPA/Lieu",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "phone",
+      "label": "Téléphone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[1]"
+    },
+    {
+      "id": "1.36",
+      "name": "ssn",
+      "label": "N° AVS",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/ssn",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.38",
+      "name": "birthDate",
+      "label": "Date de naiss.",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.39",
+      "name": "email",
+      "label": "E-Mail",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "condensedName",
+      "label": "Assureur",
+      "question": "Quel est le nom complet de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète de l'assureur (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedAddress[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "caseID",
+      "label": "LAA/N° accident",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "type",
+      "label": "Loi",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "LAMal",
+        "LCA",
+        "LAA",
+        "LAI",
+        "LAM"
+      ]
+    },
+    {
+      "id": "1.47",
+      "name": "insuredID",
+      "label": "N° d'ass.",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.52",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.53",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.54",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète (nom, rue, NPA et localité) du destinataire de la copie du rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/copyS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "phone",
+      "label": "phone",
+      "required": false,
+      "xml_path": "topmostSubform/page1/copyS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].phone[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.58",
+      "name": "fax",
+      "label": "fax",
+      "required": false,
+      "xml_path": "topmostSubform/page1/copyS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].fax[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.59",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire de la copie du rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/copyS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.60",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du destinataire de la copie du rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/copyS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.61",
+      "name": "email",
+      "label": "email",
+      "required": false,
+      "xml_path": "topmostSubform/page1/copyS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].email[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.62",
+      "name": "input",
+      "label": "input",
+      "required": false,
+      "xml_path": "topmostSubform/page1/copyS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].input[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.63",
+      "name": "modificationDate",
+      "label": "Date",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.64",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    }
+  ]
+}

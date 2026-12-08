@@ -1,0 +1,2840 @@
+{
+  "_generated_from": "medforms.40.50.40.5040_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.40.5040_fr",
+  "_title": "Rapport d'examen médical - assurance de vie",
+  "_category": "LCA / ASA",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.2",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.5",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.7",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.8",
+      "name": "job",
+      "label": "job",
+      "question": "Quelle est l'activité professionnelle actuelle de la personne à assurer (description du métier) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/job",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].job[0]"
+    },
+    {
+      "id": "1.9",
+      "name": "country",
+      "label": "country",
+      "question": "Dans quel pays la personne à assurer est-elle domiciliée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/country",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].country[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "q01a",
+      "label": "q01a",
+      "question": "Question 1 : la personne à assurer pratique-t-elle régulièrement un sport ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q01a",
+      "acroform_name": "topmostSubform[0].page1[0].q01a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.11",
+      "name": "q02a",
+      "label": "q02a",
+      "question": "Question 2 : la personne à assurer a-t-elle consommé des produits pour fumeurs, du tabac ou de la nicotine sous une autre forme durant les 3 dernières années ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q02a",
+      "acroform_name": "topmostSubform[0].page1[0].q02a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.12",
+      "name": "q03a",
+      "label": "q03a",
+      "question": "Question 3 : la personne à assurer consomme-t-elle des boissons alcoolisées ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q03a",
+      "acroform_name": "topmostSubform[0].page1[0].q03a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.13",
+      "name": "q04a",
+      "label": "q04a",
+      "question": "Question 4 : la personne à assurer a-t-elle été soignée ou conseillée durant les 10 dernières années pour sa consommation d'alcool (y c. clarifications spéciales, examens, centre de consultation) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q04a",
+      "acroform_name": "topmostSubform[0].page1[0].q04a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.14",
+      "name": "q05a",
+      "label": "q05a",
+      "question": "Question 5 : la personne à assurer consomme-t-elle ou a-t-elle consommé des drogues durant les 10 dernières années ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q05a",
+      "acroform_name": "topmostSubform[0].page1[0].q05a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.15",
+      "name": "q06a",
+      "label": "q06a",
+      "question": "Question 6 : la personne à assurer prend-elle ou a-t-elle pris régulièrement ou de façon répétée des médicaments durant les 5 dernières années, ou des médicaments lui ont-ils été prescrits ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q06a",
+      "acroform_name": "topmostSubform[0].page1[0].q06a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "q07a",
+      "label": "q07a",
+      "question": "Question 7a : la personne à assurer a-t-elle déjà été hospitalisée ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q07a",
+      "acroform_name": "topmostSubform[0].page1[0].q07a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.17",
+      "name": "q07b",
+      "label": "q07b",
+      "question": "Question 7b : la personne à assurer a-t-elle déjà subi des endoscopies des articulations ou des cavités corporelles, des examens au cathéter ou d'autres types d'interventions ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q07b",
+      "acroform_name": "topmostSubform[0].page1[0].q07b[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.18",
+      "name": "q07c",
+      "label": "q07c",
+      "question": "Question 7c : la personne à assurer présente-t-elle actuellement une maladie, un trouble de la santé ou des suites d'un accident ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q07c",
+      "acroform_name": "topmostSubform[0].page1[0].q07c[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.19",
+      "name": "q07d",
+      "label": "q07d",
+      "question": "Question 7d : la capacité de travail ou de gain de la personne à assurer est-elle réduite d'une quelconque manière ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q07d",
+      "acroform_name": "topmostSubform[0].page1[0].q07d[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.20",
+      "name": "q07e",
+      "label": "q07e",
+      "question": "Question 7e : au cours des 5 dernières années, la personne à assurer a-t-elle été entièrement ou partiellement incapable de travailler pendant plus de 4 semaines consécutives ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q07e",
+      "acroform_name": "topmostSubform[0].page1[0].q07e[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.21",
+      "name": "q08a",
+      "label": "q08a",
+      "question": "Question 8 : y a-t-il eu chez les parents, frères et soeurs ou grands-parents de la personne à assurer des troubles neurologiques, maladies cardiaques, attaques d'apoplexie, diabète, cancer ou maladies héréditaires avant l'âge de 55 ans ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q08a",
+      "acroform_name": "topmostSubform[0].page1[0].q08a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.22",
+      "name": "q07f",
+      "label": "q07f",
+      "question": "Question 7f : la personne à assurer a-t-elle déjà présenté une demande auprès d'une assurance pour obtenir des mesures médicales, scolaires, professionnelles ou d'un autre genre ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/q07f",
+      "acroform_name": "topmostSubform[0].page1[0].q07f[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.23",
+      "name": "a01a",
+      "label": "a01a",
+      "question": "Question 1 : quel sport la personne à assurer pratique-t-elle régulièrement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a01a",
+      "acroform_name": "topmostSubform[0].page1[0].a01a[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "a01b",
+      "label": "a01b",
+      "question": "Question 1 : à quelle fréquence la personne à assurer pratique-t-elle ce sport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a01b",
+      "acroform_name": "topmostSubform[0].page1[0].a01b[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "a02a",
+      "label": "Cigarettes",
+      "question": "Question 2 : la personne à assurer a-t-elle consommé des cigarettes durant les 3 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a02a",
+      "acroform_name": "topmostSubform[0].page1[0].a02a[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.26",
+      "name": "a02b",
+      "label": "E-Cigarettes",
+      "question": "Question 2 : la personne à assurer a-t-elle consommé des e-cigarettes durant les 3 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a02b",
+      "acroform_name": "topmostSubform[0].page1[0].a02b[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.27",
+      "name": "a02d",
+      "label": "Pipe",
+      "question": "Question 2 : la personne à assurer a-t-elle consommé la pipe durant les 3 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a02d",
+      "acroform_name": "topmostSubform[0].page1[0].a02d[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.28",
+      "name": "a02c",
+      "label": "Cigares",
+      "question": "Question 2 : la personne à assurer a-t-elle consommé des cigares durant les 3 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a02c",
+      "acroform_name": "topmostSubform[0].page1[0].a02c[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.29",
+      "name": "a02e",
+      "label": "Autres (p. ex. narguilé, tabac à chiquer, patch de nicotine) Quoi?",
+      "question": "Question 2 : la personne à assurer a-t-elle consommé d'autres produits du tabac ou de la nicotine (narguilé, tabac à chiquer, patch de nicotine) durant les 3 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a02e",
+      "acroform_name": "topmostSubform[0].page1[0].a02e[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.30",
+      "name": "a02f",
+      "label": "a02f",
+      "question": "Question 2 : quel autre produit du tabac ou de la nicotine la personne à assurer a-t-elle consommé (narguilé, tabac à chiquer, patch de nicotine, etc.) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a02f",
+      "acroform_name": "topmostSubform[0].page1[0].a02f[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "a02g",
+      "label": "a02g",
+      "question": "Question 2 : quelle quantité par jour la personne à assurer consomme-t-elle ou consommait-elle, et quand a-t-elle consommé pour la dernière fois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a02g",
+      "acroform_name": "topmostSubform[0].page1[0].a02g[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "a03b",
+      "label": "a03b",
+      "question": "Question 3 : quelle quantité de boissons alcoolisées la personne à assurer consomme-t-elle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a03b",
+      "acroform_name": "topmostSubform[0].page1[0].a03b[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "a03a",
+      "label": "a03a",
+      "question": "Question 3 : quelles boissons alcoolisées la personne à assurer consomme-t-elle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a03a",
+      "acroform_name": "topmostSubform[0].page1[0].a03a[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "a03c",
+      "label": "a03c",
+      "question": "Question 3 : à quelle fréquence la personne à assurer consomme-t-elle des boissons alcoolisées ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a03c",
+      "acroform_name": "topmostSubform[0].page1[0].a03c[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "a04a",
+      "label": "a04a",
+      "question": "Question 4 : quand la personne à assurer a-t-elle été soignée ou conseillée pour sa consommation d'alcool ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a04a",
+      "acroform_name": "topmostSubform[0].page1[0].a04a[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "a04b",
+      "label": "a04b",
+      "question": "Question 4 : par qui la personne à assurer a-t-elle été soignée ou conseillée pour sa consommation d'alcool (nom et adresse) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a04b",
+      "acroform_name": "topmostSubform[0].page1[0].a04b[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "a05a",
+      "label": "a05a",
+      "question": "Question 5 : quelles drogues la personne à assurer consomme-t-elle ou a-t-elle consommées durant les 10 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a05a",
+      "acroform_name": "topmostSubform[0].page1[0].a05a[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "a05b",
+      "label": "a05b",
+      "question": "Question 5 : combien de fois la personne à assurer a-t-elle consommé ces drogues ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a05b",
+      "acroform_name": "topmostSubform[0].page1[0].a05b[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "a05d",
+      "label": "a05d",
+      "question": "Question 5 : pendant combien de temps la personne à assurer a-t-elle consommé des drogues ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a05d",
+      "acroform_name": "topmostSubform[0].page1[0].a05d[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "a05c",
+      "label": "a05c",
+      "question": "Question 5 : quand la personne à assurer a-t-elle consommé des drogues pour la dernière fois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a05c",
+      "acroform_name": "topmostSubform[0].page1[0].a05c[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "a06b",
+      "label": "a06b",
+      "question": "Question 6 : à quelle fréquence (combien de fois) la personne à assurer prend-elle ou a-t-elle pris ces médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a06b",
+      "acroform_name": "topmostSubform[0].page1[0].a06b[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "a06a",
+      "label": "a06a",
+      "question": "Question 6 : quels médicaments la personne à assurer prend-elle ou a-t-elle pris régulièrement durant les 5 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a06a",
+      "acroform_name": "topmostSubform[0].page1[0].a06a[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "a06d",
+      "label": "a06d",
+      "question": "Question 6 : pourquoi la personne à assurer a-t-elle pris ces médicaments (motif) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a06d",
+      "acroform_name": "topmostSubform[0].page1[0].a06d[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "a06c",
+      "label": "a06c",
+      "question": "Question 6 : de quand à quand la personne à assurer a-t-elle pris ces médicaments ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a06c",
+      "acroform_name": "topmostSubform[0].page1[0].a06c[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "a07aa",
+      "label": "a07aa",
+      "question": "Question 7a : pourquoi la personne à assurer a-t-elle été hospitalisée (motif) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07aa",
+      "acroform_name": "topmostSubform[0].page1[0].a07aa[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "a07ab",
+      "label": "a07ab",
+      "question": "Question 7a : quand la personne à assurer a-t-elle été hospitalisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07ab",
+      "acroform_name": "topmostSubform[0].page1[0].a07ab[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "a07bb",
+      "label": "a07bb",
+      "question": "Question 7b : pourquoi la personne à assurer a-t-elle subi une endoscopie, un examen au cathéter ou une autre intervention (motif) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07bb",
+      "acroform_name": "topmostSubform[0].page1[0].a07bb[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "a07ba",
+      "label": "a07ba",
+      "question": "Question 7b : quand la personne à assurer a-t-elle subi une endoscopie, un examen au cathéter ou une autre intervention ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07ba",
+      "acroform_name": "topmostSubform[0].page1[0].a07ba[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "a07ca",
+      "label": "a07ca",
+      "question": "Question 7c : quelle maladie, quel trouble de la santé ou quelles suites d'accident la personne à assurer présente-t-elle actuellement, depuis quand et pourquoi ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07ca",
+      "acroform_name": "topmostSubform[0].page1[0].a07ca[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "a07db",
+      "label": "a07db",
+      "question": "Question 7d : de quand à quand la capacité de travail ou de gain de la personne à assurer est-elle réduite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07db",
+      "acroform_name": "topmostSubform[0].page1[0].a07db[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "a07da",
+      "label": "a07da",
+      "question": "Question 7d : pourquoi la capacité de travail ou de gain de la personne à assurer est-elle réduite (motif) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07da",
+      "acroform_name": "topmostSubform[0].page1[0].a07da[0]"
+    },
+    {
+      "id": "1.52",
+      "name": "a07dc",
+      "label": "a07dc",
+      "question": "Question 7d : quel est le degré ou l'étendue de la réduction de la capacité de travail ou de gain de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07dc",
+      "acroform_name": "topmostSubform[0].page1[0].a07dc[0]"
+    },
+    {
+      "id": "1.53",
+      "name": "a07eb",
+      "label": "a07eb",
+      "question": "Question 7e : pourquoi la personne à assurer a-t-elle été incapable de travailler pendant plus de 4 semaines consécutives (motif) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07eb",
+      "acroform_name": "topmostSubform[0].page1[0].a07eb[0]"
+    },
+    {
+      "id": "1.54",
+      "name": "a07ea",
+      "label": "a07ea",
+      "question": "Question 7e : de quand à quand la personne à assurer a-t-elle été incapable de travailler pendant plus de 4 semaines consécutives ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07ea",
+      "acroform_name": "topmostSubform[0].page1[0].a07ea[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "a07fa",
+      "label": "a07fa",
+      "question": "Question 7f : auprès de quelle assurance la personne à assurer a-t-elle présenté une demande de mesures ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07fa",
+      "acroform_name": "topmostSubform[0].page1[0].a07fa[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "a07fb",
+      "label": "a07fb",
+      "question": "Question 7f : quand la personne à assurer a-t-elle présenté cette demande auprès d'une assurance ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07fb",
+      "acroform_name": "topmostSubform[0].page1[0].a07fb[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "a07fc",
+      "label": "a07fc",
+      "question": "Question 7f : pourquoi la personne à assurer a-t-elle présenté cette demande auprès d'une assurance (motif) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a07fc",
+      "acroform_name": "topmostSubform[0].page1[0].a07fc[0]"
+    },
+    {
+      "id": "1.58",
+      "name": "a08a",
+      "label": "a08a",
+      "question": "Question 8 : quelles maladies sont survenues dans la famille de la personne à assurer (parents, frères et soeurs, grands-parents) avant l'âge de 55 ans ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a08a",
+      "acroform_name": "topmostSubform[0].page1[0].a08a[0]"
+    },
+    {
+      "id": "1.59",
+      "name": "a08b",
+      "label": "a08b",
+      "question": "Question 8 : chez combien de membres de la famille de la personne à assurer ces maladies sont-elles survenues avant l'âge de 55 ans ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/a08b",
+      "acroform_name": "topmostSubform[0].page1[0].a08b[0]"
+    },
+    {
+      "id": "1.60",
+      "name": "testate0Date",
+      "label": "testate0Date",
+      "required": false,
+      "xml_path": "topmostSubform/page1/testate0Date",
+      "acroform_name": "topmostSubform[0].page1[0].testate0Date[0]",
+      "computed": "",
+      "type": "date"
+    },
+    {
+      "id": "1.61",
+      "name": "testate0Signature",
+      "label": "testate0Signature",
+      "required": false,
+      "xml_path": "topmostSubform/page1/testate0Signature",
+      "acroform_name": "topmostSubform[0].page1[0].testate0Signature[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.62",
+      "name": "policyNumber",
+      "label": "policyNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/policyNumber",
+      "acroform_name": "topmostSubform[0].page1[0].policyNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.63",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète de l'assureur (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.64",
+      "name": "email",
+      "label": "email",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].email[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.65",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.66",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.67",
+      "name": "insuranceSelector",
+      "label": "insuranceSelector",
+      "question": "Quel est le nom de l'assureur qui prend en charge le cas ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceSelector",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceSelector[0]",
+      "type": "choice",
+      "options": [
+        "Sélectionner l'assureur..."
+      ],
+      "option_values": [
+        "0"
+      ],
+      "preset": "0"
+    },
+    {
+      "id": "1.68",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "LAMal",
+        "LCA",
+        "LAA",
+        "LAI",
+        "LAM",
+        "ORG"
+      ],
+      "preset": "LCA"
+    },
+    {
+      "id": "1.69",
+      "name": "insuredID",
+      "label": "insuredID",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.70",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.71",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.72",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "a09aa",
+      "label": "a09aa",
+      "question": "Question 9a : quels sont précisément les troubles concernant l'appareil respiratoire que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09aa",
+      "acroform_name": "topmostSubform[0].page2[0].a09aa[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "a09ab",
+      "label": "a09ab",
+      "question": "Question 9a : quand les troubles concernant l'appareil respiratoire sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ab",
+      "acroform_name": "topmostSubform[0].page2[0].a09ab[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "a09ac",
+      "label": "a09ac",
+      "question": "Question 9a : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant l'appareil respiratoire de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ac",
+      "acroform_name": "topmostSubform[0].page2[0].a09ac[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "a09ba",
+      "label": "a09ba",
+      "question": "Question 9b : quels sont précisément les troubles concernant le coeur ou les vaisseaux sanguins que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ba",
+      "acroform_name": "topmostSubform[0].page2[0].a09ba[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "a09bb",
+      "label": "a09bb",
+      "question": "Question 9b : quand les troubles concernant le coeur ou les vaisseaux sanguins sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09bb",
+      "acroform_name": "topmostSubform[0].page2[0].a09bb[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "a09bc",
+      "label": "a09bc",
+      "question": "Question 9b : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant le coeur ou les vaisseaux sanguins de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09bc",
+      "acroform_name": "topmostSubform[0].page2[0].a09bc[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "a09ca",
+      "label": "a09ca",
+      "question": "Question 9c : quels sont précisément les troubles concernant l'appareil digestif que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ca",
+      "acroform_name": "topmostSubform[0].page2[0].a09ca[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "a09cb",
+      "label": "a09cb",
+      "question": "Question 9c : quand les troubles concernant l'appareil digestif sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09cb",
+      "acroform_name": "topmostSubform[0].page2[0].a09cb[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "a09cc",
+      "label": "a09cc",
+      "question": "Question 9c : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant l'appareil digestif de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09cc",
+      "acroform_name": "topmostSubform[0].page2[0].a09cc[0]"
+    },
+    {
+      "id": "2.10",
+      "name": "a09da",
+      "label": "a09da",
+      "question": "Question 9d : quels sont précisément les troubles concernant l'appareil urinaire ou génital que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09da",
+      "acroform_name": "topmostSubform[0].page2[0].a09da[0]"
+    },
+    {
+      "id": "2.11",
+      "name": "a09db",
+      "label": "a09db",
+      "question": "Question 9d : quand les troubles concernant l'appareil urinaire ou génital sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09db",
+      "acroform_name": "topmostSubform[0].page2[0].a09db[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "a09dc",
+      "label": "a09dc",
+      "question": "Question 9d : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant l'appareil urinaire ou génital de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09dc",
+      "acroform_name": "topmostSubform[0].page2[0].a09dc[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "a09ea",
+      "label": "a09ea",
+      "question": "Question 9e : quels sont précisément les troubles concernant le système nerveux que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ea",
+      "acroform_name": "topmostSubform[0].page2[0].a09ea[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "a09eb",
+      "label": "a09eb",
+      "question": "Question 9e : quand les troubles concernant le système nerveux sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09eb",
+      "acroform_name": "topmostSubform[0].page2[0].a09eb[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "a09ec",
+      "label": "a09ec",
+      "question": "Question 9e : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant le système nerveux de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ec",
+      "acroform_name": "topmostSubform[0].page2[0].a09ec[0]"
+    },
+    {
+      "id": "2.16",
+      "name": "a09fa",
+      "label": "a09fa",
+      "question": "Question 9f : quels sont précisément les troubles concernant le psychisme que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09fa",
+      "acroform_name": "topmostSubform[0].page2[0].a09fa[0]"
+    },
+    {
+      "id": "2.17",
+      "name": "a09fb",
+      "label": "a09fb",
+      "question": "Question 9f : quand les troubles concernant le psychisme sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09fb",
+      "acroform_name": "topmostSubform[0].page2[0].a09fb[0]"
+    },
+    {
+      "id": "2.18",
+      "name": "a09fc",
+      "label": "a09fc",
+      "question": "Question 9f : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant le psychisme de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09fc",
+      "acroform_name": "topmostSubform[0].page2[0].a09fc[0]"
+    },
+    {
+      "id": "2.19",
+      "name": "a09ga",
+      "label": "a09ga",
+      "question": "Question 9g : quels sont précisément les troubles concernant l'appareil locomoteur que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ga",
+      "acroform_name": "topmostSubform[0].page2[0].a09ga[0]"
+    },
+    {
+      "id": "2.20",
+      "name": "a09gb",
+      "label": "a09gb",
+      "question": "Question 9g : quand les troubles concernant l'appareil locomoteur sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09gb",
+      "acroform_name": "topmostSubform[0].page2[0].a09gb[0]"
+    },
+    {
+      "id": "2.21",
+      "name": "a09gc",
+      "label": "a09gc",
+      "question": "Question 9g : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant l'appareil locomoteur de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09gc",
+      "acroform_name": "topmostSubform[0].page2[0].a09gc[0]"
+    },
+    {
+      "id": "2.22",
+      "name": "a09hb",
+      "label": "a09hb",
+      "question": "Question 9h : quand les troubles des yeux sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09hb",
+      "acroform_name": "topmostSubform[0].page2[0].a09hb[0]"
+    },
+    {
+      "id": "2.23",
+      "name": "a09hc",
+      "label": "a09hc",
+      "question": "Question 9h : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles des yeux de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09hc",
+      "acroform_name": "topmostSubform[0].page2[0].a09hc[0]"
+    },
+    {
+      "id": "2.24",
+      "name": "a09ia",
+      "label": "a09ia",
+      "question": "Question 9i : quels sont précisément les troubles concernant l'ouïe que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ia",
+      "acroform_name": "topmostSubform[0].page2[0].a09ia[0]"
+    },
+    {
+      "id": "2.25",
+      "name": "a09ib",
+      "label": "a09ib",
+      "question": "Question 9i : quand les troubles concernant l'ouïe sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ib",
+      "acroform_name": "topmostSubform[0].page2[0].a09ib[0]"
+    },
+    {
+      "id": "2.26",
+      "name": "a09ic",
+      "label": "a09ic",
+      "question": "Question 9i : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant l'ouïe de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ic",
+      "acroform_name": "topmostSubform[0].page2[0].a09ic[0]"
+    },
+    {
+      "id": "2.27",
+      "name": "a09ja",
+      "label": "a09ja",
+      "question": "Question 9j : quels sont précisément les troubles concernant le métabolisme ou le sang que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ja",
+      "acroform_name": "topmostSubform[0].page2[0].a09ja[0]"
+    },
+    {
+      "id": "2.28",
+      "name": "a09jb",
+      "label": "a09jb",
+      "question": "Question 9j : quand les troubles concernant le métabolisme ou le sang sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09jb",
+      "acroform_name": "topmostSubform[0].page2[0].a09jb[0]"
+    },
+    {
+      "id": "2.29",
+      "name": "a09jc",
+      "label": "a09jc",
+      "question": "Question 9j : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant le métabolisme ou le sang de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09jc",
+      "acroform_name": "topmostSubform[0].page2[0].a09jc[0]"
+    },
+    {
+      "id": "2.30",
+      "name": "a09ka",
+      "label": "a09ka",
+      "question": "Question 9k : quels sont précisément les troubles concernant le système immunitaire ou les maladies infectieuses que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ka",
+      "acroform_name": "topmostSubform[0].page2[0].a09ka[0]"
+    },
+    {
+      "id": "2.31",
+      "name": "a09kb",
+      "label": "a09kb",
+      "question": "Question 9k : quand les troubles concernant le système immunitaire ou les maladies infectieuses sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09kb",
+      "acroform_name": "topmostSubform[0].page2[0].a09kb[0]"
+    },
+    {
+      "id": "2.32",
+      "name": "a09kc",
+      "label": "a09kc",
+      "question": "Question 9k : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant le système immunitaire ou les maladies infectieuses de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09kc",
+      "acroform_name": "topmostSubform[0].page2[0].a09kc[0]"
+    },
+    {
+      "id": "2.33",
+      "name": "a09la",
+      "label": "a09la",
+      "question": "Question 9l : quels sont précisément les troubles concernant la peau ou les allergies que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09la",
+      "acroform_name": "topmostSubform[0].page2[0].a09la[0]"
+    },
+    {
+      "id": "2.34",
+      "name": "a09lb",
+      "label": "a09lb",
+      "question": "Question 9l : quand les troubles concernant la peau ou les allergies sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09lb",
+      "acroform_name": "topmostSubform[0].page2[0].a09lb[0]"
+    },
+    {
+      "id": "2.35",
+      "name": "a09lc",
+      "label": "a09lc",
+      "question": "Question 9l : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant la peau ou les allergies de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09lc",
+      "acroform_name": "topmostSubform[0].page2[0].a09lc[0]"
+    },
+    {
+      "id": "2.36",
+      "name": "a09ma",
+      "label": "a09ma",
+      "question": "Question 9m : quels sont précisément les troubles concernant les maladies tumorales que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ma",
+      "acroform_name": "topmostSubform[0].page2[0].a09ma[0]"
+    },
+    {
+      "id": "2.37",
+      "name": "a09mb",
+      "label": "a09mb",
+      "question": "Question 9m : quand les troubles concernant les maladies tumorales sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09mb",
+      "acroform_name": "topmostSubform[0].page2[0].a09mb[0]"
+    },
+    {
+      "id": "2.38",
+      "name": "a09mc",
+      "label": "a09mc",
+      "question": "Question 9m : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant les maladies tumorales de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09mc",
+      "acroform_name": "topmostSubform[0].page2[0].a09mc[0]"
+    },
+    {
+      "id": "2.39",
+      "name": "a09na",
+      "label": "a09na",
+      "question": "Question 9n : quels sont précisément les troubles concernant les malformations ou infirmités congénitales que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09na",
+      "acroform_name": "topmostSubform[0].page2[0].a09na[0]"
+    },
+    {
+      "id": "2.40",
+      "name": "a09nb",
+      "label": "a09nb",
+      "question": "Question 9n : quand les troubles concernant les malformations ou infirmités congénitales sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09nb",
+      "acroform_name": "topmostSubform[0].page2[0].a09nb[0]"
+    },
+    {
+      "id": "2.41",
+      "name": "a09nc",
+      "label": "a09nc",
+      "question": "Question 9n : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant les malformations ou infirmités congénitales de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09nc",
+      "acroform_name": "topmostSubform[0].page2[0].a09nc[0]"
+    },
+    {
+      "id": "2.42",
+      "name": "a09oa",
+      "label": "a09oa",
+      "question": "Question 9o : quels sont précisément les troubles concernant la consommation de médicaments, d'alcool, de drogues ou une dépendance que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09oa",
+      "acroform_name": "topmostSubform[0].page2[0].a09oa[0]"
+    },
+    {
+      "id": "2.43",
+      "name": "a09ob",
+      "label": "a09ob",
+      "question": "Question 9o : quand les troubles concernant la consommation de médicaments, d'alcool, de drogues ou une dépendance sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ob",
+      "acroform_name": "topmostSubform[0].page2[0].a09ob[0]"
+    },
+    {
+      "id": "2.44",
+      "name": "a09oc",
+      "label": "a09oc",
+      "question": "Question 9o : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant la consommation de médicaments, d'alcool, de drogues ou une dépendance de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09oc",
+      "acroform_name": "topmostSubform[0].page2[0].a09oc[0]"
+    },
+    {
+      "id": "2.45",
+      "name": "a09pa",
+      "label": "a09pa",
+      "question": "Question 9p : quels sont précisément les troubles concernant d'autres maladies, troubles ou maux non listés que la personne à assurer présente ou a présentés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09pa",
+      "acroform_name": "topmostSubform[0].page2[0].a09pa[0]"
+    },
+    {
+      "id": "2.46",
+      "name": "a09pb",
+      "label": "a09pb",
+      "question": "Question 9p : quand les troubles concernant d'autres maladies, troubles ou maux non listés sont-ils survenus, pendant combien de temps, et la personne à assurer est-elle guérie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09pb",
+      "acroform_name": "topmostSubform[0].page2[0].a09pb[0]"
+    },
+    {
+      "id": "2.47",
+      "name": "a09pc",
+      "label": "a09pc",
+      "question": "Question 9p : quels médecins ou autres thérapeutes (noms et adresses) ont soigné les troubles concernant d'autres maladies, troubles ou maux non listés de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09pc",
+      "acroform_name": "topmostSubform[0].page2[0].a09pc[0]"
+    },
+    {
+      "id": "2.48",
+      "name": "a10a",
+      "label": "a10a",
+      "question": "Question 10 : quand la personne à assurer a-t-elle fait une tentative de suicide ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a10a",
+      "acroform_name": "topmostSubform[0].page2[0].a10a[0]"
+    },
+    {
+      "id": "2.49",
+      "name": "a10b",
+      "label": "a10b",
+      "question": "Question 10 : pour quelle raison la personne à assurer a-t-elle fait une tentative de suicide ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a10b",
+      "acroform_name": "topmostSubform[0].page2[0].a10b[0]"
+    },
+    {
+      "id": "2.50",
+      "name": "a10c",
+      "label": "a10c",
+      "question": "Question 10 : quel médecin ou quel établissement (nom et adresse) a pris en charge la personne à assurer après sa tentative de suicide ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a10c",
+      "acroform_name": "topmostSubform[0].page2[0].a10c[0]"
+    },
+    {
+      "id": "2.51",
+      "name": "a11a",
+      "label": "a11a",
+      "question": "Question 11 : pourquoi une visite, un traitement, une opération ou un séjour à l'hôpital est-il prévu ou recommandé pour la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a11a",
+      "acroform_name": "topmostSubform[0].page2[0].a11a[0]"
+    },
+    {
+      "id": "2.52",
+      "name": "a11b",
+      "label": "a11b",
+      "question": "Question 11 : quand la visite, le traitement, l'opération ou le séjour à l'hôpital prévu ou recommandé aura-t-il lieu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a11b",
+      "acroform_name": "topmostSubform[0].page2[0].a11b[0]"
+    },
+    {
+      "id": "2.53",
+      "name": "a11c",
+      "label": "a11c",
+      "question": "Question 11 : quel médecin ou quel établissement (nom et adresse) est concerné par la visite, le traitement, l'opération ou le séjour à l'hôpital prévu ou recommandé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a11c",
+      "acroform_name": "topmostSubform[0].page2[0].a11c[0]"
+    },
+    {
+      "id": "2.54",
+      "name": "a12a",
+      "label": "a12a",
+      "question": "Question 12 : quels sont les noms et adresses exactes des médecins ou thérapeutes consultés par la personne à assurer au cours des 5 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a12a",
+      "acroform_name": "topmostSubform[0].page2[0].a12a[0]"
+    },
+    {
+      "id": "2.55",
+      "name": "a12b",
+      "label": "a12b",
+      "question": "Question 12 : pourquoi la personne à assurer a-t-elle consulté ce médecin ou thérapeute (motif) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a12b",
+      "acroform_name": "topmostSubform[0].page2[0].a12b[0]"
+    },
+    {
+      "id": "2.56",
+      "name": "a12c",
+      "label": "a12c",
+      "question": "Question 12 : quand la personne à assurer a-t-elle consulté ce médecin ou thérapeute ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a12c",
+      "acroform_name": "topmostSubform[0].page2[0].a12c[0]"
+    },
+    {
+      "id": "2.57",
+      "name": "a12d",
+      "label": "a12d",
+      "question": "Question 12 : la personne à assurer est-elle guérie du problème pour lequel elle a consulté ce médecin ou thérapeute ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a12d",
+      "acroform_name": "topmostSubform[0].page2[0].a12d[0]"
+    },
+    {
+      "id": "2.58",
+      "name": "a13b",
+      "label": "a13b",
+      "question": "Question 13 : pourquoi la personne à assurer a-t-elle consulté son dernier médecin (motif) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a13b",
+      "acroform_name": "topmostSubform[0].page2[0].a13b[0]"
+    },
+    {
+      "id": "2.59",
+      "name": "a13d",
+      "label": "a13d",
+      "question": "Question 13 : quel a été le résultat de la dernière consultation médicale de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a13d",
+      "acroform_name": "topmostSubform[0].page2[0].a13d[0]"
+    },
+    {
+      "id": "2.60",
+      "name": "q09a",
+      "label": "q09a",
+      "question": "Question 9a : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections de l'appareil respiratoire (asthme, bronchite, pneumonie, tuberculose, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09a",
+      "acroform_name": "topmostSubform[0].page2[0].q09a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.61",
+      "name": "q09b",
+      "label": "q09b",
+      "question": "Question 9b : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections du coeur ou des vaisseaux sanguins (hypertension, infarctus, vice cardiaque, troubles du rythme, attaque cérébrale, phlébite, varices, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09b",
+      "acroform_name": "topmostSubform[0].page2[0].q09b[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.62",
+      "name": "q09c",
+      "label": "q09c",
+      "question": "Question 9c : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections de l'appareil digestif (hernie hiatale, ulcères, hémorroïdes, jaunisse, maladies du foie, de la vésicule, du pancréas, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09c",
+      "acroform_name": "topmostSubform[0].page2[0].q09c[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.63",
+      "name": "q09d",
+      "label": "q09d",
+      "question": "Question 9d : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections de l'appareil urinaire ou génital (reins, vessie, prostate, utérus, ovaires, seins, calculs, sang ou albumine dans les urines, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09d",
+      "acroform_name": "topmostSubform[0].page2[0].q09d[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.64",
+      "name": "q09e",
+      "label": "q09e",
+      "question": "Question 9e : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections du système nerveux (épilepsie, vertiges, maux de tête, paralysies, névrites, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09e",
+      "acroform_name": "topmostSubform[0].page2[0].q09e[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.65",
+      "name": "q09f",
+      "label": "q09f",
+      "question": "Question 9f : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections du psychisme (dépression, angoisse, trouble de stress, trouble alimentaire, burnout, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09f",
+      "acroform_name": "topmostSubform[0].page2[0].q09f[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.66",
+      "name": "q09g",
+      "label": "q09g",
+      "question": "Question 9g : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections de l'appareil locomoteur (os, articulations, colonne vertébrale, muscles, tendons ; douleurs dorsales, arthrose, rhumatismes, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09g",
+      "acroform_name": "topmostSubform[0].page2[0].q09g[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.67",
+      "name": "q09h",
+      "label": "q09h",
+      "question": "Question 9h : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections des yeux (acuité visuelle diminuée, cataracte, glaucome, affection de la rétine, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09h",
+      "acroform_name": "topmostSubform[0].page2[0].q09h[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.68",
+      "name": "q09i",
+      "label": "q09i",
+      "question": "Question 9i : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections de l'ouïe (surdité, inflammations, acouphènes, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09i",
+      "acroform_name": "topmostSubform[0].page2[0].q09i[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.69",
+      "name": "q09j",
+      "label": "q09j",
+      "question": "Question 9j : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections du métabolisme ou du sang (diabète, cholestérol, goutte, troubles hormonaux, anémie, troubles de la coagulation, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09j",
+      "acroform_name": "topmostSubform[0].page2[0].q09j[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.70",
+      "name": "q09k",
+      "label": "q09k",
+      "question": "Question 9k : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des maladies, troubles ou affections du système immunitaire ou maladies infectieuses (VIH, maladies sexuellement transmissibles, hépatite, maladie de Lyme, maladies tropicales, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09k",
+      "acroform_name": "topmostSubform[0].page2[0].q09k[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.71",
+      "name": "q09l",
+      "label": "q09l",
+      "question": "Question 9l : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des troubles concernant : de la peau ou allergies (alimentaires, pollen, poils d'animaux, etc.) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09l",
+      "acroform_name": "topmostSubform[0].page2[0].q09l[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.72",
+      "name": "q09m",
+      "label": "q09m",
+      "question": "Question 9m : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des troubles concernant : tumorales, bénignes ou malignes ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09m",
+      "acroform_name": "topmostSubform[0].page2[0].q09m[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.73",
+      "name": "q09n",
+      "label": "q09n",
+      "question": "Question 9n : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des troubles concernant : malformations ou infirmités congénitales ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09n",
+      "acroform_name": "topmostSubform[0].page2[0].q09n[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.74",
+      "name": "q09o",
+      "label": "q09o",
+      "question": "Question 9o : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des troubles concernant : liés à la consommation de médicaments, d'alcool, de drogues ou d'autres substances, ou dépendance à ces produits ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09o",
+      "acroform_name": "topmostSubform[0].page2[0].q09o[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.75",
+      "name": "q09p",
+      "label": "q09p",
+      "question": "Question 9p : la personne à assurer présente-t-elle ou a-t-elle présenté au cours des 10 dernières années des troubles concernant : autres maladies, troubles ou maux pour lesquels aucune question n'a été posée ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q09p",
+      "acroform_name": "topmostSubform[0].page2[0].q09p[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.76",
+      "name": "q10a",
+      "label": "q10a",
+      "question": "Question 10 : la personne à assurer a-t-elle fait une tentative de suicide ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q10a",
+      "acroform_name": "topmostSubform[0].page2[0].q10a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.77",
+      "name": "q11a",
+      "label": "q11a",
+      "question": "Question 11 : une visite ou un traitement médical, une opération ou un séjour à l'hôpital sont-ils prévus ou ont-ils été recommandés pour la personne à assurer ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q11a",
+      "acroform_name": "topmostSubform[0].page2[0].q11a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.78",
+      "name": "q12a",
+      "label": "q12a",
+      "question": "Question 12 : au cours des 5 dernières années, la personne à assurer a-t-elle consulté un médecin, chiropraticien, ostéopathe, physiothérapeute, psychothérapeute ou autre spécialiste non cité précédemment ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page2/q12a",
+      "acroform_name": "topmostSubform[0].page2[0].q12a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.79",
+      "name": "a09ha1",
+      "label": "a09ha1",
+      "question": "Question 9h (yeux) : quelle est la dioptrie de l'oeil gauche de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ha1",
+      "acroform_name": "topmostSubform[0].page2[0].a09ha1[0]"
+    },
+    {
+      "id": "2.80",
+      "name": "a09ha2",
+      "label": "a09ha2",
+      "question": "Question 9h (yeux) : quelle est la dioptrie de l'oeil droit de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a09ha2",
+      "acroform_name": "topmostSubform[0].page2[0].a09ha2[0]"
+    },
+    {
+      "id": "2.81",
+      "name": "a13a",
+      "label": "a13a",
+      "question": "Question 13 : quel est le nom et l'adresse exacte du dernier médecin consulté par la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a13a",
+      "acroform_name": "topmostSubform[0].page2[0].a13a[0]"
+    },
+    {
+      "id": "2.82",
+      "name": "a13c",
+      "label": "a13c",
+      "question": "Question 13 : quand la personne à assurer a-t-elle consulté son dernier médecin ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a13c",
+      "acroform_name": "topmostSubform[0].page2[0].a13c[0]"
+    },
+    {
+      "id": "2.83",
+      "name": "a14a",
+      "label": "a14a",
+      "question": "Question 14 : quel est le nom et l'adresse exacte du médecin qui connaît le mieux l'état de santé de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/a14a",
+      "acroform_name": "topmostSubform[0].page2[0].a14a[0]"
+    },
+    {
+      "id": "2.84",
+      "name": "testate1Location",
+      "label": "testate1Location",
+      "required": false,
+      "xml_path": "topmostSubform/page2/testate1Location",
+      "acroform_name": "topmostSubform[0].page2[0].testate1Location[0]",
+      "computed": ""
+    },
+    {
+      "id": "2.85",
+      "name": "testate1Date",
+      "label": "testate1Date",
+      "required": false,
+      "xml_path": "topmostSubform/page2/testate1Date",
+      "acroform_name": "topmostSubform[0].page2[0].testate1Date[0]",
+      "computed": "",
+      "type": "date"
+    },
+    {
+      "id": "2.86",
+      "name": "testate1Signature",
+      "label": "testate1Signature",
+      "required": false,
+      "xml_path": "topmostSubform/page2/testate1Signature",
+      "acroform_name": "topmostSubform[0].page2[0].testate1Signature[0]",
+      "computed": ""
+    },
+    {
+      "id": "2.87",
+      "name": "testate2Location",
+      "label": "testate2Location",
+      "required": false,
+      "xml_path": "topmostSubform/page2/testate2Location",
+      "acroform_name": "topmostSubform[0].page2[0].testate2Location[0]",
+      "computed": ""
+    },
+    {
+      "id": "2.88",
+      "name": "testate2Date",
+      "label": "testate2Date",
+      "required": false,
+      "xml_path": "topmostSubform/page2/testate2Date",
+      "acroform_name": "topmostSubform[0].page2[0].testate2Date[0]",
+      "computed": "",
+      "type": "date"
+    },
+    {
+      "id": "2.89",
+      "name": "testate2Signature",
+      "label": "testate2Signature",
+      "required": false,
+      "xml_path": "topmostSubform/page2/testate2Signature",
+      "acroform_name": "topmostSubform[0].page2[0].testate2Signature[0]",
+      "computed": ""
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "a15aa",
+      "label": "a15aa",
+      "question": "Question 15a : quelle est la date de l'examen médical de la personne à assurer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a15aa",
+      "acroform_name": "topmostSubform[0].page3[0].a15aa[0]"
+    },
+    {
+      "id": "3.2",
+      "name": "a15ba",
+      "label": "a15ba",
+      "question": "Question 15b : depuis quand le médecin connaît-il personnellement la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a15ba",
+      "acroform_name": "topmostSubform[0].page3[0].a15ba[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "a16a",
+      "label": "a16a",
+      "question": "Question 16 : quelle est la taille de la personne à assurer, sans chaussures ? Répondre par le nombre seul (cm).",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a16a",
+      "acroform_name": "topmostSubform[0].page3[0].a16a[0]"
+    },
+    {
+      "id": "3.4",
+      "name": "a16b",
+      "label": "a16b",
+      "question": "Question 16 : quel est le poids de la personne à assurer, sans vêtements ? Répondre par le nombre seul (kg).",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a16b",
+      "acroform_name": "topmostSubform[0].page3[0].a16b[0]"
+    },
+    {
+      "id": "3.5",
+      "name": "a19ab",
+      "label": "a19ab",
+      "question": "Question 19a : quels sont le point maximum et la propagation du souffle cardiaque ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a19ab",
+      "acroform_name": "topmostSubform[0].page3[0].a19ab[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "a18a",
+      "label": "a18a",
+      "question": "Question 18a : quelle est la cause des résultats anormaux de la percussion ou de l'auscultation de l'appareil respiratoire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a18a",
+      "acroform_name": "topmostSubform[0].page3[0].a18a[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "a19ca",
+      "label": "a19ca",
+      "question": "Question 19c : quelle est la fréquence du pouls de la personne à assurer ? Répondre par le nombre seul (pulsations par minute).",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a19ca",
+      "acroform_name": "topmostSubform[0].page3[0].a19ca[0]"
+    },
+    {
+      "id": "3.8",
+      "name": "a19cb",
+      "label": "a19cb",
+      "question": "Question 19c : quelle est la tension artérielle systolique de la personne à assurer lors de la 1re mesure ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a19cb",
+      "acroform_name": "topmostSubform[0].page3[0].a19cb[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "a19cc",
+      "label": "a19cc",
+      "question": "Question 19c : quelle est la tension artérielle diastolique de la personne à assurer lors de la 1re mesure ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a19cc",
+      "acroform_name": "topmostSubform[0].page3[0].a19cc[0]"
+    },
+    {
+      "id": "3.10",
+      "name": "a19cd",
+      "label": "a19cd",
+      "question": "Question 19c : quelle est la tension artérielle systolique de la personne à assurer lors de la 2e mesure (si la 1re dépasse 135/85) ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a19cd",
+      "acroform_name": "topmostSubform[0].page3[0].a19cd[0]"
+    },
+    {
+      "id": "3.11",
+      "name": "a19ce",
+      "label": "a19ce",
+      "question": "Question 19c : quelle est la tension artérielle diastolique de la personne à assurer lors de la 2e mesure (si la 1re dépasse 135/85) ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a19ce",
+      "acroform_name": "topmostSubform[0].page3[0].a19ce[0]"
+    },
+    {
+      "id": "3.12",
+      "name": "a19ea",
+      "label": "a19ea",
+      "question": "Question 19e : où perçoit-on des souffles vasculaires chez la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a19ea",
+      "acroform_name": "topmostSubform[0].page3[0].a19ea[0]"
+    },
+    {
+      "id": "3.13",
+      "name": "a15ca",
+      "label": "a15ca",
+      "question": "Question 15c : quand le médecin a-t-il déjà examiné ou soigné la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a15ca",
+      "acroform_name": "topmostSubform[0].page3[0].a15ca[0]"
+    },
+    {
+      "id": "3.14",
+      "name": "a15cb",
+      "label": "a15cb",
+      "question": "Question 15c : pourquoi le médecin a-t-il déjà examiné ou soigné la personne à assurer (motif) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a15cb",
+      "acroform_name": "topmostSubform[0].page3[0].a15cb[0]"
+    },
+    {
+      "id": "3.15",
+      "name": "a15cc",
+      "label": "a15cc",
+      "question": "Question 15c : quel a été le résultat de l'examen ou du traitement antérieur de la personne à assurer par le médecin ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a15cc",
+      "acroform_name": "topmostSubform[0].page3[0].a15cc[0]"
+    },
+    {
+      "id": "3.16",
+      "name": "q15b",
+      "label": "q15b",
+      "question": "Question 15b : le médecin connaît-il personnellement la personne à assurer ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q15b",
+      "acroform_name": "topmostSubform[0].page3[0].q15b[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.17",
+      "name": "q15c",
+      "label": "q15c",
+      "question": "Question 15c : le médecin a-t-il déjà examiné ou soigné la personne à assurer ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q15c",
+      "acroform_name": "topmostSubform[0].page3[0].q15c[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.18",
+      "name": "q17a",
+      "label": "q17a",
+      "question": "Question 17 : la personne à assurer présente-t-elle une affection cutanée ou des cicatrices ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q17a",
+      "acroform_name": "topmostSubform[0].page3[0].q17a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.19",
+      "name": "q18a",
+      "label": "q18a",
+      "question": "Question 18a : la percussion et l'auscultation de l'appareil respiratoire donnent-elles des résultats anormaux ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q18a",
+      "acroform_name": "topmostSubform[0].page3[0].q18a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.20",
+      "name": "q18b",
+      "label": "q18b",
+      "question": "Question 18b : y a-t-il des symptômes indiquant une affection de l'appareil respiratoire ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q18b",
+      "acroform_name": "topmostSubform[0].page3[0].q18b[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.21",
+      "name": "q19a1",
+      "label": "q19a1",
+      "question": "Question 19a : le médecin ausculte-t-il un souffle cardiaque chez la personne à assurer ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q19a1",
+      "acroform_name": "topmostSubform[0].page3[0].q19a1[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.22",
+      "name": "q18a2",
+      "label": "q18a2",
+      "question": "Question 19a : le souffle cardiaque est-il organique ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q18a2",
+      "acroform_name": "topmostSubform[0].page3[0].q18a2[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.23",
+      "name": "q19b",
+      "label": "q19b",
+      "question": "Question 19b : perçoit-on des souffles carotidiens chez la personne à assurer ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q19b",
+      "acroform_name": "topmostSubform[0].page3[0].q19b[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.24",
+      "name": "q19e",
+      "label": "q19e",
+      "question": "Question 19e : perçoit-on des souffles vasculaires chez la personne à assurer ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q19e",
+      "acroform_name": "topmostSubform[0].page3[0].q19e[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.25",
+      "name": "q19f",
+      "label": "q19f",
+      "question": "Question 19f : les pouls pédieux de la personne à assurer font-ils défaut ou sont-ils amoindris ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q19f",
+      "acroform_name": "topmostSubform[0].page3[0].q19f[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.26",
+      "name": "q19g",
+      "label": "q19g",
+      "question": "Question 19g : la personne à assurer présente-t-elle des symptômes d'insuffisance ou de décompensation cardiaque (dyspnée, cyanose) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q19g",
+      "acroform_name": "topmostSubform[0].page3[0].q19g[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.27",
+      "name": "q19h",
+      "label": "q19h",
+      "question": "Question 19h : la personne à assurer présente-t-elle des varices ou des signes d'insuffisance veineuse chronique ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page3/q19h",
+      "acroform_name": "topmostSubform[0].page3[0].q19h[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.28",
+      "name": "a15bb",
+      "label": "a15bb",
+      "question": "Question 15b : sur la base de quel document l'identité de la personne à assurer a-t-elle été vérifiée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a15bb",
+      "acroform_name": "topmostSubform[0].page3[0].a15bb[0]",
+      "type": "choice",
+      "options": [
+        "Passeport",
+        "Carte d’identité",
+        "Permis de conduire",
+        "Livret pour étrangers"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "3.29",
+      "name": "a19aa",
+      "label": "a19aa",
+      "question": "Question 19a : le souffle cardiaque est-il systolique ou diastolique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a19aa",
+      "acroform_name": "topmostSubform[0].page3[0].a19aa[0]",
+      "type": "choice",
+      "options": [
+        "systolique",
+        "diastolique"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.30",
+      "name": "a19da",
+      "label": "a19da",
+      "question": "Question 19d : le rythme du pouls de la personne à assurer est-il régulier ou irrégulier ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/a19da",
+      "acroform_name": "topmostSubform[0].page3[0].a19da[0]",
+      "type": "choice",
+      "options": [
+        "régulier",
+        "irrégulier"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.31",
+      "name": "medicalAssessment",
+      "label": "medicalAssessment",
+      "question": "Quelle est l'appréciation du médecin sur l'anamnèse de la personne à assurer ? Décrire les états pathologiques ou anormaux.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/medicalAssessment",
+      "acroform_name": "topmostSubform[0].page3[0].medicalAssessment[0]"
+    },
+    {
+      "id": "3.32",
+      "name": "testate3Date",
+      "label": "testate3Date",
+      "required": false,
+      "xml_path": "topmostSubform/page3/testate3Date",
+      "acroform_name": "topmostSubform[0].page3[0].testate3Date[0]",
+      "computed": "",
+      "type": "date"
+    },
+    {
+      "id": "3.33",
+      "name": "testate3Signature",
+      "label": "testate3Signature",
+      "required": false,
+      "xml_path": "topmostSubform/page3/testate3Signature",
+      "acroform_name": "topmostSubform[0].page3[0].testate3Signature[0]",
+      "computed": ""
+    },
+    {
+      "comments": "Section 4 — page4"
+    },
+    {
+      "id": "4.1",
+      "name": "a20a",
+      "label": "a20a",
+      "question": "Question 20a : quels sont les détails de la constatation anormale (la personne à assurer a-t-elle des dents, une langue, des amygdales, des muqueuses ou un pharynx d'aspect anormal) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a20a",
+      "acroform_name": "topmostSubform[0].page4[0].a20a[0]"
+    },
+    {
+      "id": "4.2",
+      "name": "a20b",
+      "label": "a20b",
+      "question": "Question 20b : quels sont les détails de la constatation anormale (l'examen clinique, la palpation, la percussion et l'auscultation de l'abdomen de la personne à assurer ont-ils révélé quelque chose d'anormal) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a20b",
+      "acroform_name": "topmostSubform[0].page4[0].a20b[0]"
+    },
+    {
+      "id": "4.3",
+      "name": "a20c",
+      "label": "a20c",
+      "question": "Question 20c : quels sont les détails de la constatation anormale (la personne à assurer a-t-elle une hernie) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a20c",
+      "acroform_name": "topmostSubform[0].page4[0].a20c[0]"
+    },
+    {
+      "id": "4.4",
+      "name": "a21b",
+      "label": "a21b",
+      "question": "Question 21b : quels sont les détails de la constatation anormale (y a-t-il des indices d'une affection des organes urinaires ou génitaux, d'une modification anormale des seins ou une grossesse) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a21b",
+      "acroform_name": "topmostSubform[0].page4[0].a21b[0]"
+    },
+    {
+      "id": "4.5",
+      "name": "a22a",
+      "label": "a22a",
+      "question": "Question 22a : quels sont les détails de la constatation anormale (y a-t-il des indices d'une affection des organes des sens, notamment une baisse de l'acuité visuelle ou auditive) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a22a",
+      "acroform_name": "topmostSubform[0].page4[0].a22a[0]"
+    },
+    {
+      "id": "4.6",
+      "name": "a22b",
+      "label": "a22b",
+      "question": "Question 22b : quels sont les détails de la constatation anormale (y a-t-il des raisons de soupçonner des affections ou déficits neurologiques (moteur, réflexes, sensibilité, équilibre)) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a22b",
+      "acroform_name": "topmostSubform[0].page4[0].a22b[0]"
+    },
+    {
+      "id": "4.7",
+      "name": "a23a",
+      "label": "a23a",
+      "question": "Question 23a : quels sont les détails de la constatation anormale (y a-t-il un trouble psychique (humeur, comportement) ou des indices de situations pesantes ou de conflits actuels) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a23a",
+      "acroform_name": "topmostSubform[0].page4[0].a23a[0]"
+    },
+    {
+      "id": "4.8",
+      "name": "a24a",
+      "label": "a24a",
+      "question": "Question 24a : quels sont les détails de la constatation anormale (y a-t-il des indices d'une affection ou d'une déformation de la colonne vertébrale ou du reste de l'appareil locomoteur) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a24a",
+      "acroform_name": "topmostSubform[0].page4[0].a24a[0]"
+    },
+    {
+      "id": "4.9",
+      "name": "a25a",
+      "label": "a25a",
+      "question": "Question 25a : quels sont les détails de la constatation anormale (y a-t-il une augmentation de volume des ganglions lymphatiques) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a25a",
+      "acroform_name": "topmostSubform[0].page4[0].a25a[0]"
+    },
+    {
+      "id": "4.10",
+      "name": "a25b",
+      "label": "a25b",
+      "question": "Question 25b : quels sont les détails de la constatation anormale (y a-t-il des symptômes de troubles endocriniens) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a25b",
+      "acroform_name": "topmostSubform[0].page4[0].a25b[0]"
+    },
+    {
+      "id": "4.11",
+      "name": "a25c",
+      "label": "a25c",
+      "question": "Question 25c : quels sont les détails de la constatation anormale (y a-t-il des indices de troubles du comportement alimentaire, d'alcoolisme ou de consommation de drogues) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a25c",
+      "acroform_name": "topmostSubform[0].page4[0].a25c[0]"
+    },
+    {
+      "id": "4.12",
+      "name": "a25d",
+      "label": "a25d",
+      "question": "Question 25d : quels sont les détails de la constatation anormale (y a-t-il d'autres troubles, maladies ou résultats d'examen pathologiques non encore mentionnés) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a25d",
+      "acroform_name": "topmostSubform[0].page4[0].a25d[0]"
+    },
+    {
+      "id": "4.13",
+      "name": "a26a",
+      "label": "a26a",
+      "question": "Question 26 : quel est le résultat quantitatif des érythrocytes (Ec) dans le sédiment urinaire de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a26a",
+      "acroform_name": "topmostSubform[0].page4[0].a26a[0]"
+    },
+    {
+      "id": "4.14",
+      "name": "a26b",
+      "label": "a26b",
+      "question": "Question 26 : quel est le résultat quantitatif des leucocytes (Lc) dans le sédiment urinaire de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a26b",
+      "acroform_name": "topmostSubform[0].page4[0].a26b[0]"
+    },
+    {
+      "id": "4.15",
+      "name": "q20a",
+      "label": "q20a",
+      "question": "Question 20a : la personne à assurer a-t-elle des dents, une langue, des amygdales, des muqueuses ou un pharynx d'aspect anormal ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q20a",
+      "acroform_name": "topmostSubform[0].page4[0].q20a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.16",
+      "name": "q20b",
+      "label": "q20b",
+      "question": "Question 20b : l'examen clinique, la palpation, la percussion et l'auscultation de l'abdomen de la personne à assurer ont-ils révélé quelque chose d'anormal ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q20b",
+      "acroform_name": "topmostSubform[0].page4[0].q20b[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.17",
+      "name": "q20c",
+      "label": "q20c",
+      "question": "Question 20c : la personne à assurer a-t-elle une hernie ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q20c",
+      "acroform_name": "topmostSubform[0].page4[0].q20c[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.18",
+      "name": "q21a",
+      "label": "q21a",
+      "question": "Question 21a : pour une personne de sexe masculin : y a-t-il des indices d'une affection des organes urinaires ou génitaux ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q21a",
+      "acroform_name": "topmostSubform[0].page4[0].q21a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.19",
+      "name": "q21b",
+      "label": "q21b",
+      "question": "Question 21b : pour une personne de sexe féminin : y a-t-il des indices d'une affection des organes urinaires ou génitaux, d'une modification anormale des seins ou une grossesse ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q21b",
+      "acroform_name": "topmostSubform[0].page4[0].q21b[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.20",
+      "name": "q22a",
+      "label": "q22a",
+      "question": "Question 22a : y a-t-il des indices d'une affection des organes des sens, notamment une baisse de l'acuité visuelle ou auditive ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q22a",
+      "acroform_name": "topmostSubform[0].page4[0].q22a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.21",
+      "name": "q22b",
+      "label": "q22b",
+      "question": "Question 22b : y a-t-il des raisons de soupçonner des affections ou déficits neurologiques (moteur, réflexes, sensibilité, équilibre) ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q22b",
+      "acroform_name": "topmostSubform[0].page4[0].q22b[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.22",
+      "name": "q23a",
+      "label": "q23a",
+      "question": "Question 23a : y a-t-il un trouble psychique (humeur, comportement) ou des indices de situations pesantes ou de conflits actuels ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q23a",
+      "acroform_name": "topmostSubform[0].page4[0].q23a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.23",
+      "name": "q24a",
+      "label": "q24a",
+      "question": "Question 24a : y a-t-il des indices d'une affection ou d'une déformation de la colonne vertébrale ou du reste de l'appareil locomoteur ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q24a",
+      "acroform_name": "topmostSubform[0].page4[0].q24a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.24",
+      "name": "q25a",
+      "label": "q25a",
+      "question": "Question 25a : y a-t-il une augmentation de volume des ganglions lymphatiques ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q25a",
+      "acroform_name": "topmostSubform[0].page4[0].q25a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.25",
+      "name": "q24b",
+      "label": "q24b",
+      "question": "Question 25b : y a-t-il des symptômes de troubles endocriniens ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q24b",
+      "acroform_name": "topmostSubform[0].page4[0].q24b[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.26",
+      "name": "q24c",
+      "label": "q24c",
+      "question": "Question 25c : y a-t-il des indices de troubles du comportement alimentaire, d'alcoolisme ou de consommation de drogues ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q24c",
+      "acroform_name": "topmostSubform[0].page4[0].q24c[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.27",
+      "name": "q24d",
+      "label": "q24d",
+      "question": "Question 25d : y a-t-il d'autres troubles, maladies ou résultats d'examen pathologiques non encore mentionnés ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q24d",
+      "acroform_name": "topmostSubform[0].page4[0].q24d[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.28",
+      "name": "q26a",
+      "label": "q26a",
+      "question": "Question 26 : l'urine de la personne à assurer contient-elle de l'albumine ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q26a",
+      "acroform_name": "topmostSubform[0].page4[0].q26a[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.29",
+      "name": "q26b",
+      "label": "q26b",
+      "question": "Question 26 : l'urine de la personne à assurer contient-elle des sucres ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q26b",
+      "acroform_name": "topmostSubform[0].page4[0].q26b[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.30",
+      "name": "q26c",
+      "label": "q26c",
+      "question": "Question 26 : l'urine de la personne à assurer contient-elle des érythrocytes ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q26c",
+      "acroform_name": "topmostSubform[0].page4[0].q26c[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.31",
+      "name": "q26d",
+      "label": "q26d",
+      "question": "Question 26 : l'urine de la personne à assurer contient-elle des leucocytes ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q26d",
+      "acroform_name": "topmostSubform[0].page4[0].q26d[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.32",
+      "name": "q26e",
+      "label": "q26e",
+      "question": "Question 26 : l'urine de la personne à assurer contient-elle d'autres substances ? Répondre par « oui » ou « non ».",
+      "required": false,
+      "xml_path": "topmostSubform/page4/q26e",
+      "acroform_name": "topmostSubform[0].page4[0].q26e[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "4.33",
+      "name": "a21a",
+      "label": "a21a",
+      "question": "Question 21a : quels sont les détails de la constatation anormale (y a-t-il des indices d'une affection des organes urinaires ou génitaux) ? Répondre « aucun » si rien d'anormal.",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a21a",
+      "acroform_name": "topmostSubform[0].page4[0].a21a[0]"
+    },
+    {
+      "id": "4.34",
+      "name": "a26c",
+      "label": "a26c",
+      "question": "Question 26 : quels autres résultats (divers) ressortent du sédiment urinaire de la personne à assurer ?",
+      "required": false,
+      "xml_path": "topmostSubform/page4/a26c",
+      "acroform_name": "topmostSubform[0].page4[0].a26c[0]"
+    },
+    {
+      "id": "4.35",
+      "name": "testate4Location",
+      "label": "testate4Location",
+      "required": false,
+      "xml_path": "topmostSubform/page4/testate4Location",
+      "acroform_name": "topmostSubform[0].page4[0].testate4Location[0]",
+      "computed": ""
+    },
+    {
+      "id": "4.36",
+      "name": "testate4Date",
+      "label": "testate4Date",
+      "required": false,
+      "xml_path": "topmostSubform/page4/testate4Date",
+      "acroform_name": "topmostSubform[0].page4[0].testate4Date[0]",
+      "computed": "",
+      "type": "date"
+    },
+    {
+      "id": "4.37",
+      "name": "testate4Signature",
+      "label": "testate4Signature",
+      "required": false,
+      "xml_path": "topmostSubform/page4/testate4Signature",
+      "acroform_name": "topmostSubform[0].page4[0].testate4Signature[0]",
+      "computed": ""
+    },
+    {
+      "comments": "Section 5 — page5"
+    },
+    {
+      "id": "5.1",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "5.2",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "5.3",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "5.4",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "5.5",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "5.6",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "5.7",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page5[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "5.8",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page5/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page5[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "5.9",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page5/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page5[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "5.10",
+      "name": "comment",
+      "label": "comment",
+      "question": "Y a-t-il un commentaire à ajouter ?",
+      "required": false,
+      "xml_path": "topmostSubform/page5/comment",
+      "acroform_name": "topmostSubform[0].page5[0].comment[0]"
+    }
+  ]
+}

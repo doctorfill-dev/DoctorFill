@@ -587,7 +587,75 @@ def _canonical_som(name: str) -> str:
     return _SOM_AREA.sub("", _SOM_ESCAPE.sub(r"\1", name))
 
 
-def _exclgroup_options(elem: ET.Element) -> tuple[list[str], list[str]]:
+# Boutons radio sans libellé propre : le texte (« ◯ non  ◯ oui ») est imprimé à
+# côté, dans un <draw> frère du groupe. On le retrouve par sa position : à
+# droite du bouton, sur la même ligne. Le nom technique du bouton ne suffit pas :
+# medForms copie des groupes entiers d'une question à l'autre, et des boutons
+# nommés « light / medium » portent « non / oui » imprimé à côté.
+_UNIT_MM = {"mm": 1.0, "cm": 10.0, "in": 25.4, "pt": 25.4 / 72}
+_MEASURE = re.compile(r"\s*(-?[\d.]+)\s*(mm|cm|in|pt)?\s*")
+# Écart toléré entre le bord droit du bouton et le début du texte, et entre
+# leurs milieux verticaux (mm). Mesuré sur les 78 formulaires ajoutés en 0.5.0.
+_LABEL_GAP_MM = (-1.0, 6.0)
+_LABEL_ROW_MM = 2.0
+# Libellé plus long : une phrase de la page, pas l'étiquette d'un bouton.
+_LABEL_MAX_CHARS = 60
+# Seul nom de bouton fiable : « no / yes » sans texte à côté, c'est-à-dire sous
+# des en-têtes de colonne « non | oui » imprimés une fois en haut du tableau.
+_YES_NO_NAMES = {"no": "non", "non": "non", "yes": "oui"}
+
+
+def _mm(value: str | None) -> float:
+    """Mesure XFA (« 69.123mm », « 0.4in », « 9pt ») en millimètres ; 0 si absente."""
+    match = _MEASURE.fullmatch(value or "")
+    if not match:
+        return 0.0
+    return float(match.group(1)) * _UNIT_MM[match.group(2) or "in"]
+
+
+def _draw_text(elem: ET.Element) -> str:
+    node = _descend(elem, "value", "text")
+    return " ".join("".join(node.itertext()).split()) if node is not None else ""
+
+
+def _printed_labels(group: ET.Element, parent: ET.Element | None,
+                    buttons: list[ET.Element]) -> list[str | None]:
+    """
+    Texte imprimé juste à droite de chaque bouton du groupe, None si rien.
+
+    Le groupe et les <draw> du même parent partagent un repère ; les boutons
+    sont placés relativement au groupe. Un texte pivoté est un en-tête de
+    colonne, pas l'étiquette d'un bouton.
+    """
+    if parent is None:
+        return [None] * len(buttons)
+    texts = []
+    for d in parent:
+        if _tag(d) != "draw" or d.get("rotate", "0") not in ("0", "360"):
+            continue
+        text = _draw_text(d)
+        if text and len(text) <= _LABEL_MAX_CHARS:
+            texts.append((_mm(d.get("x")), _mm(d.get("y")), _mm(d.get("h") or d.get("minH")), text))
+
+    gx, gy = _mm(group.get("x")), _mm(group.get("y"))
+    labels: list[str | None] = []
+    for button in buttons:
+        right = gx + _mm(button.get("x")) + _mm(button.get("w"))
+        height = _mm(button.get("h"))
+        middle = gy + _mm(button.get("y")) + height / 2
+        best: tuple[float, str] | None = None
+        for x, y, h, text in texts:
+            gap = x - right
+            if (_LABEL_GAP_MM[0] <= gap <= _LABEL_GAP_MM[1]
+                    and abs(y + (h or height) / 2 - middle) <= _LABEL_ROW_MM
+                    and (best is None or gap < best[0])):
+                best = (gap, text)
+        labels.append(best[1] if best else None)
+    return labels
+
+
+def _exclgroup_options(elem: ET.Element, parent: ET.Element | None = None,
+                       label_buttons: bool = False) -> tuple[list[str], list[str]]:
     """
     Libellés et valeurs d'export d'un groupe de boutons radio.
 
@@ -596,15 +664,41 @@ def _exclgroup_options(elem: ET.Element) -> tuple[list[str], list[str]]:
     bouton ne suit pas le libellé — le LCA nomme « employed » celui qui affiche
     « Indépendant » — donc on lit systématiquement le couple caption/items.
 
+    Args:
+        parent: conteneur du groupe, où se trouvent les textes imprimés.
+        label_buttons: un bouton sans <caption> reçoit le texte imprimé à sa
+            droite ; à défaut, sous des en-têtes « non | oui », le libellé de
+            son nom « no / yes ». Sinon le groupe reste sans options : mieux
+            vaut un champ vide qu'une case cochée à contresens.
+
     Returns:
         (libellés, valeurs) de même longueur, dans l'ordre du formulaire.
     """
+    buttons = [(child, _items(child), _caption(child).strip())
+               for child in _children(elem, "field")]
+    buttons = [(child, items, caption) for child, items, caption in buttons if items]
+    unlabeled = [child for child, _, caption in buttons if not caption]
+
+    found: dict[int, str] = {}
+    if label_buttons and unlabeled:
+        printed = _printed_labels(elem, parent, unlabeled)
+        names = [child.get("name") for child in unlabeled]
+        if all(printed):
+            found = {id(c): text for c, text in zip(unlabeled, printed)}
+        elif (all(n in _YES_NO_NAMES for n in names) and printed[0] is None
+              and len(set(names)) == len(names)):
+            # Rien à droite du premier bouton : en-têtes de colonne. Le texte
+            # éventuel après le dernier est la suite (« nombre », « depuis quand ? »).
+            found = {id(c): _YES_NO_NAMES[n] for c, n in zip(unlabeled, names)}
+        captions = [caption or found.get(id(child), "") for child, _, caption in buttons]
+        if len(set(captions)) < len(captions):
+            found = {}
+
     labels: list[str] = []
     values: list[str] = []
-    for child in _children(elem, "field"):
-        items = _items(child)
-        caption = _caption(child).strip()
-        if not items or not caption:
+    for child, items, caption in buttons:
+        caption = caption or found.get(id(child), "")
+        if not caption:
             continue
         labels.append(caption)
         values.append(items[0])
@@ -642,18 +736,25 @@ def _walk(node: ET.Element, path: list[str]) -> Iterator[tuple[list[str], ET.Ele
         yield from _walk(child, child_path)
 
 
-def parse_xfa_fields(template_xml: str) -> list[dict[str, Any]]:
-    """Extrait la description de chaque champ du packet XFA `template`."""
+def parse_xfa_fields(template_xml: str, label_buttons: bool = False) -> list[dict[str, Any]]:
+    """
+    Extrait la description de chaque champ du packet XFA `template`.
+
+    Args:
+        label_buttons: voir `_exclgroup_options`.
+    """
     root = ET.fromstring(template_xml)
     fields = []
-    for som_path, elem, _parent in _walk(root, []):
+    for som_path, elem, parent in _walk(root, []):
         ui = _ui_kind(elem)
         segments = [s.split("[")[0] for s in som_path]
         question, vocab_type = _describe(segments[-1], segments[:-1])
         options, option_values = _item_groups(elem)
         field_type = UI_TO_TYPE.get(ui)
+        button_values: list[str] = []
         if _tag(elem) == "exclGroup":
-            options, option_values = _exclgroup_options(elem)
+            options, option_values = _exclgroup_options(elem, parent, label_buttons=label_buttons)
+            button_values = [items[0] for items in map(_items, _children(elem, "field")) if items]
             if options:
                 field_type = "choice"
         fields.append({
@@ -670,6 +771,9 @@ def parse_xfa_fields(template_xml: str) -> list[dict[str, Any]]:
             "label": _caption(elem),
             "options": options,
             "option_values": option_values,
+            # Valeurs de tous les boutons, libellés ou non : permet de reprendre
+            # des libellés écrits à la main pour un groupe resté sans options.
+            "button_values": button_values,
             "readonly": elem.get("access") == "readOnly",
         })
     return fields
@@ -704,12 +808,31 @@ def _load_existing(path: Path | None) -> dict[str, dict[str, Any]]:
 
     index: dict[str, dict[str, Any]] = {}
     for f in fields:
-        if not f.get("question"):
+        # Un champ écarté à la main (`computed` sans question : total calculé par
+        # le formulaire, code interne de l'assureur) est une décision rédigée,
+        # au même titre qu'une question : la régénération doit la conserver.
+        if not f.get("question") and "computed" not in f:
             continue
         for key in (f.get("acroform_name"), _path_key(f.get("xml_path"))):
             if key and key not in index:
                 index[key] = f
     return index
+
+
+# Métadonnées d'un template rédigé, reprises telles quelles à la régénération.
+# `_reviewed` est recalculé par l'appelant ; `_recipient_by_canton` vient du PDF.
+_DERIVED_META = {"_generated_from", "_reviewed", "_recipient_by_canton"}
+
+
+def _existing_meta(path: Path | None) -> dict[str, Any]:
+    """Clés `_…` d'un template existant (titre, catégorie, `_verified`…)."""
+    if path is None or not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    return {k: v for k, v in data.items() if k.startswith("_") and k not in _DERIVED_META}
 
 
 def _path_key(xml_path: str | None) -> str | None:
@@ -810,22 +933,31 @@ def _derive_recipient_block(entries: list[dict[str, Any]], par_canton: bool = Fa
 
 
 def build_template(pdf_path: Path, keep_technical: bool = False,
-                   existing: Path | None = None) -> dict[str, Any]:
+                   existing: Path | None = None,
+                   label_buttons: bool | None = None) -> dict[str, Any]:
     """
     Construit le template JSON d'un formulaire medForms.
 
     Args:
-        existing: template déjà rédigé dont on reprend les questions.
+        existing: template déjà rédigé dont on reprend les questions, les
+            options corrigées et les métadonnées (`_title`, `_verified`…).
+        label_buttons: libeller les boutons radio sans libellé d'après le texte
+            imprimé à côté (voir `_exclgroup_options`). Par défaut, désactivé
+            pour un formulaire éprouvé (`_verified`) : ses questions ont été
+            évaluées sans ces options.
 
     Raises:
         GenerationError: si les noms dérivés ne se retrouvent pas dans le PDF.
     """
     prior = _load_existing(existing)
+    meta = _existing_meta(existing)
+    if label_buttons is None:
+        label_buttons = not meta.get("_verified", False)
     packets = extract_xfa_packets(pdf_path)
     if "template" not in packets:
         raise GenerationError(f"{pdf_path.name} : pas de packet XFA 'template'")
 
-    xfa_fields = parse_xfa_fields(packets["template"])
+    xfa_fields = parse_xfa_fields(packets["template"], label_buttons=label_buttons)
     if not xfa_fields:
         raise GenerationError(f"{pdf_path.name} : aucun champ trouvé dans le XFA")
 
@@ -912,11 +1044,26 @@ def build_template(pdf_path: Path, keep_technical: bool = False,
             "xml_path": f["xml_path"],
             "acroform_name": f["widget"],
         }
+        # Champ écarté à la main : la décision l'emporte sur la question du
+        # vocabulaire (destinataire fixé par le formulaire, total calculé).
+        if "computed" in kept and not kept.get("question"):
+            entry.pop("question")
+            entry["computed"] = kept["computed"]
         # Un type saisi à la main l'emporte : il encode une intention métier
-        # (« percent », « sex ») que l'UI XFA ne dit pas.
+        # (« percent », « sex ») que l'UI XFA ne dit pas. « text » corrige un
+        # champ de date du gabarit qui porte en réalité une heure ou un nombre.
         resolved_type = kept.get("type") or f["vocab_type"] or f["type"]
         if resolved_type:
             entry["type"] = resolved_type
+        # Libellés corrigés à la main (doublons « Stationnaire » / « Stationnaire »,
+        # texte imprimé introuvable ou mal rattaché) : conservés tant qu'ils
+        # désignent les mêmes boutons, mêmes valeurs d'export.
+        relabeled = kept.get("options") or []
+        if (relabeled and len(relabeled) == len(set(relabeled))
+                and kept.get("option_values") in (f["option_values"], f["button_values"])
+                and len(relabeled) == len(kept["option_values"])):
+            f["options"], f["option_values"] = relabeled, kept["option_values"]
+            entry["type"] = kept.get("type") or "choice"
         if f["options"]:
             entry["options"] = f["options"]
         # Valeurs d'export d'un groupe radio : le formulaire attend « 0 »/« 1 »,
@@ -949,6 +1096,7 @@ def build_template(pdf_path: Path, keep_technical: bool = False,
     template: dict[str, Any] = {
         "_generated_from": pdf_path.name,
         "_reviewed": False,
+        **meta,
         "fields": entries,
     }
     if recipients:

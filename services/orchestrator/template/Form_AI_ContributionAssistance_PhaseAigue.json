@@ -1,0 +1,985 @@
+{
+  "_generated_from": "medforms.40.10.5050_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.10.5050_fr",
+  "_title": "002.005 - Contribution d'assistance: Certificat médical attestant la présence d'une phase aiguë",
+  "_category": "LAI",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — Seite1"
+    },
+    {
+      "id": "1.1",
+      "name": "treatmentCanton",
+      "label": "treatmentCanton",
+      "question": "Dans quel canton suisse le patient est-il domicilié ? Répondre par le sigle du canton (VD, GE, VS, FR…). C'est le canton de son adresse, et non celui du cabinet ou de l'hôpital.",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/treatmentS1Struct/treatmentCanton",
+      "acroform_name": "mutter_dok[0].Seite1[0].treatmentS1Struct[0].treatmentCanton[0]",
+      "type": "choice",
+      "options": [
+        "AG",
+        "AI",
+        "AR",
+        "BE",
+        "BL",
+        "BS",
+        "FR",
+        "GE",
+        "GL",
+        "GR",
+        "JU",
+        "LU",
+        "NE",
+        "NW",
+        "OW",
+        "SG",
+        "SH",
+        "SO",
+        "SZ",
+        "TG",
+        "TI",
+        "UR",
+        "VD",
+        "VS",
+        "ZG",
+        "ZH",
+        "LI"
+      ]
+    },
+    {
+      "id": "1.2",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur le lieu ou le contexte du traitement (établissement, service, cadre ambulatoire ou hospitalier) ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/treatmentS1Struct/input",
+      "acroform_name": "mutter_dok[0].Seite1[0].treatmentS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "recipientBlockAddressRight",
+      "label": "recipientBlockAddressRight",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/recipientBlockAddressRight",
+      "acroform_name": "mutter_dok[0].Seite1[0].recipientBlockAddressRight[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.4",
+      "name": "recipientBlockAddressLeft",
+      "label": "recipientBlockAddressLeft",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/recipientBlockAddressLeft",
+      "acroform_name": "mutter_dok[0].Seite1[0].recipientBlockAddressLeft[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.5",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'assureur ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/insuranceS1Address/companyName",
+      "acroform_name": "mutter_dok[0].Seite1[0].insuranceS1Address[0].companyName[0]",
+      "preset": "IV-Stelle Kanton Bern"
+    },
+    {
+      "id": "1.6",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département de l'assureur ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/insuranceS1Address/departmentName",
+      "acroform_name": "mutter_dok[0].Seite1[0].insuranceS1Address[0].departmentName[0]",
+      "preset": "Postfach"
+    },
+    {
+      "id": "1.7",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/insuranceS1Address/street",
+      "acroform_name": "mutter_dok[0].Seite1[0].insuranceS1Address[0].street[0]",
+      "preset": "Scheibenstrasse 70"
+    },
+    {
+      "id": "1.8",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/insuranceS1Address/zip",
+      "acroform_name": "mutter_dok[0].Seite1[0].insuranceS1Address[0].zip[0]",
+      "preset": "3014"
+    },
+    {
+      "id": "1.9",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/insuranceS1Address/city",
+      "acroform_name": "mutter_dok[0].Seite1[0].insuranceS1Address[0].city[0]",
+      "preset": "Bern"
+    },
+    {
+      "id": "1.10",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/insuranceS1Address/ean",
+      "acroform_name": "mutter_dok[0].Seite1[0].insuranceS1Address[0].ean[0]",
+      "preset": "7601003002485"
+    },
+    {
+      "id": "1.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite1/insuranceS1Address/input",
+      "acroform_name": "mutter_dok[0].Seite1[0].insuranceS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003002485#@##@##@##@##@#company#@#IV-Stelle Kanton Bern#@##@##@#rPostfach#@##@#3001#@#Bern#@##@##@##@##@##@##@##@##@##@##@#"
+    },
+    {
+      "comments": "Section 2 — Seite2"
+    },
+    {
+      "id": "2.1",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/firstName",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/lastName",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/birthDate",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.4",
+      "name": "ssn",
+      "label": "ssn",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/ssn",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/phone",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/phone[1]",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].phone[1]"
+    },
+    {
+      "id": "2.7",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/city",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/street",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/zip",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "2.10",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/input",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "2.11",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/patientS1Address/sex",
+      "acroform_name": "mutter_dok[0].Seite2[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "2.12",
+      "name": "txt1",
+      "label": "txt1",
+      "question": "Comment décrire l'état de santé actuel du patient (description de l'état de santé actuel) ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.1_Situation/txt1",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.1_Situation[0].txt1[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "b_verschlechterung",
+      "label": "b_verschlechterung",
+      "question": "À quelle date a débuté l'aggravation de l'état de santé du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.2_Situation/b_verschlechterung",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.2_Situation[0].b_verschlechterung[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "verschlechterung",
+      "label": "verschlechterung",
+      "question": "Quelle est la durée prévisible de l'aggravation de l'état de santé du patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.2_Situation/verschlechterung",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.2_Situation[0].verschlechterung[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "check1",
+      "label": "Se vêtir/se dévêtir",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : se vêtir et se dévêtir ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check1",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check1[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.16",
+      "name": "check2",
+      "label": "Se lever/s’asseoir/se coucher",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : se lever, s'asseoir et se coucher ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check2",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check2[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.17",
+      "name": "check3",
+      "label": "Manger",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : manger ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check3",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check3[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.18",
+      "name": "check4",
+      "label": "Soins du corps",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : les soins du corps ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check4",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check4[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.19",
+      "name": "check5",
+      "label": "Aller aux toilettes",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : aller aux toilettes ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check5",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check5[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.20",
+      "name": "check6",
+      "label": "Supplément d’aide aux actes ordinaires de la vie",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : un supplément d'aide aux actes ordinaires de la vie ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check6",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check6[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.21",
+      "name": "check7",
+      "label": "Organisation/Administration",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : l'organisation et l'administration du ménage ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check7",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check7[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.22",
+      "name": "check8",
+      "label": "Alimentation",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : l'alimentation (ménage) ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check8",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check8[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.23",
+      "name": "check9",
+      "label": "Entretien du logement",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : l'entretien du logement ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check9",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check9[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.24",
+      "name": "check10",
+      "label": "Achats et courses diverses",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : les achats et courses diverses ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check10",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check10[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.25",
+      "name": "check11",
+      "label": "Lessive et entretien des vêtements",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : la lessive et l'entretien des vêtements ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check11",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check11[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.26",
+      "name": "check12",
+      "label": "Participation à la vie sociale/organisation des loisirs",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : la participation à la vie sociale et l'organisation des loisirs ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check12",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check12[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.27",
+      "name": "check13",
+      "label": "Formation, travail, soins aux enfants, exercice d’une activité d’intérêt public",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : la formation, le travail, les soins aux enfants ou l'exercice d'une activité d'intérêt public ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check13",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check13[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.28",
+      "name": "check14",
+      "label": "Surveillance",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : la surveillance ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check14",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check14[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.29",
+      "name": "check15",
+      "label": "Prestations de nuit",
+      "question": "Le patient a-t-il besoin d'une aide supplémentaire (hors prestations de l'assurance-maladie) pour : les prestations de nuit ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3_Situation/check15",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3_Situation[0].check15[0]",
+      "type": "bool"
+    },
+    {
+      "id": "2.30",
+      "name": "txt1",
+      "label": "txt1",
+      "question": "Quels sont le genre et l'étendue de l'assistance supplémentaire nécessaire pour le patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.3.2_Situation/txt1",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.3\\.2_Situation[0].txt1[0]"
+    },
+    {
+      "id": "2.31",
+      "name": "txt1",
+      "label": "txt1",
+      "question": "Si la partie 1 n'a pas été remplie par le patient, quels sont le nom, le prénom et le numéro de téléphone de son représentant légal ou de la personne de confiance qui l'a remplie ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite2/Block_1.4.2_Situation/txt1",
+      "acroform_name": "mutter_dok[0].Seite2[0].Block_1\\.4\\.2_Situation[0].txt1[0]"
+    },
+    {
+      "comments": "Section 3 — Seite3"
+    },
+    {
+      "id": "3.1",
+      "name": "check1",
+      "label": "Forme de poussée de sclérose",
+      "question": "L'aggravation aiguë est-elle due à une poussée de sclérose ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Titel_2.1_AerztlicheAngaben/check1",
+      "acroform_name": "mutter_dok[0].Seite3[0].Titel_2\\.1_AerztlicheAngaben[0].check1[0]",
+      "type": "bool"
+    },
+    {
+      "id": "3.2",
+      "name": "check2",
+      "label": "Phase prépsychotique",
+      "question": "L'aggravation aiguë est-elle due à une phase prépsychotique ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Titel_2.1_AerztlicheAngaben/check2",
+      "acroform_name": "mutter_dok[0].Seite3[0].Titel_2\\.1_AerztlicheAngaben[0].check2[0]",
+      "type": "bool"
+    },
+    {
+      "id": "3.3",
+      "name": "check3",
+      "label": "Phase aigüe (psychotique ou dépressive)",
+      "question": "L'aggravation aiguë est-elle due à une phase aiguë (psychotique ou dépressive) ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Titel_2.1_AerztlicheAngaben/check3",
+      "acroform_name": "mutter_dok[0].Seite3[0].Titel_2\\.1_AerztlicheAngaben[0].check3[0]",
+      "type": "bool"
+    },
+    {
+      "id": "3.4",
+      "name": "check4",
+      "label": "Autre",
+      "question": "L'aggravation aiguë a-t-elle une autre raison que celles listées (rubrique « Autre ») ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Titel_2.1_AerztlicheAngaben/check4",
+      "acroform_name": "mutter_dok[0].Seite3[0].Titel_2\\.1_AerztlicheAngaben[0].check4[0]",
+      "type": "bool"
+    },
+    {
+      "id": "3.5",
+      "name": "txt1",
+      "label": "txt1",
+      "question": "Quelle est l'autre raison de l'aggravation aiguë (rubrique « Autre », laquelle) ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Block_2.1.1_AerztlicheAngaben/txt1",
+      "acroform_name": "mutter_dok[0].Seite3[0].Block_2\\.1\\.1_AerztlicheAngaben[0].txt1[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "txt1",
+      "label": "txt1",
+      "question": "Comment décrire la phase aiguë actuelle du patient (description de la phase) ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Block_2.1.2_AerztlicheAngaben/txt1",
+      "acroform_name": "mutter_dok[0].Seite3[0].Block_2\\.1\\.2_AerztlicheAngaben[0].txt1[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "RadioButtonList",
+      "label": "RadioButtonList",
+      "question": "Les constatations du médecin concordent-elles avec celles du patient, de son représentant légal ou de la personne de confiance ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Block_2.1.3_AerztlicheAngaben/RadioButtonList",
+      "acroform_name": "mutter_dok[0].Seite3[0].Block_2\\.1\\.3_AerztlicheAngaben[0].RadioButtonList[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.8",
+      "name": "txt1",
+      "label": "txt1",
+      "question": "Si les constatations du médecin ne concordent pas avec celles du patient, en quoi diffèrent-elles ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Block_2.1.4_AerztlicheAngaben/txt1",
+      "acroform_name": "mutter_dok[0].Seite3[0].Block_2\\.1\\.4_AerztlicheAngaben[0].txt1[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "txt1",
+      "label": "txt1",
+      "question": "Quel est le pronostic du problème de santé du patient ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Block_2.2.1_AerztlicheAngaben/txt1",
+      "acroform_name": "mutter_dok[0].Seite3[0].Block_2\\.2\\.1_AerztlicheAngaben[0].txt1[0]"
+    },
+    {
+      "id": "3.10",
+      "name": "RadioButtonList",
+      "label": "RadioButtonList",
+      "question": "Doit-on s'attendre à une aggravation d'une durée supérieure à 3 mois ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Block_2.2.2_AerztlicheAngaben/RadioButtonList",
+      "acroform_name": "mutter_dok[0].Seite3[0].Block_2\\.2\\.2_AerztlicheAngaben[0].RadioButtonList[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.11",
+      "name": "txt1",
+      "label": "txt1",
+      "question": "Si l'aggravation doit durer plus de 3 mois, quelle est la durée prévisible de la phase actuelle ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/Block_2.2.3_AerztlicheAngaben/txt1",
+      "acroform_name": "mutter_dok[0].Seite3[0].Block_2\\.2\\.3_AerztlicheAngaben[0].txt1[0]"
+    },
+    {
+      "id": "3.12",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/providerS1Address/condensedName",
+      "acroform_name": "mutter_dok[0].Seite3[0].providerS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "3.13",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/providerS1Address/ean",
+      "acroform_name": "mutter_dok[0].Seite3[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "3.14",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/providerS1Address/input",
+      "acroform_name": "mutter_dok[0].Seite3[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "3.15",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète du médecin traitant (fournisseur de prestations) (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/providerS1Address/condensedAddress",
+      "acroform_name": "mutter_dok[0].Seite3[0].providerS1Address[0].condensedAddress[0]"
+    },
+    {
+      "id": "3.16",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/formS1Struct/modificationDate",
+      "acroform_name": "mutter_dok[0].Seite3[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.17",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "mutter_dok/Seite3/formS1Struct/creationDate",
+      "acroform_name": "mutter_dok[0].Seite3[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    }
+  ],
+  "_recipient_by_canton": {
+    "AG": {
+      "recipientBlockAddressRight": "SVA Aargau\nIV-Stelle\nBahnhofplatz 3c\n5001 Aarau",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "SVA Aargau, IV-Stelle, Bahnhofplatz 3c, 5001 Aarau, Telefon  062 836 81 81, Telefax  062  837 85 09\nÖffnungszeiten: Montag – Freitag 08:00 - 12:00 Uhr & 13:00 - 16:30 Uhr, Donnerstag 08:00 - 12:00 Uhr & 13:00 - 17:30 Uhr",
+      "recipientInfoBlock": "",
+      "companyName": "SVA Aargau",
+      "departmentName": "IV-Stelle",
+      "street": "Bahnhofplatz 3c",
+      "zip": "5001",
+      "city": "Aarau",
+      "input": "exaddress#@#7601003002652#@##@##@##@##@#company#@#SVA Aargau#@#IV-Stelle#@##@##@#Kyburgerstrasse 15#@#5001#@#Aarau#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002652"
+    },
+    "AI": {
+      "recipientBlockAddressRight": "IV-Stelle Appenzell I.Rh.\nPoststrasse 9\nPostfach 62\n9050 Appenzell",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "IV-Stelle Appenzell I.Rh.\nPoststrasse 9\nPostfach 62\n9050 Appenzell\n\nTelefon 071 788 18 30\n\\Telefax 071 788 18 40\n\nÖffnungszeiten:\nMontag-Freitag (oder nach tel. Vereinbarung)\n08.00 h - 11.45 h\n14.00 h - 17.00 h",
+      "companyName": "IV-Stelle Appenzell I.Rh.",
+      "departmentName": "Postfach 62",
+      "street": "Poststrasse 9",
+      "zip": "9050",
+      "city": "Appenzell",
+      "input": "exaddress#@#7601003002621#@##@##@##@##@#company#@#IV-Stelle Appenzell I.Rh.#@##@##@#Postfach 62#@#Poststrasse 9#@#9050#@#Appenzell#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002621"
+    },
+    "AR": {
+      "recipientBlockAddressRight": "Sozialversicherungen\nAppenzell Ausserrhoden\nNeue Steig 15\n9102 Herisau",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "Sozialversicherungen, Appenzell Ausserrhoden, Neue Steig 15, 9102 Herisau\nTelefon  071 354 51 51, Telefax  071 354 51 52, info@ahv-iv-ar.ch",
+      "recipientInfoBlock": "",
+      "companyName": "Sozialversicherungen",
+      "departmentName": "Appenzell Ausserrhoden",
+      "street": "Neue Steig 15",
+      "zip": "9102",
+      "city": "Herisau",
+      "input": "exaddress#@#7601003002614#@##@##@##@##@#company#@#Ausgleichskasse und IV-Stelle#@#Appenzell Ausserrhoden#@##@#Postfach 1254#@#Kasernenstrasse 4#@#9102#@#Herisau#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002614"
+    },
+    "BL": {
+      "recipientBlockAddressRight": "SVA Basel-Landschaft\nHauptstrasse 109\n4102 Binningen",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "SVA Basel-Landschaft, Hauptstrasse 109, 4102 Binningen\nTelefon 061 425 25 25, Telefax 061 425 25 00, www.sva-bl.ch, info@sva-bl.ch",
+      "recipientInfoBlock": "",
+      "companyName": "SVA Basel-Landschaft",
+      "departmentName": "",
+      "street": "Hauptstrasse 109",
+      "zip": "4102",
+      "city": "Binningen",
+      "input": "exaddress#@#7601003002591#@##@##@##@##@#company#@#Sozialversicherungsanstalt#@#Basel-Landschaft#@##@##@#Hauptstrasse 109#@#4102#@#Binningen#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002591"
+    },
+    "BS": {
+      "recipientBlockAddressRight": "IV-Stelle Basel-Stadt\nLange Gasse 7\nPostfach\n4052 Basel",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "IV-Stelle Basel-Stadt, Lange Gasse 7, Postfach, 4052 Basel, Telefon 061 225 25 25, Telefax 061 225 25 00\nE-Mail: ivbasel@ivbs.ch, www.iv-stelle.ch/bs, Öffnungszeiten Montag-Freitag: 8.30 - 11.00 Uhr / 14.00 - 16.30 Uhr",
+      "recipientInfoBlock": "",
+      "companyName": "IV-Stelle Basel-Stadt",
+      "departmentName": "Postfach",
+      "street": "Lange Gasse 7",
+      "zip": "4052",
+      "city": "Basel",
+      "input": "exaddress#@#7601003002584#@##@##@##@##@#company#@#IV-Stelle Basel-Stadt#@##@##@##@#Lange Gasse 7#@#4052#@#Basel#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002584"
+    },
+    "BE": {
+      "recipientBlockAddressRight": "IV-Stelle Kanton Bern\nOffice AI Canton de Berne\nPostfach / case postale\n3001 Bern",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "Scheibenstrasse 70\nPostfach / case postale\n3001 Bern\n\nT 058 219 71 11\nF 058 219 72 72\ninfo@ivbe.ch / info@aibe.ch\nwww.ivbe.ch / www.aibe.ch",
+      "companyName": "IV-Stelle Kanton Bern",
+      "departmentName": "Postfach",
+      "street": "Scheibenstrasse 70",
+      "zip": "3014",
+      "city": "Bern",
+      "input": "exaddress#@#7601003002485#@##@##@##@##@#company#@#IV-Stelle Kanton Bern#@##@##@#rPostfach#@##@#3001#@#Bern#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002485"
+    },
+    "FR": {
+      "recipientBlockAddressRight": "Office de l’assurance-invalidité\nCANTON DE FRIBOURG\nInvalidenversicherungs-Stelle\nKANTON FREIBURG\n\nCase postale / Postfach\n1762 Givisiez",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "Bureaux / Büro\n\nRte du Mont Carmel 5\n1762 Givisiez\n\nTel:            026 305 52 37\nFax:           026 305 52 01\nInternet:     www.aifr.ch\nMail:           info@aifr.ch",
+      "companyName": "Office cantonal de l'AI (Fribourg)",
+      "departmentName": "Case postale",
+      "street": "Rte du Mont Carmel 5",
+      "zip": "1762",
+      "city": "Givisiez",
+      "input": "exaddress#@#7601003002560#@##@##@##@##@#company#@#Office de l’assurance-invalidité#@#CANTON DE FRIBOURG#@##@#Case postale#@##@#1762#@#Givisiez#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002560"
+    },
+    "GE": {
+      "recipientBlockAddressRight": "Office de l'assurance-invalidité\nCase postale 2096\n1211 Genève 2",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "Case postale 2096\n1211 Genève 2\n\nTél. 022 327 27 27\nFax 022 809 53 22\n\nwww.ocas.ch",
+      "companyName": "Office de l'assurance-invalidité",
+      "departmentName": "",
+      "street": "Case postale 2096",
+      "zip": "1211",
+      "city": "Genève 2",
+      "input": "exaddress#@#7601003002706#@##@##@##@##@#company#@#Office de l'assurance-invalidité#@##@##@#Case postale 2096#@##@#1211#@#Genève 2#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002706"
+    },
+    "GL": {
+      "recipientBlockAddressRight": "Sozialversicherungen Glarus\nIV-Stelle\nBurgstrasse 6\nPostfach\n8750 Glarus",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "Sozialversicherungen Glarus\nIV-Stelle\nBurgstrasse 6\nPostfach\n8750 Glarus\n\nTelefon 055 648 11 11\nTelefax  055 648 11 99\n\\info@svgl.ch\nwww.svgl.ch",
+      "companyName": "Sozialversicherungen Glarus",
+      "departmentName": "IV-Stelle",
+      "street": "Burgstrasse 6",
+      "zip": "8750",
+      "city": "Glarus",
+      "input": "exaddress#@#7601003002546#@##@##@##@##@#company#@#Sozialversicherungen Glarus#@#IV-Stelle#@##@#Postfach#@#Burgstrasse 6#@#8750#@#Glarus#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002546"
+    },
+    "GR": {
+      "recipientBlockAddressRight": "SVA Graubünden\nIV-Stelle\nPostfach\n7001 Chur",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "Ottostrasse 24\nTelefon 081 257 41 11\nFax 081 257 42 22\niv@sva.gr.ch\nwww.sva.gr.ch",
+      "companyName": "SVA Graubünden",
+      "departmentName": "IV-Stelle",
+      "street": "Ottostrasse 24",
+      "zip": "7001",
+      "city": "Chur",
+      "input": "exaddress#@#7601003002645#@##@##@##@##@#company#@#Sozialversicherungsanstalt des Kantons Graubünden#@#IV-Stelle#@##@#rPostfach#@##@#7001#@#Chur#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002645"
+    },
+    "JU": {
+      "recipientBlockAddressRight": "Office de l'assurance invalidité du Jura\nRue Bel-Air 3\nCH-2350 Saignelégier",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "Office de l'assurance invalidité du Jura\nRue Bel-Air 3\nCH-2350 Saignelégier\n\nTél. 032 952 11 11\nFax 032 952 11 01\nai@ccju.ch\n\nHeures d'ouverture:\nLundi au jeudi de 8:15 à 11:45 et de 13:30 à 17:00\nVendredi de 8:15 à 11:45 et de 13:30 à 16:30",
+      "companyName": "Office de l'assurance invalidité du Jura",
+      "departmentName": "",
+      "street": "Rue Bel-Air 3",
+      "zip": "2350",
+      "city": "Saignelégier",
+      "input": "exaddress#@#7601003002713#@##@##@##@##@#company#@#Office de l'assurance invalidité du Jura#@##@##@##@#Rue Bel-Air 3#@#2350#@#Saignelégier#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002713"
+    },
+    "LU": {
+      "recipientBlockAddressRight": "IV-Stelle Luzern\nLandenbergstrasse 35\nPostfach\n6002 Luzern",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "IV-Stelle Luzern, Landenbergstrasse 35, Postfach, 6002 Luzern, Telefon  041 369 05 00, Telefax  041 369 07 77\nÖffnungszeiten: Montag-Freitag 08.00 h - 12.00 h / 13.30 h - 17.00 h",
+      "recipientInfoBlock": "",
+      "companyName": "IV-Stelle Luzern",
+      "departmentName": "Postfach",
+      "street": "Landenbergstrasse 35",
+      "zip": "6002",
+      "city": "Luzern",
+      "input": "exaddress#@#7601003002492#@##@##@##@##@#company#@#IV-Stelle Luzern#@##@##@#Postfach#@#Landenbergstrasse 35#@#6002#@#Luzern#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002492"
+    },
+    "NE": {
+      "recipientBlockAddressRight": "OFFICE DE L’ASSURANCE-INVALIDITE\nDU CANTON DE NEUCHATEL\nChandigarh 2\nCase postale 1209\n2302 La Chaux-de-Fonds",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "OFFICE DE L’ASSURANCE-INVALIDITE\nDU CANTON DE NEUCHATEL\nEspacité 4\nCase postale 1209\n2302 La Chaux-de-Fonds\n\nTél. 032 910 71 00\nFax 032 910 71 99\noffice.ai@ne.oai.ch",
+      "companyName": "OFFICE DE L’ASSURANCE-INVALIDITE",
+      "departmentName": "DU CANTON DE NEUCHATEL",
+      "street": "Chandigarh 2",
+      "zip": "2302",
+      "city": "La Chaux-de-Fonds",
+      "input": "exaddress#@#7601003002690#@##@##@##@##@#company#@#OFFICE DE L’ASSURANCE-INVALIDITE#@#DU CANTON DE NEUCHATEL#@##@#Case postale 1209#@#Chandigarh 2#@#2302#@#La Chaux-de-Fonds#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002690"
+    },
+    "NW": {
+      "recipientBlockAddressRight": "IV-Stelle Nidwalden\nStansstaderstrasse 88\n6371 Stans",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "Stansstaderstr. 88   6371 Stans   Telefon 041-618 51 00   Fax 041-618 51 01   info@aknw.ch   www.ausgleichskasse.ch",
+      "recipientInfoBlock": "",
+      "companyName": "IV-Stelle Nidwalden",
+      "departmentName": "Postfach",
+      "street": "Stansstaderstrasse 88",
+      "zip": "6371",
+      "city": "Stans",
+      "input": "exaddress#@#7601003002539#@##@##@##@##@#company#@#IV-Stelle Nidwalden#@##@##@##@#Stansstaderstrasse 88#@#6371#@#Stans#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002539"
+    },
+    "OW": {
+      "recipientBlockAddressRight": "IV-Stelle Obwalden\nBrünigstrasse 144\nPostfach 1161\n6060 Sarnen",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "IV-Stelle Obwalden, Brünigstrasse 144, 6060 Sarnen, Telefon 041 666 27 50, Telefax 041 666 27 51\ninfo@akow.ch, www.akow.ch",
+      "recipientInfoBlock": "",
+      "companyName": "IV-Stelle Obwalden",
+      "departmentName": "",
+      "street": "Brünigstrasse 144",
+      "zip": "6060",
+      "city": "Sarnen",
+      "input": "exaddress#@#7601003002522#@##@##@##@##@#company#@#IV-Stelle Obwalden#@# xxxxxxxxxx #@##@#Postfach 1161#@#Brünigstrasse 144#@#6060#@#Sarnen#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002522"
+    },
+    "SG": {
+      "recipientBlockAddressRight": "SVA St.Gallen\nIV-Stelle\nPostfach\n9016 St.Gallen",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "Brauerstrasse 54\n9016 St.Gallen\n\nTel. 071 282 66 33\nFax 071 282 69 10\n\nwww.svasg.ch\ninfo@svasg.ch",
+      "companyName": "SVA St. Gallen",
+      "departmentName": "IV-Stelle",
+      "street": "Postfach",
+      "zip": "9016",
+      "city": "St. Gallen",
+      "input": "exaddress#@#7601003002638#@##@##@##@##@#company#@#SVA St.Gallen#@#IV-Stelle#@##@#Postfach#@##@#9016#@#St.Gallen#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002638"
+    },
+    "SH": {
+      "recipientBlockAddressRight": "SVA Schaffhausen\nIV-Stelle\nOberstadt 9\n8200 Schaffhausen",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "SVA Schaffhausen\nIV-Stelle\n\nOberstadt 9\n8200 Schaffhausen\n\nTelefon 052 632 61 11\nFax  052 632 61 99\ninfo@svash.ch\nwww.svash.ch",
+      "companyName": "SVA Schaffhausen",
+      "departmentName": "IV-Stelle",
+      "street": "Oberstadt 9",
+      "zip": "8200",
+      "city": "Schaffhausen",
+      "input": "exaddress#@#7601003002607#@##@##@##@##@#company#@#SVA Schaffhausen#@#IV-Stelle#@##@##@#Oberstadt 9#@#8200#@#Schaffhausen#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002607"
+    },
+    "SO": {
+      "recipientBlockAddressRight": "IV-Stelle Solothurn\nPostfach\n4501 Solothurn",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "IV-Stelle Solothurn, Postfach, 4501 Solothurn, Telefon 032 686 24 00, Telefax 032 686 25 41\nÖffnungszeiten: Montag bis Mittwoch, Freitag, 08.30 - 11.30 / 13.30 - 16.30, Donnerstag: 08:30 - 12:00 / 13:00 - 16:30",
+      "recipientInfoBlock": "",
+      "companyName": "IV-Stelle Solothurn",
+      "departmentName": "",
+      "street": "Postfach",
+      "zip": "4501",
+      "city": "Solothurn",
+      "input": "exaddress#@#7601003002577#@##@##@##@##@#company#@#IV-Stelle Solothurn#@##@##@#Postfach#@##@#4501#@#Solothurn#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002577"
+    },
+    "SZ": {
+      "recipientBlockAddressRight": "IV-Stelle Schwyz\nPostfach 53\n6431 Schwyz",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "IV-Stelle Schwyz, Rubiswilstrasse 8, Postfach 53, Rubiswilstrasse 8, 6431 Schwyz\nTelefon: 041 819 04 25, Telefax: 041 819 05 25",
+      "recipientInfoBlock": "",
+      "companyName": "IV-Stelle Solothurn",
+      "departmentName": "Postfach 53",
+      "street": "Rubiswilstrasse 8",
+      "zip": "6431",
+      "city": "Schwyz",
+      "input": "exaddress#@#7601003002515#@##@##@##@##@#company#@#IV-Stelle Schwyz#@##@##@#Postfach 53#@##@#6431#@#Schwyz#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002515"
+    },
+    "TG": {
+      "recipientBlockAddressRight": "Sozialversicherungszentrum Thurgau\nIV-Stelle\nPostfach\n8501 Frauenfeld",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "Amt für AHV und IV, St. Gallerstrasse 13, Postfach, 8501 Frauenfeld\nT 058 225 75 75, F 058 225 75 76, info@svztg.ch, www.iv-stelle.ch",
+      "recipientInfoBlock": "Amt für AHV und IV\nIV-Stelle\nPostfach\n8501 Frauenfeld\n\nTelefon 058 225 75 75\nTelefax 058 225 75 76\ninfo@svztg.ch\nwww.iv-stelle.ch",
+      "companyName": "Sozialversicherungszentrum Thurgau",
+      "departmentName": "IV-Stelle",
+      "street": "Postfach",
+      "zip": "8501",
+      "city": "Frauenfeld",
+      "input": "exaddress#@#7601003002669#@##@##@##@##@#company#@#Amt für AHV und IV#@#IV-Stelle#@##@#Postfach#@##@#8501#@#Frauenfeld#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002669"
+    },
+    "TI": {
+      "recipientBlockAddressRight": "Istituto delle assicurazioni sociali\nUfficio dell'assicurazione invalidità\nVia dei Gaggini 3\nCasella postale 2121\n6501 Bellinzona",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "Istituto delle assicurazioni sociali, Ufficio dell'assicurazione invalidità, Casella postale 2121, 6501 Bellinzona\nTelefono 091 821 94 11, Fax 091 821 94 99, ias@ias.ti.ch, www.iasticino.ch",
+      "recipientInfoBlock": "Istituto delle assicurazioni sociali\nUfficio dell'assicurazione invalidità\n\nCasella postale\n6501 Bellinzona\n\nTelefono 091 821 94 11\nFax 091 821 94 99\nias@ias.ti.ch\nwww.iasticino.ch",
+      "companyName": "Istituto delle assicurazioni sociali",
+      "departmentName": "Ufficio dell'assicurazione invalidità",
+      "street": "Via dei Gaggini 3",
+      "zip": "6501",
+      "city": "Bellinzona",
+      "input": "exaddress#@#7601003002744#@##@##@##@##@#company#@#Istituto delle assicurazioni sociali#@#Ufficio dell'assicurazione invalidità#@##@#Casella postale#@#Via dei Gaggini 3#@#6501#@#Bellinzona#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002744"
+    },
+    "UR": {
+      "recipientBlockAddressRight": "IV-Stelle Uri\nDätwylerstrasse 11\nPostfach 30\n6460 Altdorf",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "Ausgleichskasse des Kantons Uri, Dätwylerstrasse 11, 6460 Altdorf, Postfach 30, Telefon 041 874 50 20, Telefax 041 874 50 15\nIV-Stelle Uri, Dätwylerstrasse 11, 6460 Altdorf, Postfach 30, Telefon 041 874 50 20, Telefax 041-874 50 15\nE-Mail: info@ak-ur.ahv-iv.ch     Internet: www.ausgleichskasse.ch     www.iv-stelle.ch",
+      "recipientInfoBlock": "",
+      "companyName": "IV-Stelle Uri",
+      "departmentName": "Postfach 30",
+      "street": "Dätwylerstrasse 11",
+      "zip": "6460",
+      "city": "Altdorf",
+      "input": "exaddress#@#7601003002508#@##@##@##@##@#company#@#IV-Stelle Uri#@##@##@#Postfach 30#@#Dätwylerstrasse 11#@#6460#@#Altdorf#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002508"
+    },
+    "VD": {
+      "recipientBlockAddressRight": "Office de l'assurance-invalidité\npour le canton de Vaud\nAvenue du Géneral-Guisan 8\n1800 Vevey",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "Office de l'assurance-invalidité pour le canton de Vaud\nAvenue du Général-Guisan 8\n1800 Vevey\n\nTéléphone: 021 925 24 24\nFax: 021 925 24 25\ninfo@aivd.ch\nwww.aivd.ch",
+      "companyName": "Office de l'assurance-invalidité",
+      "departmentName": "pour le canton de Vaud",
+      "street": "Avenue du Géneral-Guisan 8",
+      "zip": "1800",
+      "city": "Vevey",
+      "input": "exaddress#@#7601003002676#@##@##@##@##@#company#@#Office de l'assurance-invalidité pour le canton de Vaud#@# #@##@##@#Avenue du Géneral-Guisan 8#@#1800#@#Vevey#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002676"
+    },
+    "VS": {
+      "recipientBlockAddressRight": "Office cantonal AI du Valais\nKantonale IV-Stelle Wallis\nSiège et direction\nSitz und Direktion\nAv. de la Gare 15\nCase postale\n1951 Sion",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "Agence de réadaptation, Av. de la Gare 45, 1920 Martigny, Tél: 027 324 96 11 - Fax: 027 324 96 10\nEingliederungszweigstelle, Gliserallee 13, 3902 Brig-Glis Tél: 027 324 96 11 - Fax : 027 924 47 12",
+      "recipientInfoBlock": "Office cantonal AI du Valais\nKantonale IV-Stelle Wallis\nSiège et direction\nSitz und Direktion\nAv. de la Gare 15\nCase postale\n1951 Sion\n\nTél. / Tel. 027 324 96 11\nFax 027 324 96 10",
+      "companyName": "Office cantonal AI du Valais",
+      "departmentName": "Case postale",
+      "street": "Av. de la Gare 15",
+      "zip": "1951",
+      "city": "Sion",
+      "input": "exaddress#@#7601003002683#@##@##@##@##@#company#@#Office cantonal AI du Valais#@#Siège et direction#@##@#Case postale#@#Av. de la Gare 15#@#1951#@#Sion#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002683"
+    },
+    "ZG": {
+      "recipientBlockAddressRight": "IV-Stelle Zug\nBaarerstrasse 11\nPostfach\n6304 Zug",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "IV-Stelle Zug\nBaarerstrasse 11\nPostfach\n6304 Zug\n\nTelefon 041 560 47 00\nFax  041 560 47 47\ninfo@akzug.ch\nwww.akzug.ch",
+      "companyName": "IV-Stelle Zug",
+      "departmentName": "Postfach",
+      "street": "Baarerstrasse 11",
+      "zip": "6304",
+      "city": "Zug",
+      "input": "exaddress#@#7601003002553#@##@##@##@##@#company#@#IV-Stelle Zug#@##@##@#Postfach 4032#@#Baarerstrasse 11#@#6304#@#Zug#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002553"
+    },
+    "ZH": {
+      "recipientBlockAddressRight": "SVA Zürich\nIV-Stelle\nPostfach\n8087 Zürich",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "Sozialversicherungsanstalt\ndes Kantons Zürich\n\nRöntgenstrasse 17\nPostfach\n8087 Zürich\n\nTelefon  044 448 50 00\nFax  044 448 55 55\ninfo@svazurich.ch\nwww.svazurich.ch",
+      "companyName": "SVA Zürich",
+      "departmentName": "IV-Stelle",
+      "street": "Postfach",
+      "zip": "8087",
+      "city": "Zürich",
+      "input": "exaddress#@#7601003002478#@##@##@##@##@#company#@#SVA Zürich#@#IV-Stelle#@##@#Postfach#@##@#8087#@#Zürich#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002478"
+    },
+    "LI": {
+      "recipientBlockAddressRight": "Liechtensteinische AHV-IV-FAK\nInvalidenversicherung\nGerberweg 2\n9490 Vaduz",
+      "recipientBlockAddressLeft": "",
+      "recipientBlockAddressFooter": "",
+      "recipientInfoBlock": "Liechtensteinische AHV-IV-FAK\n\nGewerbeweg 2\n9490 Vaduz\n\nTelefon  423 238 16 16\nFax  423 238 16 00\npostmaster@ahv.li\nwww.ahv.li",
+      "companyName": "Liechtensteinische AHV-IV-FAK",
+      "departmentName": "",
+      "street": "Gerberweg 2",
+      "zip": "9490",
+      "city": "Vaduz",
+      "input": "exaddress#@#7601003002737#@##@##@##@##@#company#@#Liechtensteinische AHV-IV-FAK#@##@##@##@#Gerberweg 2#@#9490#@#Vaduz#@##@##@##@##@##@##@##@##@##@##@#",
+      "ean": "7601003002737"
+    }
+  }
+}

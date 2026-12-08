@@ -1,0 +1,1293 @@
+{
+  "_generated_from": "medforms.20.20.90.230.10.5010_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.20.20.90.230.10.5010_fr",
+  "_title": "Admission pour Accouchement",
+  "_category": "Hôpital, Clinique, Institut / Gynécologie / VD / Hirslanden Clinique CecilCecil",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "admissionType",
+      "label": "admissionType",
+      "question": "Quel est le motif de l'admission : accouchement ou transfert de moins de 24 heures ? Répondre par « Accouchement » ou « Transfert < 24 ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/admissionType",
+      "acroform_name": "topmostSubform[0].page1[0].admissionType[0]",
+      "type": "choice",
+      "options": [
+        "Accouchement",
+        "Transfert < 24"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.2",
+      "name": "treatmentType",
+      "label": "treatmentType",
+      "question": "Le séjour est-il ambulatoire ou stationnaire ? Répondre par « ambulatoire » ou « stationnaire ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/treatmentType",
+      "acroform_name": "topmostSubform[0].page1[0].treatmentType[0]",
+      "type": "choice",
+      "options": [
+        "ambulatoire",
+        "stationnaire"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.3",
+      "name": "insuranceClass",
+      "label": "insuranceClass",
+      "question": "Dans quelle classe d'assurance la patiente est-elle hospitalisée (division commune, semi-privée ou privée) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceClass",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceClass[0]",
+      "type": "choice",
+      "options": [
+        "Privé",
+        "Semi-prive",
+        "Assurance de base",
+        "Division commune Suisse entier"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.4",
+      "name": "oneBedRoomCheckbox",
+      "label": "oneBedRoomCheckbox",
+      "question": "La patiente est-elle hospitalisée en chambre individuelle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/oneBedRoomCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].oneBedRoomCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.5",
+      "name": "twoBedRoomCheckbox",
+      "label": "twoBedRoomCheckbox",
+      "question": "La patiente est-elle hospitalisée en chambre à deux lits ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/twoBedRoomCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].twoBedRoomCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.6",
+      "name": "selfPayerCheckbox",
+      "label": "selfPayerCheckbox",
+      "question": "La patiente est-elle payeur direct (paiement du séjour sans passer par un assureur) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/selfPayerCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].selfPayerCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.7",
+      "name": "classChangeFromToCheckbox",
+      "label": "classChangeFromToCheckbox",
+      "question": "Un changement de classe d'hospitalisation est-il prévu pour la patiente ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/classChangeFromToCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].classChangeFromToCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.8",
+      "name": "caseTypeClassChangeFromText",
+      "label": "caseTypeClassChangeFromText",
+      "question": "De quelle classe d'hospitalisation la patiente change-t-elle (classe de départ) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/caseTypeClassChangeFromText",
+      "acroform_name": "topmostSubform[0].page1[0].caseTypeClassChangeFromText[0]"
+    },
+    {
+      "id": "1.9",
+      "name": "caseTypeClassChangeToText",
+      "label": "caseTypeClassChangeToText",
+      "question": "Vers quelle classe d'hospitalisation la patiente change-t-elle (classe d'arrivée) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/caseTypeClassChangeToText",
+      "acroform_name": "topmostSubform[0].page1[0].caseTypeClassChangeToText[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "multiBedRoomCheckbox",
+      "label": "multiBedRoomCheckbox",
+      "question": "La patiente est-elle hospitalisée en chambre à plusieurs lits (assurance de base) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/multiBedRoomCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].multiBedRoomCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.11",
+      "name": "comfortAdditionCheckbox",
+      "label": "comfortAdditionCheckbox",
+      "question": "La patiente a-t-elle un supplément confort ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/comfortAdditionCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].comfortAdditionCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.12",
+      "name": "dataAboutBirthAgeText",
+      "label": "dataAboutBirthAgeText",
+      "question": "Quel est l'âge de la patiente ? Répondre par le nombre seul (années).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirthAgeText",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirthAgeText[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "dataAboutBirthParaText",
+      "label": "dataAboutBirthParaText",
+      "question": "Quelle est la parité de la patiente (nombre d'accouchements antérieurs, « Pare ») ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirthParaText",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirthParaText[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "dataAboutBirthGravidaText",
+      "label": "dataAboutBirthGravidaText",
+      "question": "Quelle est la gestité de la patiente (nombre de grossesses, « Geste ») ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirthGravidaText",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirthGravidaText[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "dataAboutBirthEtText",
+      "label": "dataAboutBirthEtText",
+      "question": "Quel est le terme prévu de l'accouchement ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirthEtText",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirthEtText[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "dataAboutBirthLpText",
+      "label": "dataAboutBirthLpText",
+      "question": "Quelle est la date des dernières règles de la patiente ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirthLpText",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirthLpText[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "dataAboutBirthCorrectedDateText",
+      "label": "dataAboutBirthCorrectedDateText",
+      "question": "Quelle est la date du terme corrigée d'après l'échographie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirthCorrectedDateText",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirthCorrectedDateText[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.18",
+      "name": "ICD01",
+      "label": "ICD01",
+      "question": "Quel est le code diagnostic CIM-10 (ICD10) de l'accouchement ou de la grossesse pathologique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ICD01",
+      "acroform_name": "topmostSubform[0].page1[0].ICD01[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "CHOP01",
+      "label": "CHOP01",
+      "question": "Quel est le 1er code CHOP de l'intervention prévue pour l'accouchement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/CHOP01",
+      "acroform_name": "topmostSubform[0].page1[0].CHOP01[0]"
+    },
+    {
+      "id": "1.20",
+      "name": "CHOP02",
+      "label": "CHOP02",
+      "question": "Quel est le 2e code CHOP de l'intervention prévue pour l'accouchement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/CHOP02",
+      "acroform_name": "topmostSubform[0].page1[0].CHOP02[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "dataAboutBirth73_5Checkbox",
+      "label": "dataAboutBirth73_5Checkbox",
+      "question": "Une assistance manuelle lors de l'accouchement (code 73.5) est-elle prévue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirth73_5Checkbox",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirth73_5Checkbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.22",
+      "name": "dataAboutBirth74_0XCheckbox",
+      "label": "dataAboutBirth74_0XCheckbox",
+      "question": "Une césarienne classique (code 74.0X) est-elle prévue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirth74_0XCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirth74_0XCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.23",
+      "name": "entryDate",
+      "label": "entryDate",
+      "question": "Quelle est la date d'admission de la patiente ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryDate",
+      "acroform_name": "topmostSubform[0].page1[0].entryDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.24",
+      "name": "entryTime",
+      "label": "entryTime",
+      "question": "À quelle heure la patiente est-elle admise ? Format HH:MM.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryTime",
+      "acroform_name": "topmostSubform[0].page1[0].entryTime[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "dataAboutBirthEntryPreviousDayCheckbox",
+      "label": "dataAboutBirthEntryPreviousDayCheckbox",
+      "question": "La patiente est-elle admise la veille de l'opération ou de l'accouchement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirthEntryPreviousDayCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirthEntryPreviousDayCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.26",
+      "name": "lengthOfStay",
+      "label": "lengthOfStay",
+      "question": "Quelle est la durée prévue du séjour en jours ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lengthOfStay",
+      "acroform_name": "topmostSubform[0].page1[0].lengthOfStay[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "opDate",
+      "label": "opDate",
+      "question": "Quelle est la date de l'opération (césarienne) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/opDate",
+      "acroform_name": "topmostSubform[0].page1[0].opDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.28",
+      "name": "opTime",
+      "label": "opTime",
+      "question": "À quelle heure l'opération est-elle prévue ? Format HH:MM.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/opTime",
+      "acroform_name": "topmostSubform[0].page1[0].opTime[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "opDuration",
+      "label": "opDuration",
+      "question": "Quelle est la durée de l'opération, de l'incision à la suture ? Répondre par le nombre seul (minutes).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/opDuration",
+      "acroform_name": "topmostSubform[0].page1[0].opDuration[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "dataAboutBirthSurgeonText",
+      "label": "dataAboutBirthSurgeonText",
+      "question": "Quel est le nom de l'obstétricien responsable de l'accouchement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirthSurgeonText",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirthSurgeonText[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "dataAboutBirthAssistantText",
+      "label": "dataAboutBirthAssistantText",
+      "question": "Quel est le nom de l'assistant(e) lors de l'accouchement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirthAssistantText",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirthAssistantText[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "dataAboutBirthAnestheticsConsultationChoice",
+      "label": "dataAboutBirthAnestheticsConsultationChoice",
+      "question": "Une consultation d'anesthésie est-elle prévue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dataAboutBirthAnestheticsConsultationChoice",
+      "acroform_name": "topmostSubform[0].page1[0].dataAboutBirthAnestheticsConsultationChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.33",
+      "name": "anestheticsRelevantRisksNoneCheckbox",
+      "label": "anestheticsRelevantRisksNoneCheckbox",
+      "question": "La patiente présente-t-elle aucun facteur de risque pertinent pour l'anesthésie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anestheticsRelevantRisksNoneCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].anestheticsRelevantRisksNoneCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.34",
+      "name": "anestheticsRelevantRisksBleedingCheckbox",
+      "label": "anestheticsRelevantRisksBleedingCheckbox",
+      "question": "La patiente présente-t-elle un risque d'hémorragie pertinent pour l'anesthésie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anestheticsRelevantRisksBleedingCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].anestheticsRelevantRisksBleedingCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.35",
+      "name": "anestheticsRelevantRisksInternalDiagnosisCheckbox",
+      "label": "anestheticsRelevantRisksInternalDiagnosisCheckbox",
+      "question": "La patiente a-t-elle des diagnostics de médecine interne pertinents pour l'anesthésie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anestheticsRelevantRisksInternalDiagnosisCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].anestheticsRelevantRisksInternalDiagnosisCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.36",
+      "name": "anestheticsRelevantRisksJehovasWitnessCheckbox",
+      "label": "anestheticsRelevantRisksJehovasWitnessCheckbox",
+      "question": "La patiente est-elle témoin de Jéhovah ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anestheticsRelevantRisksJehovasWitnessCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].anestheticsRelevantRisksJehovasWitnessCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.37",
+      "name": "anestheticsRelevantRisksCoagulationDisorderCheckbox",
+      "label": "anestheticsRelevantRisksCoagulationDisorderCheckbox",
+      "question": "La patiente a-t-elle des troubles de la coagulation ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anestheticsRelevantRisksCoagulationDisorderCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].anestheticsRelevantRisksCoagulationDisorderCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.38",
+      "name": "anestheticsRelevantRisksNeurologicalAnomaliesCheckbox",
+      "label": "anestheticsRelevantRisksNeurologicalAnomaliesCheckbox",
+      "question": "La patiente présente-t-elle des particularités neurologiques pertinentes pour l'anesthésie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anestheticsRelevantRisksNeurologicalAnomaliesCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].anestheticsRelevantRisksNeurologicalAnomaliesCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.39",
+      "name": "anestheticsRelevantRisksOtherCheckbox",
+      "label": "anestheticsRelevantRisksOtherCheckbox",
+      "question": "La patiente présente-t-elle d'autres facteurs de risque pertinents pour l'anesthésie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anestheticsRelevantRisksOtherCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].anestheticsRelevantRisksOtherCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.40",
+      "name": "anestheticsRelevantRisksOtherText",
+      "label": "anestheticsRelevantRisksOtherText",
+      "question": "Quels autres facteurs de risque pertinents pour l'anesthésie la patiente présente-t-elle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/anestheticsRelevantRisksOtherText",
+      "acroform_name": "topmostSubform[0].page1[0].anestheticsRelevantRisksOtherText[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "codeRelevantSideDiagnosis24_4Checkbox",
+      "label": "codeRelevantSideDiagnosis24_4Checkbox",
+      "question": "La patiente a-t-elle un diabète sucré survenant au cours de la grossesse (O 24.4) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/codeRelevantSideDiagnosis24_4Checkbox",
+      "acroform_name": "topmostSubform[0].page1[0].codeRelevantSideDiagnosis24_4Checkbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.42",
+      "name": "codeRelevantSideDiagnosis24_0Checkbox",
+      "label": "codeRelevantSideDiagnosis24_0Checkbox",
+      "question": "La patiente a-t-elle un diabète sucré préexistant de type 1 ou 2 (O 24.0 / O 24.1) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/codeRelevantSideDiagnosis24_0Checkbox",
+      "acroform_name": "topmostSubform[0].page1[0].codeRelevantSideDiagnosis24_0Checkbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.43",
+      "name": "codeRelevantSideDiagnosis13Checkbox",
+      "label": "codeRelevantSideDiagnosis13Checkbox",
+      "question": "La patiente a-t-elle une hypertension gestationnelle (O 13) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/codeRelevantSideDiagnosis13Checkbox",
+      "acroform_name": "topmostSubform[0].page1[0].codeRelevantSideDiagnosis13Checkbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.44",
+      "name": "codeRelevantSideDiagnosis10Checkbox",
+      "label": "codeRelevantSideDiagnosis10Checkbox",
+      "question": "La patiente a-t-elle une hypertension préexistante (O 10) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/codeRelevantSideDiagnosis10Checkbox",
+      "acroform_name": "topmostSubform[0].page1[0].codeRelevantSideDiagnosis10Checkbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.45",
+      "name": "codeRelevantSideDiagnosis41Checkbox",
+      "label": "codeRelevantSideDiagnosis41Checkbox",
+      "question": "La patiente a-t-elle un oligoamnios (O 41.0) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/codeRelevantSideDiagnosis41Checkbox",
+      "acroform_name": "topmostSubform[0].page1[0].codeRelevantSideDiagnosis41Checkbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.46",
+      "name": "labFindingsChoice",
+      "label": "labFindingsChoice",
+      "question": "Des résultats de laboratoire sont-ils disponibles pour la patiente avant l'accouchement ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/labFindingsChoice",
+      "acroform_name": "topmostSubform[0].page1[0].labFindingsChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.47",
+      "name": "bloodgroupText",
+      "label": "bloodgroupText",
+      "question": "Quel est le groupe sanguin et le facteur Rhésus de la patiente ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bloodgroupText",
+      "acroform_name": "topmostSubform[0].page1[0].bloodgroupText[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "allergiesTextMain",
+      "label": "allergiesTextMain",
+      "question": "Quelles allergies la patiente présente-t-elle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/allergiesTextMain",
+      "acroform_name": "topmostSubform[0].page1[0].allergiesTextMain[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "rhesusProphylaxisChoice",
+      "label": "rhesusProphylaxisChoice",
+      "question": "La patiente a-t-elle reçu une prophylaxie rhésus ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rhesusProphylaxisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].rhesusProphylaxisChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.50",
+      "name": "dateLatestRhesusProphylaxisText",
+      "label": "dateLatestRhesusProphylaxisText",
+      "question": "À quelle date la dernière prophylaxie rhésus a-t-elle été faite ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dateLatestRhesusProphylaxisText",
+      "acroform_name": "topmostSubform[0].page1[0].dateLatestRhesusProphylaxisText[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.51",
+      "name": "rubeolenImmunityChoice",
+      "label": "rubeolenImmunityChoice",
+      "question": "L'immunité de la patiente contre la rubéole est-elle connue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rubeolenImmunityChoice",
+      "acroform_name": "topmostSubform[0].page1[0].rubeolenImmunityChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.52",
+      "name": "luesSearchReactionChoice",
+      "label": "luesSearchReactionChoice",
+      "question": "Quel est le résultat du sérodiagnostic de la syphilis de la patiente ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/luesSearchReactionChoice",
+      "acroform_name": "topmostSubform[0].page1[0].luesSearchReactionChoice[0]",
+      "type": "choice",
+      "options": [
+        "positif",
+        "negatif"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.53",
+      "name": "hepatitisChoice",
+      "label": "hepatitisChoice",
+      "question": "Quel est le résultat de la recherche de l'antigène HBs (hépatite B) de la patiente ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hepatitisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].hepatitisChoice[0]",
+      "type": "choice",
+      "options": [
+        "HBsAg neg.",
+        "HBsAg pos."
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.54",
+      "name": "streptoBChoice",
+      "label": "streptoBChoice",
+      "question": "Quel est le résultat du dépistage du streptocoque B de la patiente ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/streptoBChoice",
+      "acroform_name": "topmostSubform[0].page1[0].streptoBChoice[0]",
+      "type": "choice",
+      "options": [
+        "positif",
+        "negatif"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.55",
+      "name": "earlierStillbirthsCheckbox",
+      "label": "earlierStillbirthsCheckbox",
+      "question": "La patiente a-t-elle déjà eu des enfants mort-nés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/earlierStillbirthsCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].earlierStillbirthsCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.56",
+      "name": "earlierStillbirthsText",
+      "label": "earlierStillbirthsText",
+      "question": "Combien d'enfants mort-nés la patiente a-t-elle déjà eus ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/earlierStillbirthsText",
+      "acroform_name": "topmostSubform[0].page1[0].earlierStillbirthsText[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "earlierIrCheckbox",
+      "label": "earlierIrCheckbox",
+      "question": "La patiente a-t-elle déjà eu des interruptions de grossesse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/earlierIrCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].earlierIrCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.58",
+      "name": "earlierIrText",
+      "label": "earlierIrText",
+      "question": "Combien d'interruptions de grossesse la patiente a-t-elle déjà eues ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/earlierIrText",
+      "acroform_name": "topmostSubform[0].page1[0].earlierIrText[0]"
+    },
+    {
+      "id": "1.59",
+      "name": "hivStatus",
+      "label": "hivStatus",
+      "question": "Quel est le résultat du test VIH de la patiente ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hivStatus",
+      "acroform_name": "topmostSubform[0].page1[0].hivStatus[0]",
+      "type": "choice",
+      "options": [
+        "positif",
+        "negatif"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.60",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.61",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.62",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.63",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F",
+        "Inconnu"
+      ]
+    },
+    {
+      "id": "1.64",
+      "name": "parentName",
+      "label": "parentName",
+      "question": "Quels sont le nom et le prénom des parents de la patiente (uniquement si elle est mineure) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/parentName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].parentName[0]"
+    },
+    {
+      "id": "1.65",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.66",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[1]"
+    },
+    {
+      "id": "1.67",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone[2]",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[2]"
+    },
+    {
+      "id": "1.68",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.69",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.70",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.71",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.72",
+      "name": "countrycode",
+      "label": "countrycode",
+      "question": "Dans quel pays la patiente est-elle domiciliée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/countrycode",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].countrycode[0]"
+    },
+    {
+      "id": "1.73",
+      "name": "nationality",
+      "label": "nationality",
+      "question": "Quelle est la nationalité du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/nationality",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].nationality[0]"
+    },
+    {
+      "id": "1.74",
+      "name": "ssn",
+      "label": "ssn",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/ssn",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "1.75",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.76",
+      "name": "entryFromNursingHomeCheckbox",
+      "label": "entryFromNursingHomeCheckbox",
+      "question": "La patiente est-elle admise depuis une maison de soins ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromNursingHomeCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromNursingHomeCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.77",
+      "name": "entryFromRestHomeCheckbox",
+      "label": "entryFromRestHomeCheckbox",
+      "question": "La patiente est-elle admise depuis une maison de retraite ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromRestHomeCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromRestHomeCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.78",
+      "name": "entryFromPsychiatryCheckbox",
+      "label": "entryFromPsychiatryCheckbox",
+      "question": "La patiente est-elle admise depuis une clinique psychiatrique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromPsychiatryCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromPsychiatryCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.79",
+      "name": "entryFromOtherHospitalCheckbox",
+      "label": "entryFromOtherHospitalCheckbox",
+      "question": "La patiente est-elle admise depuis un autre hôpital ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/entryFromOtherHospitalCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].entryFromOtherHospitalCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.80",
+      "name": "additionalInsuranceVvgText",
+      "label": "additionalInsuranceVvgText",
+      "question": "Quel est le nom de l'assurance complémentaire (LCA) de la patiente ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/additionalInsuranceVvgText",
+      "acroform_name": "topmostSubform[0].page1[0].additionalInsuranceVvgText[0]"
+    },
+    {
+      "id": "1.81",
+      "name": "vvgInsuredID",
+      "label": "vvgInsuredID",
+      "question": "Quel est le numéro d'assuré(e) de la patiente auprès de son assurance complémentaire (LCA) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/vvgInsuredID",
+      "acroform_name": "topmostSubform[0].page1[0].vvgInsuredID[0]"
+    },
+    {
+      "id": "1.82",
+      "name": "risksPregnancyText",
+      "label": "risksPregnancyText",
+      "question": "Quels sont les facteurs de risque, particularités liées à la grossesse et antécédents obstétricaux de la patiente ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/risksPregnancyText",
+      "acroform_name": "topmostSubform[0].page1[0].risksPregnancyText[0]"
+    },
+    {
+      "id": "1.83",
+      "name": "gynocologicalIllnessesText",
+      "label": "gynocologicalIllnessesText",
+      "question": "Quelles maladies gynécologiques la patiente a-t-elle ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/gynocologicalIllnessesText",
+      "acroform_name": "topmostSubform[0].page1[0].gynocologicalIllnessesText[0]"
+    },
+    {
+      "id": "1.84",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Hirslanden Clinique Cecil"
+    },
+    {
+      "id": "1.85",
+      "name": "departmentName",
+      "label": "departmentName",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.86",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "preset": "Avenue Ruchonnet 53"
+    },
+    {
+      "id": "1.87",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1003"
+    },
+    {
+      "id": "1.88",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Lausanne"
+    },
+    {
+      "id": "1.89",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "clinique-cecil@hirslanden.ch"
+    },
+    {
+      "id": "1.90",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601002087230"
+    },
+    {
+      "id": "1.91",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601002087230#@##@##@##@##@#company#@#Hirslanden Clinique Cecil#@##@##@##@#Avenue Ruchonnet 53#@#1003#@#Lausanne#@##@##@##@##@##@##@##@#clinique-cecil@hirslanden.ch#@##@#"
+    },
+    {
+      "id": "1.92",
+      "name": "correspondanceLanguageChoice",
+      "label": "correspondanceLanguageChoice",
+      "question": "Dans quelle langue la correspondance avec la patiente doit-elle se faire (allemand D, français F, italien I ou anglais E) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/correspondanceLanguageChoice",
+      "acroform_name": "topmostSubform[0].page1[0].correspondanceLanguageChoice[0]",
+      "type": "choice",
+      "options": [
+        "D",
+        "F",
+        "I",
+        "E"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.93",
+      "name": "condensedName",
+      "label": "condensedName",
+      "question": "Quel est le nom complet de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.94",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète de l'assureur (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedAddress[0]"
+    },
+    {
+      "id": "1.95",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.96",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.97",
+      "name": "insuredID",
+      "label": "insuredID",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.98",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "KVG",
+        "VVG",
+        "UVG",
+        "IVG",
+        "MVG",
+        "ORG"
+      ],
+      "preset": "KVG"
+    },
+    {
+      "id": "1.99",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.100",
+      "name": "cardID",
+      "label": "cardID",
+      "question": "Quel est le numéro de la carte d'assuré du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cardS1Struct/cardID",
+      "acroform_name": "topmostSubform[0].page1[0].cardS1Struct[0].cardID[0]"
+    },
+    {
+      "id": "1.101",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque concernant la carte d'assuré ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/cardS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].cardS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.102",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.103",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.104",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.105",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.106",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.107",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.108",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    }
+  ]
+}

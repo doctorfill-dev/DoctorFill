@@ -1,7 +1,7 @@
 """
 Chaque champ de chaque formulaire du catalogue atteint le PDF, dans les deux couches.
 
-Pour les 21 formulaires : on simule une réponse du modèle pour tous les champs
+Pour les 99 formulaires : on simule une réponse du modèle pour tous les champs
 extraits — sous une forme réaliste, à normaliser (date ISO, « Oui », « 50 % »,
 libellé d'option) — puis on remplit un PDF hybride de même structure avec le
 code de production. Un champ que le template décrit mais que le remplissage ne

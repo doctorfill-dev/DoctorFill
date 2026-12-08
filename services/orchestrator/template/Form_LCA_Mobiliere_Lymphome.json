@@ -1,0 +1,926 @@
+{
+  "_generated_from": "medforms.40.50.20.5130_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5130_fr",
+  "_title": "Questionnaire Lymphome Hodgkinien/Lymphome Non-Hodgkinien",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.20",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.21",
+      "name": "diagnosisDate",
+      "label": "diagnosisDate",
+      "question": "À quelle date le lymphome du patient a-t-il été diagnostiqué ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.22",
+      "name": "skinLymphomaOtherWhich",
+      "label": "skinLymphomaOtherWhich",
+      "question": "Si le patient a un autre lymphome cutané (autre que le mycosis fongoïde stade 1A), lequel ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/skinLymphomaOtherWhich",
+      "acroform_name": "topmostSubform[0].page1[0].skinLymphomaOtherWhich[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "diagnosisReason",
+      "label": "diagnosisReason",
+      "question": "Quelle est la cause du lymphome du patient, si elle est connue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisReason",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisReason[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "hodgkinStateChoice",
+      "label": "hodgkinStateChoice",
+      "question": "Si le patient a une maladie de Hodgkin, quel est son stade (IA, IB, IIA, IIB, IIIA, IIIB ou IV) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hodgkinStateChoice",
+      "acroform_name": "topmostSubform[0].page1[0].hodgkinStateChoice[0]",
+      "type": "choice",
+      "options": [
+        "Stade IA",
+        "Stade IB",
+        "Stade IIA",
+        "Stade IIB",
+        "Stade IIIA",
+        "Stade IIIB",
+        "Stade IV"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "1.25",
+      "name": "nonhodgkinLowMalignancyChoice",
+      "label": "nonhodgkinLowMalignancyChoice",
+      "question": "Le patient a-t-il un lymphome non hodgkinien de bas grade / indolent (lymphome du MALT, maltome, lymphome extraganglionnaire de la zone marginale à cellules B, autre lymphome de bas grade) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nonhodgkinLowMalignancyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].nonhodgkinLowMalignancyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.26",
+      "name": "nonhodgkinLowMalignancyStateChoice",
+      "label": "nonhodgkinLowMalignancyStateChoice",
+      "question": "Quel est le stade (I, II, III ou IV) du lymphome non hodgkinien de bas grade / indolent du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nonhodgkinLowMalignancyStateChoice",
+      "acroform_name": "topmostSubform[0].page1[0].nonhodgkinLowMalignancyStateChoice[0]",
+      "type": "choice",
+      "options": [
+        "Stade I",
+        "Stade II",
+        "Stade III",
+        "Stade IV",
+        "Autres lymphomes de bas grade"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "1.27",
+      "name": "nonhodgkinHighMalignancyChoice",
+      "label": "nonhodgkinHighMalignancyChoice",
+      "question": "Le patient a-t-il un lymphome non hodgkinien de haut grade / agressif (lymphome diffus à grandes cellules B, Burkitt, lymphoblastique, à cellules du manteau, etc.) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nonhodgkinHighMalignancyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].nonhodgkinHighMalignancyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.28",
+      "name": "nonhodgkinHighMalignancyStateChoice",
+      "label": "nonhodgkinHighMalignancyStateChoice",
+      "question": "Quel est le stade (I, II, III ou IV) du lymphome non hodgkinien de haut grade / agressif du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/nonhodgkinHighMalignancyStateChoice",
+      "acroform_name": "topmostSubform[0].page1[0].nonhodgkinHighMalignancyStateChoice[0]",
+      "type": "choice",
+      "options": [
+        "Stade I",
+        "Stade II",
+        "Stade III",
+        "Stade IV"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.29",
+      "name": "skinLymphomaFungoidesChoice",
+      "label": "skinLymphomaFungoidesChoice",
+      "question": "Le patient a-t-il un lymphome cutané de type mycosis fongoïde stade 1A (moins de 10 % de peau touchée) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/skinLymphomaFungoidesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].skinLymphomaFungoidesChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.30",
+      "name": "skinLymphomaOtherChoice",
+      "label": "skinLymphomaOtherChoice",
+      "question": "Le patient a-t-il un autre lymphome cutané (autre que le mycosis fongoïde stade 1A) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/skinLymphomaOtherChoice",
+      "acroform_name": "topmostSubform[0].page1[0].skinLymphomaOtherChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.31",
+      "name": "skinLymphomaPseudoChoice",
+      "label": "skinLymphomaPseudoChoice",
+      "question": "Le patient a-t-il un pseudolymphome (cutané ou hyperplasie lymphoïde gastrique) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/skinLymphomaPseudoChoice",
+      "acroform_name": "topmostSubform[0].page1[0].skinLymphomaPseudoChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.32",
+      "name": "skinLymphomaPseudoPrimaryChoice",
+      "label": "skinLymphomaPseudoPrimaryChoice",
+      "question": "Le patient a-t-il un lymphome primitif du système nerveux central ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/skinLymphomaPseudoPrimaryChoice",
+      "acroform_name": "topmostSubform[0].page1[0].skinLymphomaPseudoPrimaryChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.33",
+      "name": "skinLymphomaFungoidesDate",
+      "label": "skinLymphomaFungoidesDate",
+      "question": "Depuis quelle date le patient est-il en rémission stable de son lymphome ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/skinLymphomaFungoidesDate",
+      "acroform_name": "topmostSubform[0].page1[0].skinLymphomaFungoidesDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.34",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient ? Répondre par le nombre seul, en cm.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la pression artérielle systolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la pression artérielle diastolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.39",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la pression artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.40",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient fume-t-il actuellement (tabagisme) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.41",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Répondre par le type de tabac, ou laisser vide s'il ne fume pas.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour (nombre de cigarettes ou autre par jour) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il une cigarette électronique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.44",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur (a-t-il arrêté de fumer) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "Non",
+        "Oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.45",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Y a-t-il d'autres remarques ou commentaires du médecin sur l'état de santé du patient à communiquer au service médical de l'assureur ? Répondre par le texte libre.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherRemarks",
+      "acroform_name": "topmostSubform[0].page2[0].otherRemarks[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "2.4",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.10",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page2[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page2[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "monitoringLastControlDate",
+      "label": "monitoringLastControlDate",
+      "question": "À quelle date a eu lieu le dernier contrôle de surveillance du lymphome du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/monitoringLastControlDate",
+      "acroform_name": "topmostSubform[0].page2[0].monitoringLastControlDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.14",
+      "name": "monitoringOtherWhich",
+      "label": "monitoringOtherWhich",
+      "question": "Quels autres examens de surveillance (autres que radiologie, scanner/IRM, endoscopie, marqueurs tumoraux, analyses sanguines) ont été faits pour le lymphome du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/monitoringOtherWhich",
+      "acroform_name": "topmostSubform[0].page2[0].monitoringOtherWhich[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "treatmentSurgicalDate",
+      "label": "treatmentSurgicalDate",
+      "question": "À quelle date le traitement chirurgical du lymphome a-t-il eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentSurgicalDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentSurgicalDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.16",
+      "name": "treatmentSurgicalChoice",
+      "label": "treatmentSurgicalChoice",
+      "question": "Le patient a-t-il eu un traitement chirurgical du lymphome ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentSurgicalChoice",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentSurgicalChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.17",
+      "name": "treatmentSurgicalWhich",
+      "label": "treatmentSurgicalWhich",
+      "question": "Quel traitement chirurgical le patient a-t-il eu pour son lymphome ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentSurgicalWhich",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentSurgicalWhich[0]"
+    },
+    {
+      "id": "2.18",
+      "name": "monitoringXrayChoice",
+      "label": "monitoringXrayChoice",
+      "question": "Un examen radiologique fait-il partie de la surveillance du lymphome du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/monitoringXrayChoice",
+      "acroform_name": "topmostSubform[0].page2[0].monitoringXrayChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.19",
+      "name": "monitoringScanChoice",
+      "label": "monitoringScanChoice",
+      "question": "Un scanner ou une IRM fait-il partie de la surveillance du lymphome du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/monitoringScanChoice",
+      "acroform_name": "topmostSubform[0].page2[0].monitoringScanChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.20",
+      "name": "monitoringEndoscopyChoice",
+      "label": "monitoringEndoscopyChoice",
+      "question": "Une endoscopie fait-elle partie de la surveillance du lymphome du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/monitoringEndoscopyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].monitoringEndoscopyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.21",
+      "name": "monitoringTumorMarkerChoice",
+      "label": "monitoringTumorMarkerChoice",
+      "question": "Des marqueurs tumoraux font-ils partie de la surveillance du lymphome du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/monitoringTumorMarkerChoice",
+      "acroform_name": "topmostSubform[0].page2[0].monitoringTumorMarkerChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.22",
+      "name": "monitoringBloodTestChoice",
+      "label": "monitoringBloodTestChoice",
+      "question": "Des analyses sanguines font-elles partie de la surveillance du lymphome du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/monitoringBloodTestChoice",
+      "acroform_name": "topmostSubform[0].page2[0].monitoringBloodTestChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.23",
+      "name": "monitoringOtherChoice",
+      "label": "monitoringOtherChoice",
+      "question": "D'autres examens font-ils partie de la surveillance du lymphome du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/monitoringOtherChoice",
+      "acroform_name": "topmostSubform[0].page2[0].monitoringOtherChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.24",
+      "name": "treatmentRadiotherapyEndDate",
+      "label": "treatmentRadiotherapyEndDate",
+      "question": "À quelle date la radiothérapie du patient s'est-elle terminée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentRadiotherapyEndDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentRadiotherapyEndDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.25",
+      "name": "treatmentRadiotherapyChoice",
+      "label": "treatmentRadiotherapyChoice",
+      "question": "Le patient a-t-il eu une radiothérapie pour son lymphome ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentRadiotherapyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentRadiotherapyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.26",
+      "name": "treatmentRadiotherapyStartDate",
+      "label": "treatmentRadiotherapyStartDate",
+      "question": "À quelle date la radiothérapie du patient a-t-elle commencé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentRadiotherapyStartDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentRadiotherapyStartDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.27",
+      "name": "treatmentChemotherapyEndDate",
+      "label": "treatmentChemotherapyEndDate",
+      "question": "À quelle date la chimiothérapie du patient s'est-elle terminée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentChemotherapyEndDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentChemotherapyEndDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.28",
+      "name": "treatmentChemotherapyChoice",
+      "label": "treatmentChemotherapyChoice",
+      "question": "Le patient a-t-il eu une chimiothérapie pour son lymphome ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentChemotherapyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentChemotherapyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.29",
+      "name": "treatmentChemotherapyStartDate",
+      "label": "treatmentChemotherapyStartDate",
+      "question": "À quelle date la chimiothérapie du patient a-t-elle commencé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentChemotherapyStartDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentChemotherapyStartDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.30",
+      "name": "treatmentBoneMarrowChoice",
+      "label": "treatmentBoneMarrowChoice",
+      "question": "Le patient a-t-il eu une transplantation de moelle ou une injection de cellules souches sanguines ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentBoneMarrowChoice",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentBoneMarrowChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.31",
+      "name": "treatmentBoneMarrowDate",
+      "label": "treatmentBoneMarrowDate",
+      "question": "À quelle date la transplantation de moelle ou l'injection de cellules souches sanguines a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentBoneMarrowDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentBoneMarrowDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.32",
+      "name": "treatmentEndDate",
+      "label": "treatmentEndDate",
+      "question": "À quelle date le traitement s'est-il terminé ou doit-il se terminer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentEndDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentEndDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.33",
+      "name": "treatmentLastConsultationDate",
+      "label": "treatmentLastConsultationDate",
+      "question": "À quelle date a eu lieu la dernière consultation du patient pour son lymphome ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentLastConsultationDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentLastConsultationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.34",
+      "name": "monitoringResults",
+      "label": "monitoringResults",
+      "question": "Quels sont les résultats des bilans de surveillance du lymphome du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/monitoringResults",
+      "acroform_name": "topmostSubform[0].page2[0].monitoringResults[0]"
+    }
+  ]
+}

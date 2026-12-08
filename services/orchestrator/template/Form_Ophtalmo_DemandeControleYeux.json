@@ -1,0 +1,687 @@
+{
+  "_generated_from": "medforms.30.10.30.5010_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.30.10.30.5010_fr",
+  "_title": "Demande de contrôle des yeux",
+  "_category": "CH / SSO ; Hôpital, Clinique, Institut / Ophtalmologie ; Médecin, HMO / Ophtalmologie",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du destinataire du formulaire (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.2",
+      "name": "email",
+      "label": "E-mail",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.3",
+      "name": "ean",
+      "label": "GLN",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "zsr",
+      "label": "RCC",
+      "question": "Quel est le numéro RCC (ZSR) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "lastName",
+      "label": "Nom",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.7",
+      "name": "firstName",
+      "label": "Prénom",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.8",
+      "name": "street",
+      "label": "Rue / No",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.9",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "zip",
+      "label": "NPA / Lieu",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "birthDate",
+      "label": "Date de naiss.",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.12",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.13",
+      "name": "ssn",
+      "label": "No AVS",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/ssn",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "phone",
+      "label": "Téléphone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "phone",
+      "label": "Téléphone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[1]"
+    },
+    {
+      "id": "1.16",
+      "name": "email",
+      "label": "E-mail",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "insuredID",
+      "label": "No membre",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "LaMal",
+        "LCA",
+        "LAA",
+        "LAI",
+        "LAM"
+      ],
+      "preset": "LaMal"
+    },
+    {
+      "id": "1.20",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]",
+      "preset": "KVG"
+    },
+    {
+      "id": "1.21",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.22",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "condensedName",
+      "label": "Caisse maladie",
+      "question": "Quel est le nom complet de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.24",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète de l'assureur (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].condensedAddress[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "isGPModel",
+      "label": "Modèle du médecin de famille",
+      "question": "Le patient est-il suivi selon le modèle du médecin de famille (médecin de famille comme premier recours) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/isGPModel",
+      "acroform_name": "topmostSubform[0].page1[0].isGPModel[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.28",
+      "name": "condensedName",
+      "label": "Employeur",
+      "question": "Quel est le nom complet de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/condensedName",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].condensedName[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "condensedAddress",
+      "label": "condensedAddress",
+      "question": "Quelle est l'adresse complète de l'employeur (rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/condensedAddress",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].condensedAddress[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'employeur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/employerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].employerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "firstReferral",
+      "label": "Première orientation",
+      "question": "S'agit-il de la première orientation du patient vers l'ophtalmologue pour le contrôle des yeux lié au diabète ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/firstReferral",
+      "acroform_name": "topmostSubform[0].page1[0].firstReferral[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.32",
+      "name": "informationAboutProgress",
+      "label": "Informations relatives à l’évolution",
+      "question": "La demande vise-t-elle à transmettre des informations sur l'évolution (patient déjà orienté auparavant pour le contrôle des yeux) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/informationAboutProgress",
+      "acroform_name": "topmostSubform[0].page1[0].informationAboutProgress[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.33",
+      "name": "diabetesType",
+      "label": "Type de diabète",
+      "question": "De quel type de diabète le patient est-il atteint (type 1, type 2, autre) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diabetesType",
+      "acroform_name": "topmostSubform[0].page1[0].diabetesType[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "dateFirstDiagnosis",
+      "label": "Date du diagnostic initial",
+      "question": "À quelle date le diabète a-t-il été diagnostiqué pour la première fois ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dateFirstDiagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].dateFirstDiagnosis[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.35",
+      "name": "oralAntidiabetica",
+      "label": "Orale Antidiabetika",
+      "question": "Le patient est-il traité par antidiabétiques oraux ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/oralAntidiabetica",
+      "acroform_name": "topmostSubform[0].page1[0].oralAntidiabetica[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.36",
+      "name": "insulinSince",
+      "label": "Insuline, depuis",
+      "question": "Le patient est-il traité par insuline ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insulinSince",
+      "acroform_name": "topmostSubform[0].page1[0].insulinSince[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.37",
+      "name": "insulinSinceDate",
+      "label": "insulinSinceDate",
+      "question": "Depuis quelle date le patient est-il traité par insuline ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insulinSinceDate",
+      "acroform_name": "topmostSubform[0].page1[0].insulinSinceDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.38",
+      "name": "otherTreatments",
+      "label": "Autres",
+      "question": "Le patient suit-il un autre traitement du diabète (hors antidiabétiques oraux et insuline) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherTreatments",
+      "acroform_name": "topmostSubform[0].page1[0].otherTreatments[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.39",
+      "name": "otherTreatmentsText",
+      "label": "otherTreatmentsText",
+      "question": "Quel autre traitement du diabète le patient suit-il (hors antidiabétiques oraux et insuline) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherTreatmentsText",
+      "acroform_name": "topmostSubform[0].page1[0].otherTreatmentsText[0]"
+    },
+    {
+      "id": "1.40",
+      "name": "hba1cCheckbox",
+      "label": "HbA1c",
+      "question": "Une valeur d'HbA1c du patient est-elle disponible au dossier pour être transmise à l'ophtalmologue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hba1cCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].hba1cCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.41",
+      "name": "hba1cValue",
+      "label": "hba1cValue",
+      "question": "Quelle est la dernière valeur d'HbA1c du patient ? Répondre par la valeur avec son unité (% ou mmol/mol).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hba1cValue",
+      "acroform_name": "topmostSubform[0].page1[0].hba1cValue[0]"
+    },
+    {
+      "id": "1.42",
+      "name": "bloodPressureCheckbox",
+      "label": "Tension artérielle",
+      "question": "Une valeur de tension artérielle du patient est-elle disponible au dossier pour être transmise à l'ophtalmologue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bloodPressureCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].bloodPressureCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.43",
+      "name": "bloodPressureValue",
+      "label": "bloodPressureValue",
+      "question": "Quelle est la dernière tension artérielle du patient ? Répondre sous la forme systolique/diastolique en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bloodPressureValue",
+      "acroform_name": "topmostSubform[0].page1[0].bloodPressureValue[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "sightDropChoose",
+      "label": "sightDropChoose",
+      "question": "Le patient présente-t-il une baisse de l'acuité visuelle : aucune, subjective (rapportée par le patient) ou objective (mesurée) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sightDropChoose",
+      "acroform_name": "topmostSubform[0].page1[0].sightDropChoose[0]",
+      "type": "choice",
+      "options": [
+        "Aucune",
+        "Subjective",
+        "Objective"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "1.45",
+      "name": "hypertonia",
+      "label": "Hypertension",
+      "question": "Le patient a-t-il une hypertension artérielle comme diagnostic associé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hypertonia",
+      "acroform_name": "topmostSubform[0].page1[0].hypertonia[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.46",
+      "name": "dislipidemia",
+      "label": "Dyslipidémie",
+      "question": "Le patient a-t-il une dyslipidémie comme diagnostic associé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/dislipidemia",
+      "acroform_name": "topmostSubform[0].page1[0].dislipidemia[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.47",
+      "name": "khkPavkCvi",
+      "label": "CC / AOMI / AVC",
+      "question": "Le patient a-t-il une cardiopathie coronarienne, une artériopathie oblitérante des membres inférieurs ou un AVC comme diagnostic associé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/khkPavkCvi",
+      "acroform_name": "topmostSubform[0].page1[0].khkPavkCvi[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.48",
+      "name": "existingEndorganDefectsCheckbox",
+      "label": "Lésions existantes des organes cibles",
+      "question": "Le patient présente-t-il des lésions existantes des organes cibles liées au diabète ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/existingEndorganDefectsCheckbox",
+      "acroform_name": "topmostSubform[0].page1[0].existingEndorganDefectsCheckbox[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.49",
+      "name": "existingEndorganDefectsText",
+      "label": "existingEndorganDefectsText",
+      "question": "Quelles lésions existantes des organes cibles le patient présente-t-il (par ex. rein, nerfs, cœur) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/existingEndorganDefectsText",
+      "acroform_name": "topmostSubform[0].page1[0].existingEndorganDefectsText[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "otherSidediagnosisTitle",
+      "label": "Autres",
+      "question": "Le patient a-t-il d'autres diagnostics associés (hors hypertension, dyslipidémie, cardiopathie coronarienne, AOMI, AVC) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherSidediagnosisTitle",
+      "acroform_name": "topmostSubform[0].page1[0].otherSidediagnosisTitle[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.51",
+      "name": "otherSidediagnosisText",
+      "label": "otherSidediagnosisText",
+      "question": "Quels autres diagnostics associés le patient a-t-il (hors hypertension, dyslipidémie, cardiopathie coronarienne, AOMI, AVC) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherSidediagnosisText",
+      "acroform_name": "topmostSubform[0].page1[0].otherSidediagnosisText[0]"
+    },
+    {
+      "id": "1.52",
+      "name": "remarksSinceLastCheckText",
+      "label": "remarksSinceLastCheckText",
+      "question": "Quelles remarques ou modifications y a-t-il eu depuis la dernière visite du patient chez le médecin ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/remarksSinceLastCheckText",
+      "acroform_name": "topmostSubform[0].page1[0].remarksSinceLastCheckText[0]"
+    },
+    {
+      "id": "1.53",
+      "name": "callupPatientForOphthalmologicCheck",
+      "label": "Prière de proposer un rendez-vous au/à la patient-e pour un examen de contrôle ophtalmologique",
+      "question": "Le médecin demande-t-il à l'ophtalmologue de proposer un rendez-vous au patient pour un examen de contrôle ophtalmologique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/callupPatientForOphthalmologicCheck",
+      "acroform_name": "topmostSubform[0].page1[0].callupPatientForOphthalmologicCheck[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.54",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.58",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.59",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.60",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.61",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.62",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    }
+  ]
+}
