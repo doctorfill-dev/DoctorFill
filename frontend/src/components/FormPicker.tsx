@@ -43,7 +43,7 @@ export function FormPicker({ forms, value, onChange, loading = false }: FormPick
     if (e.key === "ArrowDown") {
       e.preventDefault();
       if (!open) { setOpen(true); return; }
-      moveTo(Math.min(active + 1, results.length - 1));
+      moveTo(Math.max(0, Math.min(active + 1, results.length - 1)));
     } else if (e.key === "ArrowUp") {
       e.preventDefault();
       moveTo(Math.max(active - 1, 0));
@@ -101,17 +101,22 @@ export function FormPicker({ forms, value, onChange, loading = false }: FormPick
         )}
       </div>
 
-      {open && !loading && (
+      {open && !loading && results.length === 0 && (
+        <p className="absolute right-0 z-20 mt-1 w-full rounded-sm border border-zinc-300 bg-white px-3 py-2 text-sm text-zinc-500">
+          Aucun formulaire ne correspond à « {query} ».
+        </p>
+      )}
+      {open && !loading && results.length > 0 && (
         <ul
           ref={listRef}
           id={listId}
           role="listbox"
           aria-label="Formulaires"
+          // Sans cela, un clic sur la barre de défilement retire le focus du
+          // champ, et la liste se ferme avant qu'on ait pu la faire défiler.
+          onMouseDown={(e) => e.preventDefault()}
           className="absolute right-0 z-20 mt-1 max-h-96 w-full overflow-y-auto rounded-sm border border-zinc-300 bg-white py-1 text-sm"
         >
-          {results.length === 0 && (
-            <li className="px-3 py-2 text-zinc-500">Aucun formulaire ne correspond à « {query} ».</li>
-          )}
           {results.map((form, index) => (
             <li
               key={form.id}

@@ -19,8 +19,8 @@
       "acroform_name": "topmostSubform[0].page1[0].admissionType[0]",
       "type": "choice",
       "options": [
-        "maternité",
-        "transfert"
+        "Accouchement",
+        "Transfert < 24"
       ],
       "option_values": [
         "0",
@@ -55,10 +55,10 @@
       "acroform_name": "topmostSubform[0].page1[0].insuranceClass[0]",
       "type": "choice",
       "options": [
-        "privée",
-        "demi-privée",
-        "commune",
-        "commune toute la Suisse"
+        "Privé",
+        "Semi-prive",
+        "Assurance de base",
+        "Division commune Suisse entier"
       ],
       "option_values": [
         "0",
@@ -1046,10 +1046,10 @@
       "id": "1.85",
       "name": "departmentName",
       "label": "departmentName",
-      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
       "required": false,
       "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
-      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]"
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "computed": ""
     },
     {
       "id": "1.86",

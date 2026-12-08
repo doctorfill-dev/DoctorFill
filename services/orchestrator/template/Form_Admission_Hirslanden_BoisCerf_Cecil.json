@@ -288,9 +288,9 @@
       "acroform_name": "topmostSubform[0].page1[0].admissionType[0]",
       "type": "choice",
       "options": [
-        "maladie",
-        "accident",
-        "transfert"
+        "Maladie",
+        "Accident",
+        "Transfert < 24"
       ],
       "option_values": [
         "0",
@@ -308,8 +308,8 @@
       "acroform_name": "topmostSubform[0].page1[0].treatmentType[0]",
       "type": "choice",
       "options": [
-        "ambulatoire",
-        "stationnaire"
+        "Ambulatoire",
+        "Stationnaire"
       ],
       "option_values": [
         "0",
@@ -320,16 +320,16 @@
       "id": "1.30",
       "name": "insuranceClass",
       "label": "insuranceClass",
-      "question": "Dans quelle classe d'assurance le patient est-il hospitalisé (division commune Suisse entière, semi-privée ou privée) ?",
+      "question": "Dans quelle classe d'assurance le patient est-il hospitalisé (assurance de base, division commune Suisse entière, demi-privée ou privée) ?",
       "required": false,
       "xml_path": "topmostSubform/page1/insuranceClass",
       "acroform_name": "topmostSubform[0].page1[0].insuranceClass[0]",
       "type": "choice",
       "options": [
-        "commune (assurance de base)",
-        "commune toute la Suisse",
-        "demi-privée",
-        "privée"
+        "Assurance de base",
+        "Div. comm. CH entière",
+        "Demi-privée",
+        "Privée"
       ],
       "option_values": [
         "0",

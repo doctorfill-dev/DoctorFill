@@ -114,9 +114,9 @@ def main() -> int:
         verified = _previous_flag(target, "_verified", default=False)
         try:
             # Un formulaire éprouvé ne change pas de mécanique sans nouvelle
-            # évaluation : les boutons radio sans libellé y restent sans options.
-            template = build_template(pdf, existing=_prior_template(form_id),
-                                      radio_name_labels=not verified)
+            # évaluation : build_template y laisse les boutons radio sans
+            # libellé sans options (d'après son `_verified`).
+            template = build_template(pdf, existing=_prior_template(form_id))
         except GenerationError as exc:
             print(f"{form_id:<40}{'':>7}{'':>6}{'':>11}  écarté : {exc}")
             failures += 1
@@ -151,6 +151,8 @@ def main() -> int:
             # Rangées juste après `_reviewed`, avant la liste des champs.
             ordered: dict = {}
             for key, value in template.items():
+                if key in meta:
+                    continue
                 ordered[key] = value
                 if key == "_reviewed":
                     ordered.update(meta)

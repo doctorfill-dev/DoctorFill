@@ -19,18 +19,32 @@ export function fold(text: string): string {
   return text.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 }
 
-/** Formulaires dont chaque mot de `query` apparaît dans le titre, la catégorie ou l'identifiant. */
+const SEPARATORS = /[^\p{L}\p{N}]+/u;
+
+/** Mots d'un texte, sans accents ni majuscules ; « AI_MoyensAuxiliaires » donne aussi « moyens », « auxiliaires ». */
+function words(text: string): string[] {
+  const split = text.replace(/([a-z])([A-Z])/g, "$1 $2");
+  return fold(split).split(SEPARATORS).filter(Boolean);
+}
+
+/**
+ * Formulaires dont chaque mot tapé commence un mot du titre, de la catégorie
+ * ou de l'identifiant : « ai » trouve « AI » sans trouver « questionnaire ».
+ */
 export function searchForms(forms: FormInfo[], query: string): FormInfo[] {
-  const words = fold(query).split(/[\s,;/_-]+/).filter(Boolean);
-  if (words.length === 0) return forms;
+  const typed = words(query);
+  if (typed.length === 0) return forms;
   return forms.filter((form) => {
-    const haystack = fold(`${form.title} ${form.category} ${form.id.replace(/_/g, " ")}`);
-    return words.every((word) => haystack.includes(word));
+    const known = words(`${form.title} ${form.category} ${form.id}`);
+    return typed.every((word) => known.some((k) => k.startsWith(word)));
   });
 }
 
 /** Réponse de GET /forms, y compris celle d'un backend d'avant les titres (identifiants seuls). */
 export function formsFromResponse(data: { forms?: string[]; details?: FormInfo[] }): FormInfo[] {
-  if (Array.isArray(data.details)) return data.details;
-  return (data.forms ?? []).map((id) => ({ id, title: id, category: "", verified: true }));
+  const forms = Array.isArray(data.details)
+    ? [...data.details]
+    : (data.forms ?? []).map((id) => ({ id, title: id, category: "", verified: true }));
+  // Dans l'ordre du titre affiché, pas de l'identifiant.
+  return forms.sort((a, b) => a.title.localeCompare(b.title, "fr") || a.category.localeCompare(b.category, "fr"));
 }

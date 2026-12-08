@@ -119,6 +119,34 @@ def test_choice_labels_are_distinct(form_id):
         assert len(options) == len(set(options)), f"{f['id']} : {options}"
 
 
+_OPEN_QUESTION = re.compile(r"^(quel|quelle|quels|quelles|combien|lequel|laquelle)\b")
+
+
+@pytest.mark.parametrize("form_id", sorted(TEMPLATES))
+def test_choice_options_match_the_question(form_id):
+    """
+    Les options d'un groupe radio sont les seules réponses permises au modèle :
+    si elles contredisent la question, il coche à contresens.
+
+    medForms copie des groupes de boutons d'une question à l'autre sans les
+    renommer : libeller les boutons d'après leur nom donnait « léger / moyen »
+    à une question « oui ou non » (questionnaires Mobilière, 0.5.0). Deux
+    contradictions se repèrent sans lire le PDF :
+    - la question demande oui ou non, les options n'ont pas non et oui ;
+    - la question est ouverte (« Quelles dents… ? »), les options sont non / oui.
+    """
+    for f in _fields(TEMPLATES[form_id]):
+        # Premier mot seulement : « oui (= Minor RF) » est un « oui ».
+        options = {re.split(r"[\s(:,]", fold(o))[0] for o in f.get("options") or []}
+        question = fold(f.get("question") or "")
+        if f.get("type") != "choice" or not options or not question:
+            continue
+        if "oui ou non" in question:
+            assert {"non", "oui"} <= options, f"{f['id']} : {f['options']} pour « {f['question']} »"
+        if options == {"non", "oui"}:
+            assert not _OPEN_QUESTION.match(question), f"{f['id']} : question ouverte « {f['question']} »"
+
+
 def test_catalogue_entries_have_a_title():
     """La recherche de l'interface porte sur le titre medforms.ch : chaque formulaire en a un."""
     for form_id, template in TEMPLATES.items():

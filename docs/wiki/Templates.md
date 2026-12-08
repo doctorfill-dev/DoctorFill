@@ -4,6 +4,8 @@
 
 DoctorFill supporte les 99 formulaires medForms français (liste : `services/orchestrator/tools/catalog_fr.txt`). Chaque template est défini dans un fichier JSON qui mappe les champs du formulaire aux chemins XML/XFA du PDF. Les templates sont dérivés des PDF par `tools/gen_template.py` ; les questions que le vocabulaire medForms ne couvre pas sont rédigées dans le template et conservées à chaque régénération, comme les champs écartés (`computed`), les types corrigés (`text`) et les libellés d'options corrigés.
 
+Boutons radio sans libellé propre (« ◯ non ◯ oui » imprimé à côté) : `gen_template` reprend le texte imprimé juste à droite de chaque bouton ; à défaut, sous des en-têtes de colonne, le nom « no / yes » du bouton. Les autres noms de boutons ne sont pas fiables (medForms copie des groupes entiers d'une question à l'autre) : le groupe reste alors sans options, donc jamais rempli, sauf libellés écrits à la main dans le template (conservés s'ils désignent les mêmes valeurs d'export). Les formulaires éprouvés (`_verified`) ne sont pas relibellés. `test_choice_options_match_the_question` repère une question qui contredit ses options.
+
 Métadonnées d'un template : `_title`, `_category` et `_medforms_code` (medforms.ch, pour la recherche de l'interface), `_reviewed` (toutes les questions écrites : publié par `/forms`), `_verified` (éprouvé sur un dossier d'évaluation ; sinon « nouveau » dans l'interface).
 
 Contrôle d'une image construite, sans GPU : `docker run --rm --network none --entrypoint python doctorfill/orchestrator:<tag> -m tools.smoke_forms`.

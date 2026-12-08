@@ -615,55 +615,55 @@
       "id": "1.56",
       "name": "blockAddress",
       "label": "blockAddress",
-      "question": "Quelle est l'adresse postale complète (nom, rue, NPA et localité) du destinataire de la copie du rapport ?",
       "required": false,
       "xml_path": "topmostSubform/page1/copyS1Address/blockAddress",
-      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].blockAddress[0]"
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].blockAddress[0]",
+      "computed": ""
     },
     {
       "id": "1.57",
       "name": "phone",
       "label": "phone",
-      "question": "Quel est le numéro de téléphone du destinataire de la copie du rapport ?",
       "required": false,
       "xml_path": "topmostSubform/page1/copyS1Address/phone",
-      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].phone[0]"
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].phone[0]",
+      "computed": ""
     },
     {
       "id": "1.58",
       "name": "fax",
       "label": "fax",
-      "question": "Quel est le numéro de fax du destinataire de la copie du rapport ?",
       "required": false,
       "xml_path": "topmostSubform/page1/copyS1Address/fax",
-      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].fax[0]"
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].fax[0]",
+      "computed": ""
     },
     {
       "id": "1.59",
       "name": "ean",
       "label": "ean",
-      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire de la copie du rapport ?",
       "required": false,
       "xml_path": "topmostSubform/page1/copyS1Address/ean",
-      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].ean[0]"
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].ean[0]",
+      "computed": ""
     },
     {
       "id": "1.60",
       "name": "zsr",
       "label": "zsr",
-      "question": "Quel est le numéro RCC (ZSR) du destinataire de la copie du rapport ?",
       "required": false,
       "xml_path": "topmostSubform/page1/copyS1Address/zsr",
-      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].zsr[0]"
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].zsr[0]",
+      "computed": ""
     },
     {
       "id": "1.61",
       "name": "email",
       "label": "email",
-      "question": "Quelle est l'adresse e-mail du destinataire de la copie du rapport ?",
       "required": false,
       "xml_path": "topmostSubform/page1/copyS1Address/email",
-      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].email[0]"
+      "acroform_name": "topmostSubform[0].page1[0].copyS1Address[0].email[0]",
+      "computed": ""
     },
     {
       "id": "1.62",

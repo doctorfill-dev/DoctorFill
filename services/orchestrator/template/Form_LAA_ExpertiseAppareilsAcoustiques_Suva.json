@@ -503,8 +503,8 @@
       "acroform_name": "topmostSubform[0].page1[0].supply[0]",
       "type": "choice",
       "options": [
-        "première",
-        "suivante"
+        "Premier appareillage",
+        "Appareillage suivant"
       ],
       "option_values": [
         "0",
@@ -521,8 +521,8 @@
       "acroform_name": "topmostSubform[0].page1[0].followType[0]",
       "type": "choice",
       "options": [
-        "à terme",
-        "prématuré"
+        "Régulier",
+        "Anticipé"
       ],
       "option_values": [
         "0",

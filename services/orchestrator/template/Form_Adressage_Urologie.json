@@ -846,7 +846,7 @@
       "id": "1.75",
       "name": "prostatePSAValue",
       "label": "prostatePSAValue",
-      "question": "Quelle est la dernière valeur de PSA du patient, en µg/l ? Répondre par le nombre seul.",
+      "question": "Quelle est la dernière valeur de PSA du patient ? Indiquer la valeur avec l'unité utilisée dans le dossier.",
       "required": false,
       "xml_path": "topmostSubform/page1/prostatePSAValue",
       "acroform_name": "topmostSubform[0].page1[0].prostatePSAValue[0]"
