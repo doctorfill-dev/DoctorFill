@@ -35,7 +35,8 @@ médicaments…). La liste, avec titres et catégories, est dans
 - 78 formulaires sont **nouveaux** (`_verified: false`, badge « nouveau » dans
   l'interface) : questions rédigées et contrôlées (`tools/smoke_forms.py`),
   pas encore de dossier d'évaluation. À relire de près. Une réponse oui/non
-  dont la citation ne se retrouve pas dans le dossier y est laissée vide.
+  dont la citation ne se retrouve pas dans le dossier y est laissée vide
+  (« inconnu » ou « autre » restent).
 - 2 d'entre eux sont **masqués** (`_hidden`, avec la raison) : la check-list
   pédiatrique de prévention et le formulaire technique Sumex. 97 sont proposés.
 
