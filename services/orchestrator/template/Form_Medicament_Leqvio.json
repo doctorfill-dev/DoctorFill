@@ -446,10 +446,10 @@
       "id": "2.13",
       "name": "email",
       "label": "email",
-      "question": "Quelle est l'adresse e-mail de l'assureur ?",
       "required": false,
       "xml_path": "topmostSubform/page2/insuranceS1Address/email",
-      "acroform_name": "topmostSubform[0].page2[0].insuranceS1Address[0].email[0]"
+      "acroform_name": "topmostSubform[0].page2[0].insuranceS1Address[0].email[0]",
+      "computed": ""
     },
     {
       "id": "2.14",
