@@ -468,18 +468,20 @@
       "id": "1.44",
       "name": "payerChoice",
       "label": "payerChoice",
-      "question": "Le séjour est-il payé directement par le patient ou la prestation n'est-elle pas prise en charge (payeur direct ou prestation pas prise en charge) ?",
+      "question": "Qui prend en charge le séjour : payeur direct, prestation pas prise en charge ou prestation en partie prise en charge ?",
       "required": false,
       "xml_path": "topmostSubform/page1/payerChoice",
       "acroform_name": "topmostSubform[0].page1[0].payerChoice[0]",
       "type": "choice",
       "options": [
         "Payeur direct",
-        "Prestation pas prise en charge"
+        "Prestation pas prise en charge",
+        "Prestation en partie prise en charge"
       ],
       "option_values": [
         "0",
-        "1"
+        "1",
+        "2"
       ]
     },
     {

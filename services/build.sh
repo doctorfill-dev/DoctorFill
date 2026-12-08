@@ -39,6 +39,9 @@ APP_BUILT_AT=$(date -u +%Y-%m-%dT%H:%MZ)
 export APP_VERSION APP_COMMIT APP_BUILT_AT
 
 echo "Build ${APP_VERSION}+${APP_COMMIT:-inconnu} (${APP_BUILT_AT})"
+# Image en service avant le build : rétablie sous « latest » si le contrôle
+# ci-dessous échoue, pour qu'un « compose up » ultérieur ne démarre pas la mauvaise.
+previous=$(docker image inspect --format '{{.Id}}' doctorfill/orchestrator:latest 2>/dev/null || true)
 docker compose build "$@"
 
 # Contrôle de l'image avant de la mettre en service : chaque formulaire se
@@ -48,7 +51,8 @@ if [ $# -eq 0 ] || [[ " $* " == *" orchestrator "* ]]; then
   if ! docker run --rm --network none --entrypoint python doctorfill/orchestrator:latest \
        -m tools.smoke_forms > /tmp/doctorfill-smoke.log 2>&1; then
     tail -n 30 /tmp/doctorfill-smoke.log >&2
-    echo "Contrôle des formulaires en échec : image non mise en service (détail : /tmp/doctorfill-smoke.log)." >&2
+    [ -n "$previous" ] && docker tag "$previous" doctorfill/orchestrator:latest
+    echo "Contrôle des formulaires en échec : image non mise en service, « latest » rétabli (détail : /tmp/doctorfill-smoke.log)." >&2
     exit 1
   fi
   tail -n 1 /tmp/doctorfill-smoke.log

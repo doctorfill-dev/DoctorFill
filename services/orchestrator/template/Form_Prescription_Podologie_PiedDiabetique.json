@@ -535,10 +535,10 @@
       "id": "1.57",
       "name": "diagnosisSelection",
       "label": "diagnosisSelection",
-      "question": "Quel diagnostic du syndrome du pied diabétique s'applique au patient selon l'art. 11c OPAS : A (polyneuropathie sans MAOP), B (polyneuropathie avec MAOP) ou C (après ulcère ou amputation liée au diabète) ? Répondre par la lettre A, B ou C seule.",
       "required": false,
       "xml_path": "topmostSubform/page1/diagnosisSelection",
-      "acroform_name": "topmostSubform[0].page1[0].diagnosisSelection[0]"
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisSelection[0]",
+      "computed": ""
     },
     {
       "id": "1.58",

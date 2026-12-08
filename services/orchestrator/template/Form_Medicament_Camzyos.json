@@ -242,10 +242,10 @@
       "id": "1.12",
       "name": "therapyType",
       "label": "therapyType",
-      "question": "S'agit-il d'un début du traitement par Camzyos ou d'une continuation du traitement (réponse au traitement) ? Répondre par « Début du traitement » ou « Continuation du traitement ».",
       "required": false,
       "xml_path": "topmostSubform/page1/therapyType",
-      "acroform_name": "topmostSubform[0].page1[0].therapyType[0]"
+      "acroform_name": "topmostSubform[0].page1[0].therapyType[0]",
+      "computed": ""
     },
     {
       "id": "1.13",
@@ -527,10 +527,10 @@
       "id": "1.38",
       "name": "insufficientTreatment",
       "label": "insufficientTreatment",
-      "question": "Le traitement de la CMHO par un bêtabloquant ou un inhibiteur des canaux calciques est-il insuffisant chez le patient ? Répondre par oui ou non, en précisant le médicament si connu.",
       "required": false,
       "xml_path": "topmostSubform/page1/insufficientTreatment",
-      "acroform_name": "topmostSubform[0].page1[0].insufficientTreatment[0]"
+      "acroform_name": "topmostSubform[0].page1[0].insufficientTreatment[0]",
+      "computed": ""
     },
     {
       "id": "1.39",
@@ -556,10 +556,10 @@
       "id": "1.41",
       "name": "changedTreatment",
       "label": "changedTreatment",
-      "question": "Le patient a-t-il une intolérance ou une contre-indication à un bêtabloquant et à un inhibiteur des canaux calciques (Camzyos en monothérapie) ? Répondre par oui ou non.",
       "required": false,
       "xml_path": "topmostSubform/page1/changedTreatment",
-      "acroform_name": "topmostSubform[0].page1[0].changedTreatment[0]"
+      "acroform_name": "topmostSubform[0].page1[0].changedTreatment[0]",
+      "computed": ""
     }
   ]
 }

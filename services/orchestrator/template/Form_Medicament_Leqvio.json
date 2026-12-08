@@ -92,10 +92,10 @@
       "id": "1.7",
       "name": "choosePretherapyB",
       "label": "choosePretherapyB",
-      "question": "Quel traitement antérieur le patient a-t-il reçu depuis au moins 3 mois : une statine hautement efficace (atorvastatine ou rosuvastatine), deux statines (si aucune statine de haute intensité n'est utilisée) ou de l'ézétimibe (intolérance aux statines attestée) ? Répondre par « statine hautement efficace », « deux statines » ou « ézétimibe ».",
       "required": false,
       "xml_path": "topmostSubform/page1/choosePretherapyB",
-      "acroform_name": "topmostSubform[0].page1[0].choosePretherapyB[0]"
+      "acroform_name": "topmostSubform[0].page1[0].choosePretherapyB[0]",
+      "computed": ""
     },
     {
       "id": "1.8",

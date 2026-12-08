@@ -291,28 +291,28 @@
       "id": "1.27",
       "name": "reportType",
       "label": "reportType",
-      "question": "S'agit-il d'une prescription initiale de Repatha ou d'un passage d'un autre inhibiteur de la PCSK9 ? Répondre par « Prescription initiale » ou « Passage d'un autre inhibiteur de la PCSK9 ».",
       "required": false,
       "xml_path": "topmostSubform/page1/reportType",
-      "acroform_name": "topmostSubform[0].page1[0].reportType[0]"
+      "acroform_name": "topmostSubform[0].page1[0].reportType[0]",
+      "computed": ""
     },
     {
       "id": "1.28",
       "name": "ldlcSelector",
       "label": "ldlcSelector",
-      "question": "L'indication relève-t-elle de la prévention secondaire (après un événement cardiovasculaire ischémique athérosclérotique, LDL-C > 1.8 mmol/l sous traitement antérieur) ou de la prévention primaire (hypercholestérolémie familiale hétérozygote ou homozygote dès 10 ans, LDL-C > 2.6 mmol/l sous traitement antérieur) ? Répondre par « prévention secondaire » ou « prévention primaire ».",
       "required": false,
       "xml_path": "topmostSubform/page1/ldlcSelector",
-      "acroform_name": "topmostSubform[0].page1[0].ldlcSelector[0]"
+      "acroform_name": "topmostSubform[0].page1[0].ldlcSelector[0]",
+      "computed": ""
     },
     {
       "id": "1.29",
       "name": "prevTherapySelector",
       "label": "prevTherapySelector",
-      "question": "Quel traitement antérieur a reçu le patient : une statine hautement efficace (atorvastatine ou rosuvastatine, au moins 3 mois), au moins 2 statines différentes non hautement efficaces (au moins 3 mois), ou de l'ézétimibe sans statine en cas d'intolérance attestée aux statines (au moins 3 mois) ? Répondre par « statine hautement efficace », « 2 statines » ou « ézétimibe ».",
       "required": false,
       "xml_path": "topmostSubform/page1/prevTherapySelector",
-      "acroform_name": "topmostSubform[0].page1[0].prevTherapySelector[0]"
+      "acroform_name": "topmostSubform[0].page1[0].prevTherapySelector[0]",
+      "computed": ""
     },
     {
       "id": "1.30",
@@ -521,10 +521,10 @@
       "id": "2.14",
       "name": "ldlcReductionChoice",
       "label": "ldlcReductionChoice",
-      "question": "Le contrôle sous Repatha montre-t-il une réduction du LDL-C d'au moins 40 % par rapport à la valeur initiale et/ou un LDL-C < 1.4 mmol/l ? Répondre par oui ou non.",
       "required": false,
       "xml_path": "topmostSubform/page2/ldlcReductionChoice",
-      "acroform_name": "topmostSubform[0].page2[0].ldlcReductionChoice[0]"
+      "acroform_name": "topmostSubform[0].page2[0].ldlcReductionChoice[0]",
+      "computed": ""
     },
     {
       "id": "2.15",

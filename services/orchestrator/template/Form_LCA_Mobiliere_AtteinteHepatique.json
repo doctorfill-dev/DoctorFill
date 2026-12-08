@@ -320,10 +320,10 @@
       "id": "1.31",
       "name": "hepatomegalyCauseChoice",
       "label": "hepatomegalyCauseChoice",
-      "question": "La cause de l'hépatomégalie du patient est-elle connue ou indéterminée ?",
       "required": false,
       "xml_path": "topmostSubform/page1/hepatomegalyCauseChoice",
-      "acroform_name": "topmostSubform[0].page1[0].hepatomegalyCauseChoice[0]"
+      "acroform_name": "topmostSubform[0].page1[0].hepatomegalyCauseChoice[0]",
+      "computed": ""
     },
     {
       "id": "1.32",

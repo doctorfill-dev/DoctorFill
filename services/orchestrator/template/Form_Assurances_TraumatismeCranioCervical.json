@@ -2346,11 +2346,13 @@
       "type": "choice",
       "options": [
         "Avec effort physique",
-        "Avec effort physique partiel"
+        "Avec effort physique partiel",
+        "Sans effort physique (travail de bureau)"
       ],
       "option_values": [
         "0",
-        "1"
+        "1",
+        "2"
       ]
     },
     {

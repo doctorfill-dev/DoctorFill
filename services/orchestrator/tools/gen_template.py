@@ -631,7 +631,7 @@ def _printed_labels(group: ET.Element, parent: ET.Element | None,
         return [None] * len(buttons)
     texts = []
     for d in parent:
-        if _tag(d) != "draw" or d.get("rotate"):
+        if _tag(d) != "draw" or d.get("rotate", "0") not in ("0", "360"):
             continue
         text = _draw_text(d)
         if text and len(text) <= _LABEL_MAX_CHARS:
