@@ -7,6 +7,8 @@ need a 200. The frontend (through the Pages proxy) and the evaluation scripts
 send the key and still get the details.
 """
 
+import json
+
 import pytest
 from fastapi.testclient import TestClient
 
@@ -14,6 +16,12 @@ import app as orchestrator
 
 KEY = "test-key"
 DETAIL_FIELDS = {"version", "build", "commit", "built_at", "model", "forms"}
+
+
+@pytest.fixture(autouse=True)
+def loaded_forms(monkeypatch):
+    # Sans `with TestClient(...)`, le démarrage ne charge pas le catalogue.
+    monkeypatch.setattr(orchestrator, "VALID_FORM_IDS", {"Test"})
 
 
 @pytest.fixture
@@ -49,6 +57,38 @@ def test_health_without_configured_key_has_details(monkeypatch):
     monkeypatch.setattr(orchestrator, "API_KEY", "")
     body = TestClient(orchestrator.app).get("/health").json()
     assert DETAIL_FIELDS <= body.keys()
+
+
+# Image construite sans forms/ (07.12) : 0 formulaire, mais /health disait « ok ».
+@pytest.mark.parametrize("headers", [{}, {"X-API-Key": KEY}])
+def test_health_fails_without_any_form(client, monkeypatch, headers):
+    monkeypatch.setattr(orchestrator, "VALID_FORM_IDS", set())
+    resp = client.get("/health", headers=headers)
+    assert resp.status_code == 503
+    assert resp.json()["status"] == "error"
+
+
+def test_forms_lists_titles_for_the_search(client, tmp_path, monkeypatch):
+    (tmp_path / "template").mkdir()
+    (tmp_path / "forms").mkdir()
+    templates = {
+        "Ancien": {"_reviewed": True, "fields": []},
+        "Nouveau": {"_reviewed": True, "_title": "Questionnaire de diabète",
+                    "_category": "LCA / Mobilière", "_verified": False, "fields": []},
+        "Brouillon": {"_reviewed": False, "_title": "Pas relu", "fields": []},
+    }
+    for form_id, template in templates.items():
+        (tmp_path / "template" / f"Form_{form_id}.json").write_text(json.dumps(template), encoding="utf-8")
+        (tmp_path / "forms" / f"Form_{form_id}.pdf").write_bytes(b"%PDF-1.4")
+    monkeypatch.chdir(tmp_path)
+
+    body = client.get("/forms", headers={"X-API-Key": KEY}).json()
+    assert body["forms"] == ["Ancien", "Nouveau"]
+    assert body["details"] == [
+        {"id": "Ancien", "title": "Ancien", "category": "", "verified": True},
+        {"id": "Nouveau", "title": "Questionnaire de diabète", "category": "LCA / Mobilière",
+         "verified": False},
+    ]
 
 
 def test_other_routes_still_require_the_key(client):

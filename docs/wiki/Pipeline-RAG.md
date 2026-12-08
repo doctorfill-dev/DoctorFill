@@ -127,7 +127,7 @@ pip install -r requirements-dev.txt
 python -m pytest tests
 ```
 
-Sans GPU ni service : OCR, TEI et vLLM sont simulés. Les 21 formulaires et les
+Sans GPU ni service : OCR, TEI et vLLM sont simulés. Les 99 formulaires et les
 25 dossiers d'évaluation sont vérifiés de bout en bout à chaque MR — voir
 [Tests](Tests.md).
 

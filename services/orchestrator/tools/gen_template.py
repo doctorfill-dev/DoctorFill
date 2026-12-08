@@ -587,7 +587,77 @@ def _canonical_som(name: str) -> str:
     return _SOM_AREA.sub("", _SOM_ESCAPE.sub(r"\1", name))
 
 
-def _exclgroup_options(elem: ET.Element) -> tuple[list[str], list[str]]:
+# Boutons radio sans libellé propre : le texte (« Non  Oui ») est imprimé à côté,
+# hors du bouton. Leur nom technique, lui, est parlant ; on le traduit. Relevé
+# sur les 99 formulaires français (517 groupes, dont 371 « no / yes »). Un nom
+# absent de la table laisse le groupe sans options, comme avant : mieux vaut un
+# champ vide qu'une case cochée au hasard.
+RADIO_NAME_LABELS = {
+    "no": "non", "non": "non", "yes": "oui",
+    "normal": "normal", "abnormal": "anormal", "pathological": "pathologique",
+    "spontaneously": "spontanément", "questioned": "sur question",
+    "light": "léger", "medium": "moyen", "heavy": "sévère",
+    "neg": "négatif", "pos1": "positif (+)", "pos2": "positif (++)",
+    "tentative": "présumé", "certain": "établi",
+    "unilateral": "unilatéral", "bilateral": "bilatéral",
+    "ambulatory": "ambulatoire", "stationary": "stationnaire",
+    "disease": "maladie", "accident": "accident", "congenital": "congénital",
+    "transfer": "transfert", "maternity": "maternité",
+    "simple": "simple", "complex": "complexe",
+    "current": "actuel", "previous": "antérieur",
+    "once": "une fois", "multiple": "plusieurs fois",
+    "chronic": "chronique", "acute": "aigu",
+    "right": "droite", "left": "gauche",
+    "first": "première", "follow": "suivante",
+    "regular": "à terme", "prematurely": "prématuré",
+    "allogen": "allogène", "autolog": "autologue",
+    "complete": "complète", "partial": "partielle",
+    "pulmonary": "pulmonaire", "extrapulmonary": "extrapulmonaire",
+    "obstructive": "obstructive", "central": "centrale",
+    "less2daysperweek": "moins de 2 jours par semaine",
+    "more2daysperweek": "plus de 2 jours par semaine",
+    "daily": "tous les jours", "always": "en permanence",
+    "restPosition": "au repos", "mediumExertion": "effort moyen",
+    "highExertion": "effort important",
+    "contactUnneeded": "contact non nécessaire", "contactNeeded": "contact nécessaire",
+    "private": "privée", "semiPrivate": "demi-privée", "general": "commune",
+    "generalOKP": "commune (assurance de base)", "generalCH": "commune toute la Suisse",
+    "wholeCH": "commune toute la Suisse",
+    "coronaryHeartDisease": "maladie coronarienne",
+    "cerebrovascularDisease": "maladie cérébrovasculaire",
+    "peripheralArterialOcclusiveDisease": "artériopathie oblitérante périphérique",
+    "carotidStenosis": "sténose carotidienne", "otherDisease": "autre maladie",
+    # Questionnaires Mobilière et demandes de médicaments.
+    "unknown": "inconnu", "other": "autre", "pos": "positif", "pos3": "positif (+++)",
+    "existent": "présent", "existing": "présent", "excreted": "éliminé",
+    "inremission": "en rémission", "active": "active", "remission": "en rémission",
+    "hypertensive": "hypertensive", "malignant": "maligne", "benign": "bénigne",
+    "corrected": "corrigée", "uncorrected": "non corrigée", "single": "unique",
+    "detectable": "détectable", "undetectable": "indétectable", "acquired": "acquise",
+    "alcohol": "alcoolique", "nonalcohol": "non alcoolique", "good": "bonne", "bad": "mauvaise",
+    "begin": "début du traitement", "continuation": "poursuite du traitement",
+    "drugs": "médicamenteuse", "immunological": "immunologique", "idiopathic": "idiopathique",
+    "toxic": "toxique", "nontoxic": "non toxique", "multinodosa": "multinodulaire",
+    "hyperfunctional": "hyperfonctionnel", "hypofunctional": "hypofonctionnel",
+    "subtle": "minime", "moderate": "modérée", "severe": "sévère", "strong": "sévère",
+    "asymptotic": "asymptomatique", "minimal": "minimale",
+    "crohn": "maladie de Crohn", "ulcerosa": "rectocolite hémorragique", "fulminant": "fulminante",
+    "type1": "diabète de type 1", "type2": "diabète de type 2", "hyperglycaemia": "hyperglycémie",
+    "gestationalDiabetes": "diabète gestationnel", "preDiabetes": "prédiabète",
+    "otherDiabetes": "autre diabète", "beginning": "débutante", "proliferative": "proliférante",
+    "gt50": "plus de 50 %", "between40to49": "de 40 à 49 %", "lt40": "moins de 40 %",
+    "above50": "plus de 50 %", "between49and40": "de 40 à 49 %", "below40": "moins de 40 %",
+    "level2": "CCS I ou II", "level3": "CCS III", "level4": "CCS IV",
+    "vessel1": "1 vaisseau", "vessel2": "2 vaisseaux", "vessel3": "3 vaisseaux", "vessel4": "4 vaisseaux",
+    "silent": "silencieux",
+    "state1": "stade I", "state2": "stade II", "state3": "stade III", "state4": "stade IV",
+    "state1a": "stade IA", "state1b": "stade IB", "state2a": "stade IIA", "state2b": "stade IIB",
+    "state3a": "stade IIIA", "state3b": "stade IIIB", "stateOther": "autre stade",
+    "months6": "après 6 mois", "months12": "après 12 mois",
+}
+
+
+def _exclgroup_options(elem: ET.Element, name_labels: bool = False) -> tuple[list[str], list[str]]:
     """
     Libellés et valeurs d'export d'un groupe de boutons radio.
 
@@ -596,15 +666,25 @@ def _exclgroup_options(elem: ET.Element) -> tuple[list[str], list[str]]:
     bouton ne suit pas le libellé — le LCA nomme « employed » celui qui affiche
     « Indépendant » — donc on lit systématiquement le couple caption/items.
 
+    Args:
+        name_labels: un bouton sans <caption> reçoit le libellé de son nom
+            (RADIO_NAME_LABELS), si tous les boutons sans libellé du groupe en ont un.
+
     Returns:
         (libellés, valeurs) de même longueur, dans l'ordre du formulaire.
     """
+    buttons = [(child, _items(child), _caption(child).strip())
+               for child in _children(elem, "field")]
+    buttons = [(child, items, caption) for child, items, caption in buttons if items]
+    unlabeled = [child.get("name") for child, _, caption in buttons if not caption]
+    use_names = name_labels and unlabeled and all(n in RADIO_NAME_LABELS for n in unlabeled)
+
     labels: list[str] = []
     values: list[str] = []
-    for child in _children(elem, "field"):
-        items = _items(child)
-        caption = _caption(child).strip()
-        if not items or not caption:
+    for child, items, caption in buttons:
+        if not caption and use_names:
+            caption = RADIO_NAME_LABELS[child.get("name")]
+        if not caption:
             continue
         labels.append(caption)
         values.append(items[0])
@@ -642,8 +722,13 @@ def _walk(node: ET.Element, path: list[str]) -> Iterator[tuple[list[str], ET.Ele
         yield from _walk(child, child_path)
 
 
-def parse_xfa_fields(template_xml: str) -> list[dict[str, Any]]:
-    """Extrait la description de chaque champ du packet XFA `template`."""
+def parse_xfa_fields(template_xml: str, radio_name_labels: bool = False) -> list[dict[str, Any]]:
+    """
+    Extrait la description de chaque champ du packet XFA `template`.
+
+    Args:
+        radio_name_labels: voir `_exclgroup_options(name_labels=…)`.
+    """
     root = ET.fromstring(template_xml)
     fields = []
     for som_path, elem, _parent in _walk(root, []):
@@ -653,7 +738,7 @@ def parse_xfa_fields(template_xml: str) -> list[dict[str, Any]]:
         options, option_values = _item_groups(elem)
         field_type = UI_TO_TYPE.get(ui)
         if _tag(elem) == "exclGroup":
-            options, option_values = _exclgroup_options(elem)
+            options, option_values = _exclgroup_options(elem, name_labels=radio_name_labels)
             if options:
                 field_type = "choice"
         fields.append({
@@ -704,7 +789,10 @@ def _load_existing(path: Path | None) -> dict[str, dict[str, Any]]:
 
     index: dict[str, dict[str, Any]] = {}
     for f in fields:
-        if not f.get("question"):
+        # Un champ écarté à la main (`computed` sans question : total calculé par
+        # le formulaire, code interne de l'assureur) est une décision rédigée,
+        # au même titre qu'une question : la régénération doit la conserver.
+        if not f.get("question") and "computed" not in f:
             continue
         for key in (f.get("acroform_name"), _path_key(f.get("xml_path"))):
             if key and key not in index:
@@ -810,12 +898,16 @@ def _derive_recipient_block(entries: list[dict[str, Any]], par_canton: bool = Fa
 
 
 def build_template(pdf_path: Path, keep_technical: bool = False,
-                   existing: Path | None = None) -> dict[str, Any]:
+                   existing: Path | None = None,
+                   radio_name_labels: bool = True) -> dict[str, Any]:
     """
     Construit le template JSON d'un formulaire medForms.
 
     Args:
         existing: template déjà rédigé dont on reprend les questions.
+        radio_name_labels: libeller les boutons radio sans libellé d'après leur
+            nom (voir RADIO_NAME_LABELS). Désactivé pour un formulaire éprouvé
+            (`_verified`) : ses questions ont été évaluées sans ces options.
 
     Raises:
         GenerationError: si les noms dérivés ne se retrouvent pas dans le PDF.
@@ -825,7 +917,7 @@ def build_template(pdf_path: Path, keep_technical: bool = False,
     if "template" not in packets:
         raise GenerationError(f"{pdf_path.name} : pas de packet XFA 'template'")
 
-    xfa_fields = parse_xfa_fields(packets["template"])
+    xfa_fields = parse_xfa_fields(packets["template"], radio_name_labels=radio_name_labels)
     if not xfa_fields:
         raise GenerationError(f"{pdf_path.name} : aucun champ trouvé dans le XFA")
 
@@ -912,13 +1004,26 @@ def build_template(pdf_path: Path, keep_technical: bool = False,
             "xml_path": f["xml_path"],
             "acroform_name": f["widget"],
         }
+        if not entry["question"] and "computed" in kept:
+            entry.pop("question")
+            entry["computed"] = kept["computed"]
         # Un type saisi à la main l'emporte : il encode une intention métier
-        # (« percent », « sex ») que l'UI XFA ne dit pas.
+        # (« percent », « sex ») que l'UI XFA ne dit pas. « text » corrige un
+        # champ de date du gabarit qui porte en réalité une heure ou un nombre.
         resolved_type = kept.get("type") or f["vocab_type"] or f["type"]
         if resolved_type:
             entry["type"] = resolved_type
         if f["options"]:
             entry["options"] = f["options"]
+            # Libellés en double (« Stationnaire » / « Stationnaire » : le
+            # complément est imprimé à côté, hors du bouton) : le modèle ne peut
+            # pas désigner le bon. Des libellés distincts rédigés à la main pour
+            # les mêmes valeurs d'export sont conservés.
+            relabeled = kept.get("options") or []
+            if (len(set(f["options"])) < len(f["options"])
+                    and len(relabeled) == len(f["options"]) == len(set(relabeled))
+                    and kept.get("option_values") == f["option_values"]):
+                entry["options"] = relabeled
         # Valeurs d'export d'un groupe radio : le formulaire attend « 0 »/« 1 »,
         # pas le libellé affiché. Sans elles, aucun bouton n'est coché.
         if f["option_values"]:

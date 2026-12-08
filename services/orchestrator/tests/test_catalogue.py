@@ -1,5 +1,5 @@
 """
-Invariants des 21 templates du catalogue.
+Invariants des templates du catalogue (99 formulaires medForms français).
 
 Les templates sont régénérés par tools/gen_template.py et retouchés à la main :
 chacune de ces règles correspond à un défaut déjà rencontré (identifiants en
@@ -23,7 +23,9 @@ from tools.gen_template import _describe
 TEMPLATE_DIR = Path(__file__).resolve().parent.parent / "template"
 TEMPLATES = {p.stem.removeprefix("Form_"): json.loads(p.read_text(encoding="utf-8"))
              for p in sorted(TEMPLATE_DIR.glob("Form_*.json"))}
-KNOWN_TYPES = {None, "date", "bool", "choice", "sex", "percent", "int"}
+# « text » : posé à la main sur un champ de date du gabarit qui porte en réalité
+# une heure ou un nombre (poids, IMC) ; la valeur est alors écrite telle quelle.
+KNOWN_TYPES = {None, "date", "bool", "choice", "sex", "percent", "int", "text"}
 CANTONS = {"AG", "AI", "AR", "BE", "BL", "BS", "FR", "GE", "GL", "GR", "JU", "LU", "NE", "NW",
            "OW", "SG", "SH", "SO", "SZ", "TG", "TI", "UR", "VD", "VS", "ZG", "ZH", "LI"}
 
@@ -97,6 +99,32 @@ def test_field_types_and_options_are_consistent(form_id):
         n = len(options) // 2
         assert not (n and not values and options[n:] == [str(i) for i in range(n)]), \
             f"{f['id']} : options fusionnées avec leurs valeurs d'export"
+
+
+@pytest.mark.parametrize("form_id", sorted(TEMPLATES))
+def test_choice_labels_are_distinct(form_id):
+    """
+    Deux options de même libellé : le modèle ne peut pas désigner la bonne.
+
+    Le gabarit Hirslanden imprime « Stationnaire » deux fois, le complément
+    (« assurance complémentaire ») à côté du bouton : la réponse cochait
+    toujours le premier. Les libellés se corrigent à la main dans le template
+    (gen_template les conserve). Un champ pré-rempli (`preset`) n'est pas
+    concerné : sa valeur vient du formulaire, pas du modèle.
+    """
+    for f in _fields(TEMPLATES[form_id]):
+        options = f.get("options") or []
+        if f.get("type") != "choice" or f.get("preset") or "computed" in f:
+            continue
+        assert len(options) == len(set(options)), f"{f['id']} : {options}"
+
+
+def test_catalogue_entries_have_a_title():
+    """La recherche de l'interface porte sur le titre medforms.ch : chaque formulaire en a un."""
+    for form_id, template in TEMPLATES.items():
+        assert template.get("_title") and template["_title"] != form_id, form_id
+        assert template.get("_medforms_code", "").startswith("medforms."), form_id
+        assert isinstance(template.get("_verified"), bool), form_id
 
 
 @pytest.mark.parametrize("form_id", sorted(TEMPLATES))

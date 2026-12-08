@@ -251,17 +251,22 @@ _PIPELINE_SEM = asyncio.Semaphore(MAX_PARALLEL_JOBS)
 _QUESTION_EMB_CACHE: Dict[str, List] = {}
 
 
-def _scan_templates() -> Set[str]:
+def _scan_catalogue() -> Dict[str, Dict[str, Any]]:
     """
-    Liste les formulaires publiables.
+    Formulaires publiables, avec ce qu'il faut pour les chercher dans l'interface.
 
     Un template généré par tools/gen_template.py porte `_reviewed: false` tant
     que ses questions n'ont pas été relues. Le proposer à un clinicien donnerait
     un formulaire partiellement rempli sans qu'il sache lesquels des champs ont
     été ignorés — on ne l'expose donc qu'une fois relu. SHOW_DRAFT_FORMS lève la
     barrière pour la mise au point.
+
+    Returns:
+        {form_id: {"id", "title", "category", "verified"}}. `title` et
+        `category` viennent de medforms.ch (tools/catalog_fr.txt) ; `verified`
+        est faux pour un formulaire qui n'a pas encore de dossier d'évaluation.
     """
-    available: Set[str] = set()
+    available: Dict[str, Dict[str, Any]] = {}
     template_dir = Path("template")
     if not template_dir.exists():
         return available
@@ -269,7 +274,7 @@ def _scan_templates() -> Set[str]:
     for path in sorted(template_dir.glob("Form_*.json")):
         form_id = path.stem.replace("Form_", "")
         try:
-            reviewed = json.loads(path.read_text(encoding="utf-8")).get("_reviewed", True)
+            template = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as exc:
             logger.error(f"Template illisible, ignoré ({path.name}): {exc}")
             continue
@@ -279,11 +284,22 @@ def _scan_templates() -> Set[str]:
             # à l'étape d'injection — autant ne pas proposer le formulaire.
             logger.warning(f"Template {form_id} sans PDF dans forms/ — masqué")
             continue
-        if reviewed or SHOW_DRAFT_FORMS:
-            available.add(form_id)
+        if template.get("_reviewed", True) or SHOW_DRAFT_FORMS:
+            available[form_id] = {
+                "id": form_id,
+                "title": str(template.get("_title") or form_id),
+                "category": str(template.get("_category") or ""),
+                # Absent des templates d'avant le drapeau : ceux-là sont éprouvés.
+                "verified": bool(template.get("_verified", True)),
+            }
         else:
             logger.info(f"Template {form_id} non relu — masqué (SHOW_DRAFT_FORMS=true pour l'afficher)")
     return available
+
+
+def _scan_templates() -> Set[str]:
+    """Identifiants des formulaires publiables (voir `_scan_catalogue`)."""
+    return set(_scan_catalogue())
 
 
 @app.on_event("startup")
@@ -1124,6 +1140,15 @@ async def health_check(request: Request):
     # build details an anonymous caller has no use for; they are returned only
     # with the key, which the frontend gets through the Pages proxy and the
     # evaluation scripts send themselves.
+    #
+    # Sans aucun formulaire, l'API ne sert à rien : une image construite sans
+    # les PDF vierges (forms/ n'est pas versionné) répondait « ok » et refusait
+    # chaque demande avec « Formulaire inconnu ». Le 503 rend le conteneur
+    # « unhealthy », ce que le déploiement et la surveillance voient.
+    if not VALID_FORM_IDS:
+        from fastapi.responses import JSONResponse
+        return JSONResponse(status_code=503,
+                            content={"status": "error", "detail": "Aucun formulaire chargé."})
     if not _has_valid_api_key(request):
         return {"status": "ok"}
     return {
@@ -1157,7 +1182,11 @@ async def pipeline_stats(form_id: str = ""):
 async def list_forms():
     # Même filtre que la whitelist de démarrage : un formulaire non relu ne doit
     # pas être proposé, sinon /process-form le refuserait ensuite avec un 400.
-    return {"forms": sorted(_scan_templates())}
+    # `forms` (identifiants seuls) reste pour les clients existants (eval/,
+    # ancienne interface) ; `details` porte titre et catégorie pour la recherche.
+    catalogue = _scan_catalogue()
+    ids = sorted(catalogue)
+    return {"forms": ids, "details": [catalogue[i] for i in ids]}
 
 
 @app.post("/process-form")

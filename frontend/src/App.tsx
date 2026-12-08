@@ -4,6 +4,8 @@ import JSZip from "jszip";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { PdfViewer } from "@/components/PdfViewer";
+import { FormPicker } from "@/components/FormPicker";
+import { FormInfo, formsFromResponse } from "@/lib/formSearch";
 import {
   Loader2, FolderArchive, FileCheck, FileText, Trash2,
   ChevronRight, Server, Send, Bot, User, ClipboardList, MessageSquare, Copy, Check,
@@ -305,7 +307,7 @@ function groupBySection(fields: FormField[]): Record<string, FormField[]> {
 
 export default function App() {
   const [reports, setReports] = useState<File[]>([]);
-  const [availableForms, setAvailableForms] = useState<string[]>([]);
+  const [availableForms, setAvailableForms] = useState<FormInfo[]>([]);
   const [formId, setFormId] = useState<string>("");
   const [isLoading, setIsLoading] = useState(false);
   const [pdfUrl, setPdfUrl] = useState<string | null>(null);
@@ -359,9 +361,9 @@ export default function App() {
       try {
         const res = await apiFetch(`${BASE_URL}/forms`);
         if (res.ok) {
-          const data = await res.json();
-          setAvailableForms(data.forms);
-          if (data.forms.length > 0) setFormId(data.forms[0]);
+          // Pas de choix par défaut : avec une centaine de formulaires, le
+          // premier de la liste n'a aucune raison d'être le bon.
+          setAvailableForms(formsFromResponse(await res.json()));
         }
       } catch (err) {
         console.error("API injoignable", err);
@@ -673,7 +675,8 @@ export default function App() {
   };
 
   const handleProcess = async () => {
-    if (reports.length === 0 || !formId) { setError("Il manque le formulaire ou les rapports."); return; }
+    if (!formId) { setError("Choisissez d'abord le formulaire à remplir (champ « Cible », en haut)."); return; }
+    if (reports.length === 0) { setError("Ajoutez les rapports du patient."); return; }
     setIsLoading(true);
     setError(null);
     setWarnings([]);
@@ -846,14 +849,12 @@ export default function App() {
           </div>
           <div className="flex items-center gap-3 bg-zinc-50/50 p-1.5 rounded-sm border border-zinc-200">
             <label className="text-xs font-mono text-zinc-500 uppercase tracking-wider pl-3">Cible :</label>
-            <select
+            <FormPicker
+              forms={availableForms}
               value={formId}
-              onChange={(e) => setFormId(e.target.value)}
-              className="h-9 w-48 rounded-sm border-zinc-300 bg-white px-3 py-1 text-sm font-medium shadow-none outline-none focus:ring-1 focus:ring-emerald-500 border transition-all"
-            >
-              {availableForms.length === 0 && <option disabled>Connexion API...</option>}
-              {availableForms.map((f) => <option key={f} value={f}>{f}</option>)}
-            </select>
+              onChange={setFormId}
+              loading={availableForms.length === 0}
+            />
           </div>
         </header>
 

@@ -59,7 +59,7 @@ orchestrator:
   script:
     - cd services/orchestrator
     - pip install --quiet -r requirements-dev.txt
-    # Sans GPU ni service : OCR, TEI et vLLM sont simulés. Couvre les 21
+    # Sans GPU ni service : OCR, TEI et vLLM sont simulés. Couvre les 99
     # formulaires du catalogue et les 25 dossiers de eval/dossiers/.
     - python -m pytest tests -q --cov=. --cov-report=term:skip-covered --cov-fail-under=70
   coverage: '/^TOTAL.*\s(\d+(?:\.\d+)?)%/'

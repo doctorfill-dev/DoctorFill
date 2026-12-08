@@ -12,6 +12,23 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
+# Les PDF vierges (orchestrator/forms/) ne sont pas versionnés : une image
+# construite sans eux n'expose pas les formulaires concernés, sans autre signe
+# (07.12 : 0 formulaire, /health « ok »). On refuse de construire l'orchestrateur
+# s'il en manque un.
+if [ $# -eq 0 ] || [[ " $* " == *" orchestrator "* ]]; then
+  missing=()
+  for template in orchestrator/template/Form_*.json; do
+    form=$(basename "$template" .json)
+    [ -s "orchestrator/forms/${form}.pdf" ] || missing+=("$form")
+  done
+  if [ ${#missing[@]} -gt 0 ]; then
+    echo "PDF vierge manquant dans orchestrator/forms/ pour ${#missing[@]} formulaire(s) : ${missing[*]:0:5}…" >&2
+    echo "Les récupérer : cd orchestrator && python -m tools.gen_catalog --list tools/catalog_fr.txt --write" >&2
+    exit 1
+  fi
+fi
+
 APP_VERSION=$(cat ../VERSION)
 # --dirty : une image construite depuis un arbre modifié n'est reproductible
 # depuis aucun commit, et doit le dire.

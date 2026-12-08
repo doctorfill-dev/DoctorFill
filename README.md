@@ -24,11 +24,21 @@
 
 ## Formulaires supportés
 
-| Formulaire | Description | Champs |
-|------------|-------------|--------|
-| **AVS** | Assurance vieillesse et survivants | ~100 |
-| **Cardio** | Formulaire de cardiologie | ~60 |
-| **LAA** | Accident (loi fédérale) | ~23 |
+Les 99 formulaires français de [medforms.ch](https://medforms.ch/index_fr.html)
+(AI, LAMal, LAA/Suva, LAM, LCA, adressages, prescriptions, demandes de
+médicaments…). La liste, avec titres et catégories, est dans
+`services/orchestrator/tools/catalog_fr.txt` ; dans l'application, le champ
+« Cible » cherche un formulaire par quelques lettres de son nom.
+
+- 21 formulaires sont **éprouvés** : un dossier fictif par formulaire dans
+  `eval/dossiers/`, contrôlé par `eval/regression.py`.
+- 78 formulaires sont **nouveaux** (`_verified: false`, badge « nouveau » dans
+  l'interface) : questions rédigées et contrôlées (`tools/smoke_forms.py`),
+  pas encore de dossier d'évaluation. À relire de près.
+
+Les PDF vierges appartiennent à medForms : ils ne sont pas versionnés (voir
+`.gitignore`) et se récupèrent avec `tools/gen_catalog.py`. `build.sh` refuse
+de construire l'orchestrateur s'il en manque un.
 
 ## Quickstart
 
@@ -112,7 +122,7 @@ pip install -r requirements-dev.txt
 python -m pytest tests      # sans GPU : OCR, TEI et vLLM sont simulés
 ```
 
-Exécutés en CI à chaque MR (`.gitlab-ci.yml`) : les 21 formulaires et les 25
+Exécutés en CI à chaque MR (`.gitlab-ci.yml`) : les 99 formulaires du catalogue et les 25
 dossiers de `eval/dossiers/` (un par formulaire, plus 4 variantes) de bout en bout. La qualité d'extraction du vrai
 modèle se contrôle avec `eval/regression.py` contre une référence. Détails, et
 réglage de GitLab pour bloquer une fusion rouge :

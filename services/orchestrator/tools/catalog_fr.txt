@@ -1,6 +1,10 @@
 # Catalogue medForms (FR) — formulaires pris en charge par DoctorFill.
 #
-# Format : <code medForms>  <identifiant DoctorFill>
+# Format : <code medForms>  <identifiant DoctorFill>  | <titre> | <catégorie>
+#
+# Titre et catégorie sont ceux de https://medforms.ch/index_fr.html ; ils servent
+# à chercher un formulaire dans l'interface. Un même PDF est parfois rangé à
+# plusieurs endroits du site : les catégories sont alors séparées par « ; ».
 #
 # Le code n'est pas à deviner : il est inscrit dans le PDF lui-même, dans le
 # chemin de taxonomie du packet XFA `config`. Pour l'obtenir depuis un PDF :
@@ -8,42 +12,129 @@
 #
 # La nomenclature suit le régime d'assurance de la taxonomie medForms
 # (40.assurers/10.IVG → AI_, /20.KVG → LAMal_, /30.MVG → LAM_, /40.UVG → LAA_,
-# /50.VVG → LCA_) ou le type d'adressage pour les formulaires de référence.
+# /50.VVG → LCA_) ou le type de formulaire (Adressage_, Prescription_…).
 #
 # Régénérer :
 #     python -m tools.gen_catalog --list tools/catalog_fr.txt --write
 
-# --- Assurance-invalidité (AI / IVG) ---------------------------------------
-medforms.40.10.5030_fr        AI_MoyensAuxiliaires
-medforms.40.10.5060_fr        AI_ReadaptationRente
-medforms.40.10.5150_fr        AI_RapportIntermediaire_Actualisation
-medforms.40.10.5160_fr        AI_RapportIntermediaire_Revision
 
-# --- Assurance-maladie (LAMal / KVG) ---------------------------------------
-medforms.40.20.40.5010_fr     LAMal_RapportInitial
+# --- Autorités (registre des tumeurs, écoles) ----------------------------------
+medforms.10.10.5010_fr            RegistreTumeurs_Adultes                  | Enregistrement des maladies oncologiques des adultes | Autorité fédérale
+medforms.10.10.5020_fr            RegistreTumeurs_Adolescents              | Enregistrement des maladies oncologiques des adolescents | Autorité fédérale
+medforms.10.10.5030_fr            RegistreTumeurs_Opposition               | Opposition à l'enregistrement des maladies cancéreuses | Autorité fédérale
+medforms.10.10.5040_fr            RegistreTumeurs_Simple                   | Enregistrement simple des maladies oncologiques | Autorité fédérale
+medforms.10.20.5010_fr            Certificat_DispenseEducationPhysique     | Dispense d'éducation physique | Cantons CH ; Médecin, HMO
 
-# --- Assurance militaire (LAM / MVG) ---------------------------------------
-medforms.40.30.5020_fr        LAM_FeuilleMaladieAccident
-medforms.40.30.5030_fr        LAM_RapportIntermediaire
+# --- Adressage, inscription, admission (médecins, hôpitaux, cliniques) ---------
+medforms.20.10.25.5010_fr         Adressage_Angiologie                     | Référence générale en angiologie | Hôpital, Clinique, Institut / Angiologie ; Médecin, HMO / Angiologie
+medforms.20.10.50.5010_fr         Adressage_Dermatologie                   | Inscription dermatologique générale | Hôpital, Clinique, Institut / Dermatologie ; Médecin, HMO / Dermatologie
+medforms.20.10.60.5010_fr         Adressage_Endocrinologie                 | Inscription endocrinologique générale | Hôpital, Clinique, Institut / Endocrinologie ; Médecin, HMO / Endocrinologie
+medforms.20.10.70.5010_fr         Adressage_Gastroenterologie              | Inscription gastroentérologique générale | Hôpital, Clinique, Institut / Gastroentérologie ; Médecin, HMO / Gastroentérologie
+medforms.20.10.90.5010_fr         Gyneco_AnnonceMaternite                  | Annonce de maternité | LaMal ; Hôpital, Clinique, Institut / Gynécologie ; Médecin, HMO / Gynécologie ; Sage-femme
+medforms.20.10.110.5010_fr        Adressage_ORL                            | Inscription otorhinolaryngologique générale | Hôpital, Clinique, Institut / ORL ; Médecin, HMO / ORL
+medforms.20.10.140.5010_fr        Adressage_Cardiologie                    | Inscription cardiologique générale | Hôpital, Clinique, Institut / Cardiologie ; Médecin, HMO / Cardiologie
+medforms.20.10.160.5010_fr        Adressage_Neurologie                     | Inscription neurologique générale | Hôpital, Clinique, Institut / Neurologie ; Médecin, HMO / Neurologie
+medforms.20.10.180.5010_fr        Ophtalmo_OrdonnanceLunettes              | Ordonnance de lunettes | Hôpital, Clinique, Institut / Ophtalmologie ; Médecin, HMO / Ophtalmologie
+medforms.20.10.200.5010_fr        Adressage_Pneumologie                    | Inscription pneumologique générale | Hôpital, Clinique, Institut / Pneumologie ; Médecin, HMO / Pneumologie
+medforms.20.10.230.5010_fr        Adressage_Rhumatologie                   | Inscription rhumatologique générale | Hôpital, Clinique, Institut / Rhumatologie ; Médecin, HMO / Rhumatologie
+medforms.20.10.240.5010_fr        Adressage_Urologie                       | Inscription urologique générale | Hôpital, Clinique, Institut / Urologie ; Médecin, HMO / Urologie
+medforms.20.20.10.40.10.5010_fr   Admission_Hirslanden_Tilleuls            | Admission | Hôpital, Clinique, Institut / Administration, Médecine interne / BE / Hirslanden Clinique des Tilleuls
+medforms.20.20.10.230.10.5010_fr  Admission_Hirslanden_BoisCerf_Cecil      | Admission | Hôpital, Clinique, Institut / Administration, Médecine interne / VD / Hirslanden Clinique Bois-Cerf ; Hôpital, Clinique, Institut / Administration, Médecine interne / VD / Hirslanden Clinique Cecil
+medforms.20.20.90.230.10.5010_fr  Admission_Accouchement_Hirslanden_Cecil  | Admission pour Accouchement | Hôpital, Clinique, Institut / Gynécologie / VD / Hirslanden Clinique CecilCecil
+medforms.20.20.220.40.50.5010_fr  Adressage_Radiologie_Seeland             | Inscription de radiologie | Hôpital, Clinique, Institut / Radiologie / BE / Röntgeninstitut Seeland
+medforms.20.20.220.5010_fr        Adressage_Radiologie                     | Inscription radiologique générale | Hôpital, Clinique, Institut / Radiologie ; Médecin, HMO / Radiologie
+medforms.20.20.5010_fr            Adressage_ConsultationAmbulatoire        | Demande de consultation ambulatoire | Hôpital, Clinique, Institut ; Médecin, HMO
 
-# --- Assurance-accidents (LAA / UVG) ---------------------------------------
-medforms.40.40.10.5010_fr     LAA_CertificatMedical_Suva
-medforms.40.40.10.5020_fr     LAA_RapportIntermediaire_Suva
-medforms.40.40.40.5010_fr     LAA_RapportInitial
-medforms.40.40.40.5020_fr     LAA_RapportAbrege
-medforms.40.40.40.5030_fr     LAA_PremierDiagnostic_MTBI
-medforms.40.40.5210_fr        LAA_PriseEnChargeHospitaliere
-medforms.40.40.60.5010_fr     LAA_MoyensAuxiliaires
-medforms.40.40.60.5020_fr     LAA_Physiotherapie
-medforms.40.40.60.5030_fr     LAA_Physiotherapie_LongueDuree
+# --- Prescriptions et rapports aux thérapeutes ---------------------------------
+medforms.20.30.5010_fr            Prescription_Physiotherapie_LAMal        | Prescription de Physiothérapie LAMal | Physiothérapeute
+medforms.20.30.5020_fr            Prescription_Physiotherapie_Pediatrique  | Prescription de Physiothérapie Pédiatrique | Physiothérapeute
+medforms.20.30.5040_fr            Rapport_Physiotherapie                   | Rapport physiothérapeutique | Physiothérapeute
+medforms.20.40.5010_fr            Chiropratique_DemandeExamen              | Demande d'examen chiropratiques | Chiropraticien
+medforms.20.40.5020_fr            Chiropratique_RapportTraitement          | Rapport sur le traitement chiropratiques | Chiropraticien
+medforms.20.50.5010_fr            Prescription_Ergotherapie                | Ordonnance pour l'Ergothérapie | Ergothérapeute
+medforms.20.50.5020_fr            Prescription_Ergotherapie_Main           | Ordonnance pour l'ergothérapie de la main | Ergothérapeute
+medforms.20.60.5010_fr            Prescription_Dietetique                  | Prescription Diététique | Nutritionnist, Diététicien
+medforms.20.80.5010_fr            Prescription_Logotherapie                | Prescription pour la Logothérapie | Logopédiste
+medforms.20.140.5020_fr           Prescription_Podologie_LCA               | Ordonnance LCA pour la podologie | Podologue
+medforms.20.150.5010_fr           Prescription_Psychotherapie              | Ordonnance de psychothérapie psychologique | Psychologue
+medforms.20.150.5020_fr           Prescription_Neuropsychologie            | Prescription pour neuropsychologie diagnostique | Psychologue
+medforms.20.160.5010_fr           Prescription_SoinsDomicile_OPAS8         | Prescription pour soins à domicile avec OPAS8 | Soin infirmier
+medforms.20.180.5010_fr           Prescription_MassageMedical              | Prescription de massage médical | Massothérapeute
 
-# --- Assurance complémentaire / vie (LCA / VVG) ----------------------------
-medforms.40.50.40.5060_fr     LCA_IncapaciteTravail
+# --- Sociétés médicales et organisations (CH) ----------------------------------
+medforms.30.10.10.5010_fr         Prescription_EnseignementDiabete         | Prescription pour l'enseignement diététique et diabétique | CH / diabètesuisse
+medforms.30.10.20.5010_fr         Pediatrie_ChecklistsPrevention           | Checklists examens de prévention | CH / SSP ; Médecin, HMO / Pédiatrie
+medforms.30.10.30.5010_fr         Ophtalmo_DemandeControleYeux             | Demande de contrôle des yeux | CH / SSO ; Hôpital, Clinique, Institut / Ophtalmologie ; Médecin, HMO / Ophtalmologie
+medforms.30.10.30.5020_fr         Ophtalmo_ResultatsControleYeux           | Résultats du contrôle des yeux | CH / SSO ; Hôpital, Clinique, Institut / Ophtalmologie ; Médecin, HMO / Ophtalmologie
+medforms.30.10.40.5010_fr         Prescription_Podologie_PiedDiabetique    | Ordonnance de podologie en cas de syndrome du pied diabétique | CH / Organisation Podologie Suisse ; Podologue
 
-# --- Adressage à un spécialiste --------------------------------------------
-medforms.20.10.25.5010_fr     Adressage_Angiologie
-medforms.20.10.140.5010_fr    Adressage_Cardiologie
+# --- Assurance-invalidité (AI / IVG) -------------------------------------------
+medforms.40.10.5030_fr            AI_MoyensAuxiliaires                     | 002.002 - Rapport médical: Moyens auxiliaires | LAI
+medforms.40.10.5040_fr            AI_RapportMedical_Moins20ans             | 002.003 - Rapport médical: Pour les personnes assurées âgées de moins de 20 ans | LAI
+medforms.40.10.5050_fr            AI_ContributionAssistance_PhaseAigue     | 002.005 - Contribution d'assistance: Certificat médical attestant la présence d'une phase aiguë | LAI
+medforms.40.10.5060_fr            AI_ReadaptationRente                     | 002.099 - Rapport médical: Réadaptation professionnelle/Rente | LAI
+medforms.40.10.5140_fr            AI_RapportIntermediaire_Moins20ans       | 5404: Rapport médical intermédiaire pour les personnes âgées de moins de 20 ans | LAI
+medforms.40.10.5150_fr            AI_RapportIntermediaire_Actualisation    | 5408: Rapport médical intermédiaire en vue de l'actualisation du dossier pour adultes | LAI
+medforms.40.10.5160_fr            AI_RapportIntermediaire_Revision         | 5410: Rapport médical intermédiaire en vue de la révision des prestations pour adultes | LAI
 
-# --- Autres prescriptions ---------------------------------------------------
-medforms.20.10.90.5010_fr     Gyneco_AnnonceMaternite
-medforms.30.10.10.5010_fr     Prescription_EnseignementDiabete
+# --- Assurance-maladie (LAMal / KVG) -------------------------------------------
+medforms.40.20.40.5010_fr         LAMal_RapportInitial                     | Rapport médical initial - Assurance-maladie | LaMal / ASA
+
+# --- Assurance militaire (LAM / MVG) -------------------------------------------
+medforms.40.30.5020_fr            LAM_FeuilleMaladieAccident               | Feuille de maladie et d'accident LAM | LAM
+medforms.40.30.5030_fr            LAM_RapportIntermediaire                 | Rapport médical intermédiaire | LAM
+medforms.40.30.5080_fr            LAM_LesionsDentaires                     | Lésions dentaires: Constatations | LAM
+
+# --- Assurance-accidents (LAA / UVG) -------------------------------------------
+medforms.40.40.10.5010_fr         LAA_CertificatMedical_Suva               | Rapport médical LAA | LAA / Suva
+medforms.40.40.10.5020_fr         LAA_RapportIntermediaire_Suva            | Rapport médical intermédiaire | LAA / Suva
+medforms.40.40.10.5050_fr         LAA_QuestionnaireEpaule_Suva             | Questionnaire traumatisme de l'épaule | LAA / Suva
+medforms.40.40.10.5070_fr         LAA_ExpertiseAppareilsAcoustiques_Suva   | Suva/Prescription pour l'expertise d'appareils acoustique | LAA / Suva
+medforms.40.40.10.5090_fr         LAA_LesionsDentaires_Suva                | Lésions dentaires: Constatations | LAA / Suva
+medforms.40.40.40.5010_fr         LAA_RapportInitial                       | Rapport médical initial - Assurance-accidents | LAA / ASA
+medforms.40.40.40.5020_fr         LAA_RapportAbrege                        | Rapport médical abrégé - Indemnité journalière en cas d'accident | LAA / ASA ; LCA / ASA
+medforms.40.40.40.5030_fr         LAA_PremierDiagnostic_MTBI               | Premier diagnostic MTBI | LAA / ASA
+medforms.40.40.60.5010_fr         LAA_MoyensAuxiliaires                    | Ordonnance de moyens auxiliaires/appareils de traitement | LAA / CTM ; Ortho-technicien
+medforms.40.40.60.5020_fr         LAA_Physiotherapie                       | Prescription de Physiothérapie AA/AM/AI | LAA / CTM ; Physiothérapeute
+medforms.40.40.60.5030_fr         LAA_Physiotherapie_LongueDuree           | Demande de prise en charge des coûts pour un traitement de longue durée | LAA / CTM ; Physiothérapeute
+medforms.40.40.5210_fr            LAA_PriseEnChargeHospitaliere            | Demande de prise en charge des coûts pour un traitement hospitalier | LAA ; LAM ; LCA
+
+# --- Assurance complémentaire / vie (LCA / VVG) --------------------------------
+medforms.40.50.20.5010_fr         LCA_Mobiliere_RapportConfidentiel        | Rapport confidentiel | LCA / Mobilière
+medforms.40.50.20.5020_fr         LCA_Mobiliere_Diabete                    | Questionnaire de diabète | LCA / Mobilière
+medforms.40.50.20.5030_fr         LCA_Mobiliere_TroublesPsychisme          | Questionnaire Troubles du psychisme | LCA / Mobilière
+medforms.40.50.20.5040_fr         LCA_Mobiliere_Tumeurs                    | Questionnaire Tumeurs | LCA / Mobilière
+medforms.40.50.20.5050_fr         LCA_Mobiliere_AtteinteRespiratoire       | Questionnaire Atteinte respiratoire | LCA / Mobilière
+medforms.40.50.20.5060_fr         LCA_Mobiliere_Epilepsie                  | Questionnaire Epilepsie | LCA / Mobilière
+medforms.40.50.20.5070_fr         LCA_Mobiliere_Hypertension               | Questionnaire Hypertension artérielle | LCA / Mobilière
+medforms.40.50.20.5080_fr         LCA_Mobiliere_InsuffisanceRenale         | Questionnaire Insuffisance rénale et transplantation | LCA / Mobilière
+medforms.40.50.20.5090_fr         LCA_Mobiliere_Gynecologie                | Questionnaire Atteintes gynécologiques | LCA / Mobilière
+medforms.40.50.20.5100_fr         LCA_Mobiliere_AtteinteHepatique          | Questionnaire Atteinte hépatique | LCA / Mobilière
+medforms.40.50.20.5110_fr         LCA_Mobiliere_ChirurgieValvulaire        | Questionnaire Chirurgie valvulaires | LCA / Mobilière
+medforms.40.50.20.5120_fr         LCA_Mobiliere_VIH                        | Questionnaire VIH | LCA / Mobilière
+medforms.40.50.20.5130_fr         LCA_Mobiliere_Lymphome                   | Questionnaire Lymphome Hodgkinien/Lymphome Non-Hodgkinien | LCA / Mobilière
+medforms.40.50.20.5140_fr         LCA_Mobiliere_CardiopathieIschemique     | Questionnaire Maladie cardiaque ischémique | LCA / Mobilière
+medforms.40.50.20.5150_fr         LCA_Mobiliere_MICI                       | Questionnaire Maladie chronique inflammatoire intestinale/Maladie de Crohn /Rectocolite hémorragique | LCA / Mobilière
+medforms.40.50.20.5160_fr         LCA_Mobiliere_Thyroide                   | Questionnaire Atteinte Thyroïdienne | LCA / Mobilière
+medforms.40.50.20.5170_fr         LCA_Mobiliere_UrinaireProstatique        | Questionnaire Atteintes urinaire prostatique | LCA / Mobilière
+medforms.40.50.40.5010_fr         LCA_RapportInitial_RC                    | Rapport médical initial - Assurance responsabilité civile | LCA / ASA
+medforms.40.50.40.5040_fr         LCA_ExamenMedical_AssuranceVie           | Rapport d'examen médical - assurance de vie | LCA / ASA
+medforms.40.50.40.5050_fr         LCA_ExamenMedical_AssuranceVie_EN        | Medical examination form - life insurance | LCA / ASA
+medforms.40.50.40.5060_fr         LCA_IncapaciteTravail                    | Certificat médical d'incapacité de travail - assurance der vie | LCA / ASA
+medforms.40.50.40.5070_fr         LCA_IncapaciteTravail_EN                 | Medical certificate of incapacity to work - life insurance | LCA / ASA
+medforms.40.50.50.5010_fr         LCA_Helsana_RapportAbrege                | Rapport médical abrégé | LCA / Helsana
+
+# --- Toutes assurances ---------------------------------------------------------
+medforms.40.5030_fr               Assurances_TraumatismeCranioCervical     | Documentation d'un traumatisme d'accélération cranio-cervical |
+
+# --- Demandes de prise en charge de médicaments, Sumex -------------------------
+medforms.50.10.10.5020_fr         Medicament_Repatha                       | Repatha Demande de prise en charge | CH / Amgen
+medforms.50.10.30.5010_fr         Medicament_Praluent                      | Critères de remboursement de Praluent | CH / Sanofi
+medforms.50.10.40.5030_fr         Medicament_Wegovy_Adultes                | Demande de garantie Wegovy pour adultes | CH / Novo Nordisk
+medforms.50.10.40.5050_fr         Medicament_Wegovy_Adolescents            | Demande de garantie Wegovy pour adolescentes | CH / Novo Nordisk
+medforms.50.10.50.5010_fr         Sumex_QualityAssessment                  | Quality Assessement | CH / Sumex1
+medforms.50.10.80.5010_fr         Medicament_Camzyos                       | Demande de remboursement CAMZYOS | CH / Bristol Myers Squibb
+medforms.50.10.90.5010_fr         Medicament_Leqvio                        | Remboursement de LEQVIO | CH / Novartis
+medforms.50.10.100.5010_fr        Medicament_Tezspire                      | Demande de garantie Tezspire | CH / AstraZeneca
+medforms.50.10.110.5010_fr        Medicament_Mounjaro_Garantie             | Demande de garantie Mounjaro | CH / EliLilly
+medforms.50.10.110.5020_fr        Medicament_Mounjaro_Passage              | Passage au traitement sous Mounjaro | CH / EliLilly

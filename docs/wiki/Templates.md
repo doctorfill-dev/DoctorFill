@@ -2,7 +2,13 @@
 
 ## Vue d'ensemble
 
-DoctorFill supporte 3 types de formulaires médicaux suisses. Chaque template est défini dans un fichier JSON qui mappe les champs du formulaire aux chemins XML/XFA du PDF.
+DoctorFill supporte les 99 formulaires medForms français (liste : `services/orchestrator/tools/catalog_fr.txt`). Chaque template est défini dans un fichier JSON qui mappe les champs du formulaire aux chemins XML/XFA du PDF. Les templates sont dérivés des PDF par `tools/gen_template.py` ; les questions que le vocabulaire medForms ne couvre pas sont rédigées dans le template et conservées à chaque régénération, comme les champs écartés (`computed`), les types corrigés (`text`) et les libellés d'options corrigés.
+
+Métadonnées d'un template : `_title`, `_category` et `_medforms_code` (medforms.ch, pour la recherche de l'interface), `_reviewed` (toutes les questions écrites : publié par `/forms`), `_verified` (éprouvé sur un dossier d'évaluation ; sinon « nouveau » dans l'interface).
+
+Contrôle d'une image construite, sans GPU : `docker run --rm --network none --entrypoint python doctorfill/orchestrator:<tag> -m tools.smoke_forms`.
+
+> Les sections ci-dessous décrivent les premiers templates écrits à la main ; elles sont conservées pour l'historique.
 
 ## Structure d'un template
 
