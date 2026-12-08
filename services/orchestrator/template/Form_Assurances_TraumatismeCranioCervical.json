@@ -264,19 +264,19 @@
       "id": "1.26",
       "name": "email",
       "label": "email",
-      "question": "Quelle est l'adresse e-mail de l'assureur ?",
       "required": false,
       "xml_path": "topmostSubform/page1/insuranceS1Address/email",
-      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].email[0]"
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].email[0]",
+      "computed": ""
     },
     {
       "id": "1.27",
       "name": "phone",
       "label": "phone",
-      "question": "Quel est le numéro de téléphone de l'assureur ?",
       "required": false,
       "xml_path": "topmostSubform/page1/insuranceS1Address/phone",
-      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].phone[0]"
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].phone[0]",
+      "computed": ""
     },
     {
       "id": "1.28",
