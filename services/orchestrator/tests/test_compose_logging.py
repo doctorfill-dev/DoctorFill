@@ -67,3 +67,9 @@ def test_vllm_stays_offline_and_quiet(services):
 def test_legacy_ocr_cache_purge_is_wired_and_off_by_default(services):
     value = str(services["marker_ocr"]["environment"]["PURGE_LEGACY_OCR_CACHE"])
     assert "PURGE_LEGACY_OCR_CACHE" in value and value.endswith(":-false}")
+
+
+def test_no_service_dumps_its_memory(services):
+    # Un core dump recopie la mémoire du processus, donc les dossiers, sur le disque.
+    for name, service in services.items():
+        assert (service.get("ulimits") or {}).get("core") == 0, name
