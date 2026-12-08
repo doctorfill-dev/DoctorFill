@@ -429,7 +429,7 @@
       "acroform_name": "topmostSubform[0].page1[0].neurologyState[0]",
       "type": "choice",
       "options": [
-        "normal",
+        "normale",
         "pathologique"
       ],
       "option_values": [
@@ -610,8 +610,8 @@
       "acroform_name": "topmostSubform[0].page1[0].radiologyResultState[0]",
       "type": "choice",
       "options": [
-        "normal",
-        "pathologique"
+        "normales",
+        "pathologiques"
       ],
       "option_values": [
         "0",
@@ -836,8 +836,8 @@
       "acroform_name": "topmostSubform[0].page2[0].injuredShoulder[0]",
       "type": "choice",
       "options": [
-        "droite",
-        "gauche"
+        "Droite",
+        "Gauche"
       ],
       "option_values": [
         "0",
