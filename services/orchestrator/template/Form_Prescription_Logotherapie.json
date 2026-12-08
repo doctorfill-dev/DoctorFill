@@ -777,8 +777,8 @@
       "acroform_name": "topmostSubform[0].page1[0].contactBehavior[0]",
       "type": "choice",
       "options": [
-        "contact non nécessaire",
-        "contact nécessaire"
+        "pas nécessaire",
+        "souhaitée"
       ],
       "option_values": [
         "0",

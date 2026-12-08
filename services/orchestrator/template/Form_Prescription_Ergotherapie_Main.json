@@ -696,9 +696,9 @@
       "acroform_name": "topmostSubform[0].page1[0].treatmentReason[0]",
       "type": "choice",
       "options": [
-        "maladie",
-        "accident",
-        "congénital"
+        "Maladie",
+        "Accident",
+        "Infirmité congéntiale"
       ],
       "option_values": [
         "0",
