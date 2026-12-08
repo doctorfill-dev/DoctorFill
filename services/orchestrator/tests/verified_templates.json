@@ -1,0 +1,26 @@
+{
+  "_comment": "Empreinte des 21 templates éprouvés (référence 21/21 de eval/regression.py). Ne change qu'avec une nouvelle évaluation : voir tests/test_untraced_yes_no.py.",
+  "sha256": {
+    "AI_MoyensAuxiliaires": "07238a8f8c7059314d6dfd5a3a9cad2882e13904edce87c768b0096e1df59a5d",
+    "AI_RapportIntermediaire_Actualisation": "f50f0a19c556f5f4659b022944a0e9411a757df2a66991c582bf6bc1a7d5d9cb",
+    "AI_RapportIntermediaire_Revision": "b23941e8814d9e549881527bd70ae7fd436d0c7fe9ce3e3bda68cb2cff3fbfbc",
+    "AI_ReadaptationRente": "06d821a9a0ea3092e9ffb7355c2fa340ffab0ad42952f6a09aec14c0265a037f",
+    "Adressage_Angiologie": "d2046dc507f2a6b3b9ff5036d815f0331bd21d431e0c6a8a9d0f9b43d3a67eff",
+    "Adressage_Cardiologie": "e9024ba8cc0df902c20f8078c70687acd5d17cb410f4b5481e893953af5d8f27",
+    "Gyneco_AnnonceMaternite": "1b7ece7dd7b64bccb323135a5628e37481189006d3d01e3b0d9b48818ec6a204",
+    "LAA_CertificatMedical_Suva": "bae398b0140895e3494fce74ade6931d60ad17f998bc353da3805e95db33e852",
+    "LAA_MoyensAuxiliaires": "57378150e315f5b4bc9c56440ede8a02ae9ea1eabee0e086fde5aac3722b2fe7",
+    "LAA_Physiotherapie": "2621eb193133cf42d6c61860785a5614be7711958386ae4ef6e2b87ede20ce77",
+    "LAA_Physiotherapie_LongueDuree": "21e6e6759bcf819706ccf95024e3e7a0ad8a68d58cb6fa162f02442146c0e1e3",
+    "LAA_PremierDiagnostic_MTBI": "5059ff81f69486b4b852599eff8e22dfd3247a3e3ea82fad271febba2b86dad9",
+    "LAA_PriseEnChargeHospitaliere": "b76660de675b8f8db3ee62526bc8cb938453a2f38b7775367b24dc8a0a8b61ee",
+    "LAA_RapportAbrege": "935a65ebe273dc8105e036da4636ac69395e60d09bc127c57cdae40b6d25e8a1",
+    "LAA_RapportInitial": "d54137af7177d3c8e7141c8bfe5804ffadf1b547e249fa72ca4cdb115e6e0b86",
+    "LAA_RapportIntermediaire_Suva": "04d481ca12112452be52aa17dde16e32f24ff8ad3eded53a1f7bd34aa90145e0",
+    "LAM_FeuilleMaladieAccident": "120249ac90eeade5d1c710fc049f42446feda910e6575dec12e47d1b0b29582c",
+    "LAM_RapportIntermediaire": "9244fed9bc8fbe6fa52d9c4074662d24d90fc347cfcc032d824c419ba47f5bc7",
+    "LAMal_RapportInitial": "e6865222197b3a4c10396cb3f0ef9703976e30b90d6065c072cd26f52c0341f9",
+    "LCA_IncapaciteTravail": "c219184fe26cde7ee79a2358c955a1690803ebb42665529636633097739fc30e",
+    "Prescription_EnseignementDiabete": "a55daad8f51d9936de6ac99a47360604235994f7618096a532b84537dbbe7f27"
+  }
+}

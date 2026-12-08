@@ -76,6 +76,9 @@ def test_forms_lists_titles_for_the_search(client, tmp_path, monkeypatch):
         "Nouveau": {"_reviewed": True, "_title": "Questionnaire de diabète",
                     "_category": "LCA / Mobilière", "_verified": False, "fields": []},
         "Brouillon": {"_reviewed": False, "_title": "Pas relu", "fields": []},
+        # Masqué par décision, gardé dans le dépôt.
+        "Masque": {"_reviewed": True, "_verified": False, "_hidden": "carnet tenu sur des années",
+                   "fields": []},
     }
     for form_id, template in templates.items():
         (tmp_path / "template" / f"Form_{form_id}.json").write_text(json.dumps(template), encoding="utf-8")

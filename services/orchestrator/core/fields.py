@@ -384,6 +384,21 @@ _TRUE_WORDS = {"oui", "yes", "true", "vrai", "1", "on", "x", "coche", "checked",
 _FALSE_WORDS = {"non", "no", "false", "faux", "0", "off", "n", "decoche", "unchecked"}
 
 
+def is_yes_no(field: dict) -> bool:
+    """
+    Champ qui se répond par oui ou non : case à cocher (`bool`), ou liste dont
+    les options commencent par « non » et « oui » (« oui (= Major RF) »), avec
+    au plus une troisième (« inconnu »).
+    """
+    if field.get("type") == "bool":
+        return True
+    options = field.get("options") or []
+    if field.get("type") != "choice" or not 2 <= len(options) <= 3:
+        return False
+    first_words = {re.split(r"[\s(:,]", fold(o))[0] for o in options}
+    return {"non", "oui"} <= first_words
+
+
 def normalize_bool(value: str) -> str:
     """« oui », « non », ou "" si la réponse ne tranche pas."""
     folded = fold(value).rstrip(".!")
