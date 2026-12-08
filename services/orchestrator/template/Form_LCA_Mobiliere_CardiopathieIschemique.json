@@ -1,0 +1,1891 @@
+{
+  "_generated_from": "medforms.40.50.20.5140_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5140_fr",
+  "_title": "Questionnaire Maladie cardiaque ischémique",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.15",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.16",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.20",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.21",
+      "name": "diagnosisDate",
+      "label": "diagnosisDate",
+      "question": "À quelle date la cardiopathie ischémique du patient a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.22",
+      "name": "diagnosisData",
+      "label": "diagnosisData",
+      "question": "Quel est le diagnostic cardiaque du patient (cardiopathie ischémique) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisData",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisData[0]"
+    },
+    {
+      "id": "1.23",
+      "name": "lastTreatmentDate",
+      "label": "lastTreatmentDate",
+      "question": "À quelle date a eu lieu la dernière consultation du patient pour sa cardiopathie ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastTreatmentDate",
+      "acroform_name": "topmostSubform[0].page1[0].lastTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.24",
+      "name": "diagnosisLocalisation",
+      "label": "diagnosisLocalisation",
+      "question": "Quelle est la localisation de l'atteinte cardiaque ou coronaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisLocalisation",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisLocalisation[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "diagnosisReason",
+      "label": "diagnosisReason",
+      "question": "Quelle est la cause de la cardiopathie du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diagnosisReason",
+      "acroform_name": "topmostSubform[0].page1[0].diagnosisReason[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "thoraxPainChoice",
+      "label": "thoraxPainChoice",
+      "question": "Le patient a-t-il des douleurs thoraciques d'étiologie indéterminée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/thoraxPainChoice",
+      "acroform_name": "topmostSubform[0].page1[0].thoraxPainChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.27",
+      "name": "thoraxPainWhileRestChoice",
+      "label": "thoraxPainWhileRestChoice",
+      "question": "Les douleurs thoraciques d'étiologie indéterminée du patient surviennent-elles au repos ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/thoraxPainWhileRestChoice",
+      "acroform_name": "topmostSubform[0].page1[0].thoraxPainWhileRestChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.28",
+      "name": "thoraxPainUnderStressChoice",
+      "label": "thoraxPainUnderStressChoice",
+      "question": "Les douleurs thoraciques d'étiologie indéterminée du patient surviennent-elles à l'effort ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/thoraxPainUnderStressChoice",
+      "acroform_name": "topmostSubform[0].page1[0].thoraxPainUnderStressChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.29",
+      "name": "thoraxPainFirstDate",
+      "label": "thoraxPainFirstDate",
+      "question": "À quelle date a eu lieu le premier épisode de douleurs thoraciques ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/thoraxPainFirstDate",
+      "acroform_name": "topmostSubform[0].page1[0].thoraxPainFirstDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.30",
+      "name": "thoraxPainLastDate",
+      "label": "thoraxPainLastDate",
+      "question": "À quelle date a eu lieu le dernier épisode de douleurs thoraciques ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/thoraxPainLastDate",
+      "acroform_name": "topmostSubform[0].page1[0].thoraxPainLastDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.31",
+      "name": "thoraxPainFrequency",
+      "label": "thoraxPainFrequency",
+      "question": "Combien d'épisodes de douleurs thoraciques le patient a-t-il par mois ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/thoraxPainFrequency",
+      "acroform_name": "topmostSubform[0].page1[0].thoraxPainFrequency[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "arteryDiseaseWithoutInfarctChoice",
+      "label": "arteryDiseaseWithoutInfarctChoice",
+      "question": "Le patient a-t-il une maladie coronaire sans infarctus du myocarde ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/arteryDiseaseWithoutInfarctChoice",
+      "acroform_name": "topmostSubform[0].page1[0].arteryDiseaseWithoutInfarctChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.33",
+      "name": "rivaMedianChoice",
+      "label": "rivaMedianChoice",
+      "question": "La maladie coronaire touche-t-elle l'IVA médiane ou distale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rivaMedianChoice",
+      "acroform_name": "topmostSubform[0].page1[0].rivaMedianChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.34",
+      "name": "leftVentricleEfficiencyChoice",
+      "label": "leftVentricleEfficiencyChoice",
+      "question": "La fonction ventriculaire gauche du patient a-t-elle été évaluée (FEVG) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/leftVentricleEfficiencyChoice",
+      "acroform_name": "topmostSubform[0].page1[0].leftVentricleEfficiencyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.35",
+      "name": "arterialBypassPTCAChoice",
+      "label": "arterialBypassPTCAChoice",
+      "question": "Le patient a-t-il une coronaropathie traitée médicalement ou par ACTP ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/arterialBypassPTCAChoice",
+      "acroform_name": "topmostSubform[0].page1[0].arterialBypassPTCAChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.36",
+      "name": "rivaCXChoice",
+      "label": "rivaCXChoice",
+      "question": "La maladie coronaire touche-t-elle l'artère circonflexe (AC ou Cx) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rivaCXChoice",
+      "acroform_name": "topmostSubform[0].page1[0].rivaCXChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.37",
+      "name": "rivaProximalChoice",
+      "label": "rivaProximalChoice",
+      "question": "La maladie coronaire touche-t-elle l'IVA proximale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rivaProximalChoice",
+      "acroform_name": "topmostSubform[0].page1[0].rivaProximalChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.38",
+      "name": "rivaLCAChoice",
+      "label": "rivaLCAChoice",
+      "question": "La maladie coronaire touche-t-elle le tronc commun gauche (TCG) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rivaLCAChoice",
+      "acroform_name": "topmostSubform[0].page1[0].rivaLCAChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.39",
+      "name": "leftVentricleEfficiencySelect",
+      "label": "leftVentricleEfficiencySelect",
+      "question": "Quelle est la fonction ventriculaire gauche (FEVG) du patient : ≥ 50 %, de 40 % à 49 % ou < 40 % ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/leftVentricleEfficiencySelect",
+      "acroform_name": "topmostSubform[0].page1[0].leftVentricleEfficiencySelect[0]",
+      "type": "choice",
+      "options": [
+        "plus de 50 %",
+        "de 40 à 49 %",
+        "moins de 40 %"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "1.40",
+      "name": "arterialBypassWithAThoracicaChoice",
+      "label": "arterialBypassWithAThoracicaChoice",
+      "question": "Le patient a-t-il une coronaropathie traitée par pontage aorto-coronarien avec un greffon de l'artère mammaire interne (thoracique interne) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/arterialBypassWithAThoracicaChoice",
+      "acroform_name": "topmostSubform[0].page1[0].arterialBypassWithAThoracicaChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.41",
+      "name": "arterialBypassWithLegVeneChoice",
+      "label": "arterialBypassWithLegVeneChoice",
+      "question": "Le patient a-t-il une coronaropathie traitée par pontage aorto-coronarien avec un greffon de la veine saphène, ou par ACTP avec pose de stent ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/arterialBypassWithLegVeneChoice",
+      "acroform_name": "topmostSubform[0].page1[0].arterialBypassWithLegVeneChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.42",
+      "name": "arterialimpairmentChoice",
+      "label": "arterialimpairmentChoice",
+      "question": "Le patient a-t-il une atteinte des artères coronaires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/arterialimpairmentChoice",
+      "acroform_name": "topmostSubform[0].page1[0].arterialimpairmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.43",
+      "name": "arterialimpairmentVesselChoice",
+      "label": "arterialimpairmentVesselChoice",
+      "question": "Combien de vaisseaux coronaires sont atteints chez le patient : 1, 2, 3 ou 4 vaisseaux ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/arterialimpairmentVesselChoice",
+      "acroform_name": "topmostSubform[0].page1[0].arterialimpairmentVesselChoice[0]",
+      "type": "choice",
+      "options": [
+        "1 vaisseau",
+        "2 vaisseaux",
+        "3 vaisseaux",
+        "4 vaisseaux"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.44",
+      "name": "stenosisLocalisation",
+      "label": "stenosisLocalisation",
+      "question": "Quelle est la localisation de la sténose coronaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/stenosisLocalisation",
+      "acroform_name": "topmostSubform[0].page1[0].stenosisLocalisation[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "stenosisChoice",
+      "label": "stenosisChoice",
+      "question": "Le patient a-t-il une sténose coronaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/stenosisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].stenosisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.46",
+      "name": "stenosisDegree",
+      "label": "stenosisDegree",
+      "question": "Quel est le grade de la sténose coronaire du patient ? Répondre par le nombre seul, en %.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/stenosisDegree",
+      "acroform_name": "topmostSubform[0].page1[0].stenosisDegree[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient ? Répondre par le nombre seul, en cm.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient ? Répondre par le nombre seul, en kg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.49",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la pression artérielle systolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la pression artérielle diastolique du patient ? Répondre par le nombre seul, en mmHg.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.52",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la pression artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.53",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient fume-t-il actuellement (tabagisme) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.54",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Répondre par le type de tabac, ou laisser vide s'il ne fume pas.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour (nombre de cigarettes ou autre par jour) ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il une cigarette électronique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.57",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur (a-t-il arrêté de fumer) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.58",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "wallMotionAbnormalitiesHypokinesisChoice",
+      "label": "wallMotionAbnormalitiesHypokinesisChoice",
+      "question": "Le patient a-t-il une hypokinésie de la paroi ventriculaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/wallMotionAbnormalitiesHypokinesisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].wallMotionAbnormalitiesHypokinesisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.2",
+      "name": "anginaPectorisCCSSelect",
+      "label": "anginaPectorisCCSSelect",
+      "question": "Quel est le retentissement fonctionnel de l'angine de poitrine : absent ou léger (CCS I ou II), significatif (CCS III) ou douleurs au repos ou d'intensité croissante (CCS IV) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/anginaPectorisCCSSelect",
+      "acroform_name": "topmostSubform[0].page2[0].anginaPectorisCCSSelect[0]",
+      "type": "choice",
+      "options": [
+        "CCS I ou II",
+        "CCS III",
+        "CCS IV"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.3",
+      "name": "wallMotionAbnormalitiesDyskinesisChoice",
+      "label": "wallMotionAbnormalitiesDyskinesisChoice",
+      "question": "Le patient a-t-il une dyskinésie segmentaire de la paroi ventriculaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/wallMotionAbnormalitiesDyskinesisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].wallMotionAbnormalitiesDyskinesisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.4",
+      "name": "myocardialInfarctOcclusionChoice",
+      "label": "myocardialInfarctOcclusionChoice",
+      "question": "Le patient a-t-il une obstruction du tronc commun de la coronaire gauche ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/myocardialInfarctOcclusionChoice",
+      "acroform_name": "topmostSubform[0].page2[0].myocardialInfarctOcclusionChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.5",
+      "name": "anginaPectorisChoice",
+      "label": "anginaPectorisChoice",
+      "question": "Le patient a-t-il une angine de poitrine ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/anginaPectorisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].anginaPectorisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.6",
+      "name": "myocardialInfarctNum",
+      "label": "myocardialInfarctNum",
+      "question": "En cas d'infarctus multiple ou antérieur étendu, combien d'infarctus le patient a-t-il eus ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/myocardialInfarctNum",
+      "acroform_name": "topmostSubform[0].page2[0].myocardialInfarctNum[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "wallMotionAbnormalitiesChoice",
+      "label": "wallMotionAbnormalitiesChoice",
+      "question": "Le patient a-t-il un mouvement anormal de la paroi ventriculaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/wallMotionAbnormalitiesChoice",
+      "acroform_name": "topmostSubform[0].page2[0].wallMotionAbnormalitiesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.8",
+      "name": "restECGChoice",
+      "label": "restECGChoice",
+      "question": "Un ECG de repos a-t-il été réalisé au cours des 5 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/restECGChoice",
+      "acroform_name": "topmostSubform[0].page2[0].restECGChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.9",
+      "name": "restECGResultChoice",
+      "label": "restECGResultChoice",
+      "question": "Le résultat de l'ECG de repos est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/restECGResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].restECGResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.10",
+      "name": "surgeryAngioplastyChoice",
+      "label": "surgeryAngioplastyChoice",
+      "question": "Le patient a-t-il eu une angioplastie coronaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryAngioplastyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryAngioplastyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.11",
+      "name": "restECGDate",
+      "label": "restECGDate",
+      "question": "À quelle date l'ECG de repos a-t-il été réalisé ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/restECGDate",
+      "acroform_name": "topmostSubform[0].page2[0].restECGDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.12",
+      "name": "surgeryCoronaryBypassChoice",
+      "label": "surgeryCoronaryBypassChoice",
+      "question": "Le patient a-t-il eu un pontage coronaire avec des greffons artériels ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryCoronaryBypassChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryCoronaryBypassChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.13",
+      "name": "surgeryThrombolysisResult",
+      "label": "surgeryThrombolysisResult",
+      "question": "Quel a été le résultat de la thrombolyse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryThrombolysisResult",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryThrombolysisResult[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "surgeryPTAChoice",
+      "label": "surgeryPTAChoice",
+      "question": "Le patient a-t-il eu une angioplastie coronaire transluminale percutanée (ACTP) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryPTAChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryPTAChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.15",
+      "name": "examinationOtherData",
+      "label": "examinationOtherData",
+      "question": "Quels autres examens cardiaques ont été réalisés au cours des 5 dernières années (résultat et date) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/examinationOtherData",
+      "acroform_name": "topmostSubform[0].page2[0].examinationOtherData[0]"
+    },
+    {
+      "id": "2.16",
+      "name": "surgeryStentChoice",
+      "label": "surgeryStentChoice",
+      "question": "Le patient a-t-il eu la pose d'un stent coronaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryStentChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryStentChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.17",
+      "name": "surgeryDate",
+      "label": "surgeryDate",
+      "question": "À quelle date l'angioplastie ou le pontage coronaire a-t-il eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryDate",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.18",
+      "name": "surgeryBypassChoice",
+      "label": "surgeryBypassChoice",
+      "question": "Le patient a-t-il eu un pontage coronaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryBypassChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryBypassChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.19",
+      "name": "anginaPectorisLastEpisodeDate",
+      "label": "anginaPectorisLastEpisodeDate",
+      "question": "À quelle date a eu lieu le dernier épisode d'angine de poitrine ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/anginaPectorisLastEpisodeDate",
+      "acroform_name": "topmostSubform[0].page2[0].anginaPectorisLastEpisodeDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.20",
+      "name": "myocardialInfarctChoice",
+      "label": "myocardialInfarctChoice",
+      "question": "Le patient a-t-il eu un infarctus du myocarde ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/myocardialInfarctChoice",
+      "acroform_name": "topmostSubform[0].page2[0].myocardialInfarctChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.21",
+      "name": "myocardialInfarctSelect",
+      "label": "myocardialInfarctSelect",
+      "question": "L'infarctus du myocarde du patient est-il unique, silencieux ou multiple / antérieur étendu ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/myocardialInfarctSelect",
+      "acroform_name": "topmostSubform[0].page2[0].myocardialInfarctSelect[0]",
+      "type": "choice",
+      "options": [
+        "une fois",
+        "silencieux",
+        "plusieurs fois"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.22",
+      "name": "myocardialInfarctLocalisationSelect",
+      "label": "myocardialInfarctLocalisationSelect",
+      "question": "Quelle est la localisation de l'infarctus du myocarde : inférieur, inféro-apical, inféro-latéral, postérieur, postéro-latéral, antérieur, antéro-latéral, antéro-septal ou indéterminé ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/myocardialInfarctLocalisationSelect",
+      "acroform_name": "topmostSubform[0].page2[0].myocardialInfarctLocalisationSelect[0]"
+    },
+    {
+      "id": "2.23",
+      "name": "myocardialInfarctCognitiveDeficitChoice",
+      "label": "myocardialInfarctCognitiveDeficitChoice",
+      "question": "Le patient a-t-il un déficit cognitif post-opératoire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/myocardialInfarctCognitiveDeficitChoice",
+      "acroform_name": "topmostSubform[0].page2[0].myocardialInfarctCognitiveDeficitChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.24",
+      "name": "ergometryChoice",
+      "label": "ergometryChoice",
+      "question": "Une ergométrie a-t-elle été réalisée au cours des 5 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ergometryChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ergometryChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.25",
+      "name": "ergometryResultChoice",
+      "label": "ergometryResultChoice",
+      "question": "Le résultat de l'ergométrie est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ergometryResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ergometryResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.26",
+      "name": "ergometryDate",
+      "label": "ergometryDate",
+      "question": "À quelle date l'ergométrie a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ergometryDate",
+      "acroform_name": "topmostSubform[0].page2[0].ergometryDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.27",
+      "name": "coronaryAngiographyChoice",
+      "label": "coronaryAngiographyChoice",
+      "question": "Une coronarographie a-t-elle été réalisée au cours des 5 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/coronaryAngiographyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].coronaryAngiographyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.28",
+      "name": "coronaryAngiographyResultChoice",
+      "label": "coronaryAngiographyResultChoice",
+      "question": "Le résultat de la coronarographie est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/coronaryAngiographyResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].coronaryAngiographyResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.29",
+      "name": "coronaryAngiographyDate",
+      "label": "coronaryAngiographyDate",
+      "question": "À quelle date la coronarographie a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/coronaryAngiographyDate",
+      "acroform_name": "topmostSubform[0].page2[0].coronaryAngiographyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.30",
+      "name": "echocardiographyChoice",
+      "label": "echocardiographyChoice",
+      "question": "Une échocardiographie a-t-elle été réalisée au cours des 5 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/echocardiographyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].echocardiographyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.31",
+      "name": "echocardiographyResultChoice",
+      "label": "echocardiographyResultChoice",
+      "question": "Le résultat de l'échocardiographie est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/echocardiographyResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].echocardiographyResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.32",
+      "name": "echocardiographyDate",
+      "label": "echocardiographyDate",
+      "question": "À quelle date l'échocardiographie a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/echocardiographyDate",
+      "acroform_name": "topmostSubform[0].page2[0].echocardiographyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.33",
+      "name": "exerciseEchocardiographyChoice",
+      "label": "exerciseEchocardiographyChoice",
+      "question": "Une échocardiographie de stress a-t-elle été réalisée au cours des 5 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/exerciseEchocardiographyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].exerciseEchocardiographyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.34",
+      "name": "exerciseEchocardiographyResultChoice",
+      "label": "exerciseEchocardiographyResultChoice",
+      "question": "Le résultat de l'échocardiographie de stress est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/exerciseEchocardiographyResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].exerciseEchocardiographyResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.35",
+      "name": "exerciseEchocardiographyDate",
+      "label": "exerciseEchocardiographyDate",
+      "question": "À quelle date l'échocardiographie de stress a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/exerciseEchocardiographyDate",
+      "acroform_name": "topmostSubform[0].page2[0].exerciseEchocardiographyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.36",
+      "name": "mriChoice",
+      "label": "mriChoice",
+      "question": "Une IRM cardiaque a-t-elle été réalisée au cours des 5 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/mriChoice",
+      "acroform_name": "topmostSubform[0].page2[0].mriChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.37",
+      "name": "mriResultChoice",
+      "label": "mriResultChoice",
+      "question": "Le résultat de l'IRM cardiaque est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/mriResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].mriResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.38",
+      "name": "mriDate",
+      "label": "mriDate",
+      "question": "À quelle date l'IRM cardiaque a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/mriDate",
+      "acroform_name": "topmostSubform[0].page2[0].mriDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.39",
+      "name": "ergometryResultWatt",
+      "label": "ergometryResultWatt",
+      "question": "Quelle charge en watts le patient a-t-il atteinte à l'ergométrie ? Répondre par le nombre seul, en watts.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ergometryResultWatt",
+      "acroform_name": "topmostSubform[0].page2[0].ergometryResultWatt[0]"
+    },
+    {
+      "id": "2.40",
+      "name": "ergometryResultMET",
+      "label": "ergometryResultMET",
+      "question": "Combien de MET le patient a-t-il atteints à l'ergométrie ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ergometryResultMET",
+      "acroform_name": "topmostSubform[0].page2[0].ergometryResultMET[0]"
+    },
+    {
+      "id": "2.41",
+      "name": "angiographyChoice",
+      "label": "angiographyChoice",
+      "question": "Une angiographie a-t-elle été réalisée au cours des 5 dernières années ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/angiographyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].angiographyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.42",
+      "name": "angiographyResultChoice",
+      "label": "angiographyResultChoice",
+      "question": "Le résultat de l'angiographie est-il normal ou anormal ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/angiographyResultChoice",
+      "acroform_name": "topmostSubform[0].page2[0].angiographyResultChoice[0]",
+      "type": "choice",
+      "options": [
+        "normal",
+        "anormal"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.43",
+      "name": "angiographyDate",
+      "label": "angiographyDate",
+      "question": "À quelle date l'angiographie a-t-elle été réalisée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/angiographyDate",
+      "acroform_name": "topmostSubform[0].page2[0].angiographyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.44",
+      "name": "plannedExaminationOtherData",
+      "label": "plannedExaminationOtherData",
+      "question": "Quelles investigations cardiaques sont prévues pour le patient (lesquelles et quand) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/plannedExaminationOtherData",
+      "acroform_name": "topmostSubform[0].page2[0].plannedExaminationOtherData[0]"
+    },
+    {
+      "id": "2.45",
+      "name": "ldVirusOccurrenceChoice",
+      "label": "ldVirusOccurrenceChoice",
+      "question": "Pour le pontage coronaire du patient, s'agit-il de greffons veineux uniquement, de greffons artériels, ou d'une sténose du ou des greffons ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldVirusOccurrenceChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldVirusOccurrenceChoice[0]",
+      "type": "choice",
+      "options": [
+        "négatif",
+        "positif (+)",
+        "positif (++)"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.46",
+      "name": "surgeryDefibrillatorChoice",
+      "label": "surgeryDefibrillatorChoice",
+      "question": "Le patient a-t-il un défibrillateur implanté ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryDefibrillatorChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryDefibrillatorChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.47",
+      "name": "surgicalTreatmentSclerotherapyChoice",
+      "label": "surgicalTreatmentSclerotherapyChoice",
+      "question": "Le patient a-t-il eu un traitement de resynchronisation cardiaque (TRC) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgicalTreatmentSclerotherapyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgicalTreatmentSclerotherapyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.48",
+      "name": "surgeryThrombolysisChoice",
+      "label": "surgeryThrombolysisChoice",
+      "question": "Le patient a-t-il eu une thrombolyse ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryThrombolysisChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryThrombolysisChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.49",
+      "name": "surgeryAneurysmectomyResult",
+      "label": "surgeryAneurysmectomyResult",
+      "question": "Quel a été le résultat de l'anévrismectomie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryAneurysmectomyResult",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryAneurysmectomyResult[0]"
+    },
+    {
+      "id": "2.50",
+      "name": "surgeryAneurysmectomyChoice",
+      "label": "surgeryAneurysmectomyChoice",
+      "question": "Le patient a-t-il eu une anévrismectomie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryAneurysmectomyChoice",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryAneurysmectomyChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.51",
+      "name": "surgeryOtherData",
+      "label": "surgeryOtherData",
+      "question": "Quelles autres interventions cardiaques le patient a-t-il eues (lesquelles et quand) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryOtherData",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryOtherData[0]"
+    },
+    {
+      "id": "2.52",
+      "name": "surgeryNotPerformedData",
+      "label": "surgeryNotPerformedData",
+      "question": "Pour quelles raisons une chirurgie cardiaque préconisée n'a-t-elle pas été pratiquée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgeryNotPerformedData",
+      "acroform_name": "topmostSubform[0].page2[0].surgeryNotPerformedData[0]"
+    },
+    {
+      "id": "2.53",
+      "name": "myocardialInfarctLastDate",
+      "label": "myocardialInfarctLastDate",
+      "question": "À quelle date a eu lieu le dernier infarctus du myocarde ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/myocardialInfarctLastDate",
+      "acroform_name": "topmostSubform[0].page2[0].myocardialInfarctLastDate[0]",
+      "type": "date"
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Y a-t-il d'autres remarques ou commentaires du médecin sur l'état de santé du patient à communiquer au service médical de l'assureur ? Répondre par le texte libre.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarks",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarks[0]"
+    },
+    {
+      "id": "3.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "3.4",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "3.5",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "3.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.10",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "3.12",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "3.13",
+      "name": "hyperlipidaemiaDate",
+      "label": "hyperlipidaemiaDate",
+      "question": "À quelle date l'hyperlipidémie du patient a-t-elle été diagnostiquée ou mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hyperlipidaemiaDate",
+      "acroform_name": "topmostSubform[0].page3[0].hyperlipidaemiaDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.14",
+      "name": "hba1cResult",
+      "label": "hba1cResult",
+      "question": "Quelle est la valeur de l'HbA1c du patient ? Répondre par le nombre seul, en %.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hba1cResult",
+      "acroform_name": "topmostSubform[0].page3[0].hba1cResult[0]"
+    },
+    {
+      "id": "3.15",
+      "name": "hba1cChoice",
+      "label": "hba1cChoice",
+      "question": "Une mesure de l'HbA1c a-t-elle été réalisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hba1cChoice",
+      "acroform_name": "topmostSubform[0].page3[0].hba1cChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.16",
+      "name": "glucoseResult",
+      "label": "glucoseResult",
+      "question": "Quelle est la glycémie à jeun du patient ? Répondre par le nombre seul, en mmol/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/glucoseResult",
+      "acroform_name": "topmostSubform[0].page3[0].glucoseResult[0]"
+    },
+    {
+      "id": "3.17",
+      "name": "glucoseChoice",
+      "label": "glucoseChoice",
+      "question": "Une mesure de la glycémie à jeun a-t-elle été réalisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/glucoseChoice",
+      "acroform_name": "topmostSubform[0].page3[0].glucoseChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.18",
+      "name": "diabetesTypeChoice",
+      "label": "diabetesTypeChoice",
+      "question": "Le diabète du patient est-il de type 1 ou de type 2 ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/diabetesTypeChoice",
+      "acroform_name": "topmostSubform[0].page3[0].diabetesTypeChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.19",
+      "name": "drugTreatmentDrug1Date",
+      "label": "drugTreatmentDrug1Date",
+      "question": "Depuis quelle date le patient prend-il le 1er médicament du traitement médical cardiovasculaire ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug1Date",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug1Date[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.20",
+      "name": "drugTreatmentDrug1Name",
+      "label": "drugTreatmentDrug1Name",
+      "question": "Quel est le nom du 1er médicament du traitement médical cardiovasculaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug1Name",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug1Name[0]"
+    },
+    {
+      "id": "3.21",
+      "name": "drugTreatmentDrug2Date",
+      "label": "drugTreatmentDrug2Date",
+      "question": "Depuis quelle date le patient prend-il le 2e médicament du traitement médical cardiovasculaire ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug2Date",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug2Date[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.22",
+      "name": "drugTreatmentDrug2Name",
+      "label": "drugTreatmentDrug2Name",
+      "question": "Quel est le nom du 2e médicament du traitement médical cardiovasculaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug2Name",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug2Name[0]"
+    },
+    {
+      "id": "3.23",
+      "name": "diabetesChoice",
+      "label": "diabetesChoice",
+      "question": "Le patient a-t-il un diabète ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/diabetesChoice",
+      "acroform_name": "topmostSubform[0].page3[0].diabetesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.24",
+      "name": "hyperlipidaemiaChoice",
+      "label": "hyperlipidaemiaChoice",
+      "question": "Le patient a-t-il une hyperlipidémie ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hyperlipidaemiaChoice",
+      "acroform_name": "topmostSubform[0].page3[0].hyperlipidaemiaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.25",
+      "name": "knownRiskfactorsChoice",
+      "label": "knownRiskfactorsChoice",
+      "question": "Le patient a-t-il d'autres facteurs de risque cardiovasculaires connus ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/knownRiskfactorsChoice",
+      "acroform_name": "topmostSubform[0].page3[0].knownRiskfactorsChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.26",
+      "name": "cholesterolResult",
+      "label": "cholesterolResult",
+      "question": "Quel est le cholestérol total du patient ? Répondre par le nombre seul, en mmol/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/cholesterolResult",
+      "acroform_name": "topmostSubform[0].page3[0].cholesterolResult[0]"
+    },
+    {
+      "id": "3.27",
+      "name": "cholesterolChoice",
+      "label": "cholesterolChoice",
+      "question": "Une mesure du cholestérol total a-t-elle été réalisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/cholesterolChoice",
+      "acroform_name": "topmostSubform[0].page3[0].cholesterolChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.28",
+      "name": "hdlResult",
+      "label": "hdlResult",
+      "question": "Quel est le cholestérol HDL du patient ? Répondre par le nombre seul, en mmol/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hdlResult",
+      "acroform_name": "topmostSubform[0].page3[0].hdlResult[0]"
+    },
+    {
+      "id": "3.29",
+      "name": "hdlChoice",
+      "label": "hdlChoice",
+      "question": "Une mesure du cholestérol HDL a-t-elle été réalisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hdlChoice",
+      "acroform_name": "topmostSubform[0].page3[0].hdlChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.30",
+      "name": "ldlResult",
+      "label": "ldlResult",
+      "question": "Quel est le cholestérol LDL du patient ? Répondre par le nombre seul, en mmol/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/ldlResult",
+      "acroform_name": "topmostSubform[0].page3[0].ldlResult[0]"
+    },
+    {
+      "id": "3.31",
+      "name": "ldlChoice",
+      "label": "ldlChoice",
+      "question": "Une mesure du cholestérol LDL a-t-elle été réalisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/ldlChoice",
+      "acroform_name": "topmostSubform[0].page3[0].ldlChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.32",
+      "name": "triglyceridesResult",
+      "label": "triglyceridesResult",
+      "question": "Quel est le taux de triglycérides du patient ? Répondre par le nombre seul, en mmol/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/triglyceridesResult",
+      "acroform_name": "topmostSubform[0].page3[0].triglyceridesResult[0]"
+    },
+    {
+      "id": "3.33",
+      "name": "triglyceridesChoice",
+      "label": "triglyceridesChoice",
+      "question": "Une mesure des triglycérides a-t-elle été réalisée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/triglyceridesChoice",
+      "acroform_name": "topmostSubform[0].page3[0].triglyceridesChoice[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "3.34",
+      "name": "drugTreatmentDrug3Date",
+      "label": "drugTreatmentDrug3Date",
+      "question": "Depuis quelle date le patient prend-il le 3e médicament du traitement médical cardiovasculaire ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug3Date",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug3Date[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.35",
+      "name": "drugTreatmentDrug3Name",
+      "label": "drugTreatmentDrug3Name",
+      "question": "Quel est le nom du 3e médicament du traitement médical cardiovasculaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug3Name",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug3Name[0]"
+    },
+    {
+      "id": "3.36",
+      "name": "drugTreatmentDrug4Date",
+      "label": "drugTreatmentDrug4Date",
+      "question": "Depuis quelle date le patient prend-il le 4e médicament du traitement médical cardiovasculaire ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug4Date",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug4Date[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.37",
+      "name": "drugTreatmentDrug4Name",
+      "label": "drugTreatmentDrug4Name",
+      "question": "Quel est le nom du 4e médicament du traitement médical cardiovasculaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug4Name",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug4Name[0]"
+    },
+    {
+      "id": "3.38",
+      "name": "knownRiskfactorsData",
+      "label": "knownRiskfactorsData",
+      "question": "Quels facteurs de risque cardiovasculaires le patient a-t-il, et depuis quand ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/knownRiskfactorsData",
+      "acroform_name": "topmostSubform[0].page3[0].knownRiskfactorsData[0]"
+    },
+    {
+      "id": "3.39",
+      "name": "drugTreatmentDrug5Date",
+      "label": "drugTreatmentDrug5Date",
+      "question": "Depuis quelle date le patient prend-il le 5e médicament du traitement médical cardiovasculaire ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug5Date",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug5Date[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.40",
+      "name": "drugTreatmentDrug5Name",
+      "label": "drugTreatmentDrug5Name",
+      "question": "Quel est le nom du 5e médicament du traitement médical cardiovasculaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug5Name",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug5Name[0]"
+    },
+    {
+      "id": "3.41",
+      "name": "drugTreatmentDrug6Date",
+      "label": "drugTreatmentDrug6Date",
+      "question": "Depuis quelle date le patient prend-il le 6e médicament du traitement médical cardiovasculaire ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug6Date",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug6Date[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.42",
+      "name": "drugTreatmentDrug6Name",
+      "label": "drugTreatmentDrug6Name",
+      "question": "Quel est le nom du 6e médicament du traitement médical cardiovasculaire du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/drugTreatmentDrug6Name",
+      "acroform_name": "topmostSubform[0].page3[0].drugTreatmentDrug6Name[0]"
+    }
+  ]
+}

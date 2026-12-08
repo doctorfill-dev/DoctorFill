@@ -1,0 +1,1421 @@
+{
+  "_generated_from": "medforms.40.50.20.5050_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.40.50.20.5050_fr",
+  "_title": "Questionnaire Atteinte respiratoire",
+  "_category": "LCA / Mobilière",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].companyName[0]",
+      "preset": "Schweizerische Mobiliar"
+    },
+    {
+      "id": "1.2",
+      "name": "departmentName",
+      "label": "departmentName",
+      "question": "Quel est le nom du service ou du département du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/departmentName",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].departmentName[0]",
+      "preset": "Ärztlicher Dienst"
+    },
+    {
+      "id": "1.3",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].street[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zip[0]",
+      "preset": "1260"
+    },
+    {
+      "id": "1.5",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].city[0]",
+      "preset": "Nyon"
+    },
+    {
+      "id": "1.6",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]",
+      "preset": "service.medical@mobiliere.ch"
+    },
+    {
+      "id": "1.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]",
+      "preset": "7601003000320"
+    },
+    {
+      "id": "1.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]",
+      "preset": "exaddress#@#7601003000320#@##@##@##@##@#company#@#Schweizerische Mobiliar#@#Ärztlicher Dienst#@##@##@##@#1260#@#Nyon#@##@##@##@##@##@##@##@#service.medical@mobiliere.ch#@##@#"
+    },
+    {
+      "id": "1.9",
+      "name": "height",
+      "label": "height",
+      "question": "Quelle est la taille du patient en cm ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/height",
+      "acroform_name": "topmostSubform[0].page1[0].height[0]"
+    },
+    {
+      "id": "1.10",
+      "name": "weight",
+      "label": "weight",
+      "question": "Quel est le poids du patient en kg ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/weight",
+      "acroform_name": "topmostSubform[0].page1[0].weight[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "systolicBP",
+      "label": "systolicBP",
+      "question": "Quelle est la valeur systolique (la plus haute) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/systolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].systolicBP[0]"
+    },
+    {
+      "id": "1.12",
+      "name": "diastolicBP",
+      "label": "diastolicBP",
+      "question": "Quelle est la valeur diastolique (la plus basse) de la tension artérielle du patient, mesurée en dernier ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diastolicBP",
+      "acroform_name": "topmostSubform[0].page1[0].diastolicBP[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "measurementWeightDate",
+      "label": "measurementWeightDate",
+      "question": "À quelle date la taille et le poids du patient ont-ils été mesurés ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementWeightDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementWeightDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.14",
+      "name": "localisationText",
+      "label": "localisationText",
+      "question": "Quelle est la cause de l'asthme du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/localisationText",
+      "acroform_name": "topmostSubform[0].page1[0].localisationText[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "bronchitisDate",
+      "label": "bronchitisDate",
+      "question": "À quelle date la bronchite chronique a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bronchitisDate",
+      "acroform_name": "topmostSubform[0].page1[0].bronchitisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.16",
+      "name": "bronchitisChoice",
+      "label": "bronchitisChoice",
+      "question": "Le patient a-t-il une bronchite chronique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bronchitisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].bronchitisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.17",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.20",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.23",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.24",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.25",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.27",
+      "name": "orderNumber",
+      "label": "orderNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/orderNumber",
+      "acroform_name": "topmostSubform[0].page1[0].orderNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.28",
+      "name": "clientNumber",
+      "label": "clientNumber",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clientNumber",
+      "acroform_name": "topmostSubform[0].page1[0].clientNumber[0]",
+      "computed": ""
+    },
+    {
+      "id": "1.29",
+      "name": "measurementBPDate",
+      "label": "measurementBPDate",
+      "question": "À quelle date la tension artérielle du patient a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/measurementBPDate",
+      "acroform_name": "topmostSubform[0].page1[0].measurementBPDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.30",
+      "name": "smokingChoice",
+      "label": "smokingChoice",
+      "question": "Le patient est-il fumeur actuellement ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingChoice",
+      "acroform_name": "topmostSubform[0].page1[0].smokingChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.31",
+      "name": "smokingWhat",
+      "label": "smokingWhat",
+      "question": "Que fume le patient (cigarettes, cigares, pipe, autre) ? Si le patient ne fume pas, laisser vide.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/smokingWhat",
+      "acroform_name": "topmostSubform[0].page1[0].smokingWhat[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "packDays",
+      "label": "packDays",
+      "question": "Combien le patient fume-t-il par jour ? Répondre par le nombre seul (cigarettes ou unités par jour).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/packDays",
+      "acroform_name": "topmostSubform[0].page1[0].packDays[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "ecigarettesChoice",
+      "label": "ecigarettesChoice",
+      "question": "Le patient utilise-t-il la cigarette électronique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ecigarettesChoice",
+      "acroform_name": "topmostSubform[0].page1[0].ecigarettesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.34",
+      "name": "priorSmokerChoice",
+      "label": "priorSmokerChoice",
+      "question": "Le patient est-il un ancien fumeur ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerChoice",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.35",
+      "name": "priorSmokerDate",
+      "label": "priorSmokerDate",
+      "question": "Depuis quelle date le patient a-t-il arrêté de fumer ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/priorSmokerDate",
+      "acroform_name": "topmostSubform[0].page1[0].priorSmokerDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.36",
+      "name": "bronchitisReason",
+      "label": "bronchitisReason",
+      "question": "Quelle est la cause de la bronchite chronique du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bronchitisReason",
+      "acroform_name": "topmostSubform[0].page1[0].bronchitisReason[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "asthmaChoice",
+      "label": "asthmaChoice",
+      "question": "Le patient a-t-il de l'asthme ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/asthmaChoice",
+      "acroform_name": "topmostSubform[0].page1[0].asthmaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.38",
+      "name": "allergicAsthmaDate",
+      "label": "allergicAsthmaDate",
+      "question": "À quelle date l'asthme a-t-il été diagnostiqué ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/allergicAsthmaDate",
+      "acroform_name": "topmostSubform[0].page1[0].allergicAsthmaDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.39",
+      "name": "asthmaSymptomsChoice",
+      "label": "asthmaSymptomsChoice",
+      "question": "Quelle est la fréquence des symptômes d'asthme du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/asthmaSymptomsChoice",
+      "acroform_name": "topmostSubform[0].page1[0].asthmaSymptomsChoice[0]",
+      "type": "choice",
+      "options": [
+        "moins de 2 jours par semaine",
+        "plus de 2 jours par semaine",
+        "tous les jours",
+        "en permanence"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "1.40",
+      "name": "lastAsthmaAttackDate",
+      "label": "lastAsthmaAttackDate",
+      "question": "À quelle date a eu lieu la dernière crise d'asthme ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lastAsthmaAttackDate",
+      "acroform_name": "topmostSubform[0].page1[0].lastAsthmaAttackDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.41",
+      "name": "rhinitisDate",
+      "label": "rhinitisDate",
+      "question": "À quelle date la rhinite allergique a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rhinitisDate",
+      "acroform_name": "topmostSubform[0].page1[0].rhinitisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.42",
+      "name": "rhinitisChoice",
+      "label": "rhinitisChoice",
+      "question": "Le patient a-t-il une rhinite allergique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rhinitisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].rhinitisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.43",
+      "name": "rhinitisReason",
+      "label": "rhinitisReason",
+      "question": "Quelle est la cause de la rhinite allergique du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/rhinitisReason",
+      "acroform_name": "topmostSubform[0].page1[0].rhinitisReason[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "copdDate",
+      "label": "copdDate",
+      "question": "À quelle date la BPCO a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/copdDate",
+      "acroform_name": "topmostSubform[0].page1[0].copdDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.45",
+      "name": "copdReason",
+      "label": "copdReason",
+      "question": "Quelle est la cause de la BPCO du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/copdReason",
+      "acroform_name": "topmostSubform[0].page1[0].copdReason[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "copdChoice",
+      "label": "copdChoice",
+      "question": "Le patient a-t-il une bronchopneumopathie chronique obstructive (BPCO) ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/copdChoice",
+      "acroform_name": "topmostSubform[0].page1[0].copdChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.47",
+      "name": "emphysemaDate",
+      "label": "emphysemaDate",
+      "question": "À quelle date l'emphysème a-t-il été diagnostiqué ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/emphysemaDate",
+      "acroform_name": "topmostSubform[0].page1[0].emphysemaDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.48",
+      "name": "emphysemaChoice",
+      "label": "emphysemaChoice",
+      "question": "Le patient a-t-il un emphysème ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/emphysemaChoice",
+      "acroform_name": "topmostSubform[0].page1[0].emphysemaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.49",
+      "name": "emphysemaReason",
+      "label": "emphysemaReason",
+      "question": "Quelle est la cause de l'emphysème du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/emphysemaReason",
+      "acroform_name": "topmostSubform[0].page1[0].emphysemaReason[0]"
+    },
+    {
+      "id": "1.50",
+      "name": "tuberculosisDate",
+      "label": "tuberculosisDate",
+      "question": "À quelle date la tuberculose a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/tuberculosisDate",
+      "acroform_name": "topmostSubform[0].page1[0].tuberculosisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.51",
+      "name": "bronchiectasisDate",
+      "label": "bronchiectasisDate",
+      "question": "À quelle date la bronchectasie a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bronchiectasisDate",
+      "acroform_name": "topmostSubform[0].page1[0].bronchiectasisDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.52",
+      "name": "bronchiectasisChoice",
+      "label": "bronchiectasisChoice",
+      "question": "Le patient a-t-il une bronchectasie ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bronchiectasisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].bronchiectasisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.53",
+      "name": "bronchiectasisReason",
+      "label": "bronchiectasisReason",
+      "question": "Quelle est la cause de la bronchectasie du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/bronchiectasisReason",
+      "acroform_name": "topmostSubform[0].page1[0].bronchiectasisReason[0]"
+    },
+    {
+      "id": "1.54",
+      "name": "apneaDate",
+      "label": "apneaDate",
+      "question": "À quelle date l'apnée du sommeil a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/apneaDate",
+      "acroform_name": "topmostSubform[0].page1[0].apneaDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.55",
+      "name": "apneaReason",
+      "label": "apneaReason",
+      "question": "Quelle est la cause de l'apnée du sommeil du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/apneaReason",
+      "acroform_name": "topmostSubform[0].page1[0].apneaReason[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "apneaTreatmentChoice",
+      "label": "apneaTreatmentChoice",
+      "question": "L'apnée du sommeil du patient est-elle traitée ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/apneaTreatmentChoice",
+      "acroform_name": "topmostSubform[0].page1[0].apneaTreatmentChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.57",
+      "name": "apneaTreatmentDate",
+      "label": "apneaTreatmentDate",
+      "question": "Depuis quelle date le patient est-il traité pour son apnée du sommeil ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/apneaTreatmentDate",
+      "acroform_name": "topmostSubform[0].page1[0].apneaTreatmentDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.58",
+      "name": "apneaTreatmentCompliance",
+      "label": "apneaTreatmentCompliance",
+      "question": "Quelle est l'observance (compliance) du patient à son traitement de l'apnée du sommeil ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/apneaTreatmentCompliance",
+      "acroform_name": "topmostSubform[0].page1[0].apneaTreatmentCompliance[0]"
+    },
+    {
+      "id": "1.59",
+      "name": "apneaTreatment",
+      "label": "apneaTreatment",
+      "question": "Quel traitement le patient reçoit-il pour son apnée du sommeil ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/apneaTreatment",
+      "acroform_name": "topmostSubform[0].page1[0].apneaTreatment[0]"
+    },
+    {
+      "id": "1.60",
+      "name": "ahiAtDiagnosis",
+      "label": "ahiAtDiagnosis",
+      "question": "Quel était l'indice d'apnées-hypopnées (IAH) du patient lors du diagnostic ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ahiAtDiagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].ahiAtDiagnosis[0]"
+    },
+    {
+      "id": "1.61",
+      "name": "ahiDuringTreatment",
+      "label": "ahiDuringTreatment",
+      "question": "Quel est l'indice d'apnées-hypopnées (IAH) du patient sous traitement ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ahiDuringTreatment",
+      "acroform_name": "topmostSubform[0].page1[0].ahiDuringTreatment[0]"
+    },
+    {
+      "id": "1.62",
+      "name": "o2DuringSleep",
+      "label": "o2DuringSleep",
+      "question": "Quelle est la saturation en oxygène du patient pendant le sommeil (valeur la plus récente) ? Répondre par le nombre seul (%).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/o2DuringSleep",
+      "acroform_name": "topmostSubform[0].page1[0].o2DuringSleep[0]"
+    },
+    {
+      "id": "1.63",
+      "name": "o2AtDiagnosis",
+      "label": "o2AtDiagnosis",
+      "question": "Quelle était la saturation en oxygène du patient pendant le sommeil lors du diagnostic ? Répondre par le nombre seul (%).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/o2AtDiagnosis",
+      "acroform_name": "topmostSubform[0].page1[0].o2AtDiagnosis[0]"
+    },
+    {
+      "id": "1.64",
+      "name": "duringTreatment",
+      "label": "duringTreatment",
+      "question": "Quelle est la saturation en oxygène du patient pendant le sommeil sous traitement ? Répondre par le nombre seul (%).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/duringTreatment",
+      "acroform_name": "topmostSubform[0].page1[0].duringTreatment[0]"
+    },
+    {
+      "id": "1.65",
+      "name": "otherDate",
+      "label": "otherDate",
+      "question": "À quelle date cette autre atteinte respiratoire a-t-elle été diagnostiquée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherDate",
+      "acroform_name": "topmostSubform[0].page1[0].otherDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.66",
+      "name": "otherChoice",
+      "label": "otherChoice",
+      "question": "Le patient a-t-il une autre atteinte respiratoire ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherChoice",
+      "acroform_name": "topmostSubform[0].page1[0].otherChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.67",
+      "name": "otherReason",
+      "label": "otherReason",
+      "question": "De quelle autre atteinte respiratoire s'agit-il et quelle en est la cause ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/otherReason",
+      "acroform_name": "topmostSubform[0].page1[0].otherReason[0]"
+    },
+    {
+      "id": "1.68",
+      "name": "allergicAsthmaChoice",
+      "label": "allergicAsthmaChoice",
+      "question": "L'asthme du patient est-il allergique ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/allergicAsthmaChoice",
+      "acroform_name": "topmostSubform[0].page1[0].allergicAsthmaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.69",
+      "name": "tuberculosisChoice",
+      "label": "tuberculosisChoice",
+      "question": "Le patient a-t-il eu une tuberculose ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/tuberculosisChoice",
+      "acroform_name": "topmostSubform[0].page1[0].tuberculosisChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.70",
+      "name": "tuberculosisTypeChoice",
+      "label": "tuberculosisTypeChoice",
+      "question": "La tuberculose du patient est-elle pulmonaire ou extra-pulmonaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/tuberculosisTypeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].tuberculosisTypeChoice[0]",
+      "type": "choice",
+      "options": [
+        "pulmonaire",
+        "extrapulmonaire"
+      ],
+      "option_values": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "1.71",
+      "name": "apneaChoice",
+      "label": "apneaChoice",
+      "question": "Le patient a-t-il une apnée du sommeil ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/apneaChoice",
+      "acroform_name": "topmostSubform[0].page1[0].apneaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "1.72",
+      "name": "apneaTypeChoice",
+      "label": "apneaTypeChoice",
+      "question": "L'apnée du sommeil du patient est-elle obstructive ou centrale ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/apneaTypeChoice",
+      "acroform_name": "topmostSubform[0].page1[0].apneaTypeChoice[0]",
+      "type": "choice",
+      "options": [
+        "obstructive",
+        "centrale"
+      ],
+      "option_values": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "whichCurrentTherapies",
+      "label": "whichCurrentTherapies",
+      "question": "Quels médicaments le patient prend-il actuellement pour ses problèmes respiratoires (nom et dosage) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/whichCurrentTherapies",
+      "acroform_name": "topmostSubform[0].page2[0].whichCurrentTherapies[0]"
+    },
+    {
+      "id": "2.2",
+      "name": "dyspneaType",
+      "label": "dyspneaType",
+      "question": "La dyspnée du patient survient-elle au repos, à l'effort modéré ou à l'effort intense ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/dyspneaType",
+      "acroform_name": "topmostSubform[0].page2[0].dyspneaType[0]",
+      "type": "choice",
+      "options": [
+        "au repos",
+        "effort moyen",
+        "effort important"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.3",
+      "name": "dyspneaChoice",
+      "label": "dyspneaChoice",
+      "question": "Le patient présente-t-il une dyspnée ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/dyspneaChoice",
+      "acroform_name": "topmostSubform[0].page2[0].dyspneaChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.4",
+      "name": "endoscopyDate",
+      "label": "endoscopyDate",
+      "question": "À quelle date a eu lieu l'intervention chirurgicale pour les problèmes respiratoires du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/endoscopyDate",
+      "acroform_name": "topmostSubform[0].page2[0].endoscopyDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.5",
+      "name": "otherTreaments",
+      "label": "otherTreaments",
+      "question": "Quels autres traitements en cours le patient suit-il pour ses problèmes respiratoires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherTreaments",
+      "acroform_name": "topmostSubform[0].page2[0].otherTreaments[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "unemployabilityChoice",
+      "label": "unemployabilityChoice",
+      "question": "Le patient a-t-il une incapacité de travail due aux problèmes respiratoires ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityChoice",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.7",
+      "name": "unemployabilityDate",
+      "label": "unemployabilityDate",
+      "question": "À quelle date l'incapacité de travail due aux problèmes respiratoires a-t-elle eu lieu ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityDate",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.8",
+      "name": "unemployabilityDuration",
+      "label": "unemployabilityDuration",
+      "question": "Quelle a été la durée de l'incapacité de travail due aux problèmes respiratoires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityDuration",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityDuration[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "unemployabilityPercentage",
+      "label": "unemployabilityPercentage",
+      "question": "Quel était le pourcentage de l'incapacité de travail due aux problèmes respiratoires ? Répondre par le nombre seul (%).",
+      "required": false,
+      "xml_path": "topmostSubform/page2/unemployabilityPercentage",
+      "acroform_name": "topmostSubform[0].page2[0].unemployabilityPercentage[0]"
+    },
+    {
+      "id": "2.10",
+      "name": "ongoingTherapiesChoice",
+      "label": "ongoingTherapiesChoice",
+      "question": "Le patient a-t-il des traitements en cours pour ses problèmes respiratoires ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ongoingTherapiesChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ongoingTherapiesChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "2.11",
+      "name": "symptomChoice",
+      "label": "symptomChoice",
+      "question": "Les symptômes respiratoires du patient sont-ils légers/mineurs, modérés ou sévères ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/symptomChoice",
+      "acroform_name": "topmostSubform[0].page2[0].symptomChoice[0]",
+      "type": "choice",
+      "options": [
+        "léger",
+        "moyen",
+        "sévère"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "2.12",
+      "name": "whichSymptoms",
+      "label": "whichSymptoms",
+      "question": "Quels symptômes respiratoires le patient présente-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/whichSymptoms",
+      "acroform_name": "topmostSubform[0].page2[0].whichSymptoms[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "symptomsData",
+      "label": "symptomsData",
+      "question": "Quelles précisions y a-t-il sur les symptômes respiratoires du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/symptomsData",
+      "acroform_name": "topmostSubform[0].page2[0].symptomsData[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "symptomsFrequency",
+      "label": "symptomsFrequency",
+      "question": "Quelle est la fréquence des symptômes respiratoires du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/symptomsFrequency",
+      "acroform_name": "topmostSubform[0].page2[0].symptomsFrequency[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "dyspneaData",
+      "label": "dyspneaData",
+      "question": "Quelles précisions y a-t-il sur la dyspnée du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/dyspneaData",
+      "acroform_name": "topmostSubform[0].page2[0].dyspneaData[0]"
+    },
+    {
+      "id": "2.16",
+      "name": "dyspneaFEV1Percent",
+      "label": "dyspneaFEV1Percent",
+      "question": "Quel est le VEMS ou DEP du patient en pourcentage de la valeur théorique ? Répondre par le nombre seul (%).",
+      "required": false,
+      "xml_path": "topmostSubform/page2/dyspneaFEV1Percent",
+      "acroform_name": "topmostSubform[0].page2[0].dyspneaFEV1Percent[0]"
+    },
+    {
+      "id": "2.17",
+      "name": "pulmonaryTest",
+      "label": "pulmonaryTest",
+      "question": "Des épreuves fonctionnelles respiratoires ont-elles été faites au cours des 12 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/pulmonaryTest",
+      "acroform_name": "topmostSubform[0].page2[0].pulmonaryTest[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.18",
+      "name": "xray",
+      "label": "xray",
+      "question": "Une imagerie pulmonaire a-t-elle été faite au cours des 12 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/xray",
+      "acroform_name": "topmostSubform[0].page2[0].xray[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.19",
+      "name": "otherMeasurements",
+      "label": "otherMeasurements",
+      "question": "D'autres examens respiratoires ont-ils été faits au cours des 12 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherMeasurements",
+      "acroform_name": "topmostSubform[0].page2[0].otherMeasurements[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.20",
+      "name": "whichMeasurements",
+      "label": "whichMeasurements",
+      "question": "Quels examens respiratoires ont été réalisés au cours des 12 derniers mois ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/whichMeasurements",
+      "acroform_name": "topmostSubform[0].page2[0].whichMeasurements[0]"
+    },
+    {
+      "id": "2.21",
+      "name": "measurementsResults",
+      "label": "measurementsResults",
+      "question": "Quels sont les résultats de ces examens respiratoires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/measurementsResults",
+      "acroform_name": "topmostSubform[0].page2[0].measurementsResults[0]"
+    },
+    {
+      "id": "2.22",
+      "name": "measurementsDate",
+      "label": "measurementsDate",
+      "question": "À quelle date ces examens respiratoires ont-ils été faits ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/measurementsDate",
+      "acroform_name": "topmostSubform[0].page2[0].measurementsDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.23",
+      "name": "ongoingTherapiesDate",
+      "label": "ongoingTherapiesDate",
+      "question": "Depuis quelle date le patient suit-il ces traitements en cours ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ongoingTherapiesDate",
+      "acroform_name": "topmostSubform[0].page2[0].ongoingTherapiesDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.24",
+      "name": "steriods",
+      "label": "steriods",
+      "question": "Le patient reçoit-il des stéroïdes pour ses problèmes respiratoires ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/steriods",
+      "acroform_name": "topmostSubform[0].page2[0].steriods[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.25",
+      "name": "steroidsDosage",
+      "label": "steroidsDosage",
+      "question": "Quel est le dosage des stéroïdes du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/steroidsDosage",
+      "acroform_name": "topmostSubform[0].page2[0].steroidsDosage[0]"
+    },
+    {
+      "id": "2.26",
+      "name": "steroidsDuration",
+      "label": "steroidsDuration",
+      "question": "Pendant combien de semaines sur les 24 derniers mois le patient a-t-il pris des stéroïdes ? Répondre par le nombre seul.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/steroidsDuration",
+      "acroform_name": "topmostSubform[0].page2[0].steroidsDuration[0]"
+    },
+    {
+      "id": "2.27",
+      "name": "surgery",
+      "label": "surgery",
+      "question": "Le patient a-t-il eu un traitement chirurgical pour ses problèmes respiratoires ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/surgery",
+      "acroform_name": "topmostSubform[0].page2[0].surgery[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.28",
+      "name": "otherOngoing",
+      "label": "otherOngoing",
+      "question": "Le patient a-t-il un autre traitement en cours pour ses problèmes respiratoires ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/otherOngoing",
+      "acroform_name": "topmostSubform[0].page2[0].otherOngoing[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "2.29",
+      "name": "reasons4InterruptedTreatments",
+      "label": "reasons4InterruptedTreatments",
+      "question": "Si un traitement a été interrompu, quelles en sont les raisons et depuis quand ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/reasons4InterruptedTreatments",
+      "acroform_name": "topmostSubform[0].page2[0].reasons4InterruptedTreatments[0]"
+    },
+    {
+      "comments": "Section 3 — page3"
+    },
+    {
+      "id": "3.1",
+      "name": "otherRemarks",
+      "label": "otherRemarks",
+      "question": "Quels sont les autres commentaires du médecin pour le service médical de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherRemarks",
+      "acroform_name": "topmostSubform[0].page3[0].otherRemarks[0]"
+    },
+    {
+      "id": "3.2",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "3.3",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "3.4",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "3.5",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "3.6",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "3.7",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "3.8",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page3[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "3.9",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.10",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page3[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.11",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque à joindre au sujet des documents annexés ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/input",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].input[0]"
+    },
+    {
+      "id": "3.12",
+      "name": "title",
+      "label": "title",
+      "question": "Quel est l'intitulé du document annexé au rapport ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/documentS1Struct/title",
+      "acroform_name": "topmostSubform[0].page3[0].documentS1Struct[0].title[0]"
+    },
+    {
+      "id": "3.13",
+      "name": "otherDiseases",
+      "label": "otherDiseases",
+      "question": "Quelles autres maladies connues le patient a-t-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherDiseases",
+      "acroform_name": "topmostSubform[0].page3[0].otherDiseases[0]"
+    },
+    {
+      "id": "3.14",
+      "name": "otherTherapies",
+      "label": "otherTherapies",
+      "question": "Quels autres traitements le patient suit-il ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherTherapies",
+      "acroform_name": "topmostSubform[0].page3[0].otherTherapies[0]"
+    },
+    {
+      "id": "3.15",
+      "name": "otherTherapiesDate",
+      "label": "otherTherapiesDate",
+      "question": "Depuis quelle date le patient suit-il ces autres traitements ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherTherapiesDate",
+      "acroform_name": "topmostSubform[0].page3[0].otherTherapiesDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.16",
+      "name": "otherReasons",
+      "label": "otherReasons",
+      "question": "Pour quelles raisons le patient suit-il ces autres traitements ou a-t-il ces autres maladies ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/otherReasons",
+      "acroform_name": "topmostSubform[0].page3[0].otherReasons[0]"
+    },
+    {
+      "id": "3.17",
+      "name": "hospitalisationChoice",
+      "label": "hospitalisationChoice",
+      "question": "Le patient a-t-il été hospitalisé ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hospitalisationChoice",
+      "acroform_name": "topmostSubform[0].page3[0].hospitalisationChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.18",
+      "name": "hospitalisationDate",
+      "label": "hospitalisationDate",
+      "question": "À quelle date le patient a-t-il été hospitalisé à cause de problèmes respiratoires ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hospitalisationDate",
+      "acroform_name": "topmostSubform[0].page3[0].hospitalisationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "3.19",
+      "name": "hospitalisationDuration",
+      "label": "hospitalisationDuration",
+      "question": "Quelle a été la durée de l'hospitalisation due aux problèmes respiratoires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hospitalisationDuration",
+      "acroform_name": "topmostSubform[0].page3[0].hospitalisationDuration[0]"
+    },
+    {
+      "id": "3.20",
+      "name": "hospitalizationWhy",
+      "label": "hospitalizationWhy",
+      "question": "Pour quelles raisons le patient a-t-il été hospitalisé à cause de problèmes respiratoires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hospitalizationWhy",
+      "acroform_name": "topmostSubform[0].page3[0].hospitalizationWhy[0]"
+    },
+    {
+      "id": "3.21",
+      "name": "hospitalizationComplicationChoice",
+      "label": "hospitalizationComplicationChoice",
+      "question": "Y a-t-il eu des complications lors de l'hospitalisation due aux problèmes respiratoires ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page3/hospitalizationComplicationChoice",
+      "acroform_name": "topmostSubform[0].page3[0].hospitalizationComplicationChoice[0]",
+      "type": "choice",
+      "options": [
+        "non",
+        "oui"
+      ],
+      "option_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "id": "3.22",
+      "name": "whichComplications",
+      "label": "whichComplications",
+      "question": "Quelles complications y a-t-il eu lors de l'hospitalisation due aux problèmes respiratoires ?",
+      "required": false,
+      "xml_path": "topmostSubform/page3/whichComplications",
+      "acroform_name": "topmostSubform[0].page3[0].whichComplications[0]"
+    }
+  ]
+}
