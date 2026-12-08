@@ -1,0 +1,765 @@
+{
+  "_generated_from": "medforms.30.10.30.5020_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.30.10.30.5020_fr",
+  "_title": "Résultats du contrôle des yeux",
+  "_category": "CH / SSO ; Hôpital, Clinique, Institut / Ophtalmologie ; Médecin, HMO / Ophtalmologie",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du destinataire du formulaire (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.2",
+      "name": "email",
+      "label": "E-mail",
+      "question": "Quelle est l'adresse e-mail du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "ean",
+      "label": "GLN",
+      "question": "Quel est le numéro GLN (anciennement EAN) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "zsr",
+      "label": "RCC",
+      "question": "Quel est le numéro RCC (ZSR) du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du destinataire du formulaire ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/consumerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].consumerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "firstOphthalmologicCheck",
+      "label": "Premier examen de contrôle ophtalmologique",
+      "question": "S'agit-il du premier examen de contrôle ophtalmologique du patient diabétique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/firstOphthalmologicCheck",
+      "acroform_name": "topmostSubform[0].page1[0].firstOphthalmologicCheck[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.7",
+      "name": "followupCheckInformationOnProgress",
+      "label": "Contrôle de suivi, informations relatives à l’évolution",
+      "question": "S'agit-il d'un contrôle de suivi (informations relatives à l'évolution) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/followupCheckInformationOnProgress",
+      "acroform_name": "topmostSubform[0].page1[0].followupCheckInformationOnProgress[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.8",
+      "name": "noDiabeticRetinopathy",
+      "label": "Pas de rétinopathie diabétique",
+      "question": "L'ophtalmologue conclut-il à l'absence de rétinopathie diabétique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/noDiabeticRetinopathy",
+      "acroform_name": "topmostSubform[0].page1[0].noDiabeticRetinopathy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.9",
+      "name": "lightRetinopathy",
+      "label": "Rétinopathie légère à modérée",
+      "question": "Le diagnostic est-il une rétinopathie diabétique légère à modérée ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lightRetinopathy",
+      "acroform_name": "topmostSubform[0].page1[0].lightRetinopathy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.10",
+      "name": "heavyRetinopathy",
+      "label": "Rétinopathie sévère non proliférante",
+      "question": "Le diagnostic est-il une rétinopathie diabétique sévère non proliférante ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/heavyRetinopathy",
+      "acroform_name": "topmostSubform[0].page1[0].heavyRetinopathy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.11",
+      "name": "proliferativeDiabeticRetinopathy",
+      "label": "Rétinopathie diabétique proliférante",
+      "question": "Le diagnostic est-il une rétinopathie diabétique proliférante ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/proliferativeDiabeticRetinopathy",
+      "acroform_name": "topmostSubform[0].page1[0].proliferativeDiabeticRetinopathy[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.12",
+      "name": "diabeticMaculaOedema",
+      "label": "Oedème maculaire diabétique",
+      "question": "Le patient présente-t-il un œdème maculaire diabétique ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/diabeticMaculaOedema",
+      "acroform_name": "topmostSubform[0].page1[0].diabeticMaculaOedema[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.13",
+      "name": "sightCorrectedR",
+      "label": "D",
+      "question": "Quelle est l'acuité visuelle corrigée de l'œil droit (D) mesurée lors de ce contrôle ? Répondre par la valeur seule.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sightCorrectedR",
+      "acroform_name": "topmostSubform[0].page1[0].sightCorrectedR[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "sightCorrectedL",
+      "label": "G",
+      "question": "Quelle est l'acuité visuelle corrigée de l'œil gauche (G) mesurée lors de ce contrôle ? Répondre par la valeur seule.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sightCorrectedL",
+      "acroform_name": "topmostSubform[0].page1[0].sightCorrectedL[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "pressureR",
+      "label": "D",
+      "question": "Quelle est la pression intraoculaire de l'œil droit (D) ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/pressureR",
+      "acroform_name": "topmostSubform[0].page1[0].pressureR[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "pressureL",
+      "label": "G",
+      "question": "Quelle est la pression intraoculaire de l'œil gauche (G) ? Répondre par le nombre seul (mmHg).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/pressureL",
+      "acroform_name": "topmostSubform[0].page1[0].pressureL[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "sightCorrectedAtLastCheckR",
+      "label": "D",
+      "question": "Quelle était l'acuité visuelle corrigée de l'œil droit (D) lors du dernier contrôle ? Répondre par la valeur seule.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sightCorrectedAtLastCheckR",
+      "acroform_name": "topmostSubform[0].page1[0].sightCorrectedAtLastCheckR[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "sightCorrectedAtLastCheckL",
+      "label": "G",
+      "question": "Quelle était l'acuité visuelle corrigée de l'œil gauche (G) lors du dernier contrôle ? Répondre par la valeur seule.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/sightCorrectedAtLastCheckL",
+      "acroform_name": "topmostSubform[0].page1[0].sightCorrectedAtLastCheckL[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "checkIntervalChoose",
+      "label": "checkIntervalChoose",
+      "question": "Quel intervalle est prévu pour les prochains contrôles ophtalmologiques du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/checkIntervalChoose",
+      "acroform_name": "topmostSubform[0].page1[0].checkIntervalChoose[0]",
+      "type": "choice",
+      "options": [
+        "3 mois",
+        "6 mois",
+        "12 mois"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "1.20",
+      "name": "clinicalChecks",
+      "label": "Examens cliniques",
+      "question": "La suite de la procédure comprend-elle des examens cliniques ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clinicalChecks",
+      "acroform_name": "topmostSubform[0].page1[0].clinicalChecks[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.21",
+      "name": "clinicalChecksR",
+      "label": "clinicalChecksR",
+      "question": "Pour des examens cliniques prévus, l'œil droit (D) est-il concerné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clinicalChecksR",
+      "acroform_name": "topmostSubform[0].page1[0].clinicalChecksR[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.22",
+      "name": "clinicalChecksL",
+      "label": "clinicalChecksL",
+      "question": "Pour des examens cliniques prévus, l'œil gauche (G) est-il concerné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/clinicalChecksL",
+      "acroform_name": "topmostSubform[0].page1[0].clinicalChecksL[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.23",
+      "name": "antiVegfInjections",
+      "label": "Injections anti-VEGF",
+      "question": "La suite de la procédure comprend-elle des injections anti-VEGF ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiVegfInjections",
+      "acroform_name": "topmostSubform[0].page1[0].antiVegfInjections[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.24",
+      "name": "antiVegfInjectionsR",
+      "label": "antiVegfInjectionsR",
+      "question": "Pour des injections anti-VEGF prévus, l'œil droit (D) est-il concerné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiVegfInjectionsR",
+      "acroform_name": "topmostSubform[0].page1[0].antiVegfInjectionsR[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.25",
+      "name": "antiVegfInjectionsL",
+      "label": "antiVegfInjectionsL",
+      "question": "Pour des injections anti-VEGF prévus, l'œil gauche (G) est-il concerné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/antiVegfInjectionsL",
+      "acroform_name": "topmostSubform[0].page1[0].antiVegfInjectionsL[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.26",
+      "name": "steroidsIntravitreal",
+      "label": "Stéroïdes intravitréens",
+      "question": "La suite de la procédure comprend-elle des stéroïdes intravitréens ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/steroidsIntravitreal",
+      "acroform_name": "topmostSubform[0].page1[0].steroidsIntravitreal[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.27",
+      "name": "steroidsIntravitrealR",
+      "label": "steroidsIntravitrealR",
+      "question": "Pour des stéroïdes intravitréens prévus, l'œil droit (D) est-il concerné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/steroidsIntravitrealR",
+      "acroform_name": "topmostSubform[0].page1[0].steroidsIntravitrealR[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.28",
+      "name": "steroidsIntravitrealL",
+      "label": "steroidsIntravitrealL",
+      "question": "Pour des stéroïdes intravitréens prévus, l'œil gauche (G) est-il concerné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/steroidsIntravitrealL",
+      "acroform_name": "topmostSubform[0].page1[0].steroidsIntravitrealL[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.29",
+      "name": "laserTreatment",
+      "label": "Traitement au laser",
+      "question": "La suite de la procédure comprend-elle un traitement au laser ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/laserTreatment",
+      "acroform_name": "topmostSubform[0].page1[0].laserTreatment[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.30",
+      "name": "laserTreatmentR",
+      "label": "laserTreatmentR",
+      "question": "Pour un traitement au laser prévus, l'œil droit (D) est-il concerné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/laserTreatmentR",
+      "acroform_name": "topmostSubform[0].page1[0].laserTreatmentR[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.31",
+      "name": "laserTreatmentL",
+      "label": "laserTreatmentL",
+      "question": "Pour un traitement au laser prévus, l'œil gauche (G) est-il concerné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/laserTreatmentL",
+      "acroform_name": "topmostSubform[0].page1[0].laserTreatmentL[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.32",
+      "name": "surgicalTreatment",
+      "label": "Traitement chirurgical",
+      "question": "La suite de la procédure comprend-elle un traitement chirurgical ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/surgicalTreatment",
+      "acroform_name": "topmostSubform[0].page1[0].surgicalTreatment[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.33",
+      "name": "surgicalTreatmentR",
+      "label": "surgicalTreatmentR",
+      "question": "Pour un traitement chirurgical prévus, l'œil droit (D) est-il concerné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/surgicalTreatmentR",
+      "acroform_name": "topmostSubform[0].page1[0].surgicalTreatmentR[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.34",
+      "name": "surgicalTreatmentL",
+      "label": "surgicalTreatmentL",
+      "question": "Pour un traitement chirurgical prévus, l'œil gauche (G) est-il concerné ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/surgicalTreatmentL",
+      "acroform_name": "topmostSubform[0].page1[0].surgicalTreatmentL[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.35",
+      "name": "patientHasAppointmentOn",
+      "label": "Le patient a rendez-vous chez nous le",
+      "question": "Le patient a-t-il un rendez-vous de suivi dans le cabinet de l'ophtalmologue ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientHasAppointmentOn",
+      "acroform_name": "topmostSubform[0].page1[0].patientHasAppointmentOn[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.36",
+      "name": "patientHasAppointmentOnDate",
+      "label": "patientHasAppointmentOnDate",
+      "question": "À quelle date le patient a-t-il son rendez-vous de suivi chez l'ophtalmologue ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientHasAppointmentOnDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientHasAppointmentOnDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.37",
+      "name": "patientWasReferredToTitle",
+      "label": "Le patient a été orienté vers (modèle du médecin de famille: restituer le dossier au médecin de famille)",
+      "question": "Le patient a-t-il été orienté vers un autre médecin ou service ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientWasReferredToTitle",
+      "acroform_name": "topmostSubform[0].page1[0].patientWasReferredToTitle[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.38",
+      "name": "patientWasReferredToText",
+      "label": "patientWasReferredToText",
+      "question": "Vers quel médecin ou service le patient a-t-il été orienté ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientWasReferredToText",
+      "acroform_name": "topmostSubform[0].page1[0].patientWasReferredToText[0]"
+    },
+    {
+      "id": "1.39",
+      "name": "requestForContactTitle",
+      "label": "Demande de prise de contact",
+      "question": "L'ophtalmologue formule-t-il une demande de prise de contact avec le médecin de famille ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/requestForContactTitle",
+      "acroform_name": "topmostSubform[0].page1[0].requestForContactTitle[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.40",
+      "name": "requestForContactText",
+      "label": "requestForContactText",
+      "question": "Quel est le motif de la demande de prise de contact avec le médecin de famille ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/requestForContactText",
+      "acroform_name": "topmostSubform[0].page1[0].requestForContactText[0]"
+    },
+    {
+      "id": "1.41",
+      "name": "patientDidNotShow",
+      "label": "Le/la patient-e ne s’est pas manifesté(e) ou ne s’est pas présenté(e) au rendez-vous. Veuillez le/la contacter.",
+      "question": "Le patient ne s'est-il pas manifesté ou ne s'est-il pas présenté au rendez-vous (demande de le contacter) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientDidNotShow",
+      "acroform_name": "topmostSubform[0].page1[0].patientDidNotShow[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.42",
+      "name": "remarksSinceLastCheckTitleOphthText",
+      "label": "remarksSinceLastCheckTitleOphthText",
+      "question": "Quelles remarques ou modifications l'ophtalmologue note-t-il depuis la dernière visite du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/remarksSinceLastCheckTitleOphthText",
+      "acroform_name": "topmostSubform[0].page1[0].remarksSinceLastCheckTitleOphthText[0]"
+    },
+    {
+      "id": "1.43",
+      "name": "lastName",
+      "label": "Nom",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.44",
+      "name": "firstName",
+      "label": "Prénom",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.45",
+      "name": "street",
+      "label": "Rue / No",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.46",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.47",
+      "name": "zip",
+      "label": "NPA / Lieu",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.48",
+      "name": "birthDate",
+      "label": "Date de naiss.",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.49",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.50",
+      "name": "ssn",
+      "label": "No AVS",
+      "question": "Quel est le numéro AVS du patient ? [format : 756.XXXX.XXXX.XX]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/ssn",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].ssn[0]"
+    },
+    {
+      "id": "1.51",
+      "name": "phone",
+      "label": "Téléphone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.52",
+      "name": "phone",
+      "label": "Téléphone",
+      "question": "Quel est le numéro de téléphone du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/phone[1]",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].phone[1]"
+    },
+    {
+      "id": "1.53",
+      "name": "email",
+      "label": "E-mail",
+      "question": "Quelle est l'adresse e-mail du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].email[0]"
+    },
+    {
+      "id": "1.54",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.55",
+      "name": "blockAddress",
+      "label": "blockAddress",
+      "question": "Quelle est l'adresse postale complète du médecin traitant (fournisseur de prestations) (nom, rue, NPA et localité) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/blockAddress",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].blockAddress[0]"
+    },
+    {
+      "id": "1.56",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "1.57",
+      "name": "fax",
+      "label": "fax",
+      "question": "Quel est le numéro de fax du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/fax",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].fax[0]"
+    },
+    {
+      "id": "1.58",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.59",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "1.60",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "1.61",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "1.62",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.63",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page1[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.64",
+      "name": "appointmentPendencyTask",
+      "label": "appointmentPendencyTask",
+      "required": false,
+      "xml_path": "topmostSubform/page1/appointmentPendencyTask",
+      "acroform_name": "topmostSubform[0].page1[0].appointmentPendencyTask[0]",
+      "computed": ""
+    }
+  ]
+}

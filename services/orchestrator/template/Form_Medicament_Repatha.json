@@ -1,0 +1,550 @@
+{
+  "_generated_from": "medforms.50.10.10.5020_fr.pdf",
+  "_reviewed": true,
+  "_medforms_code": "medforms.50.10.10.5020_fr",
+  "_title": "Repatha Demande de prise en charge",
+  "_category": "CH / Amgen",
+  "_verified": false,
+  "fields": [
+    {
+      "comments": "Section 1 — page1"
+    },
+    {
+      "id": "1.1",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].input[0]"
+    },
+    {
+      "id": "1.2",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].lastName[0]"
+    },
+    {
+      "id": "1.3",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].firstName[0]"
+    },
+    {
+      "id": "1.4",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].street[0]"
+    },
+    {
+      "id": "1.5",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.6",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du patient ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].city[0]"
+    },
+    {
+      "id": "1.7",
+      "name": "birthDate",
+      "label": "birthDate",
+      "question": "Quelle est la date de naissance du patient ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/birthDate",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].birthDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.8",
+      "name": "sex",
+      "label": "sex",
+      "question": "Quel est le sexe du patient ? Répondre UNIQUEMENT par M (masculin) ou F (féminin).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/patientS1Address/sex",
+      "acroform_name": "topmostSubform[0].page1[0].patientS1Address[0].sex[0]",
+      "type": "sex",
+      "options": [
+        "M",
+        "F"
+      ]
+    },
+    {
+      "id": "1.9",
+      "name": "type",
+      "label": "type",
+      "question": "De quel régime d'assurance relève la prise en charge ? Répondre UNIQUEMENT par LAA (accident), LaMal (assurance de base), LCA (assurance complémentaire) ou LAM (assurance militaire).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/type",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].type[0]",
+      "type": "choice",
+      "options": [
+        "KVG",
+        "VVG",
+        "UVG",
+        "IVG",
+        "MVG",
+        "OVG"
+      ],
+      "option_values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "preset": "0"
+    },
+    {
+      "id": "1.10",
+      "name": "caseID",
+      "label": "caseID",
+      "question": "Quel est le numéro de dossier ou de sinistre ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseID[0]"
+    },
+    {
+      "id": "1.11",
+      "name": "caseDate",
+      "label": "caseDate",
+      "question": "Quelle est la date de l'événement assuré (accident, sinistre) ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/caseDate",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].caseDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.12",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une précision à apporter sur la couverture d'assurance (régime applicable, réserve, prise en charge particulière) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/input",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].input[0]"
+    },
+    {
+      "id": "1.13",
+      "name": "insuredID",
+      "label": "insuredID",
+      "question": "Quel est le numéro d'assuré du patient auprès de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/lawS1Struct/insuredID",
+      "acroform_name": "topmostSubform[0].page1[0].lawS1Struct[0].insuredID[0]"
+    },
+    {
+      "id": "1.14",
+      "name": "statineName1",
+      "label": "statineName1",
+      "question": "Quelle est la 1re statine utilisée avant Repatha (traitement par au moins 2 statines différentes, non hautement efficaces) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statineName1",
+      "acroform_name": "topmostSubform[0].page1[0].statineName1[0]"
+    },
+    {
+      "id": "1.15",
+      "name": "statineName2",
+      "label": "statineName2",
+      "question": "Quelle est la 2e statine utilisée avant Repatha (traitement par au moins 2 statines différentes, non hautement efficaces) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statineName2",
+      "acroform_name": "topmostSubform[0].page1[0].statineName2[0]"
+    },
+    {
+      "id": "1.16",
+      "name": "statineDosage1",
+      "label": "statineDosage1",
+      "question": "Quelle est la posologie maximale tolérée de la 1re statine (traitement par 2 statines différentes) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statineDosage1",
+      "acroform_name": "topmostSubform[0].page1[0].statineDosage1[0]"
+    },
+    {
+      "id": "1.17",
+      "name": "statineDosage2",
+      "label": "statineDosage2",
+      "question": "Quelle est la posologie maximale tolérée de la 2e statine (traitement par 2 statines différentes) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statineDosage2",
+      "acroform_name": "topmostSubform[0].page1[0].statineDosage2[0]"
+    },
+    {
+      "id": "1.18",
+      "name": "statineTherapyDuration1",
+      "label": "statineTherapyDuration1",
+      "question": "Quelle a été la durée du traitement par la 1re statine (traitement par 2 statines différentes) ? Indiquer la durée avec son unité (mois).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statineTherapyDuration1",
+      "acroform_name": "topmostSubform[0].page1[0].statineTherapyDuration1[0]"
+    },
+    {
+      "id": "1.19",
+      "name": "statineName3",
+      "label": "statineName3",
+      "question": "Quelle est la 1re statine avec laquelle une intolérance a été constatée (intolérance attestée aux statines, ézétimibe sans statine) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statineName3",
+      "acroform_name": "topmostSubform[0].page1[0].statineName3[0]"
+    },
+    {
+      "id": "1.20",
+      "name": "statineTherapyDuration2",
+      "label": "statineTherapyDuration2",
+      "question": "Quelle a été la durée du traitement par la 2e statine (traitement par 2 statines différentes) ? Indiquer la durée avec son unité (mois).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statineTherapyDuration2",
+      "acroform_name": "topmostSubform[0].page1[0].statineTherapyDuration2[0]"
+    },
+    {
+      "id": "1.21",
+      "name": "statineName4",
+      "label": "statineName4",
+      "question": "Quelle est la 2e statine avec laquelle une intolérance a été constatée (intolérance attestée aux statines, ézétimibe sans statine) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statineName4",
+      "acroform_name": "topmostSubform[0].page1[0].statineName4[0]"
+    },
+    {
+      "id": "1.22",
+      "name": "myalgiaIntolerance",
+      "label": "myalgiaIntolerance",
+      "question": "L'intolérance aux statines du patient s'est-elle manifestée par des myalgies ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/myalgiaIntolerance",
+      "acroform_name": "topmostSubform[0].page1[0].myalgiaIntolerance[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.23",
+      "name": "hepatopathyIntolerance",
+      "label": "hepatopathyIntolerance",
+      "question": "L'intolérance aux statines du patient s'est-elle manifestée par une hépatopathie sévère sous statine ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/hepatopathyIntolerance",
+      "acroform_name": "topmostSubform[0].page1[0].hepatopathyIntolerance[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.24",
+      "name": "ckRaiseIntolerance",
+      "label": "ckRaiseIntolerance",
+      "question": "L'intolérance aux statines du patient s'est-elle manifestée par une élévation de la créatinine kinase (CK) à au moins 5 fois la valeur normale supérieure (≥ 5 × ULN) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ckRaiseIntolerance",
+      "acroform_name": "topmostSubform[0].page1[0].ckRaiseIntolerance[0]",
+      "type": "bool",
+      "options": [
+        "On",
+        "Off"
+      ],
+      "preset": "/Off"
+    },
+    {
+      "id": "1.25",
+      "name": "ldlcValue",
+      "label": "ldlcValue",
+      "question": "Quelle est la valeur de LDL-C du patient avant le traitement par Repatha (ou, en cas de passage, avant l'autre inhibiteur de la PCSK9) ? Répondre par le nombre seul, en mmol/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ldlcValue",
+      "acroform_name": "topmostSubform[0].page1[0].ldlcValue[0]"
+    },
+    {
+      "id": "1.26",
+      "name": "ldlcMeasurementDate",
+      "label": "ldlcMeasurementDate",
+      "question": "À quelle date la valeur de LDL-C avant le traitement par Repatha a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ldlcMeasurementDate",
+      "acroform_name": "topmostSubform[0].page1[0].ldlcMeasurementDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "1.27",
+      "name": "reportType",
+      "label": "reportType",
+      "question": "S'agit-il d'une prescription initiale de Repatha ou d'un passage d'un autre inhibiteur de la PCSK9 ? Répondre par « Prescription initiale » ou « Passage d'un autre inhibiteur de la PCSK9 ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/reportType",
+      "acroform_name": "topmostSubform[0].page1[0].reportType[0]"
+    },
+    {
+      "id": "1.28",
+      "name": "ldlcSelector",
+      "label": "ldlcSelector",
+      "question": "L'indication relève-t-elle de la prévention secondaire (après un événement cardiovasculaire ischémique athérosclérotique, LDL-C > 1.8 mmol/l sous traitement antérieur) ou de la prévention primaire (hypercholestérolémie familiale hétérozygote ou homozygote dès 10 ans, LDL-C > 2.6 mmol/l sous traitement antérieur) ? Répondre par « prévention secondaire » ou « prévention primaire ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/ldlcSelector",
+      "acroform_name": "topmostSubform[0].page1[0].ldlcSelector[0]"
+    },
+    {
+      "id": "1.29",
+      "name": "prevTherapySelector",
+      "label": "prevTherapySelector",
+      "question": "Quel traitement antérieur a reçu le patient : une statine hautement efficace (atorvastatine ou rosuvastatine, au moins 3 mois), au moins 2 statines différentes non hautement efficaces (au moins 3 mois), ou de l'ézétimibe sans statine en cas d'intolérance attestée aux statines (au moins 3 mois) ? Répondre par « statine hautement efficace », « 2 statines » ou « ézétimibe ».",
+      "required": false,
+      "xml_path": "topmostSubform/page1/prevTherapySelector",
+      "acroform_name": "topmostSubform[0].page1[0].prevTherapySelector[0]"
+    },
+    {
+      "id": "1.30",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/ean",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].ean[0]"
+    },
+    {
+      "id": "1.31",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/input",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].input[0]"
+    },
+    {
+      "id": "1.32",
+      "name": "companyName",
+      "label": "companyName",
+      "question": "Quel est le nom de l'entreprise ou de l'institution de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/companyName",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].companyName[0]"
+    },
+    {
+      "id": "1.33",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/email",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].email[0]"
+    },
+    {
+      "id": "1.34",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/street",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].street[0]"
+    },
+    {
+      "id": "1.35",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/zip",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].zip[0]"
+    },
+    {
+      "id": "1.36",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse de l'assureur ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/insuranceS1Address/city",
+      "acroform_name": "topmostSubform[0].page1[0].insuranceS1Address[0].city[0]"
+    },
+    {
+      "id": "1.37",
+      "name": "statineDosage0",
+      "label": "statineDosage0",
+      "question": "Quelle est la posologie maximale tolérée de la statine hautement efficace (atorvastatine ou rosuvastatine) reçue avant Repatha ?",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statineDosage0",
+      "acroform_name": "topmostSubform[0].page1[0].statineDosage0[0]"
+    },
+    {
+      "id": "1.38",
+      "name": "statineTherapyDuration0",
+      "label": "statineTherapyDuration0",
+      "question": "Quelle a été la durée du traitement par la statine hautement efficace (atorvastatine ou rosuvastatine) avant Repatha ? Indiquer la durée avec son unité (mois).",
+      "required": false,
+      "xml_path": "topmostSubform/page1/statineTherapyDuration0",
+      "acroform_name": "topmostSubform[0].page1[0].statineTherapyDuration0[0]"
+    },
+    {
+      "comments": "Section 2 — page2"
+    },
+    {
+      "id": "2.1",
+      "name": "treatmentStartDate",
+      "label": "treatmentStartDate",
+      "question": "À quelle date le traitement a-t-il débuté ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/treatmentStartDate",
+      "acroform_name": "topmostSubform[0].page2[0].treatmentStartDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.2",
+      "name": "ldlcRepathaValue",
+      "label": "ldlcRepathaValue",
+      "question": "Quelle est la valeur de LDL-C atteinte sous Repatha lors du contrôle des résultats ? Répondre par le nombre seul, en mmol/l.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldlcRepathaValue",
+      "acroform_name": "topmostSubform[0].page2[0].ldlcRepathaValue[0]"
+    },
+    {
+      "id": "2.3",
+      "name": "lcdlcRepathaDate",
+      "label": "lcdlcRepathaDate",
+      "question": "À quelle date la valeur de LDL-C sous Repatha a-t-elle été mesurée ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/lcdlcRepathaDate",
+      "acroform_name": "topmostSubform[0].page2[0].lcdlcRepathaDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.4",
+      "name": "input",
+      "label": "input",
+      "question": "Y a-t-il une remarque ou une précision à ajouter concernant les coordonnées du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/input",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].input[0]"
+    },
+    {
+      "id": "2.5",
+      "name": "lastName",
+      "label": "lastName",
+      "question": "Quel est le nom de famille du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/lastName",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].lastName[0]"
+    },
+    {
+      "id": "2.6",
+      "name": "firstName",
+      "label": "firstName",
+      "question": "Quel est le prénom du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/firstName",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].firstName[0]"
+    },
+    {
+      "id": "2.7",
+      "name": "street",
+      "label": "street",
+      "question": "Quelle est la rue et le numéro de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/street",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].street[0]"
+    },
+    {
+      "id": "2.8",
+      "name": "zip",
+      "label": "zip",
+      "question": "Quel est le code postal (NPA) de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zip",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zip[0]"
+    },
+    {
+      "id": "2.9",
+      "name": "city",
+      "label": "city",
+      "question": "Quelle est la localité de l'adresse du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/city",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].city[0]"
+    },
+    {
+      "id": "2.10",
+      "name": "phone",
+      "label": "phone",
+      "question": "Quel est le numéro de téléphone du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/phone",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].phone[0]"
+    },
+    {
+      "id": "2.11",
+      "name": "email",
+      "label": "email",
+      "question": "Quelle est l'adresse e-mail du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/email",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].email[0]"
+    },
+    {
+      "id": "2.12",
+      "name": "ean",
+      "label": "ean",
+      "question": "Quel est le numéro GLN (anciennement EAN) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/ean",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].ean[0]"
+    },
+    {
+      "id": "2.13",
+      "name": "zsr",
+      "label": "zsr",
+      "question": "Quel est le numéro RCC (ZSR) du médecin traitant (fournisseur de prestations) ?",
+      "required": false,
+      "xml_path": "topmostSubform/page2/providerS1Address/zsr",
+      "acroform_name": "topmostSubform[0].page2[0].providerS1Address[0].zsr[0]"
+    },
+    {
+      "id": "2.14",
+      "name": "ldlcReductionChoice",
+      "label": "ldlcReductionChoice",
+      "question": "Le contrôle sous Repatha montre-t-il une réduction du LDL-C d'au moins 40 % par rapport à la valeur initiale et/ou un LDL-C < 1.4 mmol/l ? Répondre par oui ou non.",
+      "required": false,
+      "xml_path": "topmostSubform/page2/ldlcReductionChoice",
+      "acroform_name": "topmostSubform[0].page2[0].ldlcReductionChoice[0]"
+    },
+    {
+      "id": "2.15",
+      "name": "creationDate",
+      "label": "creationDate",
+      "question": "Quelle est la date d'établissement du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/creationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].creationDate[0]",
+      "type": "date"
+    },
+    {
+      "id": "2.16",
+      "name": "modificationDate",
+      "label": "modificationDate",
+      "question": "Quelle est la date de dernière mise à jour du rapport ? [format : JJ.MM.AAAA]",
+      "required": false,
+      "xml_path": "topmostSubform/page2/formS1Struct/modificationDate",
+      "acroform_name": "topmostSubform[0].page2[0].formS1Struct[0].modificationDate[0]",
+      "type": "date"
+    }
+  ]
+}
