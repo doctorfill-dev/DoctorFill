@@ -18,7 +18,9 @@ cd services/marker_ocr   && python -m pytest tests          # pypdfium2 + pikepd
 |---|---|
 | `test_catalogue.py` | Invariants des 21 templates : IDs, `xml_path` et `acroform_name` uniques, questions toutes rédigées, options alignées sur leurs valeurs d'export, table cantonale cohérente, chaque lot tient dans la fenêtre du modèle, **aucun formulaire ne perd de champs extraits** (`catalogue_coverage.json`) |
 | `test_catalogue_fill.py` | Pour les 99 formulaires, un PDF hybride XFA + AcroForm de même structure (`form_factory.py`) : **chaque champ extrait arrive dans les deux couches**, cases, boutons radio, listes et destinataire cantonal compris |
-| `test_eval_dossiers.py` | Les 25 dossiers de `eval/dossiers/` passent **par l'API HTTP** (upload → OCR → synthèse → extraction → `/fields` → `/download`), modèle simulé répondant la vérité terrain : 100 % dans `/fields` et dans le PDF livré, dossier long (extraits) et documents illisibles compris. Le garde-fou qualité lui-même est testé (il note 100 % un modèle parfait, détecte une valeur fausse, une valeur inventée et une non-réponse, sort en erreur sur un job en échec) |
+| `test_eval_dossiers.py` | Les 26 dossiers de `eval/dossiers/` passent **par l'API HTTP** (upload → OCR → synthèse → extraction → `/fields` → `/download`), modèle simulé répondant la vérité terrain : 100 % dans `/fields` et dans le PDF livré, dossier long (extraits) et documents illisibles compris. Le garde-fou qualité lui-même est testé (il note 100 % un modèle parfait, détecte une valeur fausse, une valeur inventée et une non-réponse, sort en erreur sur un job en échec) |
+| `test_cases.py` | Tri par date (`/cases`, voir [Tri par date](Tri-par-date.md)) : parcours complet ; **rien d'une pièce non retenue (texte ou fiche, écartée par la règle ou décochée) n'atteint le modèle** après la sélection (index, synthèse, extraction, chat, re-run) ; deux fichiers de même nom = deux pièces ; date de début future refusée ; abandon d'un cas ; aucun hôte hors services configurés ; PDF reçus effacés et cas en attente purgé ; journaux sans nom ni date ; drapeau coupé = 404 |
+| `test_selection.py` | Règle de pré-sélection par famille, contrôle de la date dans le texte (formats, espaces d'OCR, heure qui suit, extrait recopié, date de naissance refusée, jour à Zurich), fiche de pièce (schéma, température 0, panne du modèle), prompts classiques inchangés |
 | `test_pipeline.py` | Robustesse : document illisible, panne d'embeddings, de rerank ou de synthèse, re-run, purge des fichiers patients, jeton du chat |
 | `test_extraction.py` | Appel LLM : contexte trop long, réponse tronquée, IDs absents, réponse vide, schéma refusé, erreurs 4xx/5xx |
 | `test_fields.py` | Préparation des champs et normalisation des valeurs |
@@ -47,10 +49,10 @@ Sans ces réglages, GitLab autorise la fusion d'une MR rouge.
 ## 2. Qualité d'extraction — contre le vrai modèle
 
 `eval/truth.py` dérive la vérité terrain des scénarios qui ont généré les
-dossiers (patient, médecin, incapacités, diagnostics, accident) : **398 champs
-sur 25 dossiers**, chacun vérifié présent dans le texte du dossier.
+dossiers (patient, médecin, incapacités, diagnostics, accident) : **414 champs
+sur 26 dossiers**, chacun vérifié présent dans le texte du dossier.
 
-Un dossier par formulaire du catalogue, plus quatre variantes
+Un dossier par formulaire du catalogue, plus cinq variantes
 (`<formulaire>__<cas>`, voir `eval/dossiers/scenarios_cas.py`) qui forcent un
 chemin du pipeline :
 
@@ -60,23 +62,28 @@ chemin du pipeline :
 | `LAA_CertificatMedical_Suva__document-illisible` | un scan penché sans couche texte et un PDF tronqué : le job aboutit et les signale |
 | `LCA_IncapaciteTravail__periodes` | trois périodes à 50 %, 100 %, 50 %, attestées de la plus récente à la plus ancienne |
 | `LAMal_RapportInitial__sans-reponse` | patient retraité sans téléphone, e-mail, employeur ni incapacité : ces champs restent vides |
+| `LCA_IncapaciteTravail__anterieur` | perte de gain avec deux pièces antérieures à la date de début (même maladie, autre maladie), une pièce sans date et un avis récent qui cite l'antécédent ; passe aussi par `/cases` si l'API l'annonce ([Tri par date](Tri-par-date.md)) |
 
 Le patient neuchâtelois (destinataire cantonal) est celui d'`AI_ReadaptationRente`.
 Une variante n'est pas versionnée : `truth.py` la rend depuis son scénario, et
 ses PDF dans `eval/results/pdf/` (fpdf2). Pour la lire :
 `python eval/gen_dossiers.py --form LCA_IncapaciteTravail__periodes --markdown-only`.
 
-La précision ne voit pas les champs sans valeur attendue. Deux mesures les
+La précision ne voit pas les champs sans valeur attendue. Trois mesures les
 couvrent :
 
 - **valeurs inventées** : `truth.derive_absent` liste les champs que le dossier
-  laisse vides (166 : périodes d'incapacité au-delà de celles attestées, fax et
+  laisse vides (188 : périodes d'incapacité au-delà de celles attestées, fax et
   case postale qu'aucun document ne donne, et ce que le scénario déclare absent).
   Toute valeur y est inventée ;
 - **non-réponses** (« non mentionné », « N/A », « ... ») : *écrites*, elles
   partent dans le PDF ; *effacées* par la normalisation, elles disent combien
   de champs « remplis » n'étaient que du bruit. Une baisse du nombre de champs
-  remplis s'explique ainsi : non-réponses effacées, ou valeurs perdues.
+  remplis s'explique ainsi : non-réponses effacées, ou valeurs perdues ;
+- **information antérieure retrouvée dans le formulaire** (dossiers du tri par
+  date) : champs qui reprennent un fragment propre aux pièces antérieures à la
+  date de début (`Scenario.anterieur`). Toute hausse est une régression. Par
+  `/cases`, le rapport donne aussi les dates de pièces justes.
 
 Le script lit aussi **le PDF livré** (pypdf) : chaque champ de la vérité terrain
 doit y porter la valeur de `/fields`, et aucune coordonnée ni remarque la chaîne

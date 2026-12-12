@@ -60,7 +60,7 @@ orchestrator:
     - cd services/orchestrator
     - pip install --quiet -r requirements-dev.txt
     # Sans GPU ni service : OCR, TEI et vLLM sont simulés. Couvre les 99
-    # formulaires du catalogue et les 25 dossiers de eval/dossiers/.
+    # formulaires du catalogue et les 26 dossiers de eval/dossiers/.
     - python -m pytest tests -q --cov=. --cov-report=term:skip-covered --cov-fail-under=70
   coverage: '/^TOTAL.*\s(\d+(?:\.\d+)?)%/'
 
@@ -97,7 +97,7 @@ frontend:
 # déployé sur cette machine. Lancement manuel (« Run job » dans le pipeline de
 # la MR), typiquement sur une MR qui touche aux prompts, au modèle, au
 # découpage ou aux templates. Variables modifiables au lancement : EVAL_API,
-# EVAL_FORMS (formulaires ou dossiers, séparés par des espaces, vide = les 25 dossiers).
+# EVAL_FORMS (formulaires ou dossiers, séparés par des espaces, vide = les 26 dossiers).
 #
 # La référence (eval/baseline.json) se met à jour par MR, après validation :
 #   python eval/regression.py --api http://localhost:8080 --api-key $KEY --update-baseline

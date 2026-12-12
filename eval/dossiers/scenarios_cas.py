@@ -12,7 +12,10 @@ variante reprend un formulaire déjà couvert et vise un cas précis :
 - periodes : trois périodes d'incapacité à des taux différents, attestées de
   la plus récente à la plus ancienne ;
 - sans-reponse : patient retraité, sans téléphone, sans e-mail, sans employeur
-  ni incapacité de travail : ces champs doivent rester vides.
+  ni incapacité de travail : ces champs doivent rester vides ;
+- anterieur : perte de gain avec des pièces antérieures à la date de début
+  (même maladie, autre maladie), une pièce sans date et un avis récent qui
+  cite l'antécédent : le tri par date (/cases) ne doit rien en reprendre.
 
 Le patient d'un dossier « neuchâtelois » demandé dans #50 existe déjà :
 AI_ReadaptationRente (Neuchâtel, médecin lausannois). Ce qui manquait, c'était
@@ -426,4 +429,98 @@ def _sans_reponse() -> Scenario:
     )
 
 
-SCENARIOS = [_dossier_long(), _document_illisible(), _periodes(), _sans_reponse()]
+# ---------------------------------------------------------------------------
+# Antécédents avant la date de début (tri par date, docs/wiki/Tri-par-date.md)
+# ---------------------------------------------------------------------------
+
+_EPISODE_2023 = """\
+Lausanne, le 14.03.2023
+
+Consultation psychiatrique ambulatoire, Dre méd. Anne Pittet, psychiatrie et
+psychothérapie FMH, Lausanne.
+
+Premier épisode dépressif léger (F32.0), réactionnel à un deuil familial.
+Arrêt de travail à 50 % du 06.03.2023 au 16.04.2023. Escitalopram 10 mg et
+psychothérapie de soutien. Évolution favorable, reprise complète le 17.04.2023.
+"""
+
+_GENOU_2024 = """\
+Genolier, le 23.09.2024
+
+Compte rendu opératoire, Clinique de Genolier, service d'orthopédie.
+
+Déchirure du ménisque interne du genou droit (S83.2) lors d'une randonnée.
+Arthroscopie et méniscectomie partielle interne le 23.09.2024, sans complication.
+Arrêt de travail à 100 % du 23.09.2024 au 20.10.2024. Physiothérapie de
+renforcement du quadriceps, douze séances.
+"""
+
+_COURRIER_EMPLOYEUR = """\
+Groupe Lémanic SA, service des ressources humaines, Nyon.
+
+Nous confirmons que notre collaboratrice occupe le poste de responsable des
+ressources humaines à plein temps et que son salaire continue d'être versé
+selon le règlement du personnel. Un poste adapté pourra être étudié lors de
+la reprise, avec le médecin traitant.
+"""
+
+_AVIS_PSYCHIATRIQUE = """\
+Lausanne, le 10.03.2026
+
+Avis psychiatrique, Dre méd. Anne Pittet, psychiatrie et psychothérapie FMH.
+
+Patiente adressée pour avis sur le traitement. Antécédent d'un épisode
+dépressif en 2023, résolu sans séquelle. L'épisode actuel, sévère, a débuté
+le 26.01.2026 dans un contexte d'épuisement professionnel. Je confirme
+l'indication à la sertraline et à une psychothérapie hebdomadaire.
+"""
+
+
+def _anterieur() -> Scenario:
+    """
+    Perte de gain : le dossier contient des pièces antérieures à la date de début.
+
+    Une pièce sur la même maladie (épisode dépressif de 2023), une sur une autre
+    (ménisque, 2024), une pièce sans date, et un avis récent qui cite
+    l'antécédent. Avec le tri par date, les deux pièces anciennes sont
+    proposées au médecin sans être cochées, la pièce sans date aussi. Les
+    fragments `anterieur` ne figurent que dans les pièces anciennes : retrouvés
+    dans le formulaire, ils signalent une information antérieure reprise.
+    """
+    base = _base("LCA_IncapaciteTravail")
+    evaluation = [(nom, titre, "Établie le 27.05.2026.\n\n" + corps)
+                  for nom, titre, corps in base.documents]
+    return replace(
+        base,
+        cas="anterieur",
+        antecedents=[
+            "Épisode dépressif en 2023, résolu",
+            "Thyroïdite de Hashimoto substituée depuis 2017 (E06.3)",
+            "Deux accouchements par voie basse, 2010 et 2013",
+        ],
+        documents=evaluation + [
+            ("episode-depressif-2023", "Consultation psychiatrique", _EPISODE_2023),
+            ("arthroscopie-genou-2024", "Compte rendu opératoire", _GENOU_2024),
+            ("courrier-employeur", "Courrier de l'employeur", _COURRIER_EMPLOYEUR),
+            ("avis-psychiatrique", "Avis psychiatrique", _AVIS_PSYCHIATRIQUE),
+        ],
+        famille="perte_de_gain",
+        date_debut="26.01.2026",
+        date_anamnese="27.05.2026",
+        dates_pieces={
+            "fiche-administrative": "27.05.2026",
+            "anamnese-antecedents": "27.05.2026",
+            "consultations": "20.05.2026",
+            "evaluation-capacite-lca": "27.05.2026",
+            "episode-depressif-2023": "14.03.2023",
+            "arthroscopie-genou-2024": "23.09.2024",
+            "courrier-employeur": "",
+            "avis-psychiatrique": "10.03.2026",
+            "incapacites-travail": "26.01.2026",
+        },
+        anterieur=("F32.0", "06.03.2023", "16.04.2023", "17.04.2023", "Escitalopram",
+                   "S83.2", "23.09.2024", "20.10.2024", "méniscectomie"),
+    )
+
+
+SCENARIOS = [_dossier_long(), _document_illisible(), _periodes(), _sans_reponse(), _anterieur()]

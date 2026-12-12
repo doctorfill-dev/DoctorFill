@@ -65,6 +65,22 @@ test("forwards the job token header (platform#32)", async () => {
   assert.equal(calls[0].init.headers.get("x-job-token"), "jt");
 });
 
+test("relays the date-sorting routes (/cases) like the others", async () => {
+  fakeUpstream(() => new Response('{"ok":true}', { headers: { "content-type": "application/json" } }));
+  const res = await call("https://doctorfill.ch/api/cases/abc/selection", {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-job-token": "jt" },
+    body: '{"retenues":["p01"]}',
+  });
+  assert.equal(res.status, 200);
+  assert.equal(calls[0].url, "https://api.doctorfill.ch/cases/abc/selection");
+  assert.equal(calls[0].init.method, "POST");
+  assert.equal(calls[0].init.headers.get("x-job-token"), "jt");
+  assert.equal(calls[0].init.headers.get("content-type"), "application/json");
+  await call("https://doctorfill.ch/api/cases/abc/pieces", { headers: { "x-job-token": "jt" } });
+  assert.equal(calls[1].url, "https://api.doctorfill.ch/cases/abc/pieces");
+});
+
 test("streams the request body without reading it", async () => {
   fakeUpstream(() => new Response('{"job_id":"j"}'));
   const form = new FormData();

@@ -62,6 +62,7 @@ class DossierServices:
         """`corrupt` : champs répondus faux ; `extra` : réponses hors vérité terrain."""
         self.dossier = dossier
         self.texts = {d["filename"]: d["markdown"] for d in truth.dossier_documents(dossier)}
+        self.dates = truth.piece_dates(dossier)
         expected = truth.derive_truth(dossier)
         self.answers = {fid: ("valeur fausse" if fid in corrupt else exp.expected)
                         for fid, exp in expected.items()}
@@ -80,6 +81,8 @@ class DossierServices:
             return fakes.embed_response(request)
         if path.endswith("/rerank"):
             return fakes.rerank_response(request)
+        if fakes.is_piece_card(request):            # tri par date : la date déclarée par le scénario
+            return fakes.card(self.dates.get(fakes.piece_card_filename(request), ""))
         if fakes.is_synthesis(request):
             return fakes.completion({"patient": {}, "diagnostics": [], "incapacites_travail": []})
         return fakes.completion({fid: {"value": self.answers.get(fid, ""), "source_quote": ""}
@@ -134,6 +137,7 @@ def test_perfect_model_scores_perfectly_through_the_api(api, dossier):
     assert result["truth_fields"] >= 5
     assert not wrong, wrong[:3]
     assert result["invented"] == 0 and result["non_answers"] == 0 and result["non_answers_erased"] == 0
+    assert result["anterior_found"] == 0, result["anterior_details"]
     assert result["pdf_mismatches"] == 0, result["pdf_details"][:3]
     # Durées par étape, publiées par /status : de quoi expliquer un dossier lent.
     assert {"ocr_embed_pipeline", "rag_extraction", "xfa_injection", "total"} <= set(result["timings"])
@@ -362,3 +366,74 @@ def test_gate_tolerates_one_field_of_noise():
     assert regression.compare(one_off, base, max_global_drop=0.2) == []
     two_off = [{"form": "F", "status": "completed", "correct": 8, "truth_fields": 10, "errors": 0}]
     assert regression.compare(two_off, base, max_global_drop=0.2)
+
+
+# --- Tri par date : dossier avec antécédents avant la date de début ---------
+
+ANTERIEUR = "LCA_IncapaciteTravail__anterieur"
+
+
+def test_anterior_dossier_is_built_as_intended():
+    """Chaque date déclarée est dans sa pièce ; les fragments anciens, seulement dans les pièces anciennes."""
+    from core.pieces import date_in_text
+    from core.selection import parse_date, preselectionner
+
+    scenario = SCENARIOS[ANTERIEUR]
+    docs = {d["filename"]: d["markdown"] for d in truth.dossier_documents(ANTERIEUR)}
+    dates = truth.piece_dates(ANTERIEUR)
+    assert set(dates) == set(docs)
+    for name, when in dates.items():
+        assert not when or date_in_text(parse_date(when), docs[name]), name
+    debut = parse_date(scenario.date_debut)
+    older = {n for n, w in dates.items() if w and parse_date(w) < debut}
+    assert older == {"05_episode-depressif-2023.pdf", "06_arthroscopie-genou-2024.pdf"}
+    for marker in truth.derive_anterior(ANTERIEUR):
+        holders = {n for n, text in docs.items() if marker.lower() in text.lower()}
+        assert holders and holders <= older, (marker, holders)
+    # La vérité terrain se trouve dans les pièces retenues d'office.
+    fiches = [{"id": n, "date_document": w or None, "date_fiable": bool(w)} for n, w in dates.items()]
+    groups = {p["id"]: p["groupe"] for p in preselectionner(fiches, scenario.famille, scenario.date_debut)}
+    assert {n for n, g in groups.items() if g == "a_decider"} == older | {"07_courrier-employeur.pdf"}
+    retained = truth.SourceIndex([{"filename": n, "markdown": docs[n]} for n, g in groups.items()
+                                  if g == "retenue"])
+    for fid, exp in truth.derive_truth(ANTERIEUR).items():
+        needle = "".join(c for c in exp.expected if c.isdigit()) if exp.tolerance == "percent" else exp.expected
+        assert retained.find(needle, whole_words=True), (fid, exp.expected)
+
+
+def test_anterior_dossier_through_the_case_routes(api, monkeypatch):
+    client, services = api
+    monkeypatch.setattr(orchestrator, "CASES_ENABLED", True)
+    services.use(ANTERIEUR)
+    result = regression.run_case(client, ANTERIEUR, truth.dossier_pdfs(ANTERIEUR), sleep=_no_wait)
+
+    assert result["status"] == "completed", result.get("message")
+    assert result["form"] == ANTERIEUR + regression.CASE_SUFFIX
+    assert (result["piece_dates_correct"], result["piece_dates_total"]) == (9, 9)
+    assert (result["pieces_retained"], result["pieces"]) == (6, 9)
+    assert result["correct"] == result["truth_fields"] and result["invented"] == 0
+    assert result["anterior_found"] == 0 and result["pdf_mismatches"] == 0
+    # Les pièces anciennes n'ont pas été soumises au remplissage.
+    job = orchestrator.JOBS[result["job_id"]]
+    assert {d["filename"] for d in job["_source_documents"]}.isdisjoint(
+        {"05_episode-depressif-2023.pdf", "06_arthroscopie-genou-2024.pdf", "07_courrier-employeur.pdf"})
+    report = regression.report_markdown([result], [], None)
+    assert "dates des pièces **9/9** justes" in report
+
+
+def test_anterior_measure_catches_an_older_fact_in_the_form(api):
+    """Un modèle qui reprend l'épisode de 2023 dans le formulaire : la mesure le voit, la porte se ferme."""
+    client, services = api
+    template = truth.load_template(truth.form_of(ANTERIEUR))
+    # Début de la période d'incapacité n°2 : le formulaire n'en a qu'une à recevoir.
+    field = next(str(f["id"]) for f in template["fields"]
+                 if f.get("xml_path", "").endswith("unemployabilityS1Struct[1]/beginDate"))
+    assert field in truth.derive_absent(ANTERIEUR)
+    services.use(ANTERIEUR, extra={field: "06.03.2023"})
+    result = regression.run_form(client, ANTERIEUR, truth.dossier_pdfs(ANTERIEUR), sleep=_no_wait)
+    assert result["anterior_found"] == 1
+    assert result["anterior_details"][0]["markers"] == "06.03.2023"
+    base = {"forms": {ANTERIEUR: {"correct": result["correct"], "truth_fields": result["truth_fields"],
+                                  "errors": 0, "invented": 5, "non_answers": 0, "anterior_found": 0}}}
+    assert any("information antérieure" in p for p in regression.compare([result], base))
+    assert "Information antérieure à la date de début" in regression.report_markdown([result], [], None)

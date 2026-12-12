@@ -41,7 +41,7 @@ for _path in (EVAL_DIR, ORCHESTRATOR_DIR):
 
 from core.fields import (coding_systems, fold, is_null_like, is_recipient_field,  # noqa: E402
                          normalize_date, normalize_value, prepare_fields)
-from core.provenance import SourceIndex  # noqa: E402
+from core.provenance import SourceIndex, normalize  # noqa: E402
 
 # (structure, champ) → (attribut du patient, tolérance)
 _PATIENT = {
@@ -252,6 +252,46 @@ def derive_absent(dossier: str, templates_dir: Path = TEMPLATES_DIR) -> dict[str
 
 
 # ---------------------------------------------------------------------------
+# Tri par date (docs/wiki/Tri-par-date.md)
+# ---------------------------------------------------------------------------
+
+_NUMBERED = re.compile(r"^\d+_")
+
+
+def piece_dates(dossier: str) -> dict[str, str]:
+    """
+    Date de rédaction attendue de chaque pièce lisible, par nom de fichier ;
+    "" pour une pièce sans date. Vide pour un dossier sans tri par date.
+    """
+    declared = load_scenarios()[dossier].dates_pieces
+    if not declared:
+        return {}
+    return {d["filename"]: declared[_NUMBERED.sub("", d["filename"].rsplit(".", 1)[0])]
+            for d in dossier_documents(dossier)}
+
+
+def derive_anterior(dossier: str) -> tuple[str, ...]:
+    """Fragments propres aux pièces antérieures à la date de début (`Scenario.anterieur`)."""
+    return tuple(load_scenarios()[dossier].anterieur)
+
+
+def anterior_found(fields_payload: list[dict], markers: tuple[str, ...]) -> list[dict[str, str]]:
+    """
+    Champs du formulaire qui reprennent une information antérieure à la date de
+    début : un fragment propre aux pièces anciennes, à frontières de mot près.
+    """
+    found = []
+    targets = [(m, f" {normalize(m)} ") for m in markers if normalize(m)]
+    for f in fields_payload:
+        value = str(f.get("value") or "")
+        padded = f" {normalize(value)} "
+        hits = [m for m, target in targets if target in padded]
+        if hits:
+            found.append({"id": str(f["id"]), "extracted": value, "markers": ", ".join(hits)})
+    return found
+
+
+# ---------------------------------------------------------------------------
 # Comparaison
 # ---------------------------------------------------------------------------
 
@@ -295,7 +335,8 @@ def matches(expected: str, extracted: str, tolerance: str) -> bool:
 
 
 def score(truth: dict[str, Expectation], fields_payload: list[dict],
-          absent: dict[str, Expectation] | None = None) -> dict[str, Any]:
+          absent: dict[str, Expectation] | None = None,
+          anterior: tuple[str, ...] = ()) -> dict[str, Any]:
     """
     Compare le résultat de /fields à la vérité terrain.
 
@@ -304,7 +345,9 @@ def score(truth: dict[str, Expectation], fields_payload: list[dict],
     - les non-réponses (« non mentionné », « N/A », « ... ») : écrites, elles
       partent dans le PDF ; effacées par la normalisation, elles disent combien
       de champs « remplis » n'étaient en fait que du bruit ;
-    - les valeurs inventées, dans les champs que le dossier laisse vides (`absent`).
+    - les valeurs inventées, dans les champs que le dossier laisse vides (`absent`) ;
+    - l'information antérieure à la date de début retrouvée dans le formulaire
+      (`anterior`, dossiers du tri par date seulement).
 
     Returns:
         métriques (précision, taux de remplissage, erreurs, non-réponses, valeurs
@@ -337,6 +380,7 @@ def score(truth: dict[str, Expectation], fields_payload: list[dict],
         if got and not is_null_like(got):
             invented.append({"id": fid, "category": exp.category, "extracted": got})
 
+    anterior_hits = anterior_found(fields_payload, anterior)
     return {
         "truth_fields": len(truth),
         "correct": correct,
@@ -350,9 +394,11 @@ def score(truth: dict[str, Expectation], fields_payload: list[dict],
         "non_answers_erased": erased,
         "absent_fields": len(absent),
         "invented": len(invented),
+        "anterior_found": len(anterior_hits),
         "details": details,
         "non_answer_details": non_answers,
         "invented_details": invented,
+        "anterior_details": anterior_hits,
     }
 
 

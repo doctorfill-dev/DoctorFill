@@ -58,6 +58,24 @@ def is_synthesis(request: httpx.Request) -> bool:
     return "médecin expert" in json.loads(request.content)["messages"][0]["content"]
 
 
+def is_piece_card(request: httpx.Request) -> bool:
+    """Appel de fiche d'une pièce (parcours « tri par date »)."""
+    body = json.loads(request.content)
+    return (body.get("response_format") or {}).get("json_schema", {}).get("name") == "fiche_piece"
+
+
+def piece_card_filename(request: httpx.Request) -> str:
+    """Nom de la pièce dont un appel de fiche demande la fiche."""
+    user = json.loads(request.content)["messages"][1]["content"]
+    return re.match(r"PIÈCE : (.+)", user).group(1).strip()
+
+
+def card(date_document: str = "", kind: str = "consultation", auteur: str = "", resume: str = "Pièce du dossier",
+         source_date: str = "") -> httpx.Response:
+    return completion({"date_document": date_document, "type": kind, "auteur": auteur, "resume": resume,
+                       "source_date": source_date or date_document})
+
+
 def install(monkeypatch, handler: Handler) -> None:
     """Route tout httpx.AsyncClient vers `handler` et neutralise les attentes de reprise."""
     real_client = httpx.AsyncClient
