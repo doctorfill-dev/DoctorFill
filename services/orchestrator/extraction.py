@@ -349,6 +349,52 @@ async def call_extraction(client: httpx.AsyncClient, url: str, model: str,
     raise RuntimeError("appel d'extraction sans réponse")
 
 
+async def call_json(client: httpx.AsyncClient, url: str, model: str, messages: List[Dict],
+                    schema: Dict[str, Any], schema_name: str, llm_sem: asyncio.Semaphore,
+                    max_tokens: int) -> Dict[str, Any]:
+    """
+    Appel au modèle dont la réponse est un objet JSON contraint par `schema`.
+
+    Mêmes règles que l'extraction : température 0, reprises sur les seules
+    erreurs transitoires, repli sur `json_object` si le serveur refuse le
+    schéma. Une fenêtre dépassée ou une réponse tronquée remontent à l'appelant.
+    """
+    global _schema_supported
+    for attempt in range(1, MAX_LLM_RETRIES + 1):
+        payload: Dict[str, Any] = {
+            "model": model,
+            "messages": messages,
+            "temperature": 0.0,
+            "max_tokens": max_tokens,
+        }
+        if _schema_supported:
+            payload["response_format"] = {"type": "json_schema",
+                                          "json_schema": {"name": schema_name, "schema": schema}}
+        else:
+            payload["response_format"] = {"type": "json_object"}
+        try:
+            return _load_json_object(await _post_chat(client, url, payload, llm_sem))
+        except SchemaUnsupported as exc:
+            logger.warning("json_schema refusé par le serveur, repli sur json_object : %s", exc)
+            _schema_supported = False
+            return await call_json(client, url, model, messages, schema, schema_name, llm_sem, max_tokens)
+        except (ContextOverflow, TruncatedResponse):
+            raise
+        except httpx.HTTPStatusError as exc:
+            status = exc.response.status_code
+            if status < 500 and status != 429:
+                raise
+            error: Exception = exc
+        except (json.JSONDecodeError, *_TRANSIENT) as exc:
+            error = exc
+        if attempt == MAX_LLM_RETRIES:
+            raise error
+        logger.warning("LLM retry %d/%d (%s) : %s", attempt, MAX_LLM_RETRIES, schema_name,
+                       type(error).__name__)
+        await asyncio.sleep(2 * attempt)
+    raise RuntimeError("appel au modèle sans réponse")
+
+
 PromptBuilder = Callable[[List[Dict], float], List[Dict]]
 
 

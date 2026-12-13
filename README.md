@@ -88,6 +88,7 @@ npm run build           # Output dans dist/
 | Déploiement Frontend | [docs/wiki/Deploiement-Frontend-Cloudflare.md](docs/wiki/Deploiement-Frontend-Cloudflare.md) |
 | Pipeline RAG | [docs/wiki/Pipeline-RAG.md](docs/wiki/Pipeline-RAG.md) |
 | Templates | [docs/wiki/Templates.md](docs/wiki/Templates.md) |
+| Tri par date (choix des pièces avant remplissage, `CASES_ENABLED`) | [docs/wiki/Tri-par-date.md](docs/wiki/Tri-par-date.md) |
 | Services (détails) | [services/README.md](services/README.md) |
 
 ## Structure du projet
@@ -150,7 +151,7 @@ publier une nouvelle version.
 
 ## Évaluation RAG
 
-Non-régression sur les 25 dossiers (vérité terrain dérivée des scénarios) :
+Non-régression sur les 26 dossiers (vérité terrain dérivée des scénarios) :
 `python eval/regression.py --api http://localhost:8080 --api-key <KEY>` — voir [docs/wiki/Tests.md](docs/wiki/Tests.md).
 
 Dernière mesure connue, avant septembre 2026 : **84.6%** sur Form_AVS (26 champs) — voir [#21](https://github.com/doctorfill-dev/DoctorFill/issues/21) pour le plan d'amélioration.

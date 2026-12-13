@@ -12,6 +12,7 @@ Bienvenue sur le wiki de **DoctorFill**, l'application d'auto-remplissage de for
 | [Pipeline RAG](Pipeline-RAG) | Fonctionnement du pipeline RAG (OCR → Embedding → Retrieval → LLM) |
 | [Templates](Templates) | Documentation des templates de formulaires (AVS, Cardio, LAA) |
 | [Tests](Tests) | Tests en CI et non-régression de la qualité d'extraction |
+| [Tri par date](Tri-par-date) | Choisir les pièces du dossier selon l'assurance et la date de début, avant le remplissage (`CASES_ENABLED`) |
 
 ## Stack technique
 

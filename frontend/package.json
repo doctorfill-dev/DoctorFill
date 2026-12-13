@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && tsc -p ../functions && vite build",
-    "test:functions": "tsc -p ../functions --noEmit false --outDir .functions-test && node --test test/pages-proxy.test.mjs",
+    "test:functions": "tsc -p ../functions --noEmit false --outDir .functions-test && tsc src/lib/cases.ts src/lib/files.ts --outDir .lib-test --target ES2022 --module ESNext --strict --skipLibCheck && node --test test/pages-proxy.test.mjs test/cases.test.mjs",
     "preview": "vite preview",
     "tauri": "tauri"
   },

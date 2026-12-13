@@ -90,6 +90,18 @@ class Scenario:
     # Attestations d'incapacité listées de la plus récente à la plus ancienne :
     # le formulaire, lui, les veut dans l'ordre chronologique.
     incapacites_antichrono: bool = False
+    # Tri par date (docs/wiki/Tri-par-date.md) : famille d'assurance et date de
+    # début de l'événement. Un dossier qui les porte passe aussi par /cases.
+    famille: str = ""
+    date_debut: str = ""
+    # Date de rédaction de chaque pièce, par nom sans numéro (« consultations »),
+    # "" pour une pièce sans date : la vérité terrain des fiches.
+    dates_pieces: dict[str, str] = field(default_factory=dict)
+    # Fragments propres aux pièces antérieures à la date de début : retrouvés
+    # dans le formulaire, ils signalent une information antérieure reprise.
+    anterieur: tuple[str, ...] = ()
+    # Date de rédaction de l'anamnèse, écrite en tête du document si renseignée.
+    date_anamnese: str = ""
 
     @property
     def dossier(self) -> str:
@@ -164,6 +176,10 @@ def _anamnese(s: Scenario) -> str:
         "",
         f"Patient : {s.patient.nom} {s.patient.prenom}, né(e) le {s.patient.naissance}",
         "",
+    ]
+    if s.date_anamnese:
+        lignes += [f"Rédigée le {s.date_anamnese}.", ""]
+    lignes += [
         "## Anamnèse actuelle",
         "",
         s.anamnese,

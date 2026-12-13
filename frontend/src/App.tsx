@@ -5,7 +5,14 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { PdfViewer } from "@/components/PdfViewer";
 import { FormPicker } from "@/components/FormPicker";
+import { CaseOptions } from "@/components/CaseOptions";
+import { PiecesSelection } from "@/components/PiecesSelection";
 import { FormInfo, formsFromResponse } from "@/lib/formSearch";
+import {
+  CasePieces, Famille, Mode, SelectionSheet, backendAfterHealth, caseOptionsError, inputsLocked, needsStartDate,
+  sheetAsText, submitRoute, toSwissDate, todayIso,
+} from "@/lib/cases";
+import { mergeReports } from "@/lib/files";
 import {
   Loader2, FolderArchive, FileCheck, FileText, Trash2,
   ChevronRight, Server, Send, Bot, User, ClipboardList, MessageSquare, Copy, Check,
@@ -36,6 +43,8 @@ interface BackendInfo {
   built_at?: string;
   model: string;
   forms: number;
+  /** Parcours « selon la date » activé côté API (CASES_ENABLED). */
+  cases?: boolean;
 }
 
 /**
@@ -350,6 +359,19 @@ export default function App() {
   const [backend, setBackend] = useState<BackendInfo | null>(null);
   const [apiStatus, setApiStatus] = useState<ApiStatus>("unknown");
 
+  // Parcours « selon la date » (routes /cases), proposé seulement si l'API l'annonce.
+  const [mode, setMode] = useState<Mode>("dossier");
+  const [famille, setFamille] = useState<Famille | null>(null);
+  const [dateDebut, setDateDebut] = useState("");
+  /** Pièces lues, en attente du choix du médecin. */
+  const [casePieces, setCasePieces] = useState<CasePieces | null>(null);
+  /** Le job en cours vient du parcours « selon la date » : fiche de sélection disponible. */
+  const [isCase, setIsCase] = useState(false);
+  const [selectionSubmitting, setSelectionSubmitting] = useState(false);
+  const casesEnabled = backend?.cases === true;
+  // Pendant un traitement ou le choix des pièces : ni nouveau dépôt, ni nouvel envoi.
+  const locked = inputsLocked({ isLoading, awaitingSelection: casePieces !== null });
+
   useEffect(() => {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [chatMessages]);
@@ -382,7 +404,7 @@ export default function App() {
         const res = await apiFetch(`${BASE_URL}/health`);
         if (res.ok) {
           const data = await res.json();
-          setBackend(data?.version ? data : null);
+          setBackend((prev) => backendAfterHealth(prev, { ok: true, data }));
           setApiStatus("ok");
           return;
         }
@@ -391,7 +413,8 @@ export default function App() {
       } catch {
         setApiStatus("down");
       }
-      setBackend(null);
+      // Échec isolé : le dernier état connu reste (le parcours choisi ne bascule pas).
+      setBackend((prev) => backendAfterHealth(prev, { ok: false }));
     };
     fetchHealth();
     const timer = setInterval(fetchHealth, 60_000);
@@ -446,7 +469,7 @@ export default function App() {
   const handleDrop = async (e: DragEvent<HTMLDivElement>) => {
     e.preventDefault();
     setIsDragging(false);
-    if (!e.dataTransfer.items) return;
+    if (locked || !e.dataTransfer.items) return;
     const entries: FileSystemEntry[] = [];
     for (const item of Array.from(e.dataTransfer.items)) {
       if (item.kind === "file") {
@@ -459,10 +482,7 @@ export default function App() {
       const extracted = await processEntry(entry);
       newFiles = [...newFiles, ...extracted];
     }
-    setReports((prev) => {
-      const combined = [...prev, ...newFiles];
-      return combined.filter((v, i, a) => a.findIndex((t) => t.name === v.name) === i);
-    });
+    setReports((prev) => mergeReports(prev, newFiles));
   };
 
   const fetchFormFields = async (jid: string, token: string) => {
@@ -636,7 +656,16 @@ export default function App() {
       setStatusMessage(data.message);
       setProgress(data.progress);
       setWarnings(data.warnings ?? []);
-      if (data.status === "completed") {
+      if (data.status === "awaiting_selection") {
+        // Pièces lues : le médecin choisit avant le remplissage.
+        const piecesRes = await jobFetch(`${BASE_URL}/cases/${jid}/pieces`, token);
+        if (!piecesRes.ok) throw new Error("Impossible de lire la liste des pièces.");
+        setCasePieces(await piecesRes.json());
+        setIsLoading(false);
+        setStatusMessage("");
+        setProgress(0);
+        setStartedAt(null);
+      } else if (data.status === "completed") {
         const pdfRes = await jobFetch(`${BASE_URL}/download/${jid}`, token);
         if (!pdfRes.ok) throw new Error("Erreur lors de la récupération du PDF.");
         const blob = await pdfRes.blob();
@@ -677,6 +706,12 @@ export default function App() {
   const handleProcess = async () => {
     if (!formId) { setError("Choisissez d'abord le formulaire à remplir (champ « Cible », en haut)."); return; }
     if (reports.length === 0) { setError("Ajoutez les rapports du patient."); return; }
+    if (locked) return;
+    const target = submitRoute(mode, backend?.cases);
+    if ("error" in target) { setError(target.error); return; }
+    const byDate = target.route === "cases";
+    const optionsError = byDate ? caseOptionsError(famille, dateDebut, todayIso()) : null;
+    if (optionsError) { setError(optionsError); return; }
     setIsLoading(true);
     setError(null);
     setWarnings([]);
@@ -693,13 +728,22 @@ export default function App() {
     setJobToken("");
     setChatTab("assistant");
     setIsRerunning(false);
+    setCasePieces(null);
+    setIsCase(byDate);
 
     const formData = new FormData();
     formData.append("form_id", formId);
     reports.forEach((file) => formData.append("report_files", file));
+    if (byDate && famille) {
+      formData.append("famille", famille);
+      if (needsStartDate(famille)) formData.append("date_debut", toSwissDate(dateDebut));
+    }
 
     try {
-      const response = await apiFetch(`${BASE_URL}/process-form`, { method: "POST", body: formData });
+      const response = await apiFetch(`${BASE_URL}/${target.route}`, {
+        method: "POST",
+        body: formData,
+      });
       if (!response.ok) {
         const errData = await response.json().catch(() => null);
         throw new Error(errData?.detail || `Erreur serveur : ${response.status}`);
@@ -787,6 +831,58 @@ export default function App() {
     }
   };
 
+  const handleSubmitSelection = async (ids: string[]) => {
+    if (!jobId || !jobToken || selectionSubmitting) return;
+    setSelectionSubmitting(true);
+    setError(null);
+    try {
+      const res = await jobFetch(`${BASE_URL}/cases/${jobId}/selection`, jobToken, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ retenues: ids }),
+      });
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err.detail || "La sélection n'a pas pu être envoyée.");
+      }
+      setCasePieces(null);
+      setIsLoading(true);
+      setStartedAt(Date.now());
+      setStatusMessage("Remplissage en préparation...");
+      pollStatus(jobId, jobToken);
+    } catch (e: any) {
+      setError(e.message || "La sélection n'a pas pu être envoyée.");
+    } finally {
+      setSelectionSubmitting(false);
+    }
+  };
+
+  const handleDownloadSheet = async () => {
+    if (!jobId || !jobToken) return;
+    try {
+      const res = await jobFetch(`${BASE_URL}/cases/${jobId}/selection`, jobToken);
+      if (!res.ok) throw new Error("Fiche de sélection indisponible.");
+      const sheet: SelectionSheet = await res.json();
+      const url = URL.createObjectURL(new Blob([sheetAsText(sheet)], { type: "text/plain;charset=utf-8" }));
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = `Fiche_selection_${formId}.txt`;
+      link.click();
+      URL.revokeObjectURL(url);
+    } catch (e: any) {
+      setError(e.message || "Fiche de sélection indisponible.");
+    }
+  };
+
+  // « Recommencer » pendant le choix des pièces : le cas est effacé côté serveur
+  // tout de suite (texte et fiches), puis l'écran revient à zéro.
+  const handleAbandon = async () => {
+    if (jobId && jobToken) {
+      await jobFetch(`${BASE_URL}/cases/${jobId}/abandon`, jobToken, { method: "POST" }).catch(() => null);
+    }
+    handleReset();
+  };
+
   const handleReset = () => {
     setReports([]);
     setPdfUrl(null);
@@ -804,6 +900,8 @@ export default function App() {
     setJobToken("");
     setChatInput("");
     setChatTab("assistant");
+    setCasePieces(null);
+    setIsCase(false);
   };
 
   const fieldGroups = groupBySection(formFields);
@@ -884,12 +982,50 @@ export default function App() {
                 <CardTitle className="text-base font-semibold">Sources de données</CardTitle>
               </CardHeader>
               <CardContent className="flex-1 flex flex-col gap-4">
+                {(casesEnabled || mode === "date") && (
+                  <div className="flex flex-col gap-3 pb-4 border-b border-zinc-100">
+                    <div role="tablist" aria-label="Pièces à utiliser" className="grid grid-cols-2 gap-1 p-1 bg-zinc-100 rounded-sm">
+                      {([["dossier", "Tout le dossier"], ["date", "Selon la date"]] as const).map(([id, label]) => (
+                        <button
+                          key={id}
+                          type="button"
+                          role="tab"
+                          aria-selected={mode === id}
+                          disabled={locked}
+                          onClick={() => setMode(id)}
+                          className={`h-8 rounded-sm text-sm font-medium transition-colors disabled:opacity-50 ${
+                            mode === id ? "bg-white text-zinc-900 shadow-sm" : "text-zinc-500 hover:text-zinc-800"
+                          }`}
+                        >
+                          {label}
+                        </button>
+                      ))}
+                    </div>
+                    {mode === "date" && !casesEnabled && (
+                      <p role="status" className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-sm px-3 py-2">
+                        Tri par date indisponible pour le moment : rien ne sera envoyé dans ce mode.
+                      </p>
+                    )}
+                    {mode === "date" && (
+                      <CaseOptions
+                        famille={famille}
+                        onFamille={setFamille}
+                        dateDebut={dateDebut}
+                        onDateDebut={setDateDebut}
+                        maxDate={todayIso()}
+                        disabled={locked}
+                      />
+                    )}
+                  </div>
+                )}
                 <div
                   onDragOver={handleDragOver}
                   onDragLeave={handleDragLeave}
                   onDrop={handleDrop}
+                  aria-disabled={locked}
                   className={`flex-1 flex flex-col items-center justify-center border border-dashed rounded-sm transition-all duration-200 p-8 text-center min-h-[200px]
-                    ${isDragging ? "border-emerald-500 bg-emerald-50/50 scale-[1.02]" : "border-zinc-300 bg-zinc-50/50 hover:bg-zinc-100/50"}`}
+                    ${locked ? "opacity-50 cursor-not-allowed border-zinc-300 bg-zinc-50/50"
+                      : isDragging ? "border-emerald-500 bg-emerald-50/50 scale-[1.02]" : "border-zinc-300 bg-zinc-50/50 hover:bg-zinc-100/50"}`}
                 >
                   <FolderArchive className={`w-10 h-10 mb-4 transition-colors ${isDragging ? "text-emerald-600" : "text-zinc-400"}`} strokeWidth={1.5} />
                   <h3 className="font-semibold text-zinc-800 text-sm mb-1">Dépôt sécurisé</h3>
@@ -900,7 +1036,7 @@ export default function App() {
                   <div className="bg-white border border-zinc-200 rounded-sm p-3 flex flex-col max-h-[220px]">
                     <div className="flex justify-between items-center mb-2 pb-2 border-b border-zinc-100">
                       <span className="text-xs font-semibold text-zinc-700">{reports.length} document(s) en file d'attente</span>
-                      <button onClick={handleReset} className="text-[10px] text-red-600 hover:text-red-700 flex items-center font-medium uppercase tracking-wider bg-red-50 px-2 py-1 rounded-sm transition-colors">
+                      <button onClick={handleReset} disabled={locked} className="disabled:opacity-50 disabled:cursor-not-allowed text-[10px] text-red-600 hover:text-red-700 flex items-center font-medium uppercase tracking-wider bg-red-50 px-2 py-1 rounded-sm transition-colors">
                         <Trash2 className="w-3 h-3 mr-1" /> Purger
                       </button>
                     </div>
@@ -932,9 +1068,22 @@ export default function App() {
                 )}
 
                 <div className="space-y-3 mt-2 pt-4 border-t border-zinc-100">
+                  {casePieces && (
+                    <div className="flex items-center justify-between gap-3 text-xs text-zinc-600 bg-zinc-50 border border-zinc-200 rounded-sm px-3 py-2">
+                      <span>Pièces en attente de votre choix, à droite.</span>
+                      <Button
+                        onClick={handleAbandon}
+                        variant="outline"
+                        size="sm"
+                        className="h-7 rounded-sm border-zinc-300 bg-white text-xs font-medium"
+                      >
+                        Recommencer
+                      </Button>
+                    </div>
+                  )}
                   <Button
                     onClick={handleProcess}
-                    disabled={isLoading || reports.length === 0}
+                    disabled={locked || reports.length === 0}
                     className="w-full bg-zinc-900 hover:bg-zinc-800 text-white font-medium rounded-sm h-11 text-sm transition-all relative overflow-hidden disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {isLoading && (
@@ -947,7 +1096,8 @@ export default function App() {
                       </span>
                     ) : (
                       <span className="relative z-10 flex items-center">
-                        Exécuter la pipeline <ChevronRight className="ml-2 h-4 w-4" />
+                        {mode === "date" ? "Lire les pièces" : "Exécuter la pipeline"}
+                        <ChevronRight className="ml-2 h-4 w-4" />
                       </span>
                     )}
                   </Button>
@@ -972,17 +1122,40 @@ export default function App() {
           <div className="lg:col-span-7">
             <Card className="h-[750px] flex flex-col shadow-none border-zinc-200 rounded-sm overflow-hidden bg-white">
               <CardHeader className="bg-zinc-50/50 border-b border-zinc-200 py-3 flex flex-row items-center justify-between space-y-0">
-                <CardTitle className="text-sm font-semibold text-zinc-800">Formulaire rempli</CardTitle>
+                <CardTitle className="text-sm font-semibold text-zinc-800">
+                  {casePieces ? "Choix des pièces" : "Formulaire rempli"}
+                </CardTitle>
                 {pdfUrl && (
-                  <a href={pdfUrl} download={`Final_${formId}.pdf`}>
-                    <Button variant="outline" size="sm" className="h-8 rounded-sm border-zinc-300 bg-white text-xs font-medium hover:bg-zinc-50 hover:text-zinc-900">
-                      Télécharger
-                    </Button>
-                  </a>
+                  <div className="flex items-center gap-2">
+                    {isCase && (
+                      <Button
+                        onClick={handleDownloadSheet}
+                        variant="outline"
+                        size="sm"
+                        className="h-8 rounded-sm border-zinc-300 bg-white text-xs font-medium hover:bg-zinc-50 hover:text-zinc-900"
+                      >
+                        Télécharger la fiche de sélection
+                      </Button>
+                    )}
+                    <a href={pdfUrl} download={`Final_${formId}.pdf`}>
+                      <Button variant="outline" size="sm" className="h-8 rounded-sm border-zinc-300 bg-white text-xs font-medium hover:bg-zinc-50 hover:text-zinc-900">
+                        Télécharger
+                      </Button>
+                    </a>
+                  </div>
                 )}
               </CardHeader>
-              <CardContent className="flex-1 flex flex-col items-center justify-center p-0 bg-zinc-100 relative">
-                {pdfUrl ? (
+              <CardContent className={`flex-1 flex flex-col p-0 relative overflow-hidden ${
+                casePieces ? "bg-white" : "items-center justify-center bg-zinc-100"
+              }`}>
+                {casePieces ? (
+                  <PiecesSelection
+                    key={jobId ?? ""}
+                    data={casePieces}
+                    onSubmit={handleSubmitSelection}
+                    submitting={selectionSubmitting}
+                  />
+                ) : pdfUrl ? (
                   <PdfViewer url={pdfUrl} />
                 ) : (
                   <div className="text-zinc-400 flex flex-col items-center space-y-4">

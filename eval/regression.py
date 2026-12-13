@@ -40,7 +40,8 @@ from typing import Any, Callable
 
 import httpx
 
-from truth import derive_absent, derive_truth, dossier_pdfs, form_of, load_scenarios, pdf_mismatches, score
+from truth import (derive_absent, derive_anterior, derive_truth, dossier_pdfs, form_of, load_scenarios,
+                   pdf_mismatches, piece_dates, score)
 
 BASELINE_PATH = Path(__file__).resolve().parent / "baseline.json"
 
@@ -73,19 +74,31 @@ def run_form(client: httpx.Client, dossier: str, pdfs: list[Path], poll_interval
     job_id, token = job["job_id"], job.get("token", "")
     # Jeton en en-tête, jamais dans l'URL (journaux d'accès, #32).
     auth = {"X-Job-Token": token}
+    status = _wait(client, job_id, auth, "completed", started, poll_interval, timeout, sleep)
+    if status["status"] != "completed":
+        return {"form": dossier, **status}
+    return _collect(client, dossier, form_id, job_id, auth, status, started)
 
+
+def _wait(client: httpx.Client, job_id: str, auth: dict[str, str], target: str, started: float,
+          poll_interval: float, timeout: float, sleep: Callable[[float], None]) -> dict[str, Any]:
+    """Interroge /status jusqu'au statut `target`, un échec ou le délai."""
     while True:
         status = client.get(f"/status/{job_id}", headers=auth).json()
-        if status["status"] == "completed":
-            break
+        if status["status"] == target:
+            return status
         if status["status"] == "failed":
-            return {"form": dossier, "status": "failed", "message": status.get("message")}
+            return {"status": "failed", "message": status.get("message")}
         if time.monotonic() - started > timeout:
-            return {"form": dossier, "status": "timeout", "message": f"> {timeout:.0f} s"}
+            return {"status": "timeout", "message": f"> {timeout:.0f} s"}
         sleep(poll_interval)
 
+
+def _collect(client: httpx.Client, dossier: str, form_id: str, job_id: str, auth: dict[str, str],
+             status: dict[str, Any], started: float) -> dict[str, Any]:
+    """Note un job terminé : /fields contre la vérité terrain, puis le PDF livré."""
     fields = client.get(f"/fields/{job_id}", headers=auth).json()["fields"]
-    result = score(derive_truth(dossier), fields, derive_absent(dossier))
+    result = score(derive_truth(dossier), fields, derive_absent(dossier), derive_anterior(dossier))
 
     pdf = client.get(f"/download/{job_id}", headers=auth)
     if pdf.status_code != 200:
@@ -113,6 +126,58 @@ def run_form(client: httpx.Client, dossier: str, pdfs: list[Path], poll_interval
     return result
 
 
+CASE_SUFFIX = " [tri par date]"
+
+
+def run_case(client: httpx.Client, dossier: str, pdfs: list[Path], poll_interval: float = 5.0,
+             timeout: float = 1800.0, sleep: Callable[[float], None] = time.sleep) -> dict[str, Any]:
+    """
+    Même dossier, par le parcours « tri par date » (/cases, docs/wiki/Tri-par-date.md).
+
+    La pré-sélection est acceptée telle quelle, comme un médecin qui ne change
+    rien. En plus de la note habituelle : dates des pièces justes (fiche contre
+    `dates_pieces`) et information antérieure retrouvée dans le formulaire.
+    """
+    started = time.monotonic()
+    scenario = load_scenarios()[dossier]
+    form_id, name = form_of(dossier), dossier + CASE_SUFFIX
+    files = [("report_files", (p.name, p.read_bytes(), "application/pdf")) for p in pdfs]
+    resp = client.post("/cases", files=files, data={"form_id": form_id, "famille": scenario.famille,
+                                                    "date_debut": scenario.date_debut})
+    if resp.status_code != 200:
+        return {"form": name, "status": "rejected", "message": f"HTTP {resp.status_code}: {resp.text[:200]}"}
+    job = resp.json()
+    job_id, auth = job["job_id"], {"X-Job-Token": job.get("token", "")}
+    status = _wait(client, job_id, auth, "awaiting_selection", started, poll_interval, timeout, sleep)
+    if status["status"] != "awaiting_selection":
+        return {"form": name, **status}
+
+    pieces = client.get(f"/cases/{job_id}/pieces", headers=auth).json()["pieces"]
+    expected = piece_dates(dossier)
+    dated = [p for p in pieces if p["lisible"] and p["filename"] in expected]
+    right = [p for p in dated
+             if (p["date_document"] if p["date_trouvee"] else "") == (expected[p["filename"]] or "")]
+    chosen = [p["id"] for p in pieces if p["retenue"]]
+    resp = client.post(f"/cases/{job_id}/selection", json={"retenues": chosen}, headers=auth)
+    if resp.status_code != 200:
+        return {"form": name, "status": "rejected", "message": f"HTTP {resp.status_code}: {resp.text[:200]}"}
+    status = _wait(client, job_id, auth, "completed", started, poll_interval, timeout, sleep)
+    if status["status"] != "completed":
+        return {"form": name, **status}
+    result = _collect(client, dossier, form_id, job_id, auth, status, started)
+    result.update({
+        "form": name,
+        "piece_dates_correct": len(right),
+        "piece_dates_total": len(dated),
+        "pieces_retained": len(chosen),
+        "pieces": len(pieces),
+        "piece_date_details": [{"piece": p["filename"], "expected": expected[p["filename"]] or "∅",
+                                "extracted": p["date_document"] or "∅", "found": p["date_trouvee"]}
+                               for p in dated if p not in right],
+    })
+    return result
+
+
 def summarize(results: list[dict[str, Any]]) -> dict[str, Any]:
     done = [r for r in results if r["status"] == "completed"]
     truth = sum(r["truth_fields"] for r in done)
@@ -129,6 +194,7 @@ def summarize(results: list[dict[str, Any]]) -> dict[str, Any]:
         "non_answers_erased": sum(r.get("non_answers_erased", 0) for r in done),
         "absent_fields": sum(r.get("absent_fields", 0) for r in done),
         "invented": sum(r.get("invented", 0) for r in done),
+        "anterior_found": sum(r.get("anterior_found", 0) for r in done),
         "pdf_mismatches": sum(r.get("pdf_mismatches") or 0 for r in done),
         "pdf_checked": sum(1 for r in done if r.get("pdf_mismatches") is not None),
     }
@@ -157,6 +223,10 @@ def compare(results: list[dict[str, Any]], baseline: dict[str, Any] | None,
         if r["errors"] > base.get("errors", 0):
             problems.append(f"{form} : {r['errors']} champ(s) en erreur (référence {base.get('errors', 0)})")
         # Absentes d'une référence plus ancienne : pas de comparaison possible.
+        # Information antérieure à la date de début reprise : aucune tolérance.
+        if "anterior_found" in base and r.get("anterior_found", 0) > base["anterior_found"]:
+            problems.append(f"{form} : {r['anterior_found']} champ(s) reprennent une information antérieure "
+                            f"à la date de début (référence {base['anterior_found']})")
         if "invented" in base and r.get("invented", 0) > base["invented"] + max_field_drop:
             problems.append(f"{form} : {r['invented']} valeur(s) inventée(s) (référence {base['invented']})")
         # Une non-réponse écrite part dans le PDF : aucune tolérance.
@@ -184,7 +254,8 @@ def baseline_from(results: list[dict[str, Any]], meta: dict[str, Any]) -> dict[s
         "_meta": {**meta, "updated": datetime.now(timezone.utc).isoformat(timespec="seconds")},
         "global": summarize(results),
         "forms": {r["form"]: {k: r[k] for k in ("correct", "truth_fields", "accuracy", "fill_rate", "errors",
-                                                "non_answers", "non_answers_erased", "absent_fields", "invented")}
+                                                "non_answers", "non_answers_erased", "absent_fields", "invented",
+                                                "anterior_found") if k in r}
                   for r in results if r["status"] == "completed"},
     }
 
@@ -208,6 +279,15 @@ def report_markdown(results: list[dict[str, Any]], problems: list[str],
         lines.append("")
         lines.append(f"PDF livré : **{summary['pdf_mismatches']}** champ(s) différent(s) de /fields "
                      f"({summary['pdf_checked']}/{summary['completed']} dossiers vérifiés)")
+        cases = [r for r in results if r["status"] == "completed" and "piece_dates_total" in r]
+        if any(r.get("anterior_found") for r in results if r["status"] == "completed") or cases:
+            lines.append("")
+            lines.append(f"Information antérieure à la date de début retrouvée dans le formulaire : "
+                         f"**{summary['anterior_found']}** champ(s)")
+        for r in cases:
+            lines.append(f"Tri par date, {r['form']} : dates des pièces **{r['piece_dates_correct']}/"
+                         f"{r['piece_dates_total']}** justes, {r['pieces_retained']}/{r['pieces']} pièces "
+                         f"pré-retenues")
     lines.append("")
     lines.append("✅ Aucune régression." if not problems else "❌ **Régressions :**")
     lines += [f"- {p}" for p in problems]
@@ -243,6 +323,23 @@ def report_markdown(results: list[dict[str, Any]], problems: list[str],
         for form, d, kind in flagged:
             got = d["extracted"].replace("\n", " ").replace("|", "/")[:60]
             lines.append(f"| {form} | {d['id']} | {got} | {kind} |")
+        lines += ["", "</details>"]
+    anterior = [(r["form"], d) for r in results if r["status"] == "completed" for d in r.get("anterior_details", [])]
+    if anterior:
+        lines += ["", "<details><summary>Information antérieure à la date de début</summary>", "",
+                  "| Dossier | Champ | Valeur | Fragment ancien |", "|---|---|---|---|"]
+        for form, d in anterior:
+            got = d["extracted"].replace("\n", " ").replace("|", "/")[:60]
+            lines.append(f"| {form} | {d['id']} | {got} | {d['markers']} |")
+        lines += ["", "</details>"]
+    dates_wrong = [(r["form"], d) for r in results if r["status"] == "completed"
+                   for d in r.get("piece_date_details", [])]
+    if dates_wrong:
+        lines += ["", "<details><summary>Dates de pièces fausses ou non trouvées dans le texte</summary>", "",
+                  "| Dossier | Pièce | Attendue | Fiche | Trouvée dans le texte |", "|---|---|---|---|---|"]
+        for form, d in dates_wrong:
+            lines.append(f"| {form} | {d['piece']} | {d['expected']} | {d['extracted']} | "
+                         f"{'oui' if d['found'] else 'non'} |")
         lines += ["", "</details>"]
     pdf_wrong = [(r["form"], d) for r in results if r["status"] == "completed" for d in r.get("pdf_details", [])]
     if pdf_wrong:
@@ -304,8 +401,19 @@ def main(argv: list[str] | None = None, client: httpx.Client | None = None) -> i
         print(f"  {form:40} {shown}")
         return result
 
+    # Les dossiers du tri par date passent aussi par /cases, si le backend l'a activé.
+    scenarios = load_scenarios()
+    cases = [d for d in forms if scenarios[d].famille] if health.get("cases") else []
+
+    def _one_case(dossier: str) -> dict[str, Any]:
+        result = run_case(client, dossier, dossier_pdfs(dossier))
+        shown = (f"{result['correct']}/{result['truth_fields']}" if result["status"] == "completed"
+                 else result["status"])
+        print(f"  {result['form']:40} {shown}")
+        return result
+
     with ThreadPoolExecutor(max_workers=max(1, args.parallel)) as pool:
-        results = list(pool.map(_one, forms))
+        results = list(pool.map(_one, forms)) + list(pool.map(_one_case, cases))
 
     baseline = json.loads(args.baseline.read_text(encoding="utf-8")) if args.baseline.exists() else None
     problems = compare(results, baseline, args.max_field_drop, args.max_global_drop, args.min_accuracy)

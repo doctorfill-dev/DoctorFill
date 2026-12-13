@@ -13,7 +13,7 @@ import httpx
 import json
 import logging
 import time
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from typing import List, Dict, Any, Set
 from fastapi import FastAPI, UploadFile, File, Form, HTTPException, BackgroundTasks, Depends, Header
@@ -34,8 +34,10 @@ from core.provenance import UNVERIFIED, SourceIndex, ground_value
 import extraction
 import stats
 from medical_synthesis import run_medical_synthesis
-from prompts import (SYSTEM_PROMPT_BATCH_EXTRACT, build_batch_extraction_messages,
-                     build_chat_messages, build_synthesis_refine_messages)
+from core import pieces as piece_cards
+from core.selection import FAMILLES, FAMILLES_DATEES, format_date, parse_date, preselectionner
+from prompts import (build_batch_extraction_messages, build_chat_messages, build_synthesis_refine_messages,
+                     event_scope, extraction_system_prompt)
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -158,6 +160,17 @@ VALID_FORM_IDS: Set[str] = set()
 
 # Expose aussi les templates générés mais pas encore relus (`_reviewed: false`).
 SHOW_DRAFT_FORMS = os.getenv("SHOW_DRAFT_FORMS", "false").lower() == "true"
+
+# Parcours « tri par date » (routes /cases, docs/wiki/Tri-par-date.md). Coupé
+# par défaut : ses routes répondent 404 tant que CASES_ENABLED n'est pas true.
+CASES_ENABLED = os.getenv("CASES_ENABLED", "false").lower() == "true"
+# Statut d'un cas dont les pièces sont lues et attendent le choix du médecin.
+AWAITING_SELECTION = "awaiting_selection"
+# Cas en attente du choix (ou en lecture) à la fois : chacun garde le texte de
+# ses pièces en mémoire jusqu'à JOB_RETENTION_SECONDS.
+MAX_WAITING_CASES = int(os.getenv("MAX_WAITING_CASES", "5"))
+# Une date de début plus ancienne est une erreur de saisie.
+OLDEST_START_DATE = date(1900, 1, 1)
 
 
 def _read_version() -> str:
@@ -337,7 +350,9 @@ def _purge_expired_jobs() -> None:
     now = time.time()
     expired = [
         jid for jid, data in JOBS.items()
-        if data.get("status") in ("completed", "failed")
+        # Un cas en attente du choix du médecin tient en mémoire le texte de
+        # ses pièces : il expire comme un job terminé.
+        if data.get("status") in ("completed", "failed", AWAITING_SELECTION)
         and now - data.get("completed_at", now) > JOB_RETENTION_SECONDS
     ]
     for jid in expired:
@@ -608,7 +623,7 @@ async def _retrieve(client: httpx.AsyncClient, col, n_chunks: int, form_id: str,
 
 async def _extract_fields(client: httpx.AsyncClient, job_id: str, form_id: str, template: Dict,
                           col, n_chunks: int, synthesis: Dict | None, documents: List[Dict],
-                          on_progress) -> List[Dict]:
+                          on_progress, scope: Dict | None = None) -> List[Dict]:
     """
     Extraction de tous les champs d'un formulaire. Partagée par le pipeline et le re-run.
 
@@ -623,6 +638,9 @@ async def _extract_fields(client: httpx.AsyncClient, job_id: str, form_id: str, 
     formulaire AVS : sur les autres formulaires, les champs d'incapacité de
     travail, de diagnostic ou de médecin ne recevaient pas la partie de la
     synthèse qui les concernait.
+
+    `scope` (parcours « tri par date ») ajoute au prompt système la règle de
+    l'événement ; None, prompt classique.
     """
     fields = prepare_fields(template)
     fields_by_id = {str(f["id"]): f for f in fields}
@@ -642,7 +660,7 @@ async def _extract_fields(client: httpx.AsyncClient, job_id: str, form_id: str, 
         for batch in batches)
     prompt_budget = (extraction.LLM_MAX_MODEL_LEN - extraction.MAX_TOKENS_EXTRACT
                      - extraction.PROMPT_SAFETY_TOKENS
-                     - extraction.estimate_tokens(SYSTEM_PROMPT_BATCH_EXTRACT) - fields_tokens)
+                     - extraction.estimate_tokens(extraction_system_prompt(scope)) - fields_tokens)
     docs_budget = prompt_budget - (extraction.estimate_tokens(synthesis_json) if synthesis_json else 0)
     if synthesis_json and docs_budget < 3000:
         logger.warning(f"[{job_id[:8]}] Synthèse trop volumineuse pour le prompt d'extraction — omise")
@@ -671,19 +689,20 @@ async def _extract_fields(client: httpx.AsyncClient, job_id: str, form_id: str, 
 
     def build_messages(batch: List[Dict], scale: float) -> List[Dict]:
         if full_mode and scale >= 1.0:
-            return build_batch_extraction_messages(batch, synthesis_json, docs_text, full_documents=True)
+            return build_batch_extraction_messages(batch, synthesis_json, docs_text, full_documents=True,
+                                                   scope=scope)
         if full_mode:
             # Repli rare : l'estimation a sous-évalué le dossier. On tronque plutôt
             # que d'abandonner le champ.
             limit = int(docs_budget * scale) * 3
-            return build_batch_extraction_messages(batch, synthesis_json, docs_text[:limit])
+            return build_batch_extraction_messages(batch, synthesis_json, docs_text[:limit], scope=scope)
         if not field_chunk_map:
             # Index vide (embeddings indisponibles) : le début du dossier plutôt
             # que rien.
             return build_batch_extraction_messages(batch, synthesis_json,
-                                                   docs_text[:int(rag_budget * scale) * 3])
+                                                   docs_text[:int(rag_budget * scale) * 3], scope=scope)
         context = extraction.build_rag_context(batch, field_chunk_map, int(rag_budget * scale))
-        return build_batch_extraction_messages(batch, synthesis_json, context)
+        return build_batch_extraction_messages(batch, synthesis_json, context, scope=scope)
 
     done = 0
 
@@ -856,6 +875,143 @@ def _announce_queue(job_id: str) -> None:
     })
 
 
+async def _synthesize_extract_fill(client: httpx.AsyncClient, job_id: str, form_id: str, tmp_dir: Path,
+                                   ocr_raw_results: List[Dict[str, str]], col, chunk_index: int,
+                                   timings: Dict[str, float], t_pipeline_start: float, total_files: int,
+                                   debug_dir: Path | None, _dump, scope: Dict | None = None) -> None:
+    """
+    Étapes 2 à 4, une fois le dossier lu et indexé : synthèse, extraction, remplissage.
+
+    Partagées par le pipeline classique et le parcours « tri par date », qui
+    n'y fait entrer que les pièces retenues par le médecin. `scope` (voir
+    prompts.event_scope) limite synthèse et extraction à l'événement ; None,
+    consignes classiques.
+    """
+    warnings: List[str] = JOBS[job_id].setdefault("warnings", [])
+    # ============================================================
+    # STEP 2 : Synthèse médicale globale
+    # ============================================================
+    JOBS[job_id].update({
+        "status": "processing",
+        "message": "🧠 Synthèse médicale de tous les documents...",
+        "progress": 42,
+    })
+    t_synthesis_start = time.perf_counter()
+    synthesis = await run_medical_synthesis(ocr_raw_results, VLLM_URL, VLLM_MODEL, scope=scope)
+    timings["medical_synthesis"] = time.perf_counter() - t_synthesis_start
+    JOBS[job_id]["_source_documents"] = ocr_raw_results
+
+    if synthesis:
+        nb_dx = len(synthesis.get("diagnostics") or [])
+        nb_it = len(synthesis.get("incapacites_travail") or [])
+        logger.info(
+            f"[{job_id[:8]}] Synthèse OK en {timings['medical_synthesis']:.1f}s "
+            f"— {nb_dx} diagnostics, {nb_it} périodes d'incapacité"
+        )
+        _dump("medical_synthesis.json", json.dumps(synthesis, ensure_ascii=False, indent=2))
+    else:
+        logger.warning(f"[{job_id[:8]}] Synthèse échouée — extraction sur les seuls documents")
+        warnings.append("Synthèse médicale indisponible : extraction faite sur les seuls documents.")
+
+    # ============================================================
+    # STEP 3 : Extraction des champs
+    # ============================================================
+    t_rag_start = time.perf_counter()
+    JOBS[job_id].update({"status": "processing",
+                         "message": "🤖 Analyse LLM et extraction des entités...", "progress": 50})
+    template = _load_template(form_id)
+
+    def _progress(done: int, total: int) -> None:
+        JOBS[job_id].update({
+            "message": f"🤖 Extraction {done}/{total} sections...",
+            "progress": 50 + int(40 * done / total),
+        })
+
+    results = await _extract_fields(client, job_id, form_id, template, col, chunk_index,
+                                    synthesis, ocr_raw_results, _progress, scope=scope)
+    timings["rag_extraction"] = time.perf_counter() - t_rag_start
+
+    # Stocker les résultats bruts pour le debug/eval + chat
+    JOBS[job_id]["_debug_results"] = results
+    JOBS[job_id]["_debug_chunks_count"] = chunk_index
+    JOBS[job_id]["_debug_synthesis"] = synthesis
+    # Stocker les définitions de champs pour l'endpoint /fields
+    JOBS[job_id]["_template_fields"] = _template_fields_view(template)
+
+    if debug_dir is not None:
+        results_debug = []
+        for r in results:
+            entry = {"field_id": r.get("id")}
+            if "result" in r:
+                entry["value"] = r["result"].get("value")
+                entry["raw_value"] = r["result"].get("raw_value")
+                entry["source_quote"] = r["result"].get("source_quote")
+                entry["grounding"] = r["result"].get("grounding")
+                if r["result"].get("untraced_dropped"):
+                    entry["untraced_dropped"] = True
+            if "error" in r:
+                entry["error"] = r["error"]
+            results_debug.append(entry)
+        _dump("llm_results.json", json.dumps(results_debug, ensure_ascii=False, indent=2))
+
+    # ============================================================
+    # STEP 4 : Injection des valeurs dans le formulaire PDF
+    # ============================================================
+    t_xfa_start = time.perf_counter()
+    JOBS[job_id].update({"status": "processing", "message": "✍️ Injection des données dans le formulaire PDF...",
+                    "progress": 90})
+    output_pdf, form_type = _fill_pdf(job_id, form_id, template, results, tmp_dir)
+
+    t_xfa_end = time.perf_counter()
+    timings["xfa_injection"] = t_xfa_end - t_xfa_start
+    timings["total"] = time.perf_counter() - t_pipeline_start
+
+    # Debug : résumé
+    ok_count = sum(1 for r in results if "result" in r and r["result"].get("value"))
+    err_count = sum(1 for r in results if "error" in r)
+    empty_count = sum(1 for r in results if "result" in r and not r["result"].get("value"))
+    _record_field_errors(JOBS[job_id], results)
+    synthesis_info = "Non disponible (extraction sur les seuls documents)"
+    if synthesis:
+        nb_dx = len(synthesis.get("diagnostics") or [])
+        nb_it = len(synthesis.get("incapacites_travail") or [])
+        synthesis_info = f"{nb_dx} diagnostics, {nb_it} périodes d'incapacité"
+    summary = (
+        f"Job: {job_id}\nForm: {form_id}\nDate: {datetime.now().isoformat()}\n"
+        f"Fichiers: {total_files} (lus: {len(ocr_raw_results)})\nChunks: {chunk_index}\n"
+        f"Type formulaire: {form_type}\n"
+        f"Synthèse médicale: {synthesis_info}\n"
+        f"Champs: {len(results)} (OK: {ok_count}, Erreurs: {err_count}, Vides: {empty_count})\n"
+        f"Timings: OCR+embed={timings['ocr_embed_pipeline']:.1f}s, "
+        f"Synthèse={timings.get('medical_synthesis', 0):.1f}s, "
+        f"Extraction={timings['rag_extraction']:.1f}s, Injection={timings['xfa_injection']:.1f}s, "
+        f"Total={timings['total']:.1f}s\n"
+    )
+    _dump("summary.txt", summary)
+    logger.info(f"[{job_id[:8]}] Pipeline terminé en {timings['total']:.1f}s — "
+                f"{ok_count}/{len(results)} champs remplis")
+
+    # Durée vécue par l'utilisateur : de la soumission au formulaire prêt,
+    # transfert et attente comprises. `timings["total"]` ne couvre que le
+    # pipeline lui-même.
+    elapsed = time.time() - JOBS[job_id].get("started_at", time.time())
+    # Seules les exécutions abouties sont comptées : la durée d'un job en
+    # échec ne dit rien du coût d'un dossier traité.
+    stats.record_run(form_id, total_files, elapsed)
+
+    JOBS[job_id].update({
+        "status": "completed",
+        "message": f"✅ Formulaire généré en {timings['total']:.0f}s !",
+        "progress": 100,
+        "file_path": str(output_pdf),
+        "completed_at": time.time(),
+        "duration_s": round(elapsed, 1),
+        "timings": {stage: round(seconds, 1) for stage, seconds in timings.items()},
+        "_form_id": form_id,
+        "_tmp_dir": str(tmp_dir),
+    })
+
+
 async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: List[Path]):
     """
     Pipeline avec streaming OCR→embed, synthèse médicale globale et semaphores rerank/LLM.
@@ -991,128 +1147,9 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
             logger.info(f"[{job_id[:8]}] Pipeline OCR+embed terminé: {chunk_index} chunks "
                         f"en {timings['ocr_embed_pipeline']:.1f}s")
 
-            # ============================================================
-            # STEP 2 : Synthèse médicale globale
-            # ============================================================
-            JOBS[job_id].update({
-                "status": "processing",
-                "message": "🧠 Synthèse médicale de tous les documents...",
-                "progress": 42,
-            })
-            t_synthesis_start = time.perf_counter()
-            synthesis = await run_medical_synthesis(ocr_raw_results, VLLM_URL, VLLM_MODEL)
-            timings["medical_synthesis"] = time.perf_counter() - t_synthesis_start
-            JOBS[job_id]["_source_documents"] = ocr_raw_results
-
-            if synthesis:
-                nb_dx = len(synthesis.get("diagnostics") or [])
-                nb_it = len(synthesis.get("incapacites_travail") or [])
-                logger.info(
-                    f"[{job_id[:8]}] Synthèse OK en {timings['medical_synthesis']:.1f}s "
-                    f"— {nb_dx} diagnostics, {nb_it} périodes d'incapacité"
-                )
-                _dump("medical_synthesis.json", json.dumps(synthesis, ensure_ascii=False, indent=2))
-            else:
-                logger.warning(f"[{job_id[:8]}] Synthèse échouée — extraction sur les seuls documents")
-                warnings.append("Synthèse médicale indisponible : extraction faite sur les seuls documents.")
-
-            # ============================================================
-            # STEP 3 : Extraction des champs
-            # ============================================================
-            t_rag_start = time.perf_counter()
-            JOBS[job_id].update({"status": "processing",
-                                 "message": "🤖 Analyse LLM et extraction des entités...", "progress": 50})
-            template = _load_template(form_id)
-
-            def _progress(done: int, total: int) -> None:
-                JOBS[job_id].update({
-                    "message": f"🤖 Extraction {done}/{total} sections...",
-                    "progress": 50 + int(40 * done / total),
-                })
-
-            results = await _extract_fields(client, job_id, form_id, template, col, chunk_index,
-                                            synthesis, ocr_raw_results, _progress)
-            timings["rag_extraction"] = time.perf_counter() - t_rag_start
-
-            # Stocker les résultats bruts pour le debug/eval + chat
-            JOBS[job_id]["_debug_results"] = results
-            JOBS[job_id]["_debug_chunks_count"] = chunk_index
-            JOBS[job_id]["_debug_synthesis"] = synthesis
-            # Stocker les définitions de champs pour l'endpoint /fields
-            JOBS[job_id]["_template_fields"] = _template_fields_view(template)
-
-            if debug_dir is not None:
-                results_debug = []
-                for r in results:
-                    entry = {"field_id": r.get("id")}
-                    if "result" in r:
-                        entry["value"] = r["result"].get("value")
-                        entry["raw_value"] = r["result"].get("raw_value")
-                        entry["source_quote"] = r["result"].get("source_quote")
-                        entry["grounding"] = r["result"].get("grounding")
-                        if r["result"].get("untraced_dropped"):
-                            entry["untraced_dropped"] = True
-                    if "error" in r:
-                        entry["error"] = r["error"]
-                    results_debug.append(entry)
-                _dump("llm_results.json", json.dumps(results_debug, ensure_ascii=False, indent=2))
-
-            # ============================================================
-            # STEP 4 : Injection des valeurs dans le formulaire PDF
-            # ============================================================
-            t_xfa_start = time.perf_counter()
-            JOBS[job_id].update({"status": "processing", "message": "✍️ Injection des données dans le formulaire PDF...",
-                            "progress": 90})
-            output_pdf, form_type = _fill_pdf(job_id, form_id, template, results, tmp_dir)
-
-            t_xfa_end = time.perf_counter()
-            timings["xfa_injection"] = t_xfa_end - t_xfa_start
-            timings["total"] = time.perf_counter() - t_pipeline_start
-
-            # Debug : résumé
-            ok_count = sum(1 for r in results if "result" in r and r["result"].get("value"))
-            err_count = sum(1 for r in results if "error" in r)
-            empty_count = sum(1 for r in results if "result" in r and not r["result"].get("value"))
-            _record_field_errors(JOBS[job_id], results)
-            synthesis_info = "Non disponible (extraction sur les seuls documents)"
-            if synthesis:
-                nb_dx = len(synthesis.get("diagnostics") or [])
-                nb_it = len(synthesis.get("incapacites_travail") or [])
-                synthesis_info = f"{nb_dx} diagnostics, {nb_it} périodes d'incapacité"
-            summary = (
-                f"Job: {job_id}\nForm: {form_id}\nDate: {datetime.now().isoformat()}\n"
-                f"Fichiers: {total_files} (lus: {len(ocr_raw_results)})\nChunks: {chunk_index}\n"
-                f"Type formulaire: {form_type}\n"
-                f"Synthèse médicale: {synthesis_info}\n"
-                f"Champs: {len(results)} (OK: {ok_count}, Erreurs: {err_count}, Vides: {empty_count})\n"
-                f"Timings: OCR+embed={timings['ocr_embed_pipeline']:.1f}s, "
-                f"Synthèse={timings.get('medical_synthesis', 0):.1f}s, "
-                f"Extraction={timings['rag_extraction']:.1f}s, Injection={timings['xfa_injection']:.1f}s, "
-                f"Total={timings['total']:.1f}s\n"
-            )
-            _dump("summary.txt", summary)
-            logger.info(f"[{job_id[:8]}] Pipeline terminé en {timings['total']:.1f}s — "
-                        f"{ok_count}/{len(results)} champs remplis")
-
-            # Durée vécue par l'utilisateur : de la soumission au formulaire prêt,
-            # transfert et attente comprises. `timings["total"]` ne couvre que le
-            # pipeline lui-même.
-            elapsed = time.time() - JOBS[job_id].get("started_at", time.time())
-            # Seules les exécutions abouties sont comptées : la durée d'un job en
-            # échec ne dit rien du coût d'un dossier traité.
-            stats.record_run(form_id, total_files, elapsed)
-
-            JOBS[job_id].update({
-                "status": "completed",
-                "message": f"✅ Formulaire généré en {timings['total']:.0f}s !",
-                "progress": 100,
-                "file_path": str(output_pdf),
-                "completed_at": time.time(),
-                "duration_s": round(elapsed, 1),
-                "timings": {stage: round(seconds, 1) for stage, seconds in timings.items()},
-                "_form_id": form_id,
-                "_tmp_dir": str(tmp_dir),
-            })
+            await _synthesize_extract_fill(client, job_id, form_id, tmp_dir, ocr_raw_results, col,
+                                           chunk_index, timings, t_pipeline_start, total_files,
+                                           debug_dir, _dump)
 
     except UserFacingError as e:
         logger.warning(f"[{job_id[:8]}] Job refusé : {type(e).__name__}")
@@ -1135,6 +1172,195 @@ async def _run_pipeline(job_id: str, form_id: str, tmp_dir: Path, report_paths: 
     finally:
         # Collection kept alive for chat sessions — cleaned up by _cleanup_expired_jobs
         pass
+
+
+# ---------------------------------------------------------------
+# --- PARCOURS « TRI PAR DATE » (docs/wiki/Tri-par-date.md) ---
+#
+# Deux temps, chacun sous le même portier que le pipeline classique :
+# 1. lecture : OCR et fiche de chaque pièce, puis pré-sélection selon la
+#    famille ; le cas attend alors le choix du médecin (AWAITING_SELECTION) ;
+# 2. remplissage : index, synthèse, extraction et formulaire sur les seules
+#    pièces retenues.
+# Entre les deux, le texte des pièces non retenues est effacé de la mémoire :
+# il ne peut plus atteindre le modèle, ni par le chat, ni par un re-run.
+
+def _job_failed(job_id: str, exc: Exception, message: str) -> None:
+    """Échec d'un job : type et ligne dans les journaux, message sûr pour l'utilisateur."""
+    if isinstance(exc, UserFacingError):
+        logger.warning(f"[{job_id[:8]}] Job refusé : {type(exc).__name__}")
+        message = str(exc)
+    else:
+        logger.error(f"[{job_id[:8]}] Erreur job : {_err(exc)}")
+    JOBS[job_id].update({"status": "failed", "message": message, "progress": 0,
+                         "completed_at": time.time()})
+
+
+def _debug_dumper(job_id: str):
+    """(répertoire de debug, fonction d'écriture) ; rien n'est écrit sans DEBUG_DUMP=true."""
+    if not DEBUG_DUMP:
+        return None, lambda _name, _text: None
+    debug_dir = DEBUG_LOG_DIR / f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_{job_id[:8]}"
+    (debug_dir / "markdown").mkdir(parents=True, exist_ok=True)
+    JOBS[job_id]["_debug_dir"] = str(debug_dir)
+
+    def _dump(name: str, text: str) -> None:
+        (debug_dir / name).write_text(text, encoding="utf-8")
+    return debug_dir, _dump
+
+
+async def read_case_task(job_id: str, report_paths: List[Path]) -> None:
+    """Lecture des pièces d'un cas, sous le même portier que le pipeline."""
+    _announce_queue(job_id)
+    async with _PIPELINE_SEM:
+        await _read_case(job_id, report_paths)
+
+
+async def _read_case(job_id: str, report_paths: List[Path]) -> None:
+    """
+    OCR de chaque pièce, fiche de chaque pièce, pré-sélection.
+
+    Une pièce illisible reste dans la liste, écartée et signalée ; une fiche
+    que le modèle n'a pas pu dresser laisse la pièce sans date trouvée, donc au
+    choix du médecin. Les PDF reçus sont effacés dès la lecture finie.
+    """
+    job = JOBS[job_id]
+    case = job["_case"]
+    warnings: List[str] = job.setdefault("warnings", [])
+    total = len(report_paths)
+    t_start = time.perf_counter()
+    try:
+        limits = httpx.Limits(max_connections=50, max_keepalive_connections=10, keepalive_expiry=30)
+        async with httpx.AsyncClient(limits=limits) as client:
+            job.update({"status": "processing", "message": f"📄 Lecture 0/{total} pièces...", "progress": 5})
+            read_done = 0
+
+            async def _read_one(index: int, path: Path) -> tuple[str, str, str | None]:
+                nonlocal read_done
+                piece_id, label = f"p{index + 1:02d}", f"document {index + 1}/{total}"
+                async with _OCR_SEM:
+                    try:
+                        markdown = await _ocr_document(client, path, label)
+                    except Exception as exc:
+                        logger.error(f"[{job_id[:8]}] OCR abandonné pour le {label} : {_err(exc)}")
+                        warnings.append(f"Document illisible, gardé dans la liste : {path.name}")
+                        markdown = None
+                read_done += 1
+                job.update({"message": f"📄 Lecture {read_done}/{total} pièces...",
+                            "progress": 5 + int(40 * read_done / total)})
+                if markdown is not None and not markdown.strip():
+                    warnings.append(f"Aucun texte trouvé dans : {path.name}")
+                    markdown = None
+                return piece_id, path.name, markdown
+
+            read = await asyncio.gather(*[_read_one(i, p) for i, p in enumerate(report_paths)])
+            t_cards = time.perf_counter()
+            readable = [(pid, name, md) for pid, name, md in read if md is not None]
+            if not readable:
+                raise UserFacingError(
+                    "Aucun texte n'a pu être extrait des documents fournis. "
+                    "Vérifiez qu'il s'agit bien de rapports lisibles (PDF non vides, non protégés).")
+
+            cards_done = 0
+
+            async def _card(piece_id: str, name: str, markdown: str) -> tuple[str, Dict, bool]:
+                nonlocal cards_done
+                card, error = await piece_cards.read_piece(client, VLLM_URL, VLLM_MODEL, name, markdown,
+                                                           _LLM_SEM)
+                if error:
+                    logger.warning(f"[{job_id[:8]}] Fiche impossible pour la pièce {piece_id} : {error}")
+                cards_done += 1
+                job.update({"message": f"🗂️ Fiches {cards_done}/{len(readable)} pièces...",
+                            "progress": 45 + int(50 * cards_done / len(readable))})
+                return piece_id, card, error is None
+
+            cards = {pid: (card, ok) for pid, card, ok in
+                     await asyncio.gather(*[_card(pid, name, md) for pid, name, md in readable])}
+
+        failed_cards = sum(1 for _card_, ok in cards.values() if not ok)
+        if failed_cards:
+            warnings.append(f"{failed_cards} pièce(s) sans fiche : le modèle n'a pas répondu. "
+                            "Elles restent à votre choix.")
+        pieces = []
+        for piece_id, name, markdown in read:
+            card, ok = cards.get(piece_id, (piece_cards.empty_card(), False))
+            pieces.append({"id": piece_id, "filename": name, "lisible": markdown is not None,
+                           "fiche_lue": ok, **card})
+        for piece, proposal in zip(pieces, preselectionner(pieces, case["famille"], case["date_debut"])):
+            piece.update({"retenue": proposal["retenue"], "retenue_proposee": proposal["retenue"],
+                          "groupe": proposal["groupe"], "raison": proposal["raison"], "origine": "regle"})
+        case["pieces"] = pieces
+        case["timings"] = {"ocr": t_cards - t_start, "fiches": time.perf_counter() - t_cards}
+        # Le texte des pièces attend le choix du médecin, en mémoire seulement.
+        job["_case_texts"] = {pid: {"filename": name, "markdown": md} for pid, name, md in readable}
+        logger.info(f"[{job_id[:8]}] Cas lu : {len(pieces)} pièce(s), "
+                    f"{sum(p['retenue'] for p in pieces)} pré-retenue(s)")
+        job.update({"status": AWAITING_SELECTION, "message": "🗂️ Pièces prêtes : à vous de choisir.",
+                    "progress": 100, "completed_at": time.time()})
+    except Exception as exc:
+        _job_failed(job_id, exc, "Une erreur est survenue lors de la lecture des pièces. Veuillez réessayer.")
+    finally:
+        # Le texte est lu : les PDF reçus n'ont plus d'usage.
+        for path in report_paths:
+            path.unlink(missing_ok=True)
+
+
+async def _index_documents(client: httpx.AsyncClient, job_id: str, col, documents: List[Dict]) -> int:
+    """Découpe et embeddings des pièces retenues. Une panne dégrade le chat, sans faire échouer le cas."""
+    chunks = [c for doc in documents for c in extraction.chunk_document(doc["filename"], doc["markdown"])]
+    indexed = 0
+    for start in range(0, len(chunks), 64):
+        batch = chunks[start:start + 64]
+        try:
+            embeds = await fetch_embeddings_batched(client, batch)
+        except Exception as exc:
+            logger.error(f"[{job_id[:8]}] Embeddings indisponibles : {_err(exc)}")
+            JOBS[job_id].setdefault("warnings", []).append(
+                "Recherche sémantique indisponible : le chat sur le dossier sera limité.")
+            break
+        col.add(documents=batch, embeddings=embeds,
+                ids=[f"{job_id}_{indexed + i}" for i in range(len(batch))])
+        indexed += len(batch)
+    return indexed
+
+
+async def fill_case_task(job_id: str) -> None:
+    """Remplissage d'un cas sur les pièces retenues, sous le même portier que le pipeline."""
+    _announce_queue(job_id)
+    async with _PIPELINE_SEM:
+        await _fill_case(job_id)
+
+
+async def _fill_case(job_id: str) -> None:
+    job = JOBS[job_id]
+    case = job["_case"]
+    documents = job["_source_documents"]
+    tmp_dir = JOBS_DIR / job_id
+    tmp_dir.mkdir(parents=True, exist_ok=True)
+    debug_dir, _dump = _debug_dumper(job_id)
+    reading = case.get("timings", {})
+    try:
+        limits = httpx.Limits(max_connections=50, max_keepalive_connections=10, keepalive_expiry=30)
+        async with httpx.AsyncClient(limits=limits) as client:
+            t_start = time.perf_counter()
+            job.update({"status": "processing", "message": "🔎 Indexation des pièces retenues...",
+                        "progress": 10})
+            for doc in documents:
+                _dump(f"markdown/{Path(doc['filename']).stem}.md", doc["markdown"])
+            col = chroma_client.get_or_create_collection(name=f"col_{job_id}")
+            chunk_index = await _index_documents(client, job_id, col, documents)
+            timings = {
+                # Même clé que le pipeline classique : lecture des pièces, puis index.
+                "ocr_embed_pipeline": reading.get("ocr", 0.0) + time.perf_counter() - t_start,
+                "fiches_pieces": reading.get("fiches", 0.0),
+            }
+            # Le total compte la lecture des pièces, pas le temps de choix du médecin.
+            t_pipeline_start = t_start - reading.get("ocr", 0.0) - reading.get("fiches", 0.0)
+            await _synthesize_extract_fill(client, job_id, case["form_id"], tmp_dir, documents, col,
+                                           chunk_index, timings, t_pipeline_start, len(case["pieces"]),
+                                           debug_dir, _dump, scope=job.get("_scope"))
+    except Exception as exc:
+        _job_failed(job_id, exc, "Une erreur est survenue lors du traitement. Veuillez réessayer.")
 
 
 # ---------------------------------------------------------------
@@ -1190,6 +1416,8 @@ async def health_check(request: Request):
         "built_at": APP_BUILT_AT,
         "model": VLLM_MODEL,
         "forms": len(VALID_FORM_IDS),
+        # L'interface ne propose le parcours « selon la date » que s'il est actif.
+        "cases": CASES_ENABLED,
     }
 
 
@@ -1219,6 +1447,46 @@ async def list_forms():
     return {"forms": ids, "details": [catalogue[i] for i in ids]}
 
 
+async def _save_uploads(report_files: List[UploadFile], tmp_dir: Path, job_id: str) -> List[Path]:
+    """PDF reçus, contrôlés puis écrits dans le dossier du job. Partagé par /process-form et /cases."""
+    saved_report_paths = []
+    for i, report in enumerate(report_files):
+        # --- [SEC-05] Validation taille + magic bytes PDF
+        content = await report.read()
+        if len(content) > MAX_FILE_SIZE:
+            shutil.rmtree(tmp_dir, ignore_errors=True)
+            raise HTTPException(status_code=413, detail=f"Fichier trop volumineux (max {MAX_FILE_SIZE // (1024*1024)} MB).")
+        if not content.startswith(b"%PDF"):
+            shutil.rmtree(tmp_dir, ignore_errors=True)
+            raise HTTPException(status_code=400, detail="Seuls les fichiers PDF sont acceptés.")
+
+        # --- [SEC-01] Assainissement du nom de fichier
+        safe_name = _sanitize_filename(report.filename, i)
+        file_path = tmp_dir / safe_name
+        # Même nom de base (« a/rapport.pdf » et « b/rapport.pdf » d'un ZIP) :
+        # le second n'écrase pas le premier, il reçoit un suffixe.
+        n = i + 1
+        while file_path.exists():
+            file_path = tmp_dir / f"{Path(safe_name).stem}_{n}{Path(safe_name).suffix}"
+            n += 1
+
+        # Vérification supplémentaire : le path résolu reste dans tmp_dir
+        if not file_path.resolve().is_relative_to(tmp_dir.resolve()):
+            shutil.rmtree(tmp_dir, ignore_errors=True)
+            raise HTTPException(status_code=400, detail="Nom de fichier invalide.")
+
+        try:
+            with open(file_path, "wb") as f:
+                f.write(content)
+        except OSError as exc:
+            # tmpfs plein : le message de l'erreur contient le nom du fichier.
+            shutil.rmtree(tmp_dir, ignore_errors=True)
+            logger.warning(f"[{job_id[:8]}] Dépôt refusé : {_err(exc)}")
+            raise HTTPException(status_code=507, detail="Serveur saturé, réessayez dans quelques minutes.")
+        saved_report_paths.append(file_path)
+    return saved_report_paths
+
+
 @app.post("/process-form")
 async def process_form(
         background_tasks: BackgroundTasks,
@@ -1246,35 +1514,7 @@ async def process_form(
     tmp_dir = JOBS_DIR / job_id
     tmp_dir.mkdir(parents=True, exist_ok=True)
 
-    saved_report_paths = []
-    for i, report in enumerate(report_files):
-        # --- [SEC-05] Validation taille + magic bytes PDF
-        content = await report.read()
-        if len(content) > MAX_FILE_SIZE:
-            shutil.rmtree(tmp_dir, ignore_errors=True)
-            raise HTTPException(status_code=413, detail=f"Fichier trop volumineux (max {MAX_FILE_SIZE // (1024*1024)} MB).")
-        if not content.startswith(b"%PDF"):
-            shutil.rmtree(tmp_dir, ignore_errors=True)
-            raise HTTPException(status_code=400, detail="Seuls les fichiers PDF sont acceptés.")
-
-        # --- [SEC-01] Assainissement du nom de fichier
-        safe_name = _sanitize_filename(report.filename, i)
-        file_path = tmp_dir / safe_name
-
-        # Vérification supplémentaire : le path résolu reste dans tmp_dir
-        if not file_path.resolve().is_relative_to(tmp_dir.resolve()):
-            shutil.rmtree(tmp_dir, ignore_errors=True)
-            raise HTTPException(status_code=400, detail="Nom de fichier invalide.")
-
-        try:
-            with open(file_path, "wb") as f:
-                f.write(content)
-        except OSError as exc:
-            # tmpfs plein : le message de l'erreur contient le nom du fichier.
-            shutil.rmtree(tmp_dir, ignore_errors=True)
-            logger.warning(f"[{job_id[:8]}] Dépôt refusé : {_err(exc)}")
-            raise HTTPException(status_code=507, detail="Serveur saturé, réessayez dans quelques minutes.")
-        saved_report_paths.append(file_path)
+    saved_report_paths = await _save_uploads(report_files, tmp_dir, job_id)
 
     JOBS[job_id] = {
         "status": "pending",
@@ -1511,7 +1751,7 @@ async def generate_synthesis(job_id: str, token: str = Depends(_job_token)):
         raise HTTPException(status_code=404, detail="Texte OCR introuvable (session expirée ou trop ancienne).")
 
     logger.info(f"[{job_id[:8]}] Régénération synthèse depuis {len(ocr_results)} documents...")
-    synthesis = await run_medical_synthesis(ocr_results, VLLM_URL, VLLM_MODEL)
+    synthesis = await run_medical_synthesis(ocr_results, VLLM_URL, VLLM_MODEL, scope=job.get("_scope"))
     if synthesis is None:
         raise HTTPException(status_code=502, detail="Le LLM n'a pas pu générer la synthèse. Réessayez.")
 
@@ -1603,8 +1843,9 @@ async def _rerun_pipeline(job_id: str):
                     "progress": 30 + int(55 * done / total),
                 })
 
+            # Un cas (tri par date) garde ses consignes : `_scope` absent, None.
             results = await _extract_fields(client, job_id, form_id, template, col, col_count,
-                                            synthesis, documents, _progress)
+                                            synthesis, documents, _progress, scope=JOBS[job_id].get("_scope"))
             JOBS[job_id]["_debug_results"] = results
             JOBS[job_id]["_template_fields"] = _template_fields_view(template)
             _record_field_errors(JOBS[job_id], results)
@@ -1661,3 +1902,196 @@ async def download_result(job_id: str, token: str = Depends(_job_token)):
 
     return FileResponse(file_path, media_type="application/pdf", filename=f"DoctorFill_{job_id[:8]}.pdf")
 
+
+
+# ---------------------------------------------------------------
+# --- TRI PAR DATE : ROUTES (docs/wiki/Tri-par-date.md) ---
+
+def _require_cases_enabled() -> None:
+    """Parcours coupé (CASES_ENABLED) : ses routes n'existent pas."""
+    if not CASES_ENABLED:
+        raise HTTPException(status_code=404, detail="Not Found")
+
+
+def _case_job(job_id: str, token: str) -> Dict:
+    job = JOBS.get(job_id)
+    if not job or "_case" not in job:
+        raise HTTPException(status_code=404, detail="Cas introuvable ou expiré.")
+    _require_job_token(job, token)
+    return job
+
+
+def _piece_view(piece: Dict) -> Dict:
+    """Une pièce telle que l'interface la montre : fiche, proposition, choix. Jamais son texte."""
+    return {key: piece.get(key) for key in (
+        "id", "filename", "lisible", "fiche_lue", "date_document", "date_trouvee", "date_max_texte", "type",
+        "auteur", "resume", "source_date", "groupe", "raison", "retenue", "retenue_proposee", "origine")}
+
+
+@app.post("/cases", dependencies=[Depends(_require_cases_enabled)])
+async def create_case(
+        background_tasks: BackgroundTasks,
+        report_files: List[UploadFile] = File(...),
+        form_id: str = Form(...),
+        famille: str = Form(...),
+        date_debut: str = Form(""),
+):
+    """
+    Crée un cas : les pièces sont lues et reçoivent une fiche, puis attendent
+    le choix du médecin (`/status` : awaiting_selection). Retourne job_id + token.
+    """
+    if form_id not in VALID_FORM_IDS:
+        raise HTTPException(status_code=400, detail="Formulaire inconnu.")
+    if famille not in FAMILLES:
+        raise HTTPException(status_code=400, detail="Famille d'assurance inconnue.")
+    debut = parse_date(date_debut) if date_debut.strip() else None
+    if date_debut.strip() and debut is None:
+        raise HTTPException(status_code=400, detail="Date de début invalide (JJ.MM.AAAA).")
+    if famille in FAMILLES_DATEES and debut is None:
+        raise HTTPException(status_code=400, detail="Date de début requise pour cette famille.")
+    if debut is not None and debut > piece_cards.today_local():
+        raise HTTPException(status_code=400, detail="La date de début est dans le futur.")
+    if debut is not None and debut < OLDEST_START_DATE:
+        raise HTTPException(status_code=400, detail="La date de début est trop ancienne (avant le 01.01.1900).")
+    active_jobs = sum(1 for j in JOBS.values() if j.get("status") in ("pending", "processing"))
+    if active_jobs >= MAX_CONCURRENT_JOBS:
+        raise HTTPException(status_code=429, detail="Serveur saturé, réessayez dans quelques minutes.")
+    # Un cas qui attend le choix du médecin garde le texte de ses pièces en
+    # mémoire : leur nombre est borné à part (ceux en cours de lecture compris).
+    waiting = sum(1 for j in JOBS.values() if "_case" in j and not j["_case"].get("choisi_le")
+                  and j.get("status") in ("pending", "processing", AWAITING_SELECTION))
+    if waiting >= MAX_WAITING_CASES:
+        raise HTTPException(status_code=429, detail="Trop de dossiers en attente de choix des pièces. "
+                                                    "Terminez ou recommencez un dossier en cours, "
+                                                    "ou réessayez dans quelques minutes.")
+    if len(report_files) > MAX_FILES:
+        raise HTTPException(status_code=400, detail=f"Maximum {MAX_FILES} fichiers autorisés.")
+
+    job_id = uuid.uuid4().hex
+    token = secrets.token_urlsafe(32)
+    tmp_dir = JOBS_DIR / job_id
+    tmp_dir.mkdir(parents=True, exist_ok=True)
+    saved = await _save_uploads(report_files, tmp_dir, job_id)
+
+    JOBS[job_id] = {
+        "status": "pending",
+        "message": "Initialisation de la lecture...",
+        "progress": 0,
+        "token": token,
+        "started_at": time.time(),
+        "_form_id": form_id,
+        "_tmp_dir": str(tmp_dir),
+        "_case": {"form_id": form_id, "famille": famille,
+                  "date_debut": format_date(debut) if debut else None, "pieces": []},
+    }
+    # Ordre stable : les identifiants des pièces suivent l'ordre des noms.
+    background_tasks.add_task(read_case_task, job_id, sorted(saved, key=lambda p: p.name))
+    return {"job_id": job_id, "token": token}
+
+
+@app.get("/cases/{job_id}/pieces", dependencies=[Depends(_require_cases_enabled)])
+async def get_case_pieces(job_id: str, token: str = Depends(_job_token)):
+    """Pièces du cas avec leur fiche et la pré-sélection (ou le choix du médecin, une fois fait)."""
+    job = _case_job(job_id, token)
+    case = job["_case"]
+    if not case["pieces"]:
+        raise HTTPException(status_code=409, detail="Les pièces ne sont pas encore lues.")
+    return {
+        "famille": case["famille"],
+        "date_debut": case["date_debut"],
+        "form_id": case["form_id"],
+        "selection_faite": bool(case.get("choisi_le")),
+        "pieces": [_piece_view(p) for p in case["pieces"]],
+    }
+
+
+class CaseSelectionRequest(BaseModel):
+    retenues: List[str]
+    token: str = ""
+
+
+@app.post("/cases/{job_id}/selection", dependencies=[Depends(_require_cases_enabled)])
+async def submit_case_selection(job_id: str, request: CaseSelectionRequest, background_tasks: BackgroundTasks,
+                                x_job_token: str = Header(default="")):
+    """
+    Choix du médecin : remplit le formulaire avec les seules pièces retenues.
+
+    Le texte des autres pièces est effacé ici, avant tout appel au modèle :
+    ni l'index, ni la synthèse, ni l'extraction, ni le chat, ni un re-run ne
+    peuvent plus le lire.
+    """
+    job = _case_job(job_id, x_job_token or request.token)
+    if job.get("status") != AWAITING_SELECTION:
+        raise HTTPException(status_code=409, detail="Ce cas n'attend pas de sélection.")
+    case = job["_case"]
+    readable = {p["id"] for p in case["pieces"] if p["lisible"]}
+    chosen = set(request.retenues)
+    if not chosen <= readable:
+        raise HTTPException(status_code=400, detail="Pièce inconnue ou illisible.")
+    if not chosen:
+        raise HTTPException(status_code=400, detail="Retenez au moins une pièce.")
+
+    for piece in case["pieces"]:
+        piece["retenue"] = piece["id"] in chosen
+        piece["origine"] = "regle" if piece["retenue"] == piece["retenue_proposee"] else "medecin"
+        if not piece["retenue"]:
+            # Rien du contenu d'une pièce laissée de côté ne reste : la fiche de
+            # sélection n'en garde que nom, date, type, raison et qui a choisi.
+            piece.update({"resume": None, "auteur": None, "source_date": None})
+    texts = job.pop("_case_texts", {})
+    job["_source_documents"] = [texts[p["id"]] for p in case["pieces"] if p["retenue"]]
+    del texts
+    job["_scope"] = event_scope(case["famille"], case["date_debut"])
+    case["choisi_le"] = piece_cards.now_local().strftime("%d.%m.%Y %H:%M")
+    reading = sum(case.get("timings", {}).values())
+    job.pop("completed_at", None)
+    # Le chronomètre reprend où la lecture s'était arrêtée : le temps de choix
+    # du médecin n'entre ni dans la durée affichée ni dans les moyennes.
+    job.update({"status": "processing", "message": "Remplissage en préparation...", "progress": 2,
+                "started_at": time.time() - reading})
+    logger.info(f"[{job_id[:8]}] Sélection reçue : {len(chosen)}/{len(case['pieces'])} pièce(s) retenue(s)")
+    background_tasks.add_task(fill_case_task, job_id)
+    return {"ok": True, "job_id": job_id, "retenues": len(chosen)}
+
+
+@app.get("/cases/{job_id}/selection", dependencies=[Depends(_require_cases_enabled)])
+async def get_case_selection_sheet(job_id: str, token: str = Depends(_job_token)):
+    """
+    Fiche de sélection : ce qui a été retenu, pourquoi, et qui l'a décidé.
+
+    Ni texte des pièces, ni résumé, ni auteur : seulement de quoi justifier le
+    périmètre du formulaire.
+    """
+    job = _case_job(job_id, token)
+    case = job["_case"]
+    if not case.get("choisi_le"):
+        raise HTTPException(status_code=409, detail="La sélection n'est pas encore faite.")
+    return {
+        "famille": case["famille"],
+        "date_debut": case["date_debut"],
+        "formulaire": case["form_id"],
+        "choisi_le": case["choisi_le"],
+        "pieces": [{
+            "nom": p["filename"],
+            "date": p["date_document"],
+            "date_trouvee": p["date_trouvee"],
+            "type": p["type"],
+            "retenue": p["retenue"],
+            "raison": p["raison"]["texte"],
+            "choix": "médecin" if p["origine"] == "medecin" else "règle",
+        } for p in case["pieces"]],
+    }
+
+
+@app.post("/cases/{job_id}/abandon", dependencies=[Depends(_require_cases_enabled)])
+async def abandon_case(job_id: str, token: str = Depends(_job_token)):
+    """
+    Abandon d'un cas en attente du choix (« Recommencer ») : texte et fiches
+    des pièces sont effacés tout de suite, sans attendre l'expiration.
+    """
+    job = _case_job(job_id, token)
+    if job.get("status") != AWAITING_SELECTION:
+        raise HTTPException(status_code=409, detail="Ce cas n'attend pas de choix.")
+    JOBS.pop(job_id, None)
+    shutil.rmtree(JOBS_DIR / job_id, ignore_errors=True)
+    return {"ok": True}

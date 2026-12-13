@@ -30,6 +30,8 @@ from prompts import (
     build_merge_summaries_prompt,
     build_per_doc_summary_prompt,
     build_synthesis_prompt,
+    merge_system_prompt,
+    synthesis_system_prompt,
 )
 
 logger = logging.getLogger(__name__)
@@ -151,10 +153,12 @@ async def _synthesize_direct(
     all_docs_text: str,
     vllm_url: str,
     model_name: str,
+    scope: dict[str, str] | None = None,
 ) -> dict[str, Any]:
     """Synthèse en un seul appel LLM. Utilisée quand le texte tient dans la fenêtre."""
-    user_prompt = build_synthesis_prompt(all_docs_text)
-    raw = await _call_llm(SYSTEM_PROMPT_SYNTHESIS, user_prompt, vllm_url, model_name)
+    user_prompt = build_synthesis_prompt(all_docs_text, scope)
+    system = SYSTEM_PROMPT_SYNTHESIS if scope is None else synthesis_system_prompt(scope)
+    raw = await _call_llm(system, user_prompt, vllm_url, model_name)
     return _extract_json_from_response(raw)
 
 
@@ -207,13 +211,15 @@ async def _merge_summaries(
     summaries: list[dict[str, Any]],
     vllm_url: str,
     model_name: str,
+    scope: dict[str, str] | None = None,
 ) -> dict[str, Any]:
     """Fusionne les résumés de chaque document en un dossier unifié."""
     summaries_json = json.dumps(summaries, ensure_ascii=False, indent=2)
     if estimate_tokens(summaries_json) > MAX_DIRECT_TOKENS:
         raise _Unrecoverable("résumés trop volumineux pour une fusion par le modèle")
-    user_prompt = build_merge_summaries_prompt(summaries_json)
-    raw = await _call_llm(SYSTEM_PROMPT_MERGE_SUMMARIES, user_prompt, vllm_url, model_name)
+    user_prompt = build_merge_summaries_prompt(summaries_json, scope)
+    system = SYSTEM_PROMPT_MERGE_SUMMARIES if scope is None else merge_system_prompt(scope)
+    raw = await _call_llm(system, user_prompt, vllm_url, model_name)
     return _extract_json_from_response(raw)
 
 
@@ -261,6 +267,7 @@ async def _synthesize_hierarchical(
     docs: list[tuple[str, str]],  # [(doc_name, doc_text), ...]
     vllm_url: str,
     model_name: str,
+    scope: dict[str, str] | None = None,
 ) -> dict[str, Any]:
     """
     Synthèse hiérarchique : résumé par document (3 en parallèle pour ne pas
@@ -293,7 +300,7 @@ async def _synthesize_hierarchical(
         return summaries[0]
 
     try:
-        return await _merge_summaries(summaries, vllm_url, model_name)
+        return await _merge_summaries(summaries, vllm_url, model_name, scope)
     except Exception as exc:
         logger.warning("Fusion des résumés par le modèle impossible (%s) — fusion déterministe",
                        type(exc).__name__)
@@ -309,6 +316,7 @@ async def run_medical_synthesis(
     ocr_results: list[dict[str, str]],  # [{"filename": ..., "markdown": ...}, ...]
     vllm_url: str,
     model_name: str,
+    scope: dict[str, str] | None = None,
 ) -> dict[str, Any] | None:
     """
     Lance la synthèse médicale à partir des résultats OCR.
@@ -317,6 +325,8 @@ async def run_medical_synthesis(
         ocr_results: liste de dicts {"filename": str, "markdown": str}
         vllm_url: URL du service vLLM, préfixe /v1 inclus (ex: "http://vllm:8000/v1")
         model_name: nom du modèle vLLM
+        scope: périmètre de l'événement (prompts.event_scope) pour le parcours
+            « tri par date » ; None, consignes classiques (tous les antécédents).
 
     Returns:
         dict Python représentant le dossier médical synthétisé,
@@ -358,7 +368,7 @@ async def run_medical_synthesis(
         strategy = "hiérarchique"
         if total_tokens <= MAX_DIRECT_TOKENS:
             try:
-                result = await _synthesize_direct(all_docs_text, vllm_url, model_name)
+                result = await _synthesize_direct(all_docs_text, vllm_url, model_name, scope)
                 strategy = "directe"
             except Exception as exc:
                 # Un seul document mal formé ou un JSON tronqué ne justifie pas
@@ -366,7 +376,7 @@ async def run_medical_synthesis(
                 logger.warning("Synthèse directe impossible (%s) — passage en hiérarchique",
                                type(exc).__name__)
         if result is None:
-            result = await _synthesize_hierarchical(docs, vllm_url, model_name)
+            result = await _synthesize_hierarchical(docs, vllm_url, model_name, scope)
 
         elapsed = time.time() - t0
         nb_diagnostics = len(result.get("diagnostics") or [])
