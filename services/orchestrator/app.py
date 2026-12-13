@@ -13,7 +13,7 @@ import httpx
 import json
 import logging
 import time
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from typing import List, Dict, Any, Set
 from fastapi import FastAPI, UploadFile, File, Form, HTTPException, BackgroundTasks, Depends, Header
@@ -166,6 +166,11 @@ SHOW_DRAFT_FORMS = os.getenv("SHOW_DRAFT_FORMS", "false").lower() == "true"
 CASES_ENABLED = os.getenv("CASES_ENABLED", "false").lower() == "true"
 # Statut d'un cas dont les pièces sont lues et attendent le choix du médecin.
 AWAITING_SELECTION = "awaiting_selection"
+# Cas en attente du choix (ou en lecture) à la fois : chacun garde le texte de
+# ses pièces en mémoire jusqu'à JOB_RETENTION_SECONDS.
+MAX_WAITING_CASES = int(os.getenv("MAX_WAITING_CASES", "5"))
+# Une date de début plus ancienne est une erreur de saisie.
+OLDEST_START_DATE = date(1900, 1, 1)
 
 
 def _read_version() -> str:
@@ -1216,7 +1221,7 @@ async def _read_case(job_id: str, report_paths: List[Path]) -> None:
     OCR de chaque pièce, fiche de chaque pièce, pré-sélection.
 
     Une pièce illisible reste dans la liste, écartée et signalée ; une fiche
-    que le modèle n'a pas pu dresser laisse la pièce sans date fiable, donc au
+    que le modèle n'a pas pu dresser laisse la pièce sans date trouvée, donc au
     choix du médecin. Les PDF reçus sont effacés dès la lecture finie.
     """
     job = JOBS[job_id]
@@ -1919,8 +1924,8 @@ def _case_job(job_id: str, token: str) -> Dict:
 def _piece_view(piece: Dict) -> Dict:
     """Une pièce telle que l'interface la montre : fiche, proposition, choix. Jamais son texte."""
     return {key: piece.get(key) for key in (
-        "id", "filename", "lisible", "fiche_lue", "date_document", "date_fiable", "type", "auteur",
-        "resume", "source_date", "groupe", "raison", "retenue", "retenue_proposee", "origine")}
+        "id", "filename", "lisible", "fiche_lue", "date_document", "date_trouvee", "date_max_texte", "type",
+        "auteur", "resume", "source_date", "groupe", "raison", "retenue", "retenue_proposee", "origine")}
 
 
 @app.post("/cases", dependencies=[Depends(_require_cases_enabled)])
@@ -1946,9 +1951,19 @@ async def create_case(
         raise HTTPException(status_code=400, detail="Date de début requise pour cette famille.")
     if debut is not None and debut > piece_cards.today_local():
         raise HTTPException(status_code=400, detail="La date de début est dans le futur.")
+    if debut is not None and debut < OLDEST_START_DATE:
+        raise HTTPException(status_code=400, detail="La date de début est trop ancienne (avant le 01.01.1900).")
     active_jobs = sum(1 for j in JOBS.values() if j.get("status") in ("pending", "processing"))
     if active_jobs >= MAX_CONCURRENT_JOBS:
         raise HTTPException(status_code=429, detail="Serveur saturé, réessayez dans quelques minutes.")
+    # Un cas qui attend le choix du médecin garde le texte de ses pièces en
+    # mémoire : leur nombre est borné à part (ceux en cours de lecture compris).
+    waiting = sum(1 for j in JOBS.values() if "_case" in j and not j["_case"].get("choisi_le")
+                  and j.get("status") in ("pending", "processing", AWAITING_SELECTION))
+    if waiting >= MAX_WAITING_CASES:
+        raise HTTPException(status_code=429, detail="Trop de dossiers en attente de choix des pièces. "
+                                                    "Terminez ou recommencez un dossier en cours, "
+                                                    "ou réessayez dans quelques minutes.")
     if len(report_files) > MAX_FILES:
         raise HTTPException(status_code=400, detail=f"Maximum {MAX_FILES} fichiers autorisés.")
 
@@ -2019,6 +2034,10 @@ async def submit_case_selection(job_id: str, request: CaseSelectionRequest, back
     for piece in case["pieces"]:
         piece["retenue"] = piece["id"] in chosen
         piece["origine"] = "regle" if piece["retenue"] == piece["retenue_proposee"] else "medecin"
+        if not piece["retenue"]:
+            # Rien du contenu d'une pièce laissée de côté ne reste : la fiche de
+            # sélection n'en garde que nom, date, type, raison et qui a choisi.
+            piece.update({"resume": None, "auteur": None, "source_date": None})
     texts = job.pop("_case_texts", {})
     job["_source_documents"] = [texts[p["id"]] for p in case["pieces"] if p["retenue"]]
     del texts
@@ -2055,7 +2074,7 @@ async def get_case_selection_sheet(job_id: str, token: str = Depends(_job_token)
         "pieces": [{
             "nom": p["filename"],
             "date": p["date_document"],
-            "date_fiable": p["date_fiable"],
+            "date_trouvee": p["date_trouvee"],
             "type": p["type"],
             "retenue": p["retenue"],
             "raison": p["raison"]["texte"],

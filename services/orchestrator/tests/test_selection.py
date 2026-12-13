@@ -20,17 +20,17 @@ from tests import fakes
 DEBUT = "01.03.2026"
 
 
-def _fiche(piece_id, when, fiable=True, lisible=True):
-    return {"id": piece_id, "date_document": when, "date_fiable": fiable, "lisible": lisible}
+def _fiche(piece_id, when, trouvee=True, lisible=True):
+    return {"id": piece_id, "date_document": when, "date_trouvee": trouvee, "lisible": lisible}
 
 
 FICHES = [
     _fiche("avant", "28.02.2026"),
     _fiche("jour", "01.03.2026"),
     _fiche("apres", "15.04.2026"),
-    _fiche("sans", None, fiable=False),
-    _fiche("douteuse", "15.04.2026", fiable=False),
-    _fiche("illisible", None, fiable=False, lisible=False),
+    _fiche("sans", None, trouvee=False),
+    _fiche("douteuse", "15.04.2026", trouvee=False),
+    _fiche("illisible", None, trouvee=False, lisible=False),
 ]
 
 
@@ -65,7 +65,7 @@ def test_disability_keeps_the_whole_file_even_without_a_start_date():
 
 
 @pytest.mark.parametrize("famille", ["maladie", "accident", "perte_de_gain"])
-def test_a_piece_without_a_reliable_date_goes_to_the_doctor(famille):
+def test_a_piece_without_a_date_found_in_the_text_goes_to_the_doctor(famille):
     got = _by_id(famille)
     for pid in ("sans", "douteuse"):
         assert (got[pid]["groupe"], got[pid]["retenue"]) == (A_DECIDER, False)
@@ -153,19 +153,19 @@ def test_card_is_checked_against_the_text_the_model_read():
     card = pieces.card_from_answer({"date_document": "05.03.2026", "type": "consultation",
                                     "auteur": " Dr  Test ", "resume": "mot " * 40,
                                     "source_date": "Lausanne, le 5 mars 2026"}, text, TODAY)
-    assert card["date_document"] == "05.03.2026" and card["date_fiable"] is True
+    assert card["date_document"] == "05.03.2026" and card["date_trouvee"] is True
     assert card["auteur"] == "Dr Test"
     assert len(card["resume"].split()) == pieces.RESUME_MAX_WORDS
 
     invented = pieces.card_from_answer({"date_document": "06.03.2026", "type": "radio"}, text, TODAY)
-    assert invented["date_document"] == "06.03.2026" and invented["date_fiable"] is False
+    assert invented["date_document"] == "06.03.2026" and invented["date_trouvee"] is False
     assert invented["type"] == "autre"                      # hors liste fermée
 
     future = pieces.card_from_answer({"date_document": "05.03.2027"}, text + " Contrôle le 05.03.2027.", TODAY)
-    assert future["date_fiable"] is False                   # une pièce n'est pas datée du futur
+    assert future["date_trouvee"] is False                   # une pièce n'est pas datée du futur
 
     empty = pieces.card_from_answer({"date_document": ""}, text, TODAY)
-    assert empty["date_document"] is None and empty["date_fiable"] is False
+    assert empty["date_document"] is None and empty["date_trouvee"] is False
 
 
 def test_a_two_digit_year_is_not_read_inside_a_longer_number():
@@ -178,11 +178,11 @@ def test_the_source_must_be_copied_from_the_text_and_hold_the_date():
     text = "# Consultation\n\nLausanne,  le 5 mars 2026\n\nLombalgie."
     answer = {"date_document": "05.03.2026", "type": "consultation"}
     ok = pieces.card_from_answer({**answer, "source_date": "Lausanne, le 5 mars 2026"}, text, TODAY)
-    assert ok["date_fiable"] is True                        # aux espaces près
+    assert ok["date_trouvee"] is True                        # aux espaces près
     for source in ("", "Genève, le 5 mars 2026",            # pas dans le texte
                    "Lausanne,"):                            # dans le texte, sans la date
         card = pieces.card_from_answer({**answer, "source_date": source}, text, TODAY)
-        assert card["date_fiable"] is False, source
+        assert card["date_trouvee"] is False, source
 
 
 @pytest.mark.parametrize("text, source", [
@@ -195,13 +195,84 @@ def test_the_source_must_be_copied_from_the_text_and_hold_the_date():
 ])
 def test_a_birth_date_is_never_the_date_of_the_piece(text, source):
     card = pieces.card_from_answer({"date_document": "05.03.1985", "source_date": source}, text, TODAY)
-    assert card["date_document"] == "05.03.1985" and card["date_fiable"] is False
+    assert card["date_document"] == "05.03.1985" and card["date_trouvee"] is False
 
 
-def test_the_same_date_elsewhere_than_the_birth_date_is_reliable():
+@pytest.mark.parametrize("text", [
+    "Date de naiss. : 01.02.1980", "Date de naissance: 01.02.1980", "DDN 01.02.1980", "ddn: 01.02.1980",
+    "DN: 01.02.1980", "DN 01.02.1980", "geb. 01.02.1980", "geb. am 01.02.1980", "geboren am 01.02.1980",
+    "Geburtsdatum: 01.02.1980", "Data di nascita: 01.02.1980", "nato il 01.02.1980", "Nata il 01.02.1980",
+    "Date of birth: 01.02.1980", "DOB 01.02.1980", "DOB: 01.02.1980",
+    "born 01.02.1980", "Born on 01.02.1980",
+])
+def test_birth_date_variants_are_recognised(text):
+    card = pieces.card_from_answer({"date_document": "01.02.1980", "source_date": "01.02.1980"}, text, TODAY)
+    assert card["date_trouvee"] is False, text
+    assert pieces.latest_date(text, TODAY) is None, text
+
+
+@pytest.mark.parametrize("text", [
+    "ADN 01.02.1980",                       # « dn » dans un mot
+    "Mdn: 01.02.1980",
+    "Gebiet 01.02.1980",                    # « geb » au début d'un mot
+    "abgeb. 01.02.1980",                    # « geb » à la fin d'un mot
+    "Abdomen, le 01.02.1980",
+    "Reborn 01.02.1980",                    # « born » à la fin d'un mot
+])
+def test_words_that_only_contain_a_birth_marker_do_not_count(text):
+    card = pieces.card_from_answer({"date_document": "01.02.1980", "source_date": "01.02.1980"}, text, TODAY)
+    assert card["date_trouvee"] is True, text
+    assert pieces.latest_date(text, TODAY) == date(1980, 2, 1), text
+
+
+def test_latest_date_of_the_text():
+    text = ("Patiente née le 01.02.1985. Hospitalisée le 3 février 2019. Lausanne, le 05.03.2026. "
+            "Contrôle prévu le 15.01.27 10h.")
+    assert pieces.latest_date(text, TODAY) == date(2027, 1, 15)        # un rendez-vous compte
+    assert pieces.latest_date("Rapport du 2019-06-12, revu le 1er juillet 2019.", TODAY) == date(2019, 7, 1)
+    assert pieces.latest_date("Aucune date, version 3.5.2.", TODAY) is None
+    # Une naissance n'entre jamais dans le calcul, même plus récente que tout le reste.
+    assert pieces.latest_date("Rapport du 12.06.2019. Enfant né le 01.02.2024.", TODAY) == date(2019, 6, 12)
+
+
+def test_an_antecedent_taken_for_the_date_of_a_recent_piece_goes_to_the_doctor():
+    """Le modèle prend la date d'un antécédent ; la pièce récente n'est pas écartée d'office."""
+    text = "Lausanne, le 05.03.2026\n\nAntécédent : hospitalisé le 03.02.2019 pour pneumonie."
+    card = pieces.card_from_answer({"date_document": "03.02.2019", "source_date": "hospitalisé le 03.02.2019"},
+                                   text, TODAY)
+    assert card["date_trouvee"] is True                     # la date est bien dans le texte…
+    fiche = {"id": "recente", **card, "date_max_texte": "05.03.2026"}
+    for famille in ("maladie", "accident"):
+        (out,) = preselectionner([fiche], famille, DEBUT)
+        assert (out["groupe"], out["retenue"], out["raison"]["code"]) == (A_DECIDER, False, "plusieurs_dates")
+        assert out["raison"]["texte"].endswith("à vous de voir")
+
+
+@pytest.mark.parametrize("famille, groupe, code", [
+    ("maladie", ECARTEE, "anterieure"), ("accident", ECARTEE, "anterieure"),
+    ("perte_de_gain", A_DECIDER, "anterieure_au_choix"), ("invalidite", RETENUE, "invalidite"),
+])
+def test_a_piece_whose_dates_are_all_older_keeps_its_group(famille, groupe, code):
+    fiche = _fiche("ancienne", "12.06.2019") | {"date_max_texte": "30.06.2019"}
+    (out,) = preselectionner([fiche], famille, DEBUT)
+    assert (out["groupe"], out["raison"]["code"]) == (groupe, code)
+
+
+@pytest.mark.parametrize("famille, groupe, code", [
+    ("perte_de_gain", A_DECIDER, "anterieure_au_choix"), ("invalidite", RETENUE, "invalidite"),
+])
+def test_the_safety_net_changes_nothing_for_loss_of_earnings_and_disability(famille, groupe, code):
+    fiche = _fiche("recente", "12.06.2019") | {"date_max_texte": "05.03.2026"}
+    (out,) = preselectionner([fiche], famille, DEBUT)
+    assert (out["groupe"], out["raison"]["code"]) == (groupe, code)
+    retenue = _fiche("apres", "05.03.2026") | {"date_max_texte": "05.03.2026"}
+    assert preselectionner([retenue], "maladie", DEBUT)[0]["groupe"] == RETENUE
+
+
+def test_the_same_date_elsewhere_than_the_birth_date_is_found():
     text = "Patiente née le 05.03.2026 (nouveau-né). Maternité, le 05.03.2026 : sortie."
     card = pieces.card_from_answer({"date_document": "05.03.2026", "source_date": "05.03.2026"}, text, TODAY)
-    assert card["date_fiable"] is True
+    assert card["date_trouvee"] is True
 
 
 def test_today_is_the_day_in_zurich_not_on_the_server():
@@ -217,7 +288,7 @@ def test_a_card_written_today_in_zurich_is_not_in_the_future(monkeypatch):
     monkeypatch.setattr(pieces, "datetime", _Clock(datetime(2026, 3, 4, 23, 30, tzinfo=timezone.utc)))
     card = pieces.card_from_answer({"date_document": "05.03.2026", "source_date": "le 05.03.2026"},
                                    "Lausanne, le 05.03.2026")
-    assert card["date_fiable"] is True                      # en UTC, ce serait demain
+    assert card["date_trouvee"] is True                      # en UTC, ce serait demain
 
 
 class _Clock:
@@ -257,7 +328,7 @@ def test_card_call_is_schema_constrained_at_temperature_zero(monkeypatch):
         seen.append(json.loads(request.content))
         return fakes.card("05.03.2026")
     card, error = _read(monkeypatch, handler)
-    assert error is None and card["date_fiable"] is True
+    assert error is None and card["date_trouvee"] is True
     body = seen[0]
     assert body["temperature"] == 0.0
     assert body["response_format"]["json_schema"]["name"] == "fiche_piece"
@@ -265,10 +336,11 @@ def test_card_call_is_schema_constrained_at_temperature_zero(monkeypatch):
         == set(prompts.PIECE_TYPES)
 
 
-def test_a_model_failure_leaves_the_piece_without_a_reliable_date(monkeypatch):
+def test_a_model_failure_leaves_the_piece_without_a_date_found_in_the_text(monkeypatch):
     card, error = _read(monkeypatch, lambda request: httpx.Response(500, text="panne"))
     assert error == "HTTPStatusError"
-    assert card == pieces.empty_card()
+    # Rien du modèle ; la date la plus récente du texte est lue sans lui.
+    assert card == {**pieces.empty_card(), "date_max_texte": "05.03.2026"}
 
 
 def test_context_overflow_is_retried_once_on_a_shorter_excerpt(monkeypatch):
@@ -280,7 +352,7 @@ def test_context_overflow_is_retried_once_on_a_shorter_excerpt(monkeypatch):
             return httpx.Response(400, text="maximum context length is 32768")
         return fakes.card("05.03.2026")
     card, error = _read(monkeypatch, handler, text="Lausanne, le 05.03.2026\n\n" + "mot " * 20_000)
-    assert error is None and card["date_fiable"] is True
+    assert error is None and card["date_trouvee"] is True
     assert sizes[1] < sizes[0]
 
 

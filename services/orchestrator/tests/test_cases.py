@@ -135,6 +135,8 @@ def api(tmp_path, monkeypatch):
     fakes.install(monkeypatch, lambda request: services.handler(request))
     monkeypatch.setattr(orchestrator, "VALID_FORM_IDS", {"Test"})
     monkeypatch.setattr(orchestrator, "CASES_ENABLED", True)
+    # Chaque test part d'une table de jobs vide : les cas en attente sont bornés.
+    monkeypatch.setattr(orchestrator, "JOBS", {})
     return TestClient(orchestrator.app), services
 
 
@@ -176,7 +178,7 @@ def test_full_case_flow(api):
     pieces = _pieces(client, job_id, auth)
     assert [p["id"] for p in pieces.values()] == ["p01", "p02", "p03", "p04", "p05"]
     consult, ancien, note, urgences, scan = (pieces[n] for n in DOCS)
-    assert consult["date_document"] == "05.03.2026" and consult["date_fiable"]
+    assert consult["date_document"] == "05.03.2026" and consult["date_trouvee"]
     assert (consult["groupe"], consult["retenue"]) == ("retenue", True)
     assert (urgences["groupe"], urgences["retenue"]) == ("retenue", True)          # le jour même
     assert (ancien["groupe"], ancien["retenue"]) == ("ecartee", False)
@@ -205,7 +207,7 @@ def test_full_case_flow(api):
     sheet = client.get(f"/cases/{job_id}/selection", headers=auth).json()
     assert (sheet["famille"], sheet["date_debut"], sheet["formulaire"]) == ("maladie", DEBUT, "Test")
     rows = {r["nom"]: r for r in sheet["pieces"]}
-    assert rows["03_note.pdf"] == {"nom": "03_note.pdf", "date": None, "date_fiable": False, "type": "consultation",
+    assert rows["03_note.pdf"] == {"nom": "03_note.pdf", "date": None, "date_trouvee": False, "type": "consultation",
                                    "retenue": True, "raison": "date non trouvée", "choix": "médecin"}
     assert (rows["02_rapport_ancien.pdf"]["retenue"], rows["02_rapport_ancien.pdf"]["choix"]) == (False, "règle")
     assert rows["01_consultation.pdf"]["choix"] == "règle"
@@ -232,7 +234,7 @@ def test_central_guarantee_nothing_from_a_piece_left_out_reaches_the_model(api):
     for mark, piece in ((MARKER, ancien), (UNTICKED, urgences)):
         assert any(mark in body for _, body in services.requests)
         assert all(mark in piece[k] for k in ("resume", "auteur", "source_date")), piece
-        assert piece["date_fiable"] is True
+        assert piece["date_trouvee"] is True
     assert ancien["retenue"] is False and urgences["retenue"] is True
 
     before = len(services.requests)
@@ -262,6 +264,32 @@ def test_central_guarantee_nothing_from_a_piece_left_out_reaches_the_model(api):
     assert indexed and not any(m in chunk for chunk in indexed for m in left_out)
     sheet = {r["nom"]: r for r in client.get(f"/cases/{job_id}/selection", headers=auth).json()["pieces"]}
     assert (sheet["04_urgences.pdf"]["retenue"], sheet["04_urgences.pdf"]["choix"]) == (False, "médecin")
+    assert sheet["02_rapport_ancien.pdf"]["date"] == "12.06.2019"
+    # Les fiches des pièces laissées de côté sont vidées ; la liste reste lisible.
+    after_choice = _pieces(client, job_id, auth)
+    for name in ("02_rapport_ancien.pdf", "04_urgences.pdf"):
+        piece = after_choice[name]
+        assert (piece["resume"], piece["auteur"], piece["source_date"]) == (None, None, None)
+        assert piece["date_document"] and piece["type"] and piece["raison"]["texte"]
+    assert after_choice["01_consultation.pdf"]["resume"]
+    # Plus aucune trace des marqueurs dans le job en mémoire.
+    stored = list(_strings(orchestrator.JOBS[job_id]))
+    assert not [t for t in stored if any(m in t for m in left_out)]
+
+
+def _strings(value):
+    """Toutes les chaînes d'un objet en mémoire : clés, valeurs, listes, à toute profondeur."""
+    if isinstance(value, dict):
+        for key, item in value.items():
+            yield from _strings(key)
+            yield from _strings(item)
+    elif isinstance(value, (list, tuple, set, frozenset)):
+        for item in value:
+            yield from _strings(item)
+    elif isinstance(value, bytes):
+        yield value.decode("utf-8", "replace")
+    else:
+        yield str(value)
 
 
 def test_family_prompts_reach_the_model(api):
@@ -301,7 +329,7 @@ def test_a_model_failure_on_one_piece_does_not_fail_the_case(api):
     assert status["status"] == "awaiting_selection"
     assert any("sans fiche" in w for w in status["warnings"])
     consult = _pieces(client, job_id, auth)["01_consultation.pdf"]
-    assert (consult["fiche_lue"], consult["date_fiable"], consult["groupe"]) == (False, False, "a_decider")
+    assert (consult["fiche_lue"], consult["date_trouvee"], consult["groupe"]) == (False, False, "a_decider")
 
 
 def test_selection_is_validated(api):
@@ -323,6 +351,8 @@ def test_selection_is_validated(api):
     ({"famille": "accident", "date_debut": "32.13.2026"}, "invalide"),
     ({"famille": "maladie", "date_debut": DEBUT, "form_id": "Autre"}, "Formulaire"),
     ({"famille": "maladie", "date_debut": "31.12.2999"}, "futur"),
+    ({"famille": "maladie", "date_debut": "01.01.0001"}, "trop ancienne"),
+    ({"famille": "accident", "date_debut": "31.12.1899"}, "trop ancienne"),
 ])
 def test_case_creation_is_validated(api, data, detail):
     client, _ = api
@@ -338,6 +368,39 @@ def test_a_start_date_tomorrow_in_zurich_is_refused_today_is_accepted(api):
                                                        "date_debut": tomorrow})
     assert resp.status_code == 400 and resp.json()["detail"] == "La date de début est dans le futur."
     _create(client, famille="accident", date_debut=today.strftime("%d.%m.%Y"))
+    _create(client, famille="accident", date_debut="01.01.1900")         # borne basse acceptée
+
+
+def test_waiting_cases_are_limited(api, monkeypatch):
+    client, _ = api
+    monkeypatch.setattr(orchestrator, "MAX_WAITING_CASES", 2)
+    first, auth = _create(client)
+    _create(client)
+    resp = client.post("/cases", files=_files(), data={"form_id": "Test", "famille": "maladie", "date_debut": DEBUT})
+    assert resp.status_code == 429 and resp.json()["detail"].startswith("Trop de dossiers en attente de choix")
+    # Le parcours classique n'est pas concerné.
+    assert client.post("/process-form", files=_files()[:1], data={"form_id": "Test"}).status_code == 200
+    # Un cas choisi ou abandonné libère sa place.
+    assert client.post(f"/cases/{first}/abandon", headers=auth).status_code == 200
+    third, auth = _create(client)
+    _select(client, third, auth, _default(_pieces(client, third, auth)))
+    _create(client)
+
+
+def test_a_case_waiting_for_the_choice_has_no_synthesis_chat_or_rerun(api):
+    client, services = api
+    job_id, auth = _create(client)
+    before = len(services.requests)
+    assert client.get(f"/synthesis/{job_id}", headers=auth).status_code == 404
+    assert client.post(f"/synthesis/{job_id}/generate", headers=auth).status_code == 404
+    assert client.post(f"/synthesis/{job_id}/refine", json={"instruction": "x"}, headers=auth).status_code == 404
+    assert client.post(f"/synthesis/{job_id}/update", json={"synthesis": {}}, headers=auth).status_code == 404
+    assert client.post(f"/rerun/{job_id}", headers=auth).status_code == 404
+    assert client.post("/chat", json={"job_id": job_id, "message": "?"}, headers=auth).status_code == 404
+    assert client.get(f"/fields/{job_id}", headers=auth).status_code == 404
+    assert client.get(f"/download/{job_id}", headers=auth).status_code == 400
+    assert len(services.requests) == before                             # rien n'est parti vers le modèle
+    assert client.get(f"/status/{job_id}", headers=auth).json()["status"] == "awaiting_selection"
 
 
 def test_two_files_with_the_same_base_name_give_two_pieces(api):

@@ -11,7 +11,11 @@ d'accident de 2026, et peut nuire au patient. La règle dépend de la famille :
   plutôt qu'écartées d'office (trop d'information pénalise, une omission aussi) ;
 - invalidité : tout le dossier.
 
-Une pièce sans date fiable n'est jamais classée d'office : elle va au médecin.
+Une pièce sans date trouvée n'est jamais classée d'office : elle va au médecin.
+Filet contre l'oubli : une pièce n'est écartée d'office que si toutes les dates
+lisibles de son texte (hors naissance, `date_max_texte`) sont antérieures à la
+date de début. Une seule date à partir du début (un antécédent pris pour la
+date de la pièce, un rendez-vous prévu) et elle va au médecin.
 Ce module ne fait que proposer. Le médecin relit et décide ; rien n'est écarté
 en silence, chaque pièce porte la raison de son classement.
 
@@ -38,6 +42,7 @@ RAISONS = {
     "anterieure": "antérieure à la date de début",
     "anterieure_au_choix": "antérieure à la date de début : au choix du médecin",
     "date_absente": "date non trouvée",
+    "plusieurs_dates": "plusieurs dates dans la pièce, dont une à partir de la date de début : à vous de voir",
     "invalidite": "invalidité : tout le dossier est retenu",
     "illisible": "document illisible : aucun texte lu",
 }
@@ -77,7 +82,7 @@ def _classer(fiche: dict[str, Any], famille: str, debut: date | None) -> tuple[s
         return ECARTEE, "illisible"
     if famille == "invalidite":
         return RETENUE, "invalidite"
-    piece_date = parse_date(fiche.get("date_document")) if fiche.get("date_fiable") else None
+    piece_date = parse_date(fiche.get("date_document")) if fiche.get("date_trouvee") else None
     if piece_date is None or debut is None:
         return A_DECIDER, "date_absente"
     # Le jour même compte comme « à partir de ».
@@ -85,6 +90,9 @@ def _classer(fiche: dict[str, Any], famille: str, debut: date | None) -> tuple[s
         return RETENUE, "posterieure"
     if famille == "perte_de_gain":
         return A_DECIDER, "anterieure_au_choix"
+    latest = parse_date(fiche.get("date_max_texte"))
+    if latest is not None and latest >= debut:
+        return A_DECIDER, "plusieurs_dates"
     return ECARTEE, "anterieure"
 
 
@@ -94,9 +102,10 @@ def preselectionner(fiches: Iterable[dict[str, Any]], famille: str,
     Pré-sélection de chaque pièce selon la règle de la famille.
 
     Args:
-        fiches: une par pièce, `{id, date_document, date_fiable, lisible?}`.
-            `date_document` au format JJ.MM.AAAA ; seule une date fiable
-            (retrouvée dans le texte de la pièce) est prise en compte.
+        fiches: une par pièce, `{id, date_document, date_trouvee, date_max_texte?, lisible?}`.
+            Dates au format JJ.MM.AAAA ; seule une date trouvée (retrouvée
+            dans le texte de la pièce) est prise en compte. `date_max_texte` :
+            la plus récente date du texte, hors naissance (core/pieces.py).
         famille: l'une de FAMILLES.
         date_debut: date de début de l'événement ; sans objet pour l'invalidité.
 

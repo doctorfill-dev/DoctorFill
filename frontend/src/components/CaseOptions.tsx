@@ -1,4 +1,4 @@
-import { FAMILLES, Famille, needsStartDate } from "@/lib/cases";
+import { FAMILLES, Famille, OLDEST_START_DATE, needsStartDate } from "@/lib/cases";
 
 interface CaseOptionsProps {
   famille: Famille | null;
@@ -50,6 +50,7 @@ export function CaseOptions({ famille, onFamille, dateDebut, onDateDebut, maxDat
           <input
             type="date"
             value={dateDebut}
+            min={OLDEST_START_DATE}
             max={maxDate}
             disabled={disabled}
             onChange={(e) => onDateDebut(e.target.value)}

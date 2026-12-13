@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { AlertTriangle, ChevronRight, FileText, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { CasePieces, Groupe, Piece, TYPE_LABELS, familleLabel } from "@/lib/cases";
+import { CasePieces, Groupe, Piece, TYPE_LABELS, dateLabel, familleLabel, quoteExcerpt } from "@/lib/cases";
 
 interface PiecesSelectionProps {
   data: CasePieces;
@@ -16,7 +16,7 @@ const GROUPES: { id: Groupe; titre: string; aide: string }[] = [
 ];
 
 function PieceRow({ piece, checked, onToggle }: { piece: Piece; checked: boolean; onToggle: () => void }) {
-  const sansDate = piece.lisible && !piece.date_fiable;
+  const sansDate = piece.lisible && !piece.date_trouvee;
   return (
     <label
       className={`flex items-start gap-3 px-4 py-3 border-b border-zinc-100 last:border-b-0 ${
@@ -39,18 +39,19 @@ function PieceRow({ piece, checked, onToggle }: { piece: Piece; checked: boolean
           </span>
         </div>
         <p className="text-xs text-zinc-600 mt-1">
-          {piece.date_document && piece.date_fiable ? (
-            <span className="font-mono text-zinc-800">{piece.date_document}</span>
+          {piece.lisible && piece.date_trouvee ? (
+            <span className="text-zinc-800">{dateLabel(piece.date_document, true)}</span>
           ) : sansDate ? (
             <span className="inline-flex items-center gap-1 text-amber-700 font-medium">
               <AlertTriangle className="w-3 h-3" />
-              {piece.date_document
-                ? `Date ${piece.date_document} introuvable dans la pièce : à vérifier`
-                : "Sans date : à vérifier"}
+              {dateLabel(piece.date_document, false)}
             </span>
           ) : null}
           {piece.auteur && <span className="text-zinc-400"> · {piece.auteur}</span>}
         </p>
+        {piece.lisible && quoteExcerpt(piece.source_date) && (
+          <p className="text-[11px] text-zinc-500 italic mt-0.5">{quoteExcerpt(piece.source_date)}</p>
+        )}
         {piece.resume && <p className="text-xs text-zinc-500 mt-0.5">{piece.resume}</p>}
         <p className="text-[11px] text-zinc-400 mt-0.5">{piece.raison.texte}</p>
       </div>
@@ -76,7 +77,7 @@ export function PiecesSelection({ data, onSubmit, submitting }: PiecesSelectionP
       return next;
     });
 
-  const sansDate = data.pieces.filter((p) => p.lisible && !p.date_fiable).length;
+  const sansDate = data.pieces.filter((p) => p.lisible && !p.date_trouvee).length;
   const periode = data.date_debut ? ` · début le ${data.date_debut}` : "";
 
   return (
@@ -92,7 +93,7 @@ export function PiecesSelection({ data, onSubmit, submitting }: PiecesSelectionP
         <div role="status" className="mx-4 mt-3 flex items-start gap-2 text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-sm px-3 py-2">
           <AlertTriangle className="w-3.5 h-3.5 mt-0.5 shrink-0" />
           <span>
-            {sansDate} pièce(s) sans date sûre. Vérifiez-les et décidez vous-même.
+            {sansDate} pièce(s) sans date trouvée. Vérifiez-les et décidez vous-même.
           </span>
         </div>
       )}

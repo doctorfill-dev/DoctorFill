@@ -11,14 +11,14 @@ rendu avec la date (`source_date`) doit être recopié tel quel du texte que le
 modèle a lu et contenir la date, sous l'une des écritures courantes
 (15.03.2026, 15/3/26, 2026-03-15, « 15 mars 2026 », espaces laissés par l'OCR
 au milieu des chiffres). Une date de naissance (« née le », « date de
-naissance ») n'est jamais celle de la pièce. Sinon la date n'est pas fiable et
+naissance ») n'est jamais celle de la pièce. Sinon la date n'est pas trouvée et
 la pièce va au médecin, comme une pièce sans date.
 
 « Aujourd'hui » est le jour à Zurich, pas celui du serveur (UTC dans le
 conteneur) : entre minuit et 1 h ou 2 h, les deux diffèrent.
 
 Une panne du modèle sur une pièce ne fait pas échouer le cas : la pièce reste,
-sans date fiable.
+sans date trouvée.
 """
 
 from __future__ import annotations
@@ -146,8 +146,18 @@ def date_in_text(value: date, text: str) -> bool:
     return bool(date_pattern(value).search(_fold(text)))
 
 
-# Mots qui, juste avant une date, en font une date de naissance (texte replié).
-_BIRTH = re.compile(r"(?:\bnee?\s*(?:\(\s*e\s*\))?\s+le|\bdate\s+de\s+naissance|\bnaissance)\s*:?\s*$")
+# Mots qui, juste avant une date, en font une date de naissance (texte replié :
+# minuscules, sans accents). Mots entiers : « adn », « Gebiet » ne comptent pas.
+_BIRTH = re.compile(
+    r"(?:"
+    r"\bnee?\s*(?:\(\s*e\s*\))?\s+le"            # né le, née le, né(e) le
+    r"|\bnaissance|\bnaiss\b\.?"                    # (date de) naissance, naiss.
+    r"|\bddn|\bdn"                                  # DDN, DN
+    r"|\bgeb\b\.?(?:\s+am)?|\bgeboren(?:\s+am)?|\bgeburtsdatum"
+    r"|\bnascita|\bnat[oa]\s+il"                     # data di nascita, nato il, nata il
+    r"|\bdate\s+of\s+birth|\bdob|\bborn(?:\s+on)?"
+    r")\s*[:.,-]?\s*$"
+)
 _BIRTH_CONTEXT_CHARS = 40
 
 
@@ -170,11 +180,44 @@ def source_supports_date(value: date, source: Any, seen_text: str) -> bool:
         return False
     start = text.find(src)
     while start != -1:
-        before = text[max(0, start - _BIRTH_CONTEXT_CHARS):start] + src[:found.start()]
-        if not _BIRTH.search(before):
+        if not _is_birth(text, start + found.start()):
             return True
         start = text.find(src, start + 1)
     return False
+
+
+def _is_birth(text: str, start: int) -> bool:
+    """La date qui commence à `start` dans `text` (replié, _flat) est-elle une date de naissance ?"""
+    return bool(_BIRTH.search(text[max(0, start - _BIRTH_CONTEXT_CHARS):start]))
+
+
+_ALL_MONTHS = "|".join(sorted((n for names in _MONTHS for n in names), key=len, reverse=True))
+# Toute date lisible, avec les mêmes écritures que date_pattern (sans les
+# espaces d'OCR au milieu des chiffres, qu'on ne peut pas deviner sans la date).
+_ANY_DATE = re.compile(
+    r"(?<!\d)\d{1,2}\s*[./-]\s*\d{1,2}\s*[./-]\s*(?:\d{4}(?!\d)|\d{2}(?:(?!\s?\d)|(?=\s\d{1,2}\s?[:h])))"
+    r"|(?<!\d)\d{4}-\d{1,2}-\d{1,2}(?!\d)"
+    rf"|(?<!\d)\d{{1,2}}(?:er)?\s+(?:{_ALL_MONTHS})\.?\s+\d{{4}}(?!\d)"
+)
+
+
+def latest_date(text: str, today: date | None = None) -> date | None:
+    """
+    Date la plus récente lisible dans le texte, dates de naissance exclues.
+
+    Sans modèle, sur le texte complet de la pièce. Les dates futures comptent
+    (un rendez-vous prévu). Sert de filet : une pièce dont le modèle a pris une
+    date ancienne (un antécédent) mais qui cite une date récente n'est pas
+    écartée d'office.
+    """
+    today = today or today_local()
+    # Année à deux chiffres : jusqu'à l'an prochain (« 15.01.27 » en 2026 est
+    # un rendez-vous de 2027, pas 1927).
+    horizon = date(today.year + 1, 12, 31)
+    flat = _flat(text)
+    dates = [d for m in _ANY_DATE.finditer(flat)
+             if not _is_birth(flat, m.start()) and (d := normalize_date(m.group(0), horizon))]
+    return max(dates, default=None)
 
 
 def piece_excerpt(text: str, head: int | None = None, tail: int | None = None) -> tuple[str, bool]:
@@ -207,15 +250,15 @@ def card_from_answer(answer: Dict[str, Any], seen_text: str, today: date | None 
     parsed = normalize_date(answer.get("date_document"), today)
     # Une pièce ne peut pas être rédigée après aujourd'hui : c'est une date citée
     # (rendez-vous, intervention prévue), pas celle de la pièce.
-    reliable = (parsed is not None and parsed <= today and date_in_text(parsed, seen_text)
+    found = (parsed is not None and parsed <= today and date_in_text(parsed, seen_text)
                 and source_supports_date(parsed, answer.get("source_date"), seen_text))
     kind = str(answer.get("type") or "").strip().lower()
     resume = _line(answer.get("resume"), 400)
     if resume:
         resume = " ".join(resume.split()[:RESUME_MAX_WORDS])
     return {
-        "date_document": f"{parsed.day:02d}.{parsed.month:02d}.{parsed.year}" if parsed else None,
-        "date_fiable": reliable,
+        "date_document": _format(parsed),
+        "date_trouvee": found,
         "type": kind if kind in PIECE_TYPES else "autre",
         "auteur": _line(answer.get("auteur"), 120),
         "resume": resume,
@@ -225,8 +268,12 @@ def card_from_answer(answer: Dict[str, Any], seen_text: str, today: date | None 
 
 def empty_card() -> Dict[str, Any]:
     """Fiche d'une pièce que le modèle n'a pas pu lire : rien n'est supposé."""
-    return {"date_document": None, "date_fiable": False, "type": "autre", "auteur": None,
-            "resume": None, "source_date": None}
+    return {"date_document": None, "date_trouvee": False, "type": "autre", "auteur": None,
+            "resume": None, "source_date": None, "date_max_texte": None}
+
+
+def _format(value: date | None) -> str | None:
+    return f"{value.day:02d}.{value.month:02d}.{value.year}" if value else None
 
 
 async def read_piece(client: httpx.AsyncClient, url: str, model: str, filename: str, text: str,
@@ -234,10 +281,20 @@ async def read_piece(client: httpx.AsyncClient, url: str, model: str, filename: 
     """
     Fiche d'une pièce, par le modèle déjà configuré.
 
+    La fiche porte aussi `date_max_texte` : la date la plus récente du texte
+    complet, hors naissance, lue sans modèle (même en cas de panne).
+
     Returns:
         (fiche, erreur). `erreur` est le type de l'exception quand le modèle
-        n'a pas répondu ; la fiche est alors vide, sans date fiable.
+        n'a pas répondu ; la fiche est alors vide, sans date trouvée.
     """
+    card, error = await _ask_card(client, url, model, filename, text, llm_sem)
+    card["date_max_texte"] = _format(latest_date(text))
+    return card, error
+
+
+async def _ask_card(client: httpx.AsyncClient, url: str, model: str, filename: str, text: str,
+                    llm_sem: asyncio.Semaphore) -> tuple[Dict[str, Any], str | None]:
     excerpt, partial = piece_excerpt(text)
     for attempt in range(2):
         try:
@@ -250,6 +307,6 @@ async def read_piece(client: httpx.AsyncClient, url: str, model: str, filename: 
                 return empty_card(), type(exc).__name__
             # Une seule reprise, sur un extrait quatre fois plus court.
             excerpt, partial = piece_excerpt(text, PIECE_HEAD_CHARS // 4, PIECE_TAIL_CHARS // 4)
-        except Exception as exc:  # panne du modèle : la pièce reste, sans date fiable
+        except Exception as exc:  # panne du modèle : la pièce reste, sans date trouvée
             return empty_card(), type(exc).__name__
     return empty_card(), "ContextOverflow"

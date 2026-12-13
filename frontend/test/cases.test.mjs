@@ -6,7 +6,10 @@ import {
   CASES_UNAVAILABLE,
   backendAfterHealth,
   caseOptionsError,
+  dateLabel,
   inputsLocked,
+  quoteExcerpt,
+  sheetAsText,
   submitRoute,
   todayIso,
 } from "../.lib-test/cases.js";
@@ -39,6 +42,37 @@ test("a start date in the future is refused, today is accepted", () => {
   assert.equal(caseOptionsError("perte_de_gain", "", today), "Indiquez la date de début.");
   assert.match(caseOptionsError(null, "2026-03-01", today), /assurance/);
   assert.equal(caseOptionsError("invalidite", "", today), null);
+  assert.match(caseOptionsError("maladie", "0001-01-01", today), /trop ancienne/);
+  assert.match(caseOptionsError("maladie", "1899-12-31", today), /trop ancienne/);
+  assert.equal(caseOptionsError("maladie", "1900-01-01", today), null);
+});
+
+test("dates are 'found in the text' or 'not found', never 'reliable'", () => {
+  assert.equal(dateLabel("05.03.2026", true), "05.03.2026 (date trouvée dans le texte)");
+  assert.equal(dateLabel("05.03.2026", false), "date non trouvée");
+  assert.equal(dateLabel(null, false), "date non trouvée");
+  const sheet = sheetAsText({
+    famille: "maladie", date_debut: "01.03.2026", formulaire: "Form_X", choisi_le: "05.03.2026 10:00",
+    pieces: [
+      { nom: "a.pdf", date: "05.03.2026", date_trouvee: true, type: "consultation", retenue: true,
+        raison: "datée à partir de la date de début", choix: "règle" },
+      { nom: "b.pdf", date: null, date_trouvee: false, type: "autre", retenue: false,
+        raison: "date non trouvée", choix: "règle" },
+    ],
+  });
+  assert.match(sheet, /a\.pdf — 05\.03\.2026 \(date trouvée dans le texte\)/);
+  assert.match(sheet, /b\.pdf — date non trouvée/);
+  assert.doesNotMatch(sheet, /fiable|sûre/i);
+});
+
+test("the excerpt carrying the date is quoted and cut cleanly", () => {
+  assert.equal(quoteExcerpt("Lausanne,  le 05.03.2026"), "« Lausanne, le 05.03.2026 »");
+  assert.equal(quoteExcerpt(""), "");
+  assert.equal(quoteExcerpt(null), "");
+  const long = quoteExcerpt("Compte rendu de la consultation du 05.03.2026 au service de rhumatologie de l'hôpital cantonal");
+  assert.ok(long.startsWith("« Compte rendu") && long.endsWith("… »"), long);
+  assert.ok(long.length <= 90 + 4, long);
+  assert.doesNotMatch(long, /\s… »$/);
 });
 
 test("the drop zone and options are locked while pieces await the doctor's choice", () => {

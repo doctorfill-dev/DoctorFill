@@ -156,7 +156,7 @@ def run_case(client: httpx.Client, dossier: str, pdfs: list[Path], poll_interval
     expected = piece_dates(dossier)
     dated = [p for p in pieces if p["lisible"] and p["filename"] in expected]
     right = [p for p in dated
-             if (p["date_document"] if p["date_fiable"] else "") == (expected[p["filename"]] or "")]
+             if (p["date_document"] if p["date_trouvee"] else "") == (expected[p["filename"]] or "")]
     chosen = [p["id"] for p in pieces if p["retenue"]]
     resp = client.post(f"/cases/{job_id}/selection", json={"retenues": chosen}, headers=auth)
     if resp.status_code != 200:
@@ -172,7 +172,7 @@ def run_case(client: httpx.Client, dossier: str, pdfs: list[Path], poll_interval
         "pieces_retained": len(chosen),
         "pieces": len(pieces),
         "piece_date_details": [{"piece": p["filename"], "expected": expected[p["filename"]] or "∅",
-                                "extracted": p["date_document"] or "∅", "reliable": p["date_fiable"]}
+                                "extracted": p["date_document"] or "∅", "found": p["date_trouvee"]}
                                for p in dated if p not in right],
     })
     return result
@@ -335,11 +335,11 @@ def report_markdown(results: list[dict[str, Any]], problems: list[str],
     dates_wrong = [(r["form"], d) for r in results if r["status"] == "completed"
                    for d in r.get("piece_date_details", [])]
     if dates_wrong:
-        lines += ["", "<details><summary>Dates de pièces fausses ou non fiables</summary>", "",
-                  "| Dossier | Pièce | Attendue | Fiche | Fiable |", "|---|---|---|---|---|"]
+        lines += ["", "<details><summary>Dates de pièces fausses ou non trouvées dans le texte</summary>", "",
+                  "| Dossier | Pièce | Attendue | Fiche | Trouvée dans le texte |", "|---|---|---|---|---|"]
         for form, d in dates_wrong:
             lines.append(f"| {form} | {d['piece']} | {d['expected']} | {d['extracted']} | "
-                         f"{'oui' if d['reliable'] else 'non'} |")
+                         f"{'oui' if d['found'] else 'non'} |")
         lines += ["", "</details>"]
     pdf_wrong = [(r["form"], d) for r in results if r["status"] == "completed" for d in r.get("pdf_details", [])]
     if pdf_wrong:

@@ -391,7 +391,7 @@ def test_anterior_dossier_is_built_as_intended():
         holders = {n for n, text in docs.items() if marker.lower() in text.lower()}
         assert holders and holders <= older, (marker, holders)
     # La vérité terrain se trouve dans les pièces retenues d'office.
-    fiches = [{"id": n, "date_document": w or None, "date_fiable": bool(w)} for n, w in dates.items()]
+    fiches = [{"id": n, "date_document": w or None, "date_trouvee": bool(w)} for n, w in dates.items()]
     groups = {p["id"]: p["groupe"] for p in preselectionner(fiches, scenario.famille, scenario.date_debut)}
     assert {n for n, g in groups.items() if g == "a_decider"} == older | {"07_courrier-employeur.pdf"}
     retained = truth.SourceIndex([{"filename": n, "markdown": docs[n]} for n, g in groups.items()

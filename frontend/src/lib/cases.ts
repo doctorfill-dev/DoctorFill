@@ -30,8 +30,14 @@ export interface Piece {
   /** Faux : le modèle n'a pas pu dresser la fiche. */
   fiche_lue: boolean;
   date_document: string | null;
-  /** Vrai seulement si la date figure dans le texte de la pièce. */
-  date_fiable: boolean;
+  /**
+   * Vrai si la date rendue figure dans le texte de la pièce, avec l'extrait
+   * qui la porte, et n'est pas une date de naissance. Ne garantit pas que ce
+   * soit la date de rédaction (un antécédent, un rendez-vous peuvent passer).
+   */
+  date_trouvee: boolean;
+  /** Date la plus récente du texte, hors naissance, lue sans modèle. */
+  date_max_texte: string | null;
   type: string;
   auteur: string | null;
   resume: string | null;
@@ -60,7 +66,7 @@ export interface SelectionSheet {
   pieces: {
     nom: string;
     date: string | null;
-    date_fiable: boolean;
+    date_trouvee: boolean;
     type: string;
     retenue: boolean;
     raison: string;
@@ -81,6 +87,22 @@ export const TYPE_LABELS: Record<string, string> = {
   autre: "Autre",
 };
 
+/** Date d'une pièce telle que le médecin la lit : trouvée dans le texte, ou non. */
+export function dateLabel(date: string | null, trouvee: boolean): string {
+  if (date && trouvee) return `${date} (date trouvée dans le texte)`;
+  return "date non trouvée";
+}
+
+/** Extrait qui porte la date, entre guillemets français, coupé proprement s'il est long. */
+export function quoteExcerpt(excerpt: string | null | undefined, max = 90): string {
+  const text = (excerpt ?? "").replace(/\s+/g, " ").trim();
+  if (!text) return "";
+  if (text.length <= max) return `« ${text} »`;
+  const cut = text.slice(0, max);
+  const space = cut.lastIndexOf(" ");
+  return `« ${(space > max * 0.6 ? cut.slice(0, space) : cut).trimEnd()}… »`;
+}
+
 export const familleLabel = (famille: Famille) => FAMILLES.find((f) => f.id === famille)?.label ?? famille;
 
 /** « 2026-03-01 » (champ date du navigateur) → « 01.03.2026 ». */
@@ -92,7 +114,7 @@ export function toSwissDate(iso: string): string {
 /** Fiche de sélection en texte simple, lisible sans outil. */
 export function sheetAsText(sheet: SelectionSheet): string {
   const line = (p: SelectionSheet["pieces"][number]) => {
-    const date = p.date ? (p.date_fiable ? p.date : `${p.date} (à vérifier)`) : "sans date";
+    const date = dateLabel(p.date, p.date_trouvee);
     return `- ${p.nom} — ${date} — ${TYPE_LABELS[p.type] ?? p.type} — ${p.raison} (choix : ${p.choix})`;
   };
   const kept = sheet.pieces.filter((p) => p.retenue);
@@ -152,12 +174,16 @@ export function todayIso(now: Date = new Date()): string {
   return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
 }
 
+/** Plus ancienne date de début acceptée (AAAA-MM-JJ), comme l'API. */
+export const OLDEST_START_DATE = "1900-01-01";
+
 /** Ce qui manque aux options du parcours « selon la date », ou null. */
 export function caseOptionsError(famille: Famille | null, dateDebut: string, today: string): string | null {
   if (!famille) return "Choisissez l'assurance : maladie, accident, perte de gain ou invalidité.";
   if (!needsStartDate(famille)) return null;
   if (!dateDebut) return "Indiquez la date de début.";
   if (dateDebut > today) return "La date de début est dans le futur.";
+  if (dateDebut < OLDEST_START_DATE) return "La date de début est trop ancienne (avant le 01.01.1900).";
   return null;
 }
 
