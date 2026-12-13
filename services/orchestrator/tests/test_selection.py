@@ -69,7 +69,7 @@ def test_a_piece_without_a_date_found_in_the_text_goes_to_the_doctor(famille):
     got = _by_id(famille)
     for pid in ("sans", "douteuse"):
         assert (got[pid]["groupe"], got[pid]["retenue"]) == (A_DECIDER, False)
-        assert got[pid]["raison"]["texte"] == "date non trouvée"
+        assert got[pid]["raison"]["texte"] == "sans date : au choix du médecin"
 
 
 @pytest.mark.parametrize("famille", ["maladie", "perte_de_gain", "invalidite"])

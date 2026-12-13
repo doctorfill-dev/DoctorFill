@@ -57,7 +57,7 @@ test("dates are 'found in the text' or 'not found', never 'reliable'", () => {
       { nom: "a.pdf", date: "05.03.2026", date_trouvee: true, type: "consultation", retenue: true,
         raison: "datée à partir de la date de début", choix: "règle" },
       { nom: "b.pdf", date: null, date_trouvee: false, type: "autre", retenue: false,
-        raison: "date non trouvée", choix: "règle" },
+        raison: "sans date : au choix du médecin", choix: "règle" },
     ],
   });
   assert.match(sheet, /a\.pdf — 05\.03\.2026 \(date trouvée dans le texte\)/);

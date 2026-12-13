@@ -41,7 +41,7 @@ RAISONS = {
     "posterieure": "datée à partir de la date de début",
     "anterieure": "antérieure à la date de début",
     "anterieure_au_choix": "antérieure à la date de début : au choix du médecin",
-    "date_absente": "date non trouvée",
+    "date_absente": "sans date : au choix du médecin",
     "plusieurs_dates": "plusieurs dates dans la pièce, dont une à partir de la date de début : à vous de voir",
     "invalidite": "invalidité : tout le dossier est retenu",
     "illisible": "document illisible : aucun texte lu",

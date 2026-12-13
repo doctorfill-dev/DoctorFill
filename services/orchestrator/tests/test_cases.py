@@ -183,7 +183,7 @@ def test_full_case_flow(api):
     assert (urgences["groupe"], urgences["retenue"]) == ("retenue", True)          # le jour même
     assert (ancien["groupe"], ancien["retenue"]) == ("ecartee", False)
     assert ancien["raison"]["texte"] == "antérieure à la date de début"
-    assert (note["groupe"], note["retenue"], note["raison"]["texte"]) == ("a_decider", False, "date non trouvée")
+    assert (note["groupe"], note["retenue"], note["raison"]["texte"]) == ("a_decider", False, "sans date : au choix du médecin")
     assert (scan["lisible"], scan["groupe"]) == (False, "ecartee")
     assert "markdown" not in json.dumps(pieces) and "Hernie discale" not in json.dumps(pieces, ensure_ascii=False)
 
@@ -208,7 +208,7 @@ def test_full_case_flow(api):
     assert (sheet["famille"], sheet["date_debut"], sheet["formulaire"]) == ("maladie", DEBUT, "Test")
     rows = {r["nom"]: r for r in sheet["pieces"]}
     assert rows["03_note.pdf"] == {"nom": "03_note.pdf", "date": None, "date_trouvee": False, "type": "consultation",
-                                   "retenue": True, "raison": "date non trouvée", "choix": "médecin"}
+                                   "retenue": True, "raison": "sans date : au choix du médecin", "choix": "médecin"}
     assert (rows["02_rapport_ancien.pdf"]["retenue"], rows["02_rapport_ancien.pdf"]["choix"]) == (False, "règle")
     assert rows["01_consultation.pdf"]["choix"] == "règle"
     # Jamais le texte des pièces, ni leur résumé.
